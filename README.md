@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_11_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_12_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first eleven stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 66 exported reports and 37 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass.
+The first twelve stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 75 exported reports and 43 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass. Inventory analysis identifies 432 covered products (85.71%), 69 below at least one recorded threshold and 72 missing inventory records, all manufactured salable frames. The $20.09M estimated valuation is concentrated in bikes and components (94.56%), but 200 positive-stock products have zero recorded standard cost. All 95 stage 12 validation controls pass.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -80,6 +80,12 @@ One of the most important findings is that joining order lines directly to both 
 | Where are timing exceptions concentrated? | **7 lines in 2 approved orders**, with due dates 7 or 162 days before the order date; no completed lines are excluded. | [Scheduling exceptions](reports/tables/11_lead_time_exceptions.csv) |
 | Can timing distinguish the major suppliers? | All 79 suppliers with completed orders meet the 10-observation rule for both intervals and have identical median and P90 values (9 and 14 days). | [Supplier timing](reports/tables/11_supplier_lead_time.csv) |
 | Do timing reports reconcile? | **451 of 451** validation controls pass, including the preceding stages' order, line, supplier and pair counts. | [Lead-time validation](reports/tables/11_lead_time_validation.csv) |
+| How many products are below recorded stock thresholds? | **69 of 432 covered products (15.97%)** below safety stock, including seven below reorder point; four have zero stock. | [Stock status](reports/tables/12_stock_status.csv) · [Inventory summary](reports/tables/12_inventory_summary.csv) |
+| Where are missing inventory records concentrated? | All **72 uncovered products** are manufactured salable Mountain, Road or Touring Frames; Components coverage is 46.27%. | [Product stock](reports/tables/12_product_stock.csv) · [Category stock](reports/tables/12_category_stock.csv) |
+| Where is estimated stock value concentrated? | Bikes and Components account for **94.56%**; Final Assembly and Finished Goods Storage hold 76.62% of estimated standard-cost value. | [Category stock](reports/tables/12_category_stock.csv) · [Location stock](reports/tables/12_location_stock.csv) |
+| Does positive stock always contribute to estimated value? | **200 positive-stock products have zero standard cost**, accounting for 250,808 recorded quantities (74.65% of the pooled total). | [Product stock](reports/tables/12_product_stock.csv) |
+| Which products warrant inventory review? | **141 distinct products**: 69 threshold-review candidates and 72 inventory-coverage-review candidates. | [Stock review](reports/tables/12_stock_review.csv) |
+| Do inventory reports reconcile? | **95 of 95** validation controls pass, including product, category, segment and location rollups. | [Inventory validation](reports/tables/12_inventory_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -1314,6 +1320,151 @@ The supplied exports were also independently checked at report level: exact-day 
 
 [Lead-time validation](reports/tables/11_lead_time_validation.csv)
 
+### Inventory coverage and stock availability
+
+Stage 12 extends the reconciled product and inventory summaries with two read-only location extracts: 1,069 product-location records and the full 14-location master. The analysis retains all 504 master products and aggregates stock across locations before comparing it with product-level thresholds. Quantity and estimated value can be summed across locations, but distinct product counts cannot.
+
+#### Stock coverage and recorded threshold states
+
+| Metric | Recorded result |
+|:--|--:|
+| Product master | 504 |
+| Products with inventory records | 432 (85.71%) |
+| Positive recorded stock | 428 |
+| Recorded zero stock | 4 |
+| No inventory record | 72 (14.29%) |
+| Recorded quantity (pooled units) | 335,974 |
+| Estimated value at current standard cost | $20,092,679.17 |
+| Below safety stock | 69 (15.97% of covered products) |
+| Below reorder point | 7 (1.62% of covered products) |
+| At or above both thresholds | 363 (84.03% of covered products) |
+
+Threshold flags use strict less-than comparisons. For this population, every below-reorder product is also below safety stock. The flags therefore must not be added together. The mutually exclusive states below give recorded zero precedence; the below-both state contains only positive-stock products.
+
+| Exclusive state | Products |
+|:--|--:|
+| At or above both | 363 |
+| Below safety only | 62 |
+| Below reorder only | 0 |
+| Below both (positive stock) | 3 |
+| Recorded zero | 4 |
+| No inventory record | 72 |
+| **Total** | **504** |
+
+One product, Touring-1000 Yellow, 54, has stock equal to its reorder point (75) and below its safety stock (100). It is not a below-reorder case. Missing inventory quantities and the corresponding threshold flags remain undefined rather than being imputed as zero.
+
+![Inventory coverage and exclusive stock states](assets/figures/12_inventory_coverage.png)
+
+[Inventory summary](reports/tables/12_inventory_summary.csv) · [Stock status](reports/tables/12_stock_status.csv) · [Product stock](reports/tables/12_product_stock.csv)
+
+#### Coverage, thresholds and value by product category
+
+| Category | Covered / master | Below safety | Below reorder | Estimated value | Value share |
+|:--|--:|--:|--:|--:|--:|
+| Accessories | 29 / 29 | 4 (13.79%) | 1 | $88,212 | 0.44% |
+| Bikes | 97 / 97 | 1 (1.03%) | 0 | $14.62M | 72.78% |
+| Clothing | 35 / 35 | 3 (8.57%) | 3 | $138,133 | 0.69% |
+| Components | 62 / 134 | 6 (9.68%) | 1 | $4.38M | 21.78% |
+| Unclassified | 209 / 209 | 55 (26.32%) | 2 | $866,845 | 4.31% |
+
+All 72 uncovered products belong to Components: 22 Mountain Frames, 32 Road Frames and 18 Touring Frames. They are manufactured salable products according to their recorded master flags. This concentration calls for a coverage and production-data review, not an assumption that all 72 have zero stock.
+
+Bikes and Components account for 94.56% of the recorded standard-cost estimate. Unclassified products represent 55 of the 69 safety-stock flags (79.71%) despite contributing only 4.31% of estimated value.
+
+![Inventory coverage and value by category](assets/figures/12_category_inventory.png)
+
+#### Thresholds by supply and goods type
+
+| Supply / goods type | Covered / master | Below safety | Below reorder | Estimated value |
+|:--|--:|--:|--:|--:|
+| Manufactured / Not salable | 27 / 27 | 0 (0.00%) | 0 | $866,845 |
+| Manufactured / Salable | 140 / 212 | 1 (0.71%) | 0 | $18.69M |
+| Purchased / Not salable | 182 / 182 | 55 (30.22%) | 2 | $0 |
+| Purchased / Salable | 83 / 83 | 13 (15.66%) | 5 | $532,939 |
+
+Rates use covered products only. Purchased products account for 68 of the 69 safety-stock flags. The material-supply segment has the highest observed below-safety rate. The lower below-reorder rate reflects the recorded threshold definitions, not proof that future demand can be met.
+
+![Threshold flags by category and product segment](assets/figures/12_threshold_comparison.png)
+
+[Category stock](reports/tables/12_category_stock.csv) · [Product segment stock](reports/tables/12_product_segment_stock.csv)
+
+#### Location-level concentration and product distribution
+
+All 14 master locations have inventory records. The highest recorded quantities and the highest financial estimates are associated with different locations.
+
+| Location | Recorded quantity | Estimated value |
+|:--|--:|--:|
+| Subassembly | 95,477 | $1.67M |
+| Miscellaneous Storage | 83,173 | $788.5k |
+| Tool Crib | 72,899 | $246.4k |
+| Final Assembly | 20,419 | $8.15M |
+| Finished Goods Storage | 17,319 | $7.24M |
+
+Subassembly, Miscellaneous Storage and Tool Crib account for 74.87% of the pooled quantity. Final Assembly and Finished Goods Storage hold 76.62% of the estimated value but only 11.23% of the pooled quantity. Product quantities may use different units, so these percentages describe the recorded numerical totals rather than standardized physical volumes or warehouse utilization.
+
+![Inventory quantity and value by location](assets/figures/12_inventory_by_location.png)
+
+| Recorded locations per product | Products |
+|--:|--:|
+| 0 | 72 |
+| 1 | 54 |
+| 2 | 140 |
+| 3 | 231 |
+| 6 | 7 |
+
+Of the 432 covered products, 378 (87.50%) have records in more than one location. A product-level threshold should be assessed against aggregated stock, while actual availability at the point of use requires location, reservation and transfer information.
+
+[Location stock](reports/tables/12_location_stock.csv) · [Inventory location coverage](reports/tables/12_inventory_location_coverage.csv)
+
+#### Valuation coverage and zero standard cost
+
+The standard-cost estimate is not a complete measure of material importance. Across all 504 products:
+
+| Valuation / coverage state | Products |
+|:--|--:|
+| Positive stock and positive standard cost | 228 |
+| Positive stock and zero standard cost | 200 |
+| Recorded zero stock | 4 |
+| No inventory record | 72 |
+
+The 200 positive-stock, zero-cost products are unclassified and not salable according to the master data: 182 purchased and 18 manufactured. They account for 250,808 of the 335,974 pooled recorded quantities (74.65%) and 55 of 69 safety-stock flags. Sheet Metal Racks, Paint Shop and Paint Storage contain positive recorded quantities but have zero estimated value.
+
+Joining the 182 purchased zero-cost products to the distinct completed-order product totals from stage 08 identifies $20,619,435.64 in historical ordered line value. This confirms that zero recorded standard cost does not imply zero purchasing expenditure or zero economic importance. Historical ordered value is not a substitute for the value of the recorded stock, however; it belongs to a different period and measure.
+
+For subsequent inventory ABC classification, use positively valued covered products for the cumulative-value ranking and keep zero-cost positive-stock, recorded-zero and missing-inventory products in separate review groups. Procurement ABC is a distinct analysis and should not be substituted for an inventory valuation.
+
+![Stock valuation coverage and zero standard cost](assets/figures/12_inventory_valuation_coverage.png)
+
+[Product stock](reports/tables/12_product_stock.csv) · [Historical product spend](reports/tables/08_product_spend.csv)
+
+#### Product-level review priorities
+
+Seven products are strictly below the recorded reorder point, including all four recorded zero-stock products.
+
+| Product | Recorded stock | Safety stock | Reorder point | Reorder gap |
+|:--|--:|--:|--:|--:|
+| Lower Head Race | 701 | 1,000 | 750 | 49 |
+| Hex Nut 1 | 725 | 1,000 | 750 | 25 |
+| HL Mountain Seat/Saddle | 355 | 500 | 375 | 20 |
+| Women's Tights, M | 0 | 4 | 3 | 3 |
+| Half-Finger Gloves, M | 0 | 4 | 3 | 3 |
+| Hitch Rack - 4-Bike | 0 | 4 | 3 | 3 |
+| Short-Sleeve Classic Jersey, M | 0 | 4 | 3 | 3 |
+
+The greatest recorded safety-stock gaps are Lower Head Race (299), Hex Nut 1 (275), Hex Nut 8 (230) and Internal Lock Washer 3 (224). All ten products with the largest gaps have zero recorded standard cost. A financial-only ranking would therefore miss these threshold-review candidates.
+
+![Product-location distribution and largest safety-stock gaps](assets/figures/12_stock_review.png)
+
+The stock-review report contains 141 distinct products: 69 with threshold flags and 72 with missing inventory records. A safety-stock gap is the positive difference between the recorded safety level and recorded aggregate stock, while a reorder gap uses the reorder point. Neither is a replenishment recommendation: demand, reservations, open supply, lead-time uncertainty and stock policies must first be established. The recorded zero-stock observations are not a history of operational stockouts.
+
+[Stock review](reports/tables/12_stock_review.csv)
+
+#### Inventory validation and outcome
+
+All **95 of 95** stage 12 validation controls pass. Product-location quantities and exact decimal standard-cost values reconcile to the stage 05 controls; product, category, supply/goods type and location rollups preserve the same 335,974 quantity and $20,092,679.1712 value. Stock-state and review populations reconcile to the full 504-product master. Additional report-level cross-checks independently recomputed flags, gaps, ratios, group totals, review membership and cross-stage controls from the exported CSVs (255 checks passed). These additional checks verify the reports against one another, not a new independent database extraction.
+
+[Inventory validation](reports/tables/12_inventory_validation.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -1372,6 +1523,10 @@ The supplied exports were also independently checked at report level: exact-day 
 | Every completed order and line has the same planned shipment and receipt intervals (9 and 14 days). | Do not rank supplier actual delivery performance or estimate actual lead-time variability from fixed scheduling fields. |
 | All 8,169 completed lines have a planned interval one to five days shorter than the recorded reference. | Review scheduling assumptions and master-data effective dates, beginning with high-value pairs; do not treat negative gaps as observed delays. |
 | Seven invalid due dates arise in two approved orders. | Retain source records, review dates with the data owner and exclude only the affected timing metrics. |
+| All 72 missing inventory records are manufactured salable frame products. | Inspect coverage and product lifecycle information before interpreting actual availability. |
+| 69 covered products fall below safety stock, including seven below reorder point. | Review stock thresholds, demand and replenishment information; keep the missing-stock group separate. |
+| 200 positive-stock products have zero standard cost, including 182 purchased products with $20.62M of historical completed-order line value. | Review cost master data and keep zero-cost stock separate from low-value ABC items. |
+| Final Assembly and Finished Goods Storage account for 76.62% of estimated inventory value. | Compare financial exposure separately from raw quantities and location-specific availability. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -1395,7 +1550,9 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Planned interval statistics:** calendar days are used; shipment intervals are measured at order grain, receipt intervals and signed reference gaps at line grain, and reference lead times at distinct observed supplier–product grain. Invalid order-to-date intervals are excluded from applicable measures, not imputed. The ten-valid-observation rule is a reporting threshold. Fixed planned intervals and differences from current recorded references are not estimates of actual lead-time uncertainty.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
-- **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
+- **Stock thresholds:** compare aggregated recorded product quantity strictly below each recorded product threshold; equality is not below. Threshold flags can overlap. A zero quantity is a known source observation, whereas products without inventory records have undefined stock and threshold measures. A positive gap is not an order quantity recommendation.
+- **Valuation:** current recorded standard cost multiplied by recorded quantity provides an estimated inventory valuation, not a verified accounting carrying value. Positive quantities with zero standard cost contribute zero to this estimate; they should not be interpreted as economically unimportant or automatically classified as low-value ABC stock. Historical purchase value is a separate measure.
+- **Location coverage:** distinct products may occur at several locations; their counts are non-additive. Quantities pooled across products may mix units of measure. Modification dates are source record update timestamps, not historical balance or receipt dates.
 - **Missing values:** the project retains optional and inapplicable values. Products without a subcategory are included as unclassified, not discarded. A missing inventory record and a missing on-order quantity are distinct from an explicitly recorded zero.
 - **Date exceptions:** seven order lines have a due date earlier than the order date. They remain eligible for financial measures when the applicable order-status criteria are met, but not for valid order-to-due-date intervals.
 - **Coverage and quality:** 81 checks have been completed, including uniqueness, selected relationships and reconciliation on the full source tables. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality. The stage 03 metadata identifies transaction types P (purchase), S (sales) and W (work order); the directions and treatment of their quantities still need to be verified before historical flow metrics are calculated.
@@ -1473,6 +1630,10 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [10_plot_supplier_quality.py](scripts/10_plot_supplier_quality.py) | Compare status outcomes, rejection rankings, product-level peer gaps, monthly rates and concentration | Stage 10 CSV reports | Six quality PNG figures in `assets/figures/` |
 | [11_analyze_lead_time.py](scripts/11_analyze_lead_time.py) | Calculate calendar-day intervals, track invalid dates, compare pair references, summarize percentiles and validate counts and rollups | Prepared purchase orders and lines + stages 04, 06, 07, 09 and 10 controls | [Summary](reports/tables/11_lead_time_summary.csv) · [Pair comparisons](reports/tables/11_supplier_product_lead_time.csv) · [Validation](reports/tables/11_lead_time_validation.csv) |
 | [11_plot_lead_time.py](scripts/11_plot_lead_time.py) | Visualize exact-day intervals, supplier medians and P90, reference alignment, monthly cohorts and scheduling exceptions | Stage 11 CSV reports | Five timing PNG figures in `assets/figures/` |
+| [12_inventory_locations.sql](sql/12_inventory_locations.sql) | Extract product-location quantities and the full location master without changing source records | AdventureWorks2022 | Two additional location extracts |
+| [12_export_inventory_locations.py](scripts/12_export_inventory_locations.py) | Export and validate the two location datasets at their native grain | Stage 12 SQL + AdventureWorks2022 | Local inventory_locations.csv and locations.csv |
+| [12_analyze_inventory.py](scripts/12_analyze_inventory.py) | Preserve missing-stock coverage, assess distinct threshold states, aggregate segments and locations, reconcile exact decimal values | Prepared products and inventory summary + location extracts + earlier controls | [Inventory summary](reports/tables/12_inventory_summary.csv) · [Stock review](reports/tables/12_stock_review.csv) · [Validation](reports/tables/12_inventory_validation.csv) |
+| [12_plot_inventory.py](scripts/12_plot_inventory.py) | Visualize stock coverage, thresholds, location distribution, safety-stock gaps and zero-cost valuation coverage | Stage 12 CSV reports | Six inventory PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -1647,6 +1808,28 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [11_monthly_timing.png](assets/figures/11_monthly_timing.png) | Monthly order cohorts with boundary flags and gaps |
 | [11_scheduling_exceptions.png](assets/figures/11_scheduling_exceptions.png) | Counts of date and reference issues at the native grain |
 
+### Stage 12 — Inventory coverage and stock availability output files
+
+The additional local extracts, `inventory_locations.csv` (1,069 product-location rows) and `locations.csv` (14 location rows), remain in `dataset/processed/` and are excluded from Git.
+
+| Report or figure | Contents |
+|:--|:--|
+| [12_inventory_summary.csv](reports/tables/12_inventory_summary.csv) | Overall coverage, thresholds, quantity and estimated value |
+| [12_product_stock.csv](reports/tables/12_product_stock.csv) | 504 products including missing-record flags, stock gaps and current recorded cost |
+| [12_stock_status.csv](reports/tables/12_stock_status.csv) | Six mutually exclusive stock states |
+| [12_category_stock.csv](reports/tables/12_category_stock.csv) | Five product categories including Unclassified |
+| [12_product_segment_stock.csv](reports/tables/12_product_segment_stock.csv) | Four supply and goods-type segments |
+| [12_location_stock.csv](reports/tables/12_location_stock.csv) | All 14 inventory locations with additive quantity and estimated value |
+| [12_inventory_location_coverage.csv](reports/tables/12_inventory_location_coverage.csv) | Product counts by number of recorded locations |
+| [12_stock_review.csv](reports/tables/12_stock_review.csv) | 141 distinct threshold or coverage review candidates |
+| [12_inventory_validation.csv](reports/tables/12_inventory_validation.csv) | 95 validation controls |
+| [12_inventory_coverage.png](assets/figures/12_inventory_coverage.png) | Stock coverage and mutually exclusive states |
+| [12_category_inventory.png](assets/figures/12_category_inventory.png) | Category coverage and estimated value |
+| [12_threshold_comparison.png](assets/figures/12_threshold_comparison.png) | Threshold rates by covered category and segment |
+| [12_inventory_by_location.png](assets/figures/12_inventory_by_location.png) | Recorded quantity and estimated value by location |
+| [12_stock_review.png](assets/figures/12_stock_review.png) | Product-location distribution and largest safety-stock gaps |
+| [12_inventory_valuation_coverage.png](assets/figures/12_inventory_valuation_coverage.png) | Zero-cost positive stock, positive valuation, zero stock and missing inventory |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -1737,17 +1920,21 @@ Run `scripts/10_analyze_supplier_quality.py` in PyCharm after stage 09. It reads
 
 Run `scripts/11_analyze_lead_time.py` in PyCharm after stage 10. It reads the prepared purchase orders and lines, the stage 04 preparation profile, stage 06 KPI/status reports, stage 07 monthly report, stage 09 supplier performance and stage 10 supplier–product quality report. Review the 451 controls and seven timing CSVs in `reports/tables/`. Then run `scripts/11_plot_lead_time.py` to recreate the five timing figures in `assets/figures/`. Neither script needs a database connection.
 
+### 14. Analyze inventory coverage and stock availability
+
+After stage 11, run `scripts/12_export_inventory_locations.py` in PyCharm with the same SQL Server connection used in the preparation stage. It exports the two additional read-only location datasets without replacing the five stage 04 datasets. Run `scripts/12_analyze_inventory.py` to validate the product and location aggregates and generate nine CSV reports. Check that all 95 validation controls pass, then run `scripts/12_plot_inventory.py` to reproduce the six figures. The analysis and plotting scripts do not connect to SQL Server.
+
 ## Repository structure
 
 | Folder | Contents |
 |:--|:--|
 | `dataset/` | Local database backup and data exports, downloaded separately |
-| `dataset/processed/` | Five generated analysis datasets (excluded from Git) |
+| `dataset/processed/` | Five stage 04 analysis datasets and two stage 12 location extracts (excluded from Git) |
 | `sql/` | Numbered T-SQL inspection and analysis queries |
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Thirty-seven figures across stages 03–11; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Forty-three figures across stages 03–12; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
