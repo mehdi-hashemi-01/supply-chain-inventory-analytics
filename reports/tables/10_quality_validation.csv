@@ -1,0 +1,285 @@
+﻿scope,check_group,metric,expected,actual,difference,status
+All statuses,Overall vs stage 06,line_count,8845,8845,0,PASS
+All statuses,Overall vs stage 06,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,Overall vs stage 06,ordered_quantity,2348637,2348637,0,PASS
+All statuses,Overall vs stage 06,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,Overall vs stage 06,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,Overall vs stage 06,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,Overall vs stage 06,receipt_shortfall_quantity,21338.00,21338.00,0.00,PASS
+All statuses,Overall vs stage 06,lines_with_rejection,563,563,0,PASS
+All statuses,Overall vs stage 06,lines_with_short_receipt,380,380,0,PASS
+All statuses,Overall vs stage 06,order_count,4012,4012,0,PASS
+All statuses,Overall vs stage 06,supplier_count,86,86,0,PASS
+All statuses,Overall vs stage 06,product_count,265,265,0,PASS
+All statuses,supplier rollup,line_count,8845,8845,0,PASS
+All statuses,supplier rollup,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,supplier rollup,ordered_quantity,2348637,2348637,0,PASS
+All statuses,supplier rollup,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,supplier rollup,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,supplier rollup,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,supplier rollup,receipt_shortfall_quantity,21338.00,21338.00,0.00,PASS
+All statuses,supplier rollup,lines_with_rejection,563,563,0,PASS
+All statuses,supplier rollup,lines_with_short_receipt,380,380,0,PASS
+All statuses,supplier rollup,estimated_received_value,63240545.844000,63240545.844000,0.000000,PASS
+All statuses,supplier rollup,estimated_rejected_value,2028853.113000,2028853.113000,0.000000,PASS
+All statuses,supplier rollup,estimated_stocked_value,61211692.731000,61211692.731000,0.000000,PASS
+All statuses,product rollup,line_count,8845,8845,0,PASS
+All statuses,product rollup,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,product rollup,ordered_quantity,2348637,2348637,0,PASS
+All statuses,product rollup,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,product rollup,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,product rollup,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,product rollup,receipt_shortfall_quantity,21338.00,21338.00,0.00,PASS
+All statuses,product rollup,lines_with_rejection,563,563,0,PASS
+All statuses,product rollup,lines_with_short_receipt,380,380,0,PASS
+All statuses,product rollup,estimated_received_value,63240545.844000,63240545.844000,0.000000,PASS
+All statuses,product rollup,estimated_rejected_value,2028853.113000,2028853.113000,0.000000,PASS
+All statuses,product rollup,estimated_stocked_value,61211692.731000,61211692.731000,0.000000,PASS
+All statuses,supplier_product rollup,line_count,8845,8845,0,PASS
+All statuses,supplier_product rollup,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,supplier_product rollup,ordered_quantity,2348637,2348637,0,PASS
+All statuses,supplier_product rollup,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,supplier_product rollup,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,supplier_product rollup,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,supplier_product rollup,receipt_shortfall_quantity,21338.00,21338.00,0.00,PASS
+All statuses,supplier_product rollup,lines_with_rejection,563,563,0,PASS
+All statuses,supplier_product rollup,lines_with_short_receipt,380,380,0,PASS
+All statuses,supplier_product rollup,estimated_received_value,63240545.844000,63240545.844000,0.000000,PASS
+All statuses,supplier_product rollup,estimated_rejected_value,2028853.113000,2028853.113000,0.000000,PASS
+All statuses,supplier_product rollup,estimated_stocked_value,61211692.731000,61211692.731000,0.000000,PASS
+All statuses,Supplier detail vs stage 09,key_differences,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,line_count_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,ordered_quantity_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,received_quantity_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,rejected_quantity_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,stocked_quantity_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,receipt_shortfall_quantity_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,lines_with_rejection_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,lines_with_short_receipt_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,order_count_mismatches,0,0,0,PASS
+All statuses,Supplier detail vs stage 09,product_count_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,key_differences,0,0,0,PASS
+All statuses,Product detail vs stage 08,line_count_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,order_count_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,supplier_count_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,ordered_quantity_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,received_quantity_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,rejected_quantity_mismatches,0,0,0,PASS
+All statuses,Product detail vs stage 08,stocked_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,key_differences,0,0,0,PASS
+All statuses,Pair rollup to supplier,line_count_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,ordered_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,received_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,rejected_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,stocked_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,receipt_shortfall_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,lines_with_rejection_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,lines_with_short_receipt_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,estimated_received_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,estimated_rejected_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to supplier,estimated_stocked_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,key_differences,0,0,0,PASS
+All statuses,Pair rollup to product,line_count_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,ordered_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,received_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,rejected_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,stocked_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,receipt_shortfall_quantity_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,lines_with_rejection_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,lines_with_short_receipt_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,estimated_received_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,estimated_rejected_value_mismatches,0,0,0,PASS
+All statuses,Pair rollup to product,estimated_stocked_value_mismatches,0,0,0,PASS
+All statuses,Monthly scope,months_outside_baseline,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,key_differences,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,order_count_mismatches,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,line_count_mismatches,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,ordered_quantity_mismatches,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,received_quantity_mismatches,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,rejected_quantity_mismatches,0,0,0,PASS
+All statuses,Monthly detail vs stage 07,stocked_quantity_mismatches,0,0,0,PASS
+All statuses,Monthly rollup,line_count,8845,8845,0,PASS
+All statuses,Monthly rollup,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,Monthly rollup,ordered_quantity,2348637,2348637,0,PASS
+All statuses,Monthly rollup,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,Monthly rollup,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,Monthly rollup,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,Monthly rollup,receipt_shortfall_quantity,21338.00,21338.00,0.00,PASS
+All statuses,Monthly rollup,lines_with_rejection,563,563,0,PASS
+All statuses,Monthly rollup,lines_with_short_receipt,380,380,0,PASS
+All statuses,Monthly rollup,estimated_received_value,63240545.844000,63240545.844000,0.000000,PASS
+All statuses,Monthly rollup,estimated_rejected_value,2028853.113000,2028853.113000,0.000000,PASS
+All statuses,Monthly rollup,estimated_stocked_value,61211692.731000,61211692.731000,0.000000,PASS
+Completed orders,Overall vs stage 06,line_count,8169,8169,0,PASS
+Completed orders,Overall vs stage 06,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,Overall vs stage 06,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,Overall vs stage 06,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,Overall vs stage 06,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,Overall vs stage 06,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,Overall vs stage 06,receipt_shortfall_quantity,19783.00,19783.00,0.00,PASS
+Completed orders,Overall vs stage 06,lines_with_rejection,399,399,0,PASS
+Completed orders,Overall vs stage 06,lines_with_short_receipt,355,355,0,PASS
+Completed orders,Overall vs stage 06,order_count,3689,3689,0,PASS
+Completed orders,Overall vs stage 06,supplier_count,79,79,0,PASS
+Completed orders,Overall vs stage 06,product_count,211,211,0,PASS
+Completed orders,supplier rollup,line_count,8169,8169,0,PASS
+Completed orders,supplier rollup,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,supplier rollup,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,supplier rollup,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,supplier rollup,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,supplier rollup,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,supplier rollup,receipt_shortfall_quantity,19783.00,19783.00,0.00,PASS
+Completed orders,supplier rollup,lines_with_rejection,399,399,0,PASS
+Completed orders,supplier rollup,lines_with_short_receipt,355,355,0,PASS
+Completed orders,supplier rollup,estimated_received_value,56302809.906000,56302809.906000,0.000000,PASS
+Completed orders,supplier rollup,estimated_rejected_value,685702.195500,685702.195500,0.000000,PASS
+Completed orders,supplier rollup,estimated_stocked_value,55617107.710500,55617107.710500,0.000000,PASS
+Completed orders,product rollup,line_count,8169,8169,0,PASS
+Completed orders,product rollup,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,product rollup,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,product rollup,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,product rollup,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,product rollup,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,product rollup,receipt_shortfall_quantity,19783.00,19783.00,0.00,PASS
+Completed orders,product rollup,lines_with_rejection,399,399,0,PASS
+Completed orders,product rollup,lines_with_short_receipt,355,355,0,PASS
+Completed orders,product rollup,estimated_received_value,56302809.906000,56302809.906000,0.000000,PASS
+Completed orders,product rollup,estimated_rejected_value,685702.195500,685702.195500,0.000000,PASS
+Completed orders,product rollup,estimated_stocked_value,55617107.710500,55617107.710500,0.000000,PASS
+Completed orders,supplier_product rollup,line_count,8169,8169,0,PASS
+Completed orders,supplier_product rollup,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,supplier_product rollup,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,supplier_product rollup,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,supplier_product rollup,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,supplier_product rollup,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,supplier_product rollup,receipt_shortfall_quantity,19783.00,19783.00,0.00,PASS
+Completed orders,supplier_product rollup,lines_with_rejection,399,399,0,PASS
+Completed orders,supplier_product rollup,lines_with_short_receipt,355,355,0,PASS
+Completed orders,supplier_product rollup,estimated_received_value,56302809.906000,56302809.906000,0.000000,PASS
+Completed orders,supplier_product rollup,estimated_rejected_value,685702.195500,685702.195500,0.000000,PASS
+Completed orders,supplier_product rollup,estimated_stocked_value,55617107.710500,55617107.710500,0.000000,PASS
+Completed orders,Supplier detail vs stage 09,key_differences,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,line_count_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,ordered_quantity_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,received_quantity_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,rejected_quantity_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,stocked_quantity_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,receipt_shortfall_quantity_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,lines_with_rejection_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,lines_with_short_receipt_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,order_count_mismatches,0,0,0,PASS
+Completed orders,Supplier detail vs stage 09,product_count_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,key_differences,0,0,0,PASS
+Completed orders,Product detail vs stage 08,line_count_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,order_count_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,supplier_count_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,ordered_quantity_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,received_quantity_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,rejected_quantity_mismatches,0,0,0,PASS
+Completed orders,Product detail vs stage 08,stocked_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,key_differences,0,0,0,PASS
+Completed orders,Pair rollup to supplier,line_count_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,ordered_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,received_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,rejected_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,stocked_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,receipt_shortfall_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,lines_with_rejection_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,lines_with_short_receipt_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,estimated_received_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,estimated_rejected_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to supplier,estimated_stocked_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,key_differences,0,0,0,PASS
+Completed orders,Pair rollup to product,line_count_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,ordered_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,received_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,rejected_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,stocked_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,receipt_shortfall_quantity_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,lines_with_rejection_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,lines_with_short_receipt_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,estimated_received_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,estimated_rejected_value_mismatches,0,0,0,PASS
+Completed orders,Pair rollup to product,estimated_stocked_value_mismatches,0,0,0,PASS
+Completed orders,Monthly scope,months_outside_baseline,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,key_differences,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,order_count_mismatches,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,line_count_mismatches,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,ordered_quantity_mismatches,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,received_quantity_mismatches,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,rejected_quantity_mismatches,0,0,0,PASS
+Completed orders,Monthly detail vs stage 07,stocked_quantity_mismatches,0,0,0,PASS
+Completed orders,Monthly rollup,line_count,8169,8169,0,PASS
+Completed orders,Monthly rollup,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,Monthly rollup,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,Monthly rollup,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,Monthly rollup,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,Monthly rollup,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,Monthly rollup,receipt_shortfall_quantity,19783.00,19783.00,0.00,PASS
+Completed orders,Monthly rollup,lines_with_rejection,399,399,0,PASS
+Completed orders,Monthly rollup,lines_with_short_receipt,355,355,0,PASS
+Completed orders,Monthly rollup,estimated_received_value,56302809.906000,56302809.906000,0.000000,PASS
+Completed orders,Monthly rollup,estimated_rejected_value,685702.195500,685702.195500,0.000000,PASS
+Completed orders,Monthly rollup,estimated_stocked_value,55617107.710500,55617107.710500,0.000000,PASS
+Pending,Status vs stage 06,line_count,477,477,0,PASS
+Pending,Status vs stage 06,ordered_line_value,3505773.4680,3505773.4680,0.0000,PASS
+Pending,Status vs stage 06,ordered_quantity,125801,125801,0,PASS
+Pending,Status vs stage 06,received_quantity,124537.00,124537.00,0.00,PASS
+Pending,Status vs stage 06,rejected_quantity,1510.00,1510.00,0.00,PASS
+Pending,Status vs stage 06,stocked_quantity,123027.00,123027.00,0.00,PASS
+Pending,Status vs stage 06,receipt_shortfall_quantity,1264.00,1264.00,0.00,PASS
+Pending,Status vs stage 06,lines_with_rejection,22,22,0,PASS
+Pending,Status vs stage 06,lines_with_short_receipt,21,21,0,PASS
+Pending,Status vs stage 06,order_count,225,225,0,PASS
+Pending,Status vs stage 06,supplier_count,79,79,0,PASS
+Pending,Status vs stage 06,product_count,195,195,0,PASS
+Approved,Status vs stage 06,line_count,57,57,0,PASS
+Approved,Status vs stage 06,ordered_line_value,2164338.9150,2164338.9150,0.0000,PASS
+Approved,Status vs stage 06,ordered_quantity,96255,96255,0,PASS
+Approved,Status vs stage 06,received_quantity,95965.00,95965.00,0.00,PASS
+Approved,Status vs stage 06,rejected_quantity,0.00,0.00,0.00,PASS
+Approved,Status vs stage 06,stocked_quantity,95965.00,95965.00,0.00,PASS
+Approved,Status vs stage 06,receipt_shortfall_quantity,290.00,290.00,0.00,PASS
+Approved,Status vs stage 06,lines_with_rejection,0,0,0,PASS
+Approved,Status vs stage 06,lines_with_short_receipt,3,3,0,PASS
+Approved,Status vs stage 06,order_count,12,12,0,PASS
+Approved,Status vs stage 06,supplier_count,7,7,0,PASS
+Approved,Status vs stage 06,product_count,54,54,0,PASS
+Rejected,Status vs stage 06,line_count,142,142,0,PASS
+Rejected,Status vs stage 06,ordered_line_value,1301825.9205,1301825.9205,0.0000,PASS
+Rejected,Status vs stage 06,ordered_quantity,46747,46747,0,PASS
+Rejected,Status vs stage 06,received_quantity,46746.00,46746.00,0.00,PASS
+Rejected,Status vs stage 06,rejected_quantity,46745.00,46745.00,0.00,PASS
+Rejected,Status vs stage 06,stocked_quantity,1.00,1.00,0.00,PASS
+Rejected,Status vs stage 06,receipt_shortfall_quantity,1.00,1.00,0.00,PASS
+Rejected,Status vs stage 06,lines_with_rejection,142,142,0,PASS
+Rejected,Status vs stage 06,lines_with_short_receipt,1,1,0,PASS
+Rejected,Status vs stage 06,order_count,86,86,0,PASS
+Rejected,Status vs stage 06,supplier_count,66,66,0,PASS
+Rejected,Status vs stage 06,product_count,77,77,0,PASS
+All statuses,Status partition,line_count,8845,8845,0,PASS
+All statuses,Status partition,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,Status partition,ordered_quantity,2348637,2348637,0,PASS
+All statuses,Status partition,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,Status partition,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,Status partition,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,Status partition,receipt_shortfall_quantity,21338.00,21338.00,0.00,PASS
+All statuses,Status partition,lines_with_rejection,563,563,0,PASS
+All statuses,Status partition,lines_with_short_receipt,380,380,0,PASS
+All statuses,Status partition,estimated_received_value,63240545.844000,63240545.844000,0.000000,PASS
+All statuses,Status partition,estimated_rejected_value,2028853.113000,2028853.113000,0.000000,PASS
+All statuses,Status partition,estimated_stocked_value,61211692.731000,61211692.731000,0.000000,PASS
+All statuses,Status partition,order_count,4012,4012,0,PASS
+All statuses,Status partition,orders_with_rejection,507,507,0,PASS
+All statuses,Value identity,received_value,63240545.844000,63240545.844000,0.000000,PASS
+Completed orders,Value identity,received_value,56302809.906000,56302809.906000,0.000000,PASS

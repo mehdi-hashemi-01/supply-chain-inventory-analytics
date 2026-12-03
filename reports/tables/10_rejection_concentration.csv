@@ -1,0 +1,13 @@
+﻿scope,grain,measure,observed_groups,groups_with_positive_measure,total_measure,top_5_share_pct,groups_to_80_pct,observed_group_share_to_80_pct,cumulative_share_at_threshold_pct
+All statuses,supplier,rejected_quantity,86,73,72700.00,25.2407,25,29.0698,80.0138
+All statuses,supplier,estimated_rejected_value,86,73,2028853.113000,33.8359,21,24.4186,81.6588
+All statuses,product,rejected_quantity,265,96,72700.00,21.4539,29,10.9434,80.3838
+All statuses,product,estimated_rejected_value,265,96,2028853.113000,28.0087,22,8.3019,80.1534
+All statuses,supplier_product,rejected_quantity,460,139,72700.00,15.3356,47,10.2174,81.0179
+All statuses,supplier_product,estimated_rejected_value,460,139,2028853.113000,21.4492,35,7.6087,80.4347
+Completed orders,supplier,rejected_quantity,79,49,24445.00,17.5619,29,36.7089,80.4091
+Completed orders,supplier,estimated_rejected_value,79,49,685702.195500,24.0868,23,29.1139,81.6325
+Completed orders,product,rejected_quantity,211,65,24445.00,18.7850,33,15.6398,80.4991
+Completed orders,product,estimated_rejected_value,211,65,685702.195500,21.7233,25,11.8483,81.4505
+Completed orders,supplier_product,rejected_quantity,406,96,24445.00,10.3784,51,12.5616,80.9245
+Completed orders,supplier_product,estimated_rejected_value,406,96,685702.195500,18.9010,39,9.6059,81.2514
