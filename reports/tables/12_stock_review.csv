@@ -1,0 +1,142 @@
+﻿product_id,product_name,subcategory_id,subcategory_name,category_id,category_name,make_flag,finished_goods_flag,safety_stock_level,reorder_point,standard_cost,has_inventory_record,inventory_location_count,stock_quantity,estimated_inventory_value,first_record_update,last_record_update,product_number,current_vendor_count,below_safety_stock,below_reorder_point,at_safety_stock,at_reorder_point,safety_stock_gap,reorder_point_gap,stock_to_safety_pct,stock_to_reorder_pct,stock_status,supply_type,goods_type,review_type
+853,"Women's Tights, M",24,Tights,3,Clothing,0,1,4,3,30.9334,1,1,0,0.0000,2012-04-30 00:00:00,2012-04-30 00:00:00,TG-W091-M,1,1,1,0,0,4,3,0.0000,0.0000,Recorded zero,Purchased,Salable,Threshold review
+859,"Half-Finger Gloves, M",20,Gloves,3,Clothing,0,1,4,3,9.1593,1,1,0,0.0000,2012-04-30 00:00:00,2012-04-30 00:00:00,GL-H102-M,1,1,1,0,0,4,3,0.0000,0.0000,Recorded zero,Purchased,Salable,Threshold review
+876,Hitch Rack - 4-Bike,26,Bike Racks,4,Accessories,0,1,4,3,44.8800,1,1,0,0.0000,2013-04-30 00:00:00,2013-04-30 00:00:00,RA-H123,1,1,1,0,0,4,3,0.0000,0.0000,Recorded zero,Purchased,Salable,Threshold review
+882,"Short-Sleeve Classic Jersey, M",21,Jerseys,3,Clothing,0,1,4,3,41.5723,1,1,0,0.0000,2013-04-30 00:00:00,2013-04-30 00:00:00,SJ-0194-M,1,1,1,0,0,4,3,0.0000,0.0000,Recorded zero,Purchased,Salable,Threshold review
+462,Lower Head Race,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,701,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,LR-8520,1,1,1,0,0,299,49,70.1000,93.4667,Below both,Purchased,Not salable,Threshold review
+386,Hex Nut 1,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,725,0.0000,2014-08-05 00:00:00,2014-08-05 00:00:00,HN-4402,2,1,1,0,0,275,25,72.5000,96.6667,Below both,Purchased,Not salable,Threshold review
+910,HL Mountain Seat/Saddle,15,Saddles,2,Components,0,1,500,375,23.3722,1,3,355,8297.1310,2014-08-11 00:00:00,2014-08-11 00:00:00,SE-M940,2,1,1,0,0,145,20,71.0000,94.6667,Below both,Purchased,Salable,Threshold review
+380,Hex Nut 8,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,770,0.0000,2014-07-25 00:00:00,2014-07-25 00:00:00,HN-1420,3,1,0,0,0,230,0,77.0000,102.6667,Below safety only,Purchased,Not salable,Threshold review
+412,Internal Lock Washer 3,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,776,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,LI-1000,2,1,0,0,0,224,0,77.6000,103.4667,Below safety only,Purchased,Not salable,Threshold review
+395,Hex Nut 4,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,784,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,HN-8320,2,1,0,0,0,216,0,78.4000,104.5333,Below safety only,Purchased,Not salable,Threshold review
+381,Hex Nut 9,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,789,0.0000,2014-07-25 00:00:00,2014-07-25 00:00:00,HN-1428,3,1,0,0,0,211,0,78.9000,105.2000,Below safety only,Purchased,Not salable,Threshold review
+388,Hex Nut 11,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,798,0.0000,2014-08-05 00:00:00,2014-08-05 00:00:00,HN-5162,2,1,0,0,0,202,0,79.8000,106.4000,Below safety only,Purchased,Not salable,Threshold review
+390,Hex Nut 20,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,798,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,HN-5811,2,1,0,0,0,202,0,79.8000,106.4000,Below safety only,Purchased,Not salable,Threshold review
+351,Front Derailleur Cage,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,3,605,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,FC-3982,2,1,0,0,0,195,0,75.6250,100.8333,Below safety only,Purchased,Not salable,Threshold review
+382,Hex Nut 22,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,808,0.0000,2014-07-31 00:00:00,2014-07-31 00:00:00,HN-3410,2,1,0,0,0,192,0,80.8000,107.7333,Below safety only,Purchased,Not salable,Threshold review
+391,Hex Nut 21,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,809,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,HN-5818,2,1,0,0,0,191,0,80.9000,107.8667,Below safety only,Purchased,Not salable,Threshold review
+512,HL Road Rim,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,2,615,0.0000,2014-08-08 00:00:00,2014-08-08 00:00:00,RM-R800,2,1,0,0,0,185,0,76.8750,102.5000,Below safety only,Purchased,Not salable,Threshold review
+392,Hex Nut 3,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,818,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,HN-6320,2,1,0,0,0,182,0,81.8000,109.0667,Below safety only,Purchased,Not salable,Threshold review
+384,Hex Nut 12,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,820,0.0000,2014-07-31 00:00:00,2014-07-31 00:00:00,HN-3816,2,1,0,0,0,180,0,82.0000,109.3333,Below safety only,Purchased,Not salable,Threshold review
+506,Reflector,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,827,0.0000,2014-08-09 00:00:00,2014-08-09 00:00:00,RF-9198,1,1,0,0,0,173,0,82.7000,110.2667,Below safety only,Purchased,Not salable,Threshold review
+370,Thin-Jam Hex Nut 14,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,883,0.0000,2014-08-03 00:00:00,2014-08-03 00:00:00,HJ-5818,2,1,0,0,0,117,0,88.3000,117.7333,Below safety only,Purchased,Not salable,Threshold review
+358,HL Grip Tape,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,3,693,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,GT-2908,1,1,0,0,0,107,0,86.6250,115.5000,Below safety only,Purchased,Not salable,Threshold review
+347,Flat Washer 8,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,896,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,FW-5800,3,1,0,0,0,104,0,89.6000,119.4667,Below safety only,Purchased,Not salable,Threshold review
+372,Thin-Jam Hex Nut 8,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,897,0.0000,2014-08-03 00:00:00,2014-08-03 00:00:00,HJ-7162,2,1,0,0,0,103,0,89.7000,119.6000,Below safety only,Purchased,Not salable,Threshold review
+915,ML Touring Seat/Saddle,15,Saddles,2,Components,0,1,500,375,17.3782,1,3,402,6986.0364,2014-08-09 00:00:00,2014-08-09 00:00:00,SE-T762,2,1,0,0,0,98,0,80.4000,107.2000,Below safety only,Purchased,Salable,Threshold review
+421,Internal Lock Washer 2,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,905,0.0000,2014-08-04 00:00:00,2014-08-04 00:00:00,LI-8000,2,1,0,0,0,95,0,90.5000,120.6667,Below safety only,Purchased,Not salable,Threshold review
+373,Thin-Jam Hex Nut 12,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,906,0.0000,2014-08-08 00:00:00,2014-08-08 00:00:00,HJ-9080,2,1,0,0,0,94,0,90.6000,120.8000,Below safety only,Purchased,Not salable,Threshold review
+420,Internal Lock Washer 8,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,909,0.0000,2014-08-04 00:00:00,2014-08-04 00:00:00,LI-7160,2,1,0,0,0,91,0,90.9000,121.2000,Below safety only,Purchased,Not salable,Threshold review
+348,Flat Washer 5,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,911,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,FW-7160,3,1,0,0,0,89,0,91.1000,121.4667,Below safety only,Purchased,Not salable,Threshold review
+394,Hex Nut 15,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,911,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,HN-7162,2,1,0,0,0,89,0,91.1000,121.4667,Below safety only,Purchased,Not salable,Threshold review
+419,Internal Lock Washer 1,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,914,0.0000,2014-08-04 00:00:00,2014-08-04 00:00:00,LI-6000,2,1,0,0,0,86,0,91.4000,121.8667,Below safety only,Purchased,Not salable,Threshold review
+374,Thin-Jam Hex Nut 11,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,916,0.0000,2014-08-08 00:00:00,2014-08-08 00:00:00,HJ-9161,2,1,0,0,0,84,0,91.6000,122.1333,Below safety only,Purchased,Not salable,Threshold review
+418,Internal Lock Washer 10,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,919,0.0000,2014-08-04 00:00:00,2014-08-04 00:00:00,LI-5800,2,1,0,0,0,81,0,91.9000,122.5333,Below safety only,Purchased,Not salable,Threshold review
+679,Rear Derailleur Cage,,Unclassified,,Unclassified,0,0,500,375,0.0000,1,3,421,0.0000,2014-08-09 00:00:00,2014-08-09 00:00:00,RC-0291,2,1,0,0,0,79,0,84.2000,112.2667,Below safety only,Purchased,Not salable,Threshold review
+491,HL Nipple,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,922,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,NI-9522,2,1,0,0,0,78,0,92.2000,122.9333,Below safety only,Purchased,Not salable,Threshold review
+510,LL Road Rim,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,2,722,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,RM-R436,2,1,0,0,0,78,0,90.2500,120.3333,Below safety only,Purchased,Not salable,Threshold review
+909,ML Mountain Seat/Saddle,15,Saddles,2,Components,0,1,500,375,17.3782,1,3,422,7333.6004,2014-08-10 00:00:00,2014-08-10 00:00:00,SE-M798,2,1,0,0,0,78,0,84.4000,112.5333,Below safety only,Purchased,Salable,Threshold review
+482,Metal Sheet 2,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,924,0.0000,2014-07-31 00:00:00,2014-07-31 00:00:00,MS-0253,1,1,0,0,0,76,0,92.4000,123.2000,Below safety only,Purchased,Not salable,Threshold review
+485,Metal Sheet 4,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,924,0.0000,2014-08-05 00:00:00,2014-08-05 00:00:00,MS-2259,1,1,0,0,0,76,0,92.4000,123.2000,Below safety only,Purchased,Not salable,Threshold review
+375,Hex Nut 5,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,925,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,HN-1024,3,1,0,0,0,75,0,92.5000,123.3333,Below safety only,Purchased,Not salable,Threshold review
+349,Flat Washer 7,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,926,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,FW-9160,3,1,0,0,0,74,0,92.6000,123.4667,Below safety only,Purchased,Not salable,Threshold review
+378,Hex Nut 17,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,926,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,HN-1220,3,1,0,0,0,74,0,92.6000,123.4667,Below safety only,Purchased,Not salable,Threshold review
+488,Metal Sheet 1,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,935,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,MS-6061,1,1,0,0,0,65,0,93.5000,124.6667,Below safety only,Purchased,Not salable,Threshold review
+345,Flat Washer 4,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,936,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,FW-3800,3,1,0,0,0,64,0,93.6000,124.8000,Below safety only,Purchased,Not salable,Threshold review
+357,ML Grip Tape,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,3,736,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,GT-1209,2,1,0,0,0,64,0,92.0000,122.6667,Below safety only,Purchased,Not salable,Threshold review
+318,ML Crankarm,,Unclassified,,Unclassified,0,0,500,375,0.0000,1,3,439,0.0000,2014-08-09 00:00:00,2014-08-09 00:00:00,CA-6738,2,1,0,0,0,61,0,87.8000,117.0667,Below safety only,Purchased,Not salable,Threshold review
+511,ML Road Rim,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,2,740,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,RM-R600,2,1,0,0,0,60,0,92.5000,123.3333,Below safety only,Purchased,Not salable,Threshold review
+377,Hex Nut 16,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,941,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,HN-1213,3,1,0,0,0,59,0,94.1000,125.4667,Below safety only,Purchased,Not salable,Threshold review
+406,External Lock Washer 5,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,952,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,LE-1400,3,1,0,0,0,48,0,95.2000,126.9333,Below safety only,Purchased,Not salable,Threshold review
+524,HL Spindle/Axle,,Unclassified,,Unclassified,0,0,500,375,0.0000,1,3,459,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,SD-9872,2,1,0,0,0,41,0,91.8000,122.4000,Below safety only,Purchased,Not salable,Threshold review
+405,External Lock Washer 9,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,963,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,LE-1201,3,1,0,0,0,37,0,96.3000,128.4000,Below safety only,Purchased,Not salable,Threshold review
+913,HL Road Seat/Saddle,15,Saddles,2,Components,0,1,500,375,23.3722,1,3,467,10914.8174,2014-08-10 00:00:00,2014-08-10 00:00:00,SE-R995,2,1,0,0,0,33,0,93.4000,124.5333,Below safety only,Purchased,Salable,Threshold review
+505,Cone-Shaped Race,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,970,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,RA-7490,1,1,0,0,0,30,0,97.0000,129.3333,Below safety only,Purchased,Not salable,Threshold review
+404,External Lock Washer 4,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,972,0.0000,2014-08-09 00:00:00,2014-08-09 00:00:00,LE-1200,3,1,0,0,0,28,0,97.2000,129.6000,Below safety only,Purchased,Not salable,Threshold review
+352,Front Derailleur Linkage,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,3,773,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,FL-2301,2,1,0,0,0,27,0,96.6250,128.8333,Below safety only,Purchased,Not salable,Threshold review
+497,Pinch Bolt,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,973,0.0000,2014-08-09 00:00:00,2014-08-09 00:00:00,PB-6109,1,1,0,0,0,27,0,97.3000,129.7333,Below safety only,Purchased,Not salable,Threshold review
+956,"Touring-1000 Yellow, 54",3,Touring Bikes,1,Bikes,1,1,100,75,1481.9379,1,2,75,111145.3425,2013-04-30 00:00:00,2013-04-30 00:00:00,BK-T79Y-54,0,1,0,0,1,25,0,75.0000,100.0000,Below safety only,Manufactured,Salable,Threshold review
+356,LL Grip Tape,,Unclassified,,Unclassified,0,0,800,600,0.0000,1,3,780,0.0000,2014-08-12 00:00:00,2014-08-12 00:00:00,GT-0820,2,1,0,0,0,20,0,97.5000,130.0000,Below safety only,Purchased,Not salable,Threshold review
+403,External Lock Washer 3,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,981,0.0000,2014-08-09 00:00:00,2014-08-09 00:00:00,LE-1000,3,1,0,0,0,19,0,98.1000,130.8000,Below safety only,Purchased,Not salable,Threshold review
+934,Touring Tire,37,Tires and Tubes,4,Accessories,0,1,500,375,10.8423,1,2,482,5225.9886,2014-08-08 00:00:00,2014-08-08 00:00:00,TI-T723,2,1,0,0,0,18,0,96.4000,128.5333,Below safety only,Purchased,Salable,Threshold review
+492,Paint - Black,,Unclassified,,Unclassified,0,0,60,45,0.0000,1,3,47,0.0000,2014-08-11 00:00:00,2014-08-11 00:00:00,PA-187B,2,1,0,0,0,13,0,78.3333,104.4444,Below safety only,Purchased,Not salable,Threshold review
+931,LL Road Tire,37,Tires and Tubes,4,Accessories,0,1,500,375,8.0373,1,2,488,3922.2024,2014-08-12 00:00:00,2014-08-12 00:00:00,TI-R092,2,1,0,0,0,12,0,97.6000,130.1333,Below safety only,Purchased,Salable,Threshold review
+402,Keyed Washer,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,990,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,KW-4091,1,1,0,0,0,10,0,99.0000,132.0000,Below safety only,Purchased,Not salable,Threshold review
+487,Metal Sheet 6,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,992,0.0000,2014-08-10 00:00:00,2014-08-10 00:00:00,MS-2348,1,1,0,0,0,8,0,99.2000,132.2667,Below safety only,Purchased,Not salable,Threshold review
+939,ML Road Pedal,13,Pedals,2,Components,0,1,500,375,27.5680,1,3,494,13618.5920,2014-08-11 00:00:00,2014-08-11 00:00:00,PD-R563,2,1,0,0,0,6,0,98.8000,131.7333,Below safety only,Purchased,Salable,Threshold review
+481,Metal Plate 3,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,997,0.0000,2014-07-31 00:00:00,2014-07-31 00:00:00,MP-4960,1,1,0,0,0,3,0,99.7000,132.9333,Below safety only,Purchased,Not salable,Threshold review
+484,Metal Sheet 7,,Unclassified,,Unclassified,0,0,1000,750,0.0000,1,3,997,0.0000,2014-08-05 00:00:00,2014-08-05 00:00:00,MS-1981,1,1,0,0,0,3,0,99.7000,132.9333,Below safety only,Purchased,Not salable,Threshold review
+938,LL Road Pedal,13,Pedals,2,Components,0,1,500,375,17.9776,1,3,498,8952.8448,2014-08-11 00:00:00,2014-08-11 00:00:00,PD-R347,2,1,0,0,0,2,0,99.6000,132.8000,Below safety only,Purchased,Salable,Threshold review
+930,HL Mountain Tire,37,Tires and Tubes,4,Accessories,0,1,500,375,13.0900,1,2,499,6531.9100,2014-08-12 00:00:00,2014-08-12 00:00:00,TI-M823,2,1,0,0,0,1,0,99.8000,133.0667,Below safety only,Purchased,Salable,Threshold review
+680,"HL Road Frame - Black, 58",14,Road Frames,2,Components,1,1,500,375,1059.3100,0,0,,,,,FR-R92B-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+706,"HL Road Frame - Red, 58",14,Road Frames,2,Components,1,1,500,375,1059.3100,0,0,,,,,FR-R92R-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+717,"HL Road Frame - Red, 62",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92R-62,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+718,"HL Road Frame - Red, 44",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92R-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+719,"HL Road Frame - Red, 48",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92R-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+720,"HL Road Frame - Red, 52",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92R-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+721,"HL Road Frame - Red, 56",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92R-56,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+722,"LL Road Frame - Black, 58",14,Road Frames,2,Components,1,1,500,375,204.6251,0,0,,,,,FR-R38B-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+723,"LL Road Frame - Black, 60",14,Road Frames,2,Components,1,1,500,375,204.6251,0,0,,,,,FR-R38B-60,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+724,"LL Road Frame - Black, 62",14,Road Frames,2,Components,1,1,500,375,204.6251,0,0,,,,,FR-R38B-62,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+725,"LL Road Frame - Red, 44",14,Road Frames,2,Components,1,1,500,375,187.1571,0,0,,,,,FR-R38R-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+726,"LL Road Frame - Red, 48",14,Road Frames,2,Components,1,1,500,375,187.1571,0,0,,,,,FR-R38R-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+727,"LL Road Frame - Red, 52",14,Road Frames,2,Components,1,1,500,375,187.1571,0,0,,,,,FR-R38R-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+728,"LL Road Frame - Red, 58",14,Road Frames,2,Components,1,1,500,375,187.1571,0,0,,,,,FR-R38R-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+729,"LL Road Frame - Red, 60",14,Road Frames,2,Components,1,1,500,375,187.1571,0,0,,,,,FR-R38R-60,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+730,"LL Road Frame - Red, 62",14,Road Frames,2,Components,1,1,500,375,187.1571,0,0,,,,,FR-R38R-62,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+731,"ML Road Frame - Red, 44",14,Road Frames,2,Components,1,1,500,375,352.1394,0,0,,,,,FR-R72R-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+732,"ML Road Frame - Red, 48",14,Road Frames,2,Components,1,1,500,375,352.1394,0,0,,,,,FR-R72R-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+733,"ML Road Frame - Red, 52",14,Road Frames,2,Components,1,1,500,375,352.1394,0,0,,,,,FR-R72R-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+734,"ML Road Frame - Red, 58",14,Road Frames,2,Components,1,1,500,375,352.1394,0,0,,,,,FR-R72R-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+735,"ML Road Frame - Red, 60",14,Road Frames,2,Components,1,1,500,375,352.1394,0,0,,,,,FR-R72R-60,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+736,"LL Road Frame - Black, 44",14,Road Frames,2,Components,1,1,500,375,204.6251,0,0,,,,,FR-R38B-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+737,"LL Road Frame - Black, 48",14,Road Frames,2,Components,1,1,500,375,204.6251,0,0,,,,,FR-R38B-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+738,"LL Road Frame - Black, 52",14,Road Frames,2,Components,1,1,500,375,204.6251,0,0,,,,,FR-R38B-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+739,"HL Mountain Frame - Silver, 42",12,Mountain Frames,2,Components,1,1,500,375,747.2002,0,0,,,,,FR-M94S-42,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+740,"HL Mountain Frame - Silver, 44",12,Mountain Frames,2,Components,1,1,500,375,706.8110,0,0,,,,,FR-M94S-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+741,"HL Mountain Frame - Silver, 48",12,Mountain Frames,2,Components,1,1,500,375,706.8110,0,0,,,,,FR-M94S-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+742,"HL Mountain Frame - Silver, 46",12,Mountain Frames,2,Components,1,1,500,375,747.2002,0,0,,,,,FR-M94S-46,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+743,"HL Mountain Frame - Black, 42",12,Mountain Frames,2,Components,1,1,500,375,739.0410,0,0,,,,,FR-M94B-42,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+744,"HL Mountain Frame - Black, 44",12,Mountain Frames,2,Components,1,1,500,375,699.0928,0,0,,,,,FR-M94B-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+745,"HL Mountain Frame - Black, 48",12,Mountain Frames,2,Components,1,1,500,375,699.0928,0,0,,,,,FR-M94B-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+746,"HL Mountain Frame - Black, 46",12,Mountain Frames,2,Components,1,1,500,375,739.0410,0,0,,,,,FR-M94B-46,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+830,"ML Mountain Frame - Black, 40",12,Mountain Frames,2,Components,1,1,500,375,185.8193,0,0,,,,,FR-M63B-40,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+831,"ML Mountain Frame - Black, 44",12,Mountain Frames,2,Components,1,1,500,375,185.8193,0,0,,,,,FR-M63B-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+832,"ML Mountain Frame - Black, 48",12,Mountain Frames,2,Components,1,1,500,375,185.8193,0,0,,,,,FR-M63B-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+833,"ML Road Frame-W - Yellow, 40",14,Road Frames,2,Components,1,1,500,375,360.9428,0,0,,,,,FR-R72Y-40,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+834,"ML Road Frame-W - Yellow, 42",14,Road Frames,2,Components,1,1,500,375,360.9428,0,0,,,,,FR-R72Y-42,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+835,"ML Road Frame-W - Yellow, 44",14,Road Frames,2,Components,1,1,500,375,360.9428,0,0,,,,,FR-R72Y-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+836,"ML Road Frame-W - Yellow, 48",14,Road Frames,2,Components,1,1,500,375,360.9428,0,0,,,,,FR-R72Y-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+837,"HL Road Frame - Black, 62",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92B-62,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+838,"HL Road Frame - Black, 44",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92B-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+839,"HL Road Frame - Black, 48",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92B-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+840,"HL Road Frame - Black, 52",14,Road Frames,2,Components,1,1,500,375,868.6342,0,0,,,,,FR-R92B-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+885,"HL Touring Frame - Yellow, 60",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98Y-60,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+886,"LL Touring Frame - Yellow, 62",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67Y-62,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+887,"HL Touring Frame - Yellow, 46",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98Y-46,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+888,"HL Touring Frame - Yellow, 50",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98Y-50,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+889,"HL Touring Frame - Yellow, 54",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98Y-54,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+890,"HL Touring Frame - Blue, 46",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98U-46,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+891,"HL Touring Frame - Blue, 50",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98U-50,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+892,"HL Touring Frame - Blue, 54",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98U-54,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+893,"HL Touring Frame - Blue, 60",16,Touring Frames,2,Components,1,1,500,375,601.7437,0,0,,,,,FR-T98U-60,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+895,"LL Touring Frame - Blue, 50",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67U-50,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+896,"LL Touring Frame - Blue, 54",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67U-54,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+897,"LL Touring Frame - Blue, 58",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67U-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+898,"LL Touring Frame - Blue, 62",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67U-62,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+899,"LL Touring Frame - Yellow, 44",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67Y-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+900,"LL Touring Frame - Yellow, 50",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67Y-50,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+901,"LL Touring Frame - Yellow, 54",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67Y-54,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+902,"LL Touring Frame - Yellow, 58",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67Y-58,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+903,"LL Touring Frame - Blue, 44",16,Touring Frames,2,Components,1,1,500,375,199.8519,0,0,,,,,FR-T67U-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+904,"ML Mountain Frame-W - Silver, 40",12,Mountain Frames,2,Components,1,1,500,375,199.3757,0,0,,,,,FR-M63S-40,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+905,"ML Mountain Frame-W - Silver, 42",12,Mountain Frames,2,Components,1,1,500,375,199.3757,0,0,,,,,FR-M63S-42,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+906,"ML Mountain Frame-W - Silver, 46",12,Mountain Frames,2,Components,1,1,500,375,199.3757,0,0,,,,,FR-M63S-46,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+917,"LL Mountain Frame - Silver, 42",12,Mountain Frames,2,Components,1,1,500,375,144.5938,0,0,,,,,FR-M21S-42,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+918,"LL Mountain Frame - Silver, 44",12,Mountain Frames,2,Components,1,1,500,375,144.5938,0,0,,,,,FR-M21S-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+919,"LL Mountain Frame - Silver, 48",12,Mountain Frames,2,Components,1,1,500,375,144.5938,0,0,,,,,FR-M21S-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+920,"LL Mountain Frame - Silver, 52",12,Mountain Frames,2,Components,1,1,500,375,144.5938,0,0,,,,,FR-M21S-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+924,"LL Mountain Frame - Black, 42",12,Mountain Frames,2,Components,1,1,500,375,136.7850,0,0,,,,,FR-M21B-42,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+925,"LL Mountain Frame - Black, 44",12,Mountain Frames,2,Components,1,1,500,375,136.7850,0,0,,,,,FR-M21B-44,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+926,"LL Mountain Frame - Black, 48",12,Mountain Frames,2,Components,1,1,500,375,136.7850,0,0,,,,,FR-M21B-48,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review
+927,"LL Mountain Frame - Black, 52",12,Mountain Frames,2,Components,1,1,500,375,136.7850,0,0,,,,,FR-M21B-52,0,,,,,,,,,No inventory record,Manufactured,Salable,Coverage review

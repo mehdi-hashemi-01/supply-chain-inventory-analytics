@@ -1,0 +1,15 @@
+﻿location_id,location_name,product_location_records,positive_stock_records,zero_stock_records,recorded_stock_quantity,estimated_inventory_value,quantity_share_pct,value_share_pct
+60,Final Assembly,141,141,0,20419,8151106.1796,6.0776,40.5675
+7,Finished Goods Storage,151,147,4,17319,7244821.9315,5.1549,36.0570
+50,Subassembly,251,251,0,95477,1671911.6230,28.4180,8.3210
+6,Miscellaneous Storage,201,201,0,83173,788516.8529,24.7558,3.9244
+5,Metal Storage,51,51,0,20295,520110.9422,6.0406,2.5886
+20,Frame Welding,20,20,0,5165,445743.0761,1.5373,2.2184
+10,Frame Forming,46,46,0,13584,421012.5165,4.0432,2.0954
+30,Debur and Polish,7,7,0,958,349458.1464,0.2851,1.7392
+1,Tool Crib,167,167,0,72899,246356.0797,21.6978,1.2261
+40,Paint,9,9,0,508,145047.3998,0.1512,0.7219
+45,Specialized Paint,3,3,0,332,108594.4235,0.0988,0.5405
+2,Sheet Metal Racks,12,12,0,5549,0.0000,1.6516,0.0000
+3,Paint Shop,5,5,0,186,0.0000,0.0554,0.0000
+4,Paint Storage,5,5,0,110,0.0000,0.0327,0.0000

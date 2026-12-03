@@ -1,0 +1,2 @@
+﻿scope,product_count,covered_products,missing_products,coverage_pct,positive_stock_products,zero_stock_products,zero_stock_pct_covered,below_safety_products,below_reorder_products,below_either_products,below_both_products,below_safety_pct_covered,below_reorder_pct_covered,at_safety_products,at_reorder_products,recorded_stock_quantity,estimated_inventory_value,inventory_location_records,inventory_value_share_pct
+All products,504,432,72,85.7143,428,4,0.9259,69,7,69,7,15.9722,1.6204,0,1,335974,20092679.1712,1069,100.0000

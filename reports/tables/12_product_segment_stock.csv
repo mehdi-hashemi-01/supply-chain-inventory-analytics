@@ -1,0 +1,5 @@
+﻿supply_type,goods_type,product_count,covered_products,missing_products,coverage_pct,positive_stock_products,zero_stock_products,zero_stock_pct_covered,below_safety_products,below_reorder_products,below_either_products,below_both_products,below_safety_pct_covered,below_reorder_pct_covered,at_safety_products,at_reorder_products,recorded_stock_quantity,estimated_inventory_value,inventory_location_records,inventory_value_share_pct
+Manufactured,Not salable,27,27,0,100.0000,27,0,0.0000,0,0,0,0,0.0000,0.0000,0,0,29164,866845.1400,76,4.3142
+Manufactured,Salable,212,140,72,66.0377,140,0,0.0000,1,0,1,0,0.7143,0.0000,0,1,50314,18692895.4672,330,93.0334
+Purchased,Not salable,182,182,0,100.0000,182,0,0.0000,55,2,55,2,30.2198,1.0989,0,0,228992,0.0000,533,0.0000
+Purchased,Salable,83,83,0,100.0000,79,4,4.8193,13,5,13,5,15.6627,6.0241,0,0,27504,532938.5640,130,2.6524

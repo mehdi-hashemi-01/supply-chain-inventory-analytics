@@ -1,0 +1,96 @@
+﻿check_group,metric,expected,actual,difference,status
+Master attributes,product_name_mismatches,0,0,0,PASS
+Master attributes,subcategory_id_mismatches,0,0,0,PASS
+Master attributes,subcategory_name_mismatches,0,0,0,PASS
+Master attributes,category_id_mismatches,0,0,0,PASS
+Master attributes,category_name_mismatches,0,0,0,PASS
+Master attributes,make_flag_mismatches,0,0,0,PASS
+Master attributes,finished_goods_flag_mismatches,0,0,0,PASS
+Master attributes,safety_stock_level_mismatches,0,0,0,PASS
+Master attributes,reorder_point_mismatches,0,0,0,PASS
+Master attributes,standard_cost_mismatches,0,0,0,PASS
+Input rules,unknown_coverage_flags,0,0,0,PASS
+Input rules,unknown_product_flags,0,0,0,PASS
+Input rules,nonpositive_thresholds,0,0,0,PASS
+Input rules,invalid_costs,0,0,0,PASS
+Input rules,negative_location_quantity,0,0,0,PASS
+Input rules,negative_vendor_count,0,0,0,PASS
+Input rules,blank_location_names,0,0,0,PASS
+Coverage rules,missing_stock_fields_on_covered_products,0,0,0,PASS
+Coverage rules,stock_fields_on_uncovered_products,0,0,0,PASS
+Coverage rules,negative_product_quantity,0,0,0,PASS
+Location reconciliation,coverage_mismatches,0,0,0,PASS
+Location reconciliation,location_count_mismatches,0,0,0,PASS
+Location reconciliation,product_quantity_mismatches,0,0,0,PASS
+Location reconciliation,product_value_mismatches,0,0,0,PASS
+Stage 04 profile,products_with_inventory_record,432,432,0,PASS
+Stage 04 profile,products_without_inventory_record,72,72,0,PASS
+Stage 04 profile,inventory_location_records,1069,1069,0,PASS
+Stage 04 profile,recorded_zero_stock_products,4,4,0,PASS
+Stage 05 controls,row_count,504,504,0,PASS
+Stage 05 source,row_count,504,504,0,PASS
+Stage 05 controls,inventory_location_count,1069,1069,0,PASS
+Stage 05 source,inventory_location_count,1069,1069,0,PASS
+Stage 05 controls,has_inventory_record,432,432,0,PASS
+Stage 05 source,has_inventory_record,432,432,0,PASS
+Stage 05 controls,stock_quantity,335974,335974,0,PASS
+Stage 05 source,stock_quantity,335974,335974,0,PASS
+Stage 05 controls,estimated_inventory_value,20092679.1712,20092679.1712,0.0000,PASS
+Stage 05 source,estimated_inventory_value,20092679.1712,20092679.1712,0.0000,PASS
+Stage 01 source counts,Production.Product,504,504,0,PASS
+Stage 01 source counts,Production.ProductInventory,1069,1069,0,PASS
+Stage 01 source counts,Production.Location,14,14,0,PASS
+Stage 02 rules,reorder_below_safety,504,504,0,PASS
+Stage 02 rules,no_inventory_record,72,72,0,PASS
+Stage 03 relationships,Product -> ProductInventory / parents_without_children,72,72,0,PASS
+Stage 03 relationships,Product -> ProductInventory / parents_with_one_child,54,54,0,PASS
+Stage 03 relationships,Product -> ProductInventory / parents_with_many_children,378,378,0,PASS
+Stage 03 relationships,Product -> ProductInventory / matched_child_rows,1069,1069,0,PASS
+Stage 03 relationships,Product -> ProductInventory / max_children_per_parent,6,6,0,PASS
+Stage 03 relationships,Location -> ProductInventory / parents_without_children,0,0,0,PASS
+Stage 03 relationships,Location -> ProductInventory / parents_with_one_child,0,0,0,PASS
+Stage 03 relationships,Location -> ProductInventory / parents_with_many_children,14,14,0,PASS
+Stage 03 relationships,Location -> ProductInventory / matched_child_rows,1069,1069,0,PASS
+Stage 03 relationships,Location -> ProductInventory / max_children_per_parent,251,251,0,PASS
+Category rollup,product_count,504,504,0,PASS
+Category rollup,covered_products,432,432,0,PASS
+Category rollup,missing_products,72,72,0,PASS
+Category rollup,positive_stock_products,428,428,0,PASS
+Category rollup,zero_stock_products,4,4,0,PASS
+Category rollup,below_safety_products,69,69,0,PASS
+Category rollup,below_reorder_products,7,7,0,PASS
+Category rollup,below_either_products,69,69,0,PASS
+Category rollup,below_both_products,7,7,0,PASS
+Category rollup,at_safety_products,0,0,0,PASS
+Category rollup,at_reorder_products,1,1,0,PASS
+Category rollup,recorded_stock_quantity,335974,335974,0,PASS
+Category rollup,estimated_inventory_value,20092679.1712,20092679.1712,0.0000,PASS
+Category rollup,inventory_location_records,1069,1069,0,PASS
+Segment rollup,product_count,504,504,0,PASS
+Segment rollup,covered_products,432,432,0,PASS
+Segment rollup,missing_products,72,72,0,PASS
+Segment rollup,positive_stock_products,428,428,0,PASS
+Segment rollup,zero_stock_products,4,4,0,PASS
+Segment rollup,below_safety_products,69,69,0,PASS
+Segment rollup,below_reorder_products,7,7,0,PASS
+Segment rollup,below_either_products,69,69,0,PASS
+Segment rollup,below_both_products,7,7,0,PASS
+Segment rollup,at_safety_products,0,0,0,PASS
+Segment rollup,at_reorder_products,1,1,0,PASS
+Segment rollup,recorded_stock_quantity,335974,335974,0,PASS
+Segment rollup,estimated_inventory_value,20092679.1712,20092679.1712,0.0000,PASS
+Segment rollup,inventory_location_records,1069,1069,0,PASS
+Stock states,all_products,504,504,0,PASS
+Stock states,uncovered_products,72,72,0,PASS
+Stock states,zero_stock_products,4,4,0,PASS
+Stock states,covered_threshold_alerts,69,69,0,PASS
+Stock states,both_thresholds,7,7,0,PASS
+Stock states,unknown_threshold_flags_on_covered,0,0,0,PASS
+Stock states,known_threshold_flags_on_uncovered,0,0,0,PASS
+Location coverage,products,504,504,0,PASS
+Location coverage,product_location_records,1069,1069,0,PASS
+Location rollup,location_master_rows,14,14,0,PASS
+Location rollup,product_location_records,1069,1069,0,PASS
+Location rollup,recorded_stock_quantity,335974,335974,0,PASS
+Location rollup,estimated_inventory_value,20092679.1712,20092679.1712,0.0000,PASS
+Location rollup,record_partition,1069,1069,0,PASS
