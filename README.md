@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_05_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_06_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first five stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets and 29 exported reports**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**.
+The first six stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 34 exported reports and 11 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -51,6 +51,10 @@ One of the most important findings is that joining order lines directly to both 
 | How much ordered value is associated with completed orders? | **$56.82M** in line value and **$62.79M** in header total due across 3,689 completed orders. | [Control totals](reports/tables/05_control_totals.csv) |
 | Does order status change the recorded rejection rate? | **3.12%** across all received units versus **1.19%** for completed orders; rejected-status orders account for 64.30% of rejected units. | [Control totals](reports/tables/05_control_totals.csv) |
 | What is the recorded inventory estimate? | **335,974 recorded units** across covered products, valued at **$20.09M** using standard cost. This is not a verified accounting balance. | [Control totals](reports/tables/05_control_totals.csv) |
+| What does the completed purchasing population look like? | **79 suppliers, 211 products and 8,169 lines** across 3,689 orders; mean order subtotal $15,402.56. | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) |
+| Which order status warrants a closer financial review? | **12 approved orders (0.30%)** represent $2.38M in total due (3.38%); their average subtotal is 11.71 times that of completed orders. | [Status KPIs](reports/tables/06_order_status_kpis.csv) |
+| Is the average order value representative? | The completed-order mean subtotal is **$15,402.56**, versus a median of **$2,366.85**; the distribution is strongly right-skewed. | [Order value distribution](reports/tables/06_order_value_distribution.csv) |
+| How much ordered quantity was recorded as accepted on completed orders? | **2,035,606 units (97.87% of ordered units)**; 19,783 units were not received and 24,445 received units were rejected. | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) |
 
 ### Database coverage and initial checks
 
@@ -550,7 +554,7 @@ All 94 aggregate comparisons passed. Costs, order counts and quantities were che
 | Complete | 3,689 | 8,169 | $56,820,056.5345 | $62,786,162.5048 |
 | **All statuses** | **4,012** | **8,845** | **$63,791,994.8380** | **$70,479,332.6383** |
 
-Completed orders represent 91.95% of the recorded order count and 89.08% of the total due. Their ordered line value and header total are different measures because the latter includes tax and freight. Neither should be described as actual cash payments. The later purchasing KPI analysis will distinguish completed orders from the wider order population explicitly.
+Completed orders represent 91.95% of the recorded order count and 89.08% of the total due. Their ordered line value and header total are different measures because the latter includes tax and freight. Neither should be described as actual cash payments. Stage 06 reports completed orders and the wider order population separately.
 
 [Control totals](reports/tables/05_control_totals.csv)
 
@@ -615,6 +619,110 @@ All order lines link to their order, supplier and product. Vendor names, product
 
 The five prepared datasets, 94 control totals and 17 cross-file checks are now reconciled against the selected source and rules. This completes the data foundation for procurement KPI analysis. The known source limitations remain relevant, including incomplete classification, planned rather than actual shipment information, and inventory available only as recorded stock balances.
 
+### Procurement KPIs
+
+Stage 06 uses the reconciled `purchase_orders.csv` and `purchase_order_lines.csv` exports to establish a purchasing baseline. The analysis keeps financial amounts at order-header grain and receipt quantities at order-line grain. It reports both the full recorded population and completed orders (status 4), with a separate breakdown for each of the four statuses. Amounts are aggregated with decimal arithmetic; rates divide summed quantities instead of averaging percentages across lines.
+
+#### Overall purchasing performance
+
+| Metric | All statuses | Completed orders |
+|:--|--:|--:|
+| Purchase orders | 4,012 | 3,689 |
+| Purchase lines | 8,845 | 8,169 |
+| Distinct suppliers with orders | 86 | 79 |
+| Distinct purchased products | 265 | 211 |
+| Order subtotal / ordered line value | $63,791,994.84 | $56,820,056.53 |
+| Tax | $5,103,359.57 | $4,545,604.51 |
+| Freight | $1,583,978.23 | $1,420,501.46 |
+| Total due | $70,479,332.64 | $62,786,162.50 |
+| Average order subtotal | $15,900.30 | $15,402.56 |
+| Average order total due | $17,567.13 | $17,019.83 |
+| Average lines per order | 2.20 | 2.21 |
+| Share of all recorded orders | 100.00% | 91.95% |
+| Share of all recorded total due | 100.00% | 89.08% |
+
+![Completed-order procurement KPI scorecard](assets/figures/06_procurement_overview.png)
+
+The complete-order population covers 79 of the 86 vendors with recorded purchasing activity and 211 of the 265 products appearing on purchase lines. Seven vendors and 54 products appear in purchase records but not in completed orders. This is a distinction between observed populations, not evidence that these vendors or products are inactive. Distinct supplier and product counts cannot be added across statuses because the same entity can appear in several groups.
+
+[Procurement KPIs](reports/tables/06_procurement_kpis.csv) · [KPI definitions](reports/tables/06_kpi_definitions.csv)
+
+#### Order status and financial exposure
+
+| Status | Orders | Share of orders | Total due | Share of total due | Mean subtotal per order |
+|:--|--:|--:|--:|--:|--:|
+| Pending | 225 | 5.61% | $3,873,879.68 | 5.50% | $15,581.22 |
+| Approved | 12 | 0.30% | $2,380,772.81 | 3.38% | $180,361.58 |
+| Rejected | 86 | 2.14% | $1,438,517.64 | 2.04% | $15,137.51 |
+| Complete | 3,689 | 91.95% | $62,786,162.50 | 89.08% | $15,402.56 |
+
+![Share of recorded order count and total due by order status](assets/figures/06_order_status_mix.png)
+
+The 12 approved orders stand out. They account for just 0.30% of order count but 3.38% of total due. Their mean subtotal is 11.71 times the completed-order mean, and they contain 4.75 lines per order compared with 2.21 for complete orders. The 237 pending and approved orders together represent $6.25M in recorded total due. These are useful groups for an order-level review; the status and amount fields alone do not establish unpaid liabilities, delays or the reasons for the higher order values.
+
+[Order status KPIs](reports/tables/06_order_status_kpis.csv)
+
+#### Purchase value, tax and freight
+
+| Cost component | All-status amount | Share of all-status total due | Completed-order amount | Share of completed total due |
+|:--|--:|--:|--:|--:|
+| Ordered line value | $63.79M | 90.51% | $56.82M | 90.50% |
+| Tax | $5.10M | 7.24% | $4.55M | 7.24% |
+| Freight | $1.58M | 2.25% | $1.42M | 2.26% |
+| **Total due** | **$70.48M** | **100.00%** | **$62.79M** | **100.00%** |
+
+![Recorded order total split into subtotal, tax and freight](assets/figures/06_procurement_cost_breakdown.png)
+
+The cost mix changes little between the two populations. On completed orders, tax and freight add approximately $5.97M to the subtotal, accounting for 9.50% of total due. Freight alone is $1.42M, which provides a useful baseline for later supplier and period comparisons. These shares do not measure transport efficiency or potential cost savings.
+
+[Cost breakdown](reports/tables/06_cost_breakdown.csv)
+
+#### Order value distribution
+
+| Subtotal statistic | All statuses | Completed orders |
+|:--|--:|--:|
+| Minimum | $37.08 | $37.08 |
+| 25th percentile | $389.66 | $395.96 |
+| Median | $2,934.54 | $2,366.85 |
+| Mean | $15,900.30 | $15,402.56 |
+| 75th percentile | $28,199.33 | $28,072.28 |
+| 90th percentile | $43,878.45 | $43,878.45 |
+| Maximum | $997,680.00 | $152,581.28 |
+
+The mean completed-order subtotal is about 6.51 times the median. Large purchases pull the average upward; the median is a better description of a typical order in this dataset. The largest recorded subtotal across all statuses is $997,680, much higher than the completed-order maximum. The distribution report also includes percentiles for total due. A high amount is a reason to investigate the order, not a reason to discard it or classify it as an error without additional evidence.
+
+[Order value distribution](reports/tables/06_order_value_distribution.csv)
+
+#### Receipt fulfillment and quality
+
+| Measure | All statuses | Completed orders |
+|:--|--:|--:|
+| Ordered units | 2,348,637 | 2,079,834 |
+| Received units | 2,327,299 | 2,060,051 |
+| Net receipt shortfall | 21,338 | 19,783 |
+| Rejected received units | 72,700 | 24,445 |
+| Accepted (stocked) units | 2,254,599 | 2,035,606 |
+| Receipt fulfillment (received / ordered) | 99.09% | 99.05% |
+| Rejected units / received units | 3.12% | 1.19% |
+| Accepted units / received units | 96.88% | 98.81% |
+| Accepted units / ordered units | 96.00% | 97.87% |
+| Lines with rejected units | 563 (6.37%) | 399 (4.88%) |
+| Lines with a receipt shortfall | 380 (4.30%) | 355 (4.35%) |
+
+![Recorded received and accepted ratios and received-unit rejection rate](assets/figures/06_receipt_performance.png)
+
+Receiving nearly all ordered units does not mean that all of them were accepted. For completed orders, the gap between ordered and accepted quantities is 44,228 units: 19,783 not received in the recorded quantities and 24,445 rejected after receipt. The receipt fulfillment rate is 99.05%, while accepted quantity as a share of ordered quantity is 97.87%. These are volume-weighted ratios of recorded item quantities, not on-time delivery or a count of fully fulfilled orders.
+
+The all-status rejection rate is 3.12% versus 1.19% for completed orders. Rejected-status orders contribute 46,745 of the 72,700 rejected units (64.30%), with 46,746 received units in that group. Completed-only analysis provides a useful operating baseline, but excluding rejected statuses would hide an important part of the quality picture. Future supplier comparisons should retain both scopes and account for received volume and small samples.
+
+[Procurement KPIs](reports/tables/06_procurement_kpis.csv) · [Order status KPIs](reports/tables/06_order_status_kpis.csv)
+
+#### KPI validation and outcome
+
+The five exported stage 06 reports were reviewed against the reconciled baselines. All 85 applicable procurement control totals from stage 05 match at the recorded precision, and all 14 additive metrics reconcile across the four status groups to the all-status totals. The cost breakdown, ratio calculations, means and order-count fields in the distribution report also agree with the KPI tables. Percentiles are checked for consistency and ordering; their exact values cannot be independently recomputed from aggregate reports alone.
+
+The KPI dictionary documents 30 measures, their grain, units and calculation definitions. Rates with a zero denominator are left undefined rather than set to zero; the overall completion rate is reported only for the full order population. The next purchasing analysis can use this baseline to examine monthly and annual changes, with the partial boundary periods treated separately.
+
 ## Business questions
 
 | Area | Question |
@@ -629,7 +737,7 @@ The five prepared datasets, 94 control totals and 17 cross-file checks are now r
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
-### Business implications of the data foundation stages
+### Business implications of the analysis
 
 | Observation | Implication for the analysis |
 |:--|:--|
@@ -650,15 +758,20 @@ The five prepared datasets, 94 control totals and 17 cross-file checks are now r
 | Five prepared datasets passed initial grain checks and both financial control totals match. | Use the independently reconciled exports for KPI analysis while retaining the documented source limitations. |
 | Rejected-status orders account for 64.30% of rejected units. | Report received-unit rejection rates by order status before comparing suppliers. |
 | Inventory reconciles to 335,974 recorded units and $20.09M at standard cost. | Use the covered product population and label estimated valuation separately from actual inventory accounting. |
+| Approved orders have disproportionately high recorded amounts (12 orders, $2.38M total due). | Review large approved orders by product, vendor and date; do not infer payment status from order status. |
+| The mean completed-order subtotal is 6.51 times its median. | Show medians and percentiles alongside the mean; inspect unusually large orders in context. |
+| Completed orders record 99.05% receipt fulfillment but 97.87% acceptance relative to ordered units. | Separate receipt shortfall from quality rejection, and keep quantity-based rates distinct from line incidence. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
 ## Definitions and limitations
 
-- **Purchase spend:** ordered line value and header totals describe purchase commitments recorded in the source. They do not establish paid expenditure or cash flow. Tax and freight are kept separate from line amounts when required by the metric.
+- **Purchase spend:** ordered line value and header totals describe order amounts recorded in the source. They do not establish paid expenditure or cash flow. Tax and freight are kept separate from line amounts when required by the metric.
 - **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows. The ten join-impact tests show why row counts and amount reconciliation are both needed. All five prepared datasets passed the initial checks and the independent source-to-export comparison in stage 05. Row-level reconciliation and aggregate controls are reported separately.
 - **Master data:** product-vendor associations, reference prices and inventory quantities describe the available source records. Joining them to historical purchases does not establish their historical values or effective dates.
-- **Receipt and quality measures:** ordered, received, rejected and stocked quantities measure different outcomes. A received-unit rejection rate should use received units as its denominator and handle zero-receipt cases explicitly.
+- **Order population:** completed orders are the primary purchasing baseline, while all-status and per-status metrics retain visibility into rejected, pending and approved activity. Status counts and distinct supplier or product counts answer different questions; distinct counts across groups are not additive.
+- **Receipt and quality measures:** ordered, received, rejected and stocked quantities measure different outcomes. A received-unit rejection rate uses summed received units as its denominator. Rates are undefined for a zero denominator. Receipt fulfillment does not measure timely delivery, acceptance or order-level fill rate.
+- **Order value distribution:** the order mean, median and percentiles are calculated at order grain. Unusually large purchases are retained unless there is evidence of a source error.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
@@ -727,6 +840,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [05_reconciliation_source.sql](sql/05_reconciliation_source.sql) | Extract raw source records independently of the preparation joins | AdventureWorks2022 | Eight source result sets |
 | [05_reconcile_prepared_data.py](scripts/05_reconcile_prepared_data.py) | Compare exact key sets, field values, decimal totals and cross-file rules | Stage 04 datasets + raw source records | [Reconciliation summary](reports/tables/05_reconciliation_summary.csv) · [Control totals](reports/tables/05_control_totals.csv) · [Integrity checks](reports/tables/05_integrity_checks.csv) |
 | [05_plot_reconciliation.py](scripts/05_plot_reconciliation.py) | Compare recorded receipt outcomes by status using reconciled totals | Stage 05 control totals | [Status and rejection comparison](assets/figures/05_rejection_by_order_status.png) |
+| [06_analyze_procurement_kpis.py](scripts/06_analyze_procurement_kpis.py) | Calculate status-scoped metrics, exact monetary totals, distinct counts, weighted ratios and order-value percentiles | Prepared purchase orders and lines | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) · [Status KPIs](reports/tables/06_order_status_kpis.csv) · [KPI definitions](reports/tables/06_kpi_definitions.csv) |
+| [06_plot_procurement_kpis.py](scripts/06_plot_procurement_kpis.py) | Present purchase metrics, status mix, cost components and quantity-weighted receipt outcomes | Stage 06 CSV reports | Four procurement PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -804,6 +919,20 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [05_integrity_checks.csv](reports/tables/05_integrity_checks.csv) | 17 cross-file relationship, calculation and missing-data checks |
 | [05_rejection_by_order_status.png](assets/figures/05_rejection_by_order_status.png) | Recorded rejected units and received-unit rejection rate by order status |
 
+### Stage 06 — Procurement KPI output files
+
+| Report or figure | Contents |
+|:--|:--|
+| [06_procurement_kpis.csv](reports/tables/06_procurement_kpis.csv) | Overall and completed-order baseline metrics |
+| [06_order_status_kpis.csv](reports/tables/06_order_status_kpis.csv) | Separate metrics for Pending, Approved, Rejected and Complete orders |
+| [06_cost_breakdown.csv](reports/tables/06_cost_breakdown.csv) | Subtotal, tax and freight amounts and shares in both populations |
+| [06_order_value_distribution.csv](reports/tables/06_order_value_distribution.csv) | Descriptive statistics and percentiles for subtotal and total due |
+| [06_kpi_definitions.csv](reports/tables/06_kpi_definitions.csv) | Definitions, units and grain of 30 measures |
+| [06_procurement_overview.png](assets/figures/06_procurement_overview.png) | Completed-order performance scorecard |
+| [06_order_status_mix.png](assets/figures/06_order_status_mix.png) | Order-count share versus total-due share |
+| [06_procurement_cost_breakdown.png](assets/figures/06_procurement_cost_breakdown.png) | Financial components of recorded order totals |
+| [06_receipt_performance.png](assets/figures/06_receipt_performance.png) | Receipt fulfillment, accepted units and quality rejection by scope |
+
 ## Run locally
 
 ### 1. Restore the database
@@ -871,6 +1000,10 @@ Run `scripts/05_reconcile_prepared_data.py` in PyCharm after stage 04. It reads 
 
 Review all failed checks or individual differences before proceeding to KPI calculations. A successful run reports five datasets, 94 control totals and 17 integrity checks passed, with zero row-difference records. Run `scripts/05_plot_reconciliation.py` to recreate the status-level rejection figure from the reconciled control totals.
 
+### 8. Calculate procurement KPIs
+
+Run `scripts/06_analyze_procurement_kpis.py` in PyCharm after the reconciliation stage. It reads `dataset/processed/purchase_orders.csv` and `dataset/processed/purchase_order_lines.csv`, checks that keys, statuses and control totals reconcile, and writes five CSV reports to `reports/tables/`. Then run `scripts/06_plot_procurement_kpis.py` to generate four PNG figures in `assets/figures/`. Neither script needs a database connection.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -881,7 +1014,7 @@ Review all failed checks or individual differences before proceeding to KPI calc
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Seven figures across stages 03–05; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Eleven figures across stages 03–06; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
