@@ -1,0 +1,7 @@
+﻿table_name,check_name,checked_rows,issue_count
+PurchaseOrderHeader,ShipDate before OrderDate,4012,0
+PurchaseOrderDetail,DueDate before OrderDate,8845,7
+Product,SellEndDate before SellStartDate,98,0
+Product,DiscontinuedDate before SellStartDate,0,0
+WorkOrder,EndDate before StartDate,72591,0
+WorkOrder,DueDate before StartDate,72591,0

@@ -1,0 +1,12 @@
+﻿table_name,observation,checked_rows,flagged_rows
+PurchaseOrderHeader,Order has no detail rows,4012,0
+PurchaseOrderDetail,Received quantity below ordered quantity,8845,380
+PurchaseOrderDetail,Received quantity above ordered quantity,8845,0
+PurchaseOrderDetail,Received units were rejected,8845,563
+PurchaseOrderHeader,Complete order without ShipDate,3689,0
+Product,ReorderPoint below SafetyStockLevel,504,504
+Product,No inventory record,504,72
+TransactionHistoryArchive,Product missing from current product master,89253,0
+TransactionHistory,TransactionID also present in archive,113443,0
+TransactionHistory,Non-positive transaction quantity or negative cost,113443,0
+TransactionHistoryArchive,Non-positive transaction quantity or negative cost,89253,0

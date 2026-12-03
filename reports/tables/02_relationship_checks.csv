@@ -1,0 +1,12 @@
+﻿relationship,checked_rows,orphan_rows
+PurchaseOrderHeader -> Vendor,4012,0
+PurchaseOrderDetail -> PurchaseOrderHeader,8845,0
+PurchaseOrderDetail -> Product,8845,0
+ProductVendor -> Vendor,460,0
+ProductVendor -> Product,460,0
+Product -> ProductSubcategory,295,0
+ProductSubcategory -> ProductCategory,37,0
+ProductInventory -> Product,1069,0
+ProductInventory -> Location,1069,0
+TransactionHistory -> Product,113443,0
+WorkOrder -> Product,72591,0

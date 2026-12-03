@@ -1,0 +1,13 @@
+﻿table_name,key_columns,duplicate_key_groups,extra_rows
+Production.Location,LocationID,0,0
+Production.Product,ProductID,0,0
+Production.ProductCategory,ProductCategoryID,0,0
+Production.ProductInventory,"ProductID, LocationID",0,0
+Production.ProductSubcategory,ProductSubcategoryID,0,0
+Production.TransactionHistory,TransactionID,0,0
+Production.TransactionHistoryArchive,TransactionID,0,0
+Production.WorkOrder,WorkOrderID,0,0
+Purchasing.ProductVendor,"ProductID, BusinessEntityID",0,0
+Purchasing.PurchaseOrderDetail,"PurchaseOrderID, PurchaseOrderDetailID",0,0
+Purchasing.PurchaseOrderHeader,PurchaseOrderID,0,0
+Purchasing.Vendor,BusinessEntityID,0,0

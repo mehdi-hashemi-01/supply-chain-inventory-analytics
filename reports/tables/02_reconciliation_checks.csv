@@ -1,0 +1,6 @@
+﻿table_name,check_name,checked_rows,issue_count
+PurchaseOrderDetail,LineTotal vs OrderQty * UnitPrice,8845,0
+PurchaseOrderDetail,StockedQty vs ReceivedQty - RejectedQty,8845,0
+PurchaseOrderHeader,TotalDue vs SubTotal + TaxAmt + Freight,4012,0
+PurchaseOrderHeader,SubTotal vs sum of order lines,4012,0
+WorkOrder,StockedQty vs OrderQty - ScrappedQty,72591,0

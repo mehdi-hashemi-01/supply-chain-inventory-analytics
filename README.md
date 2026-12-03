@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_01_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_02_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first stage is complete. It covers **12 source tables, 117 columns and nine exported reports**, including table sizes, date coverage, order statuses and sample records. Procurement spend, supplier rankings, inventory risk and Power BI reporting will be developed after the data quality and relationship checks.
+The first two stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks and 16 exported reports**. The initial inspection establishes the scope of the dataset, while the quality assessment tests keys, relationships, dates, numeric ranges and financial calculations. The main joins and all five reconciliation checks passed. Seven purchase order lines have a due date earlier than the order date; missing product attributes and the meaning of recorded stock thresholds also need care in the later analysis.
 
 ## Results
 
@@ -33,6 +33,11 @@ The first stage is complete. It covers **12 source tables, 117 columns and nine 
 | What inventory data are available? | **1,069 product-location records** and 14 location master records. | [Inventory sample](reports/tables/01_inventory_sample.csv) · [Table inventory](reports/tables/01_table_inventory.csv) |
 | How much historical transaction data are available? | **202,696 rows** across transaction history and its archive. | [Date coverage](reports/tables/01_date_coverage.csv) |
 | Can production activity be analyzed? | **72,591 work orders**, with start dates between June 2011 and June 2014. | [Table inventory](reports/tables/01_table_inventory.csv) · [Date coverage](reports/tables/01_date_coverage.csv) |
+| Are the selected keys and join paths consistent? | **No duplicate keys** across 12 tables and **no orphan rows** across 11 checked relationships. | [Duplicate keys](reports/tables/02_duplicate_keys.csv) · [Relationship checks](reports/tables/02_relationship_checks.csv) |
+| Do the recorded amounts and quantities reconcile? | **Zero discrepancies** across five full-table reconciliation checks. | [Reconciliation](reports/tables/02_reconciliation_checks.csv) |
+| Are there date exceptions? | **7 of 8,845 lines (0.08%)** have a due date before the associated order date. | [Date checks](reports/tables/02_date_checks.csv) |
+| How often does a line record a receipt shortfall or a rejection? | **380 lines (4.30%)** received fewer units than ordered; **563 lines (6.37%)** have a positive rejected quantity. | [Operational observations](reports/tables/02_business_review.csv) |
+| How complete are product classification and inventory coverage? | **295 of 504 products** have a subcategory, while **432 of 504** have at least one inventory record. | [Missing values](reports/tables/02_missing_values.csv) · [Operational observations](reports/tables/02_business_review.csv) |
 
 ### Database coverage and initial checks
 
@@ -54,7 +59,7 @@ The database was restored as `AdventureWorks2022` and inspected on SQL Server bu
 | Production | WorkOrder | 72,591 |
 | | **Total** | **290,336** |
 
-The column profile contains 117 declared columns, of which 19 allow null values. A nullable column does not necessarily contain missing data. Actual missing-value counts, duplicate keys and inconsistencies still need to be measured on the full tables.
+The column profile contains 117 declared columns, of which 19 allow null values. The subsequent full-column checks found null values in 15 of those 19 columns. Nullability and actual missing values are reported separately because several nullable fields are fully populated.
 
 [Database information](reports/tables/01_database_info.csv) · [Table inventory](reports/tables/01_table_inventory.csv) · [Column profile](reports/tables/01_column_profile.csv)
 
@@ -71,7 +76,7 @@ The column profile contains 117 declared columns, of which 19 allow null values.
 
 Purchase orders span more than three years. Both 2011 and 2014 are partial purchase years, so comparing their annual totals directly with full years could give a misleading impression of growth or decline.
 
-The archive ends on July 30, 2013, and the current transaction history begins on July 31, 2013. The date ranges are consecutive and do not overlap. The two tables provide a useful basis for examining historical transactions after verifying their keys and checking for gaps and duplicates. Their combined row count is not yet a validated count of distinct transactions.
+The archive ends on July 30, 2013, and the current transaction history begins on July 31, 2013. The date ranges are consecutive and do not overlap. The quality checks found no duplicate transaction keys within either table and no shared `TransactionID` values between them. The 202,696 rows can therefore be combined without duplicating those identifiers. This does not imply that every calendar day is represented or that all transaction types measure the same business activity. [Duplicate keys](reports/tables/02_duplicate_keys.csv) · [Archive checks](reports/tables/02_business_review.csv)
 
 All 4,012 purchase orders have a recorded `ShipDate`, despite the column allowing nulls. A populated shipment date is not evidence that an order was physically delivered or received.
 
@@ -116,7 +121,7 @@ The first five sampled purchase order headers and the first five sampled detail 
 - `StockedQty = ReceivedQty − RejectedQty`
 - `TotalDue = SubTotal + TaxAmt + Freight`
 
-All ten sampled rows satisfied the relevant calculation identities. This is an initial spot check, not a full reconciliation of the 4,012 orders and 8,845 lines.
+All ten sampled rows satisfied the relevant calculation identities. The full-table reconciliation performed in the second stage confirms that the same relationships hold across all 4,012 orders and 8,845 order lines. [Reconciliation checks](reports/tables/02_reconciliation_checks.csv)
 
 [Purchase order sample](reports/tables/01_purchase_order_sample.csv) · [Order detail sample](reports/tables/01_purchase_order_detail_sample.csv)
 
@@ -137,6 +142,130 @@ The recorded inventory is a snapshot, not a series of daily balances. It can sup
 
 [Inventory sample](reports/tables/01_inventory_sample.csv) · [Column profile](reports/tables/01_column_profile.csv)
 
+### Data quality assessment
+
+The second stage performs **81 checks** on the source tables. It separates structural and calculation checks from missing-value profiling and observations that require business context. No source records were deleted, overwritten or filled in automatically.
+
+| Check group | Checks | Result |
+|:--|--:|:--|
+| Missing values in nullable columns | 19 | 15 columns contain nulls; four contain none |
+| Duplicate keys | 12 | No duplicate key groups or extra rows |
+| Main join relationships | 11 | No orphan rows |
+| Date sequences | 6 | Four checks have no issues, one flags seven lines, and one has no eligible values |
+| Numeric ranges and codes | 17 | No issues detected |
+| Financial and quantity reconciliation | 5 | No discrepancies detected |
+| Operational observations | 11 | Four checks have nonzero findings |
+| **Total** | **81** | |
+
+These are check results rather than counts of distinct affected records. The same row can appear in more than one check, so the findings should not be added together to estimate the number of problematic records.
+
+[Missing values](reports/tables/02_missing_values.csv) · [Duplicate keys](reports/tables/02_duplicate_keys.csv) · [Relationship checks](reports/tables/02_relationship_checks.csv) · [Date checks](reports/tables/02_date_checks.csv) · [Numeric checks](reports/tables/02_numeric_checks.csv) · [Reconciliation](reports/tables/02_reconciliation_checks.csv) · [Operational observations](reports/tables/02_business_review.csv)
+
+### Missing values and product classification
+
+| Field | Null rows | Share | Treatment |
+|:--|--:|--:|:--|
+| Product.DiscontinuedDate | 504 / 504 | 100.00% | Retain null; no discontinuation date is recorded |
+| WorkOrder.ScrapReasonID | 71,862 / 72,591 | 99.00% | Compare with scrapped quantity; do not assume all nulls are errors |
+| Vendor.PurchasingWebServiceURL | 98 / 104 | 94.23% | Not needed for supplier performance metrics |
+| Product.SellEndDate | 406 / 504 | 80.56% | Preserve the absence of an end date |
+| ProductVendor.OnOrderQty | 305 / 460 | 66.30% | Keep missing quantities distinct from recorded zeros |
+| Product.SizeUnitMeasureCode | 328 / 504 | 65.08% | Preserve unknown or inapplicable measurement codes |
+| Product.Weight | 299 / 504 | 59.33% | Do not fill missing weights with an arbitrary value |
+| Product.ProductSubcategoryID | 209 / 504 | 41.47% | Keep the products in an explicit unclassified group |
+| Product.ProductModelID | 209 / 504 | 41.47% | Retain products without a recorded model |
+
+Four nullable fields are fully populated: purchase order `ShipDate`, work order `EndDate`, and the product-vendor fields `LastReceiptCost` and `LastReceiptDate`. Their completeness does not establish that the dates represent actual receipt events.
+
+Only **295 of 504 products (58.53%)** have a subcategory ID. The other 209 products would disappear from a product-level report if an inner join were used on that field. Category reports must retain unclassified products using a left join so that purchasing or inventory totals are not understated.
+
+Only 729 work orders have a recorded scrap reason. This count is not the number of work orders with scrapped units; the relationship between `ScrapReasonID` and `ScrappedQty` must be examined separately. Product attributes such as color, style, size and weight are also incomplete, but they are not required to calculate basic purchasing totals.
+
+[Full missing-value profile](reports/tables/02_missing_values.csv)
+
+### Key uniqueness and referential integrity
+
+All 12 tested key definitions are unique, including the composite keys in `PurchaseOrderDetail`, `ProductVendor` and `ProductInventory`. None of the 11 checked join paths has an orphan row.
+
+| Relationship | Eligible child rows | Orphans |
+|:--|--:|--:|
+| PurchaseOrderHeader → Vendor | 4,012 | 0 |
+| PurchaseOrderDetail → PurchaseOrderHeader | 8,845 | 0 |
+| PurchaseOrderDetail → Product | 8,845 | 0 |
+| ProductVendor → Vendor | 460 | 0 |
+| ProductVendor → Product | 460 | 0 |
+| Product → ProductSubcategory | 295 | 0 |
+| ProductSubcategory → ProductCategory | 37 | 0 |
+| ProductInventory → Product | 1,069 | 0 |
+| ProductInventory → Location | 1,069 | 0 |
+| TransactionHistory → Product | 113,443 | 0 |
+| WorkOrder → Product | 72,591 | 0 |
+
+All 4,012 purchase orders also have at least one detail row. The 89,253 archived transaction records reference products in the product master. These results support the main analytical joins; they do not justify summing header amounts after joining to a one-to-many detail table.
+
+[Duplicate keys](reports/tables/02_duplicate_keys.csv) · [Relationship checks](reports/tables/02_relationship_checks.csv) · [Operational observations](reports/tables/02_business_review.csv)
+
+### Date consistency
+
+Seven of the 8,845 purchase order lines have a `DueDate` earlier than their parent order's `OrderDate` (**0.0791%** of lines). These seven records are not necessarily seven distinct orders.
+
+| Check | Eligible rows | Exceptions |
+|:--|--:|--:|
+| ShipDate before OrderDate | 4,012 | 0 |
+| DueDate before OrderDate | 8,845 | 7 |
+| SellEndDate before SellStartDate | 98 | 0 |
+| DiscontinuedDate before SellStartDate | 0 | Not evaluable |
+| WorkOrder.EndDate before StartDate | 72,591 | 0 |
+| WorkOrder.DueDate before StartDate | 72,591 | 0 |
+
+The seven lines should remain in quantity and spend analyses. Their invalid order-to-due-date intervals must be flagged and excluded from calculations that depend on a valid date sequence. A valid date sequence is not proof of actual delivery or receipt.
+
+[Date checks](reports/tables/02_date_checks.csv)
+
+### Financial and quantity reconciliation
+
+All 17 numeric-range and code checks returned zero issues. The tested fields include order status, prices, receipt quantities, stock thresholds, credit ratings, production quantities and transaction types.
+
+| Reconciliation rule | Rows evaluated | Discrepancies |
+|:--|--:|--:|
+| LineTotal = OrderQty × UnitPrice | 8,845 | 0 |
+| StockedQty = ReceivedQty − RejectedQty | 8,845 | 0 |
+| TotalDue = SubTotal + TaxAmt + Freight | 4,012 | 0 |
+| SubTotal = SUM(LineTotal) per order | 4,012 | 0 |
+| WorkOrder.StockedQty = OrderQty − ScrappedQty | 72,591 | 0 |
+
+The order-level and line-level amounts reconcile exactly within the tested source arithmetic. This makes them suitable inputs for procurement metrics once the analysis population, including order status, has been defined. The result is a consistency check, not evidence that the orders were paid.
+
+[Numeric checks](reports/tables/02_numeric_checks.csv) · [Reconciliation checks](reports/tables/02_reconciliation_checks.csv)
+
+### Receipt outcomes and supplier quality
+
+| Observation | Affected rows | Share of order lines |
+|:--|--:|--:|
+| ReceivedQty below OrderQty | 380 | 4.30% |
+| ReceivedQty above OrderQty | 0 | 0.00% |
+| RejectedQty greater than zero | 563 | 6.37% |
+
+The receipt shortfall and rejection figures are calculated over all 8,845 purchase order lines, regardless of status. A line with a positive rejected quantity can also have a receipt shortfall, so the groups are not necessarily disjoint.
+
+The 6.37% figure is the incidence of line-level rejections, not a rate of rejected units. Supplier rankings should use the ratio of summed rejected units to summed received units, alongside the number of evaluated lines and receipt volumes. Order status should also be considered before interpreting recorded shortfalls as supplier performance problems.
+
+[Operational observations](reports/tables/02_business_review.csv)
+
+### Inventory coverage and replenishment thresholds
+
+| Inventory observation | Products | Share |
+|:--|--:|--:|
+| At least one inventory record | 432 | 85.71% |
+| No inventory record | 72 | 14.29% |
+| ReorderPoint below SafetyStockLevel | 504 | 100.00% |
+
+The 72 products without inventory records must remain in the product master. Their absence from the location-level stock table does not establish that their true stock is zero or that they experienced a stockout. Later inventory analysis should report coverage and product eligibility separately.
+
+Every product has a recorded reorder point lower than its safety stock level. Rather than silently changing the thresholds or assuming the usual relationship between them, the project will retain the source definitions and report comparisons against each threshold separately. Under strict less-than comparisons, products below the recorded reorder point are also below the recorded safety stock level, so the two flag counts must not be added as independent shortage groups.
+
+[Operational observations](reports/tables/02_business_review.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -151,7 +280,7 @@ The recorded inventory is a snapshot, not a series of daily balances. It can sup
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
-### Business implications of the initial inspection
+### Business implications of the initial inspection and quality assessment
 
 | Observation | Implication for the analysis |
 |:--|:--|
@@ -159,7 +288,12 @@ The recorded inventory is a snapshot, not a series of daily balances. It can sup
 | An order can contain several lines. | Aggregate header and line amounts at their proper levels to prevent double counting. |
 | Stock is distributed across locations. | Compare total product stock with product-level thresholds and retain location-level data for allocation analysis. |
 | The purchase history has incomplete boundary years. | Use comparable periods when examining annual changes. |
-| Operational history and its archive cover different periods. | Validate transaction keys and combine the tables before calculating historical metrics. |
+| Operational history and its archive have consecutive date ranges and no shared transaction IDs. | Combine them without duplicating those IDs, while checking the transaction-type definitions before calculating flows. |
+| 209 products have no subcategory. | Preserve them in an unclassified group rather than dropping them during the product and category joins. |
+| Seven order lines have a due date before the order date. | Keep their financial amounts but exclude invalid intervals from relevant date-based metrics. |
+| 380 lines show receipt shortfalls and 563 contain rejected units. | Segment by supplier, volume and order status before interpreting supplier performance. |
+| 72 products have no inventory record. | Separate missing stock coverage from recorded zero quantity and measured stock risk. |
+| Reorder points are below safety stock levels for all products. | Use the recorded thresholds separately and document their overlap. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
@@ -171,7 +305,9 @@ These observations guide the analysis. They do not yet identify a particular und
 - **Lead time:** purchase and scheduled dates can support interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Neither establishes actual delivery punctuality without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
-- **Coverage and quality:** the nine initial exports contain metadata, counts and selected samples. Full source-table validation is not yet complete. Transaction types, key uniqueness and quantity definitions must be verified before historical flow analysis.
+- **Missing values:** the project retains optional and inapplicable values. Products without a subcategory are included as unclassified, not discarded. A missing inventory record and a missing on-order quantity are distinct from an explicitly recorded zero.
+- **Date exceptions:** seven order lines have a due date earlier than the order date. They remain eligible for financial measures when the applicable order-status criteria are met, but not for valid order-to-due-date intervals.
+- **Coverage and quality:** 81 checks have been completed, including uniqueness, selected relationships and reconciliation on the full source tables. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality. The transaction-type meanings and quantity definitions still need to be established before historical flow metrics are calculated.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
 ## Dataset
@@ -215,7 +351,7 @@ flowchart TD
     P -->|"ProductID"| W["Work Order"]
 ```
 
-The diagram shows the main join paths used in the project. It is a guide to the analytical model, not a completed foreign-key audit. Product-vendor relationships and product inventory each contain multiple rows per product, so joining them directly to order lines can multiply quantities and spend.
+The diagram shows the main join paths used in the project. The quality assessment confirms there are no orphan rows along the checked relationships, but this is not yet a complete inventory of declared foreign key constraints. Product-vendor relationships and product inventory each contain multiple rows per product, so joining them directly to order lines can multiply quantities and spend.
 
 ## Script guide
 
@@ -223,8 +359,10 @@ The diagram shows the main join paths used in the project. It is a guide to the 
 |:--|:--|:--|:--|
 | [01_data_understanding.sql](sql/01_data_understanding.sql) | Inspect table counts, metadata, date ranges, grouped statuses and source records using T-SQL | AdventureWorks2022 | Nine SQL result sets |
 | [01_export_data_understanding.py](scripts/01_export_data_understanding.py) | Connect with pyodbc, execute a SQL batch, read multiple result sets and export CSV reports | SQL script + AdventureWorks2022 | [Table inventory](reports/tables/01_table_inventory.csv) · [Column profile](reports/tables/01_column_profile.csv) · [Date coverage](reports/tables/01_date_coverage.csv) |
+| [02_data_quality.sql](sql/02_data_quality.sql) | Profile actual nulls, use GROUP BY and HAVING for composite keys, check joins and date ranges, reconcile amounts | AdventureWorks2022 | Seven SQL result sets covering 81 checks |
+| [02_export_data_quality.py](scripts/02_export_data_quality.py) | Export quality checks to CSV and distinguish checks with findings from counts of affected records | SQL script + AdventureWorks2022 | [Quality reports](reports/tables/02_business_review.csv) · [Date checks](reports/tables/02_date_checks.csv) · [Reconciliation](reports/tables/02_reconciliation_checks.csv) |
 
-### Initial output files
+### Stage 01 — Data understanding output files
 
 | Report | Contents |
 |:--|:--|
@@ -237,6 +375,18 @@ The diagram shows the main join paths used in the project. It is a guide to the 
 | [01_purchase_order_detail_sample.csv](reports/tables/01_purchase_order_detail_sample.csv) | Sample purchase order lines |
 | [01_vendor_sample.csv](reports/tables/01_vendor_sample.csv) | Sample vendor attributes |
 | [01_inventory_sample.csv](reports/tables/01_inventory_sample.csv) | Sample product-location inventory records |
+
+### Stage 02 — Data quality output files
+
+| Report | Contents |
+|:--|:--|
+| [02_missing_values.csv](reports/tables/02_missing_values.csv) | Null counts and percentages for 19 nullable fields |
+| [02_duplicate_keys.csv](reports/tables/02_duplicate_keys.csv) | Duplicate key groups and extra rows for 12 tables |
+| [02_relationship_checks.csv](reports/tables/02_relationship_checks.csv) | Eligible child rows and missing parent records along 11 relationships |
+| [02_date_checks.csv](reports/tables/02_date_checks.csv) | Six date sequence checks and exception counts |
+| [02_numeric_checks.csv](reports/tables/02_numeric_checks.csv) | Seventeen numeric-range and code checks |
+| [02_reconciliation_checks.csv](reports/tables/02_reconciliation_checks.csv) | Five checks of financial and quantity identities |
+| [02_business_review.csv](reports/tables/02_business_review.csv) | Eleven operational observations, including receipt shortfalls, inventory coverage and archive overlap |
 
 ## Run locally
 
@@ -276,6 +426,16 @@ python scripts/01_export_data_understanding.py
 ```
 
 The script executes the SQL file and exports nine CSV reports to `reports/tables/`. The source tables are not modified.
+
+### 4. Run the data quality assessment
+
+Use the same connection settings in `scripts/02_export_data_quality.py`. Run the file in PyCharm after the first stage, or run:
+
+```bash
+python scripts/02_export_data_quality.py
+```
+
+The Python script executes `sql/02_data_quality.sql` and exports the seven quality reports to `reports/tables/`. The query can also be executed directly from SSMS or DataGrip using the AdventureWorks2022 database. The source remains read-only. Check the findings CSVs before joining tables or deciding how to handle missing values.
 
 ## Repository structure
 
