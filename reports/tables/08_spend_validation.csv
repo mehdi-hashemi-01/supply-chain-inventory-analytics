@@ -1,0 +1,107 @@
+﻿scope,check_group,metric,expected,actual,difference,status
+All statuses,Distinct counts vs stage 06,order_count,4012,4012,0,PASS
+All statuses,Distinct counts vs stage 06,supplier_count,86,86,0,PASS
+All statuses,Distinct counts vs stage 06,product_count,265,265,0,PASS
+All statuses,product totals vs stage 06,line_count,8845,8845,0,PASS
+All statuses,product totals vs stage 06,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,product totals vs stage 06,ordered_quantity,2348637,2348637,0,PASS
+All statuses,product totals vs stage 06,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,product totals vs stage 06,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,product totals vs stage 06,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,category totals vs stage 06,line_count,8845,8845,0,PASS
+All statuses,category totals vs stage 06,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,category totals vs stage 06,ordered_quantity,2348637,2348637,0,PASS
+All statuses,category totals vs stage 06,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,category totals vs stage 06,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,category totals vs stage 06,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,subcategory totals vs stage 06,line_count,8845,8845,0,PASS
+All statuses,subcategory totals vs stage 06,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,subcategory totals vs stage 06,ordered_quantity,2348637,2348637,0,PASS
+All statuses,subcategory totals vs stage 06,received_quantity,2327299.00,2327299.00,0.00,PASS
+All statuses,subcategory totals vs stage 06,rejected_quantity,72700.00,72700.00,0.00,PASS
+All statuses,subcategory totals vs stage 06,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+All statuses,product_change 2013-07 vs stage 07,line_count,22,22.0,0.0,PASS
+All statuses,product_change 2013-07 vs stage 07,ordered_line_value,98304.8535,98304.8535,0.0000,PASS
+All statuses,product_change 2013-07 vs stage 07,ordered_quantity,4784,4784,0,PASS
+All statuses,product_change 2013-07 vs stage 07,received_quantity,4702.00,4702.00,0.00,PASS
+All statuses,product_change 2013-07 vs stage 07,rejected_quantity,1182.00,1182.00,0.00,PASS
+All statuses,product_change 2013-07 vs stage 07,stocked_quantity,3520.00,3520.00,0.00,PASS
+All statuses,2013-07 distinct counts vs stage 07,order_count,12,12,0,PASS
+All statuses,2013-07 distinct counts vs stage 07,supplier_count,12,12,0,PASS
+All statuses,product_change 2013-08 vs stage 07,line_count,755,755,0,PASS
+All statuses,product_change 2013-08 vs stage 07,ordered_line_value,5155274.2185,5155274.2185,0.0000,PASS
+All statuses,product_change 2013-08 vs stage 07,ordered_quantity,195305,195305,0,PASS
+All statuses,product_change 2013-08 vs stage 07,received_quantity,193598.00,193598.00,0.00,PASS
+All statuses,product_change 2013-08 vs stage 07,rejected_quantity,9255.00,9255.00,0.00,PASS
+All statuses,product_change 2013-08 vs stage 07,stocked_quantity,184343.00,184343.00,0.00,PASS
+All statuses,2013-08 distinct counts vs stage 07,order_count,340,340,0,PASS
+All statuses,2013-08 distinct counts vs stage 07,supplier_count,79,79,0,PASS
+All statuses,product_change net change vs stage 07,line_value_change,5056969.3650,5056969.3650,0.0000,PASS
+All statuses,category_change 2013-07 vs stage 07,line_count,22,22.0,0.0,PASS
+All statuses,category_change 2013-07 vs stage 07,ordered_line_value,98304.8535,98304.8535,0.0000,PASS
+All statuses,category_change 2013-07 vs stage 07,ordered_quantity,4784,4784,0,PASS
+All statuses,category_change 2013-07 vs stage 07,received_quantity,4702.00,4702.00,0.00,PASS
+All statuses,category_change 2013-07 vs stage 07,rejected_quantity,1182.00,1182.00,0.00,PASS
+All statuses,category_change 2013-07 vs stage 07,stocked_quantity,3520.00,3520.00,0.00,PASS
+All statuses,category_change 2013-08 vs stage 07,line_count,755,755,0,PASS
+All statuses,category_change 2013-08 vs stage 07,ordered_line_value,5155274.2185,5155274.2185,0.0000,PASS
+All statuses,category_change 2013-08 vs stage 07,ordered_quantity,195305,195305,0,PASS
+All statuses,category_change 2013-08 vs stage 07,received_quantity,193598.00,193598.00,0.00,PASS
+All statuses,category_change 2013-08 vs stage 07,rejected_quantity,9255.00,9255.00,0.00,PASS
+All statuses,category_change 2013-08 vs stage 07,stocked_quantity,184343.00,184343.00,0.00,PASS
+All statuses,category_change net change vs stage 07,line_value_change,5056969.3650,5056969.3650,0.0000,PASS
+Completed orders,Distinct counts vs stage 06,order_count,3689,3689,0,PASS
+Completed orders,Distinct counts vs stage 06,supplier_count,79,79,0,PASS
+Completed orders,Distinct counts vs stage 06,product_count,211,211,0,PASS
+Completed orders,product totals vs stage 06,line_count,8169,8169,0,PASS
+Completed orders,product totals vs stage 06,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,product totals vs stage 06,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,product totals vs stage 06,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,product totals vs stage 06,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,product totals vs stage 06,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,category totals vs stage 06,line_count,8169,8169,0,PASS
+Completed orders,category totals vs stage 06,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,category totals vs stage 06,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,category totals vs stage 06,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,category totals vs stage 06,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,category totals vs stage 06,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,subcategory totals vs stage 06,line_count,8169,8169,0,PASS
+Completed orders,subcategory totals vs stage 06,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,subcategory totals vs stage 06,ordered_quantity,2079834,2079834,0,PASS
+Completed orders,subcategory totals vs stage 06,received_quantity,2060051.00,2060051.00,0.00,PASS
+Completed orders,subcategory totals vs stage 06,rejected_quantity,24445.00,24445.00,0.00,PASS
+Completed orders,subcategory totals vs stage 06,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+Completed orders,product_change 2013-07 vs stage 07,line_count,20,20.0,0.0,PASS
+Completed orders,product_change 2013-07 vs stage 07,ordered_line_value,69961.1535,69961.1535,0.0000,PASS
+Completed orders,product_change 2013-07 vs stage 07,ordered_quantity,3684,3684,0,PASS
+Completed orders,product_change 2013-07 vs stage 07,received_quantity,3602.00,3602.00,0.00,PASS
+Completed orders,product_change 2013-07 vs stage 07,rejected_quantity,82.00,82.00,0.00,PASS
+Completed orders,product_change 2013-07 vs stage 07,stocked_quantity,3520.00,3520.00,0.00,PASS
+Completed orders,2013-07 distinct counts vs stage 07,order_count,11,11,0,PASS
+Completed orders,2013-07 distinct counts vs stage 07,supplier_count,11,11,0,PASS
+Completed orders,product_change 2013-08 vs stage 07,line_count,736,736,0,PASS
+Completed orders,product_change 2013-08 vs stage 07,ordered_line_value,4995848.5080,4995848.5080,0.0000,PASS
+Completed orders,product_change 2013-08 vs stage 07,ordered_quantity,188321,188321,0,PASS
+Completed orders,product_change 2013-08 vs stage 07,received_quantity,186614.00,186614.00,0.00,PASS
+Completed orders,product_change 2013-08 vs stage 07,rejected_quantity,2271.00,2271.00,0.00,PASS
+Completed orders,product_change 2013-08 vs stage 07,stocked_quantity,184343.00,184343.00,0.00,PASS
+Completed orders,2013-08 distinct counts vs stage 07,order_count,328,328,0,PASS
+Completed orders,2013-08 distinct counts vs stage 07,supplier_count,79,79,0,PASS
+Completed orders,product_change net change vs stage 07,line_value_change,4925887.3545,4925887.3545,0.0000,PASS
+Completed orders,category_change 2013-07 vs stage 07,line_count,20,20.0,0.0,PASS
+Completed orders,category_change 2013-07 vs stage 07,ordered_line_value,69961.1535,69961.1535,0.0000,PASS
+Completed orders,category_change 2013-07 vs stage 07,ordered_quantity,3684,3684,0,PASS
+Completed orders,category_change 2013-07 vs stage 07,received_quantity,3602.00,3602.00,0.00,PASS
+Completed orders,category_change 2013-07 vs stage 07,rejected_quantity,82.00,82.00,0.00,PASS
+Completed orders,category_change 2013-07 vs stage 07,stocked_quantity,3520.00,3520.00,0.00,PASS
+Completed orders,category_change 2013-08 vs stage 07,line_count,736,736,0,PASS
+Completed orders,category_change 2013-08 vs stage 07,ordered_line_value,4995848.5080,4995848.5080,0.0000,PASS
+Completed orders,category_change 2013-08 vs stage 07,ordered_quantity,188321,188321,0,PASS
+Completed orders,category_change 2013-08 vs stage 07,received_quantity,186614.00,186614.00,0.00,PASS
+Completed orders,category_change 2013-08 vs stage 07,rejected_quantity,2271.00,2271.00,0.00,PASS
+Completed orders,category_change 2013-08 vs stage 07,stocked_quantity,184343.00,184343.00,0.00,PASS
+Completed orders,category_change net change vs stage 07,line_value_change,4925887.3545,4925887.3545,0.0000,PASS
+All statuses,Unclassified subcategory vs stage 03,line_count,6892,6892,0,PASS
+All statuses,Unclassified subcategory vs stage 03,order_count,3123,3123,0,PASS
+All statuses,Unclassified subcategory vs stage 03,product_count,182,182,0,PASS
+All statuses,Unclassified subcategory vs stage 03,ordered_line_value,22309565.3980,22309565.3980,0.0000,PASS

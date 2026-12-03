@@ -1,0 +1,3 @@
+﻿scope,purchased_products,ordered_line_value,top_1_product_share_pct,top_5_product_share_pct,top_10_product_share_pct,top_20_product_share_pct,products_to_80_pct_spend,product_share_to_80_pct_spend
+All statuses,265,63791994.8380,5.2652,20.4008,35.1257,61.0213,30,11.3208
+Completed orders,211,56820056.5345,5.5487,20.8515,36.1984,62.9878,28,13.2701

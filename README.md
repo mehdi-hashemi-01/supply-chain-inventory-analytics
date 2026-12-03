@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_07_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_08_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first seven stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 40 exported reports and 16 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline.
+The first eight stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 47 exported reports and 21 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -60,6 +60,11 @@ One of the most important findings is that joining order lines directly to both 
 | Does growth persist over matched calendar months? | May–August completed-order value increased from $5.99M in 2013 to **$15.07M in 2014 (+151.50%)**. | [Comparable years](reports/tables/07_comparable_years.csv) |
 | Does the late-record decline mean no new orders? | August 2014 records **48 orders worth $743,151.66**, but none are marked complete. | [Monthly procurement](reports/tables/07_monthly_procurement.csv) |
 | Do monthly and yearly amounts reconcile to the KPI baseline? | **22 of 22** temporal aggregation controls pass at source precision. | [Trend validation](reports/tables/07_trend_validation.csv) |
+| Which product accounts for the most completed-order purchasing value? | **HL Crankarm ($3.15M, 5.55%)**, with 67,100 recorded ordered units. | [Product spend](reports/tables/08_product_spend.csv) |
+| Which groups account for the most completed-order value? | Components **$24.49M (43.11%)**, unclassified $20.62M (36.29%), and accessories $11.71M (20.60%). | [Category spend](reports/tables/08_category_spend.csv) |
+| How concentrated is purchasing value? | **28 of 211 products (13.27%)** reach 80.29% of completed-order value; 30 of 265 reach 80.68% of all-status value. | [Spend concentration](reports/tables/08_spend_concentration.csv) |
+| Which products explain the August 2013 change? | **185 August-only products** account for $4.63M (93.93%) of the $4.93M completed-order increase; 17 products appear in both months. | [Product spend change](reports/tables/08_product_spend_change.csv) |
+| Do product and category reports reconcile? | **106 of 106** validation controls pass, including the stage 03 unclassified baseline and stage 06 and 07 totals. | [Spend validation](reports/tables/08_spend_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -837,6 +842,124 @@ The temporal baseline is now ready for product and category purchasing analysis,
 
 [Trend validation](reports/tables/07_trend_validation.csv)
 
+
+### Product and category spend analysis
+
+This stage allocates the recorded value of purchase-order lines to products, categories and subcategories. The completed-order population is the main baseline. All-status results are retained separately so that the analysis can be reconciled to the source and compared with the completed-only population.
+
+The analysis reads the prepared purchase-order lines rather than joining the raw supplier or inventory tables again. Spend is the sum of line totals, excluding tax and freight. Distinct orders and suppliers are calculated within each group; group-level distinct counts cannot be added to recover the overall count. Weighted unit price is ordered line value divided by ordered quantity for a single product.
+
+#### Highest-value products
+
+| Rank | Product | Recorded line value | Share of completed-order value |
+|--:|:--|--:|--:|
+| 1 | HL Crankarm | $3,152,757.30 | 5.55% |
+| 2 | ML Mountain Pedal | $2,443,448.70 | 4.30% |
+| 3 | ML Road Pedal | $2,151,297.23 | 3.79% |
+| 4 | Rear Brakes | $2,050,153.88 | 3.61% |
+| 5 | Front Brakes | $2,050,153.88 | 3.61% |
+| 6 | HL Mountain Tire | $1,974,564.90 | 3.48% |
+| 7 | ML Road Tire | $1,714,730.33 | 3.02% |
+| 8 | HL Road Rim | $1,708,897.58 | 3.01% |
+| 9 | HL Mountain Pedal | $1,662,922.80 | 2.93% |
+| 10 | ML Mountain Tire | $1,659,007.35 | 2.92% |
+
+HL Crankarm leads both order populations. Rear Brakes and Front Brakes have equal recorded line value; the rank uses product ID to break ties. HL Crankarm and HL Road Rim have no recorded product subcategory. Their purchases remain in the totals and rankings.
+
+![Top products by recorded purchasing value](assets/figures/08_top_products_by_spend.png)
+
+[Full product spend report](reports/tables/08_product_spend.csv)
+
+#### Category and subcategory breakdown
+
+| Category | All-status line value | Completed line value | Completed share | Completed products | Completed lines |
+|:--|--:|--:|--:|--:|--:|
+| Components | $26,742,023.18 | $24,493,090.44 | 43.11% | 19 | 1,095 |
+| Unclassified | $22,309,565.40 | $20,619,435.64 | 36.29% | 182 | 6,418 |
+| Accessories | $12,671,935.67 | $11,707,530.45 | 20.60% | 10 | 656 |
+| Clothing | $2,068,470.60 | $0.00 | 0.00% | 0 | 0 |
+| **Total** | **$63,791,994.84** | **$56,820,056.53** | **100.00%** | **211** | **8,169** |
+
+Clothing appears in the all-status report but not in completed orders. Bikes does not appear in either purchased category population. Displayed amounts are rounded; the CSVs retain source precision. Unclassified products make up 78.57% of completed lines (6,418 of 8,169) and 36.29% of value, demonstrating why an inner category join would obscure a material part of procurement.
+
+| Completed-order subcategory | Recorded line value | Share |
+|:--|--:|--:|
+| Unclassified | $20,619,435.64 | 36.29% |
+| Pedals | $12,233,298.00 | 21.53% |
+| Tires and Tubes | $11,707,530.45 | 20.60% |
+| Saddles | $8,115,099.30 | 14.28% |
+| Brakes | $4,100,307.75 | 7.22% |
+| Chains | $44,385.39 | 0.08% |
+
+![Recorded category and subcategory spend](assets/figures/08_category_spend.png)
+
+[Category spend](reports/tables/08_category_spend.csv) · [Subcategory spend](reports/tables/08_subcategory_spend.csv)
+
+#### Product spend concentration
+
+Products are sorted by descending ordered line value. The cumulative share is calculated separately for each scope and the minimum number reaching at least 80% is selected from unrounded amounts.
+
+| Metric | All statuses | Completed orders |
+|:--|--:|--:|
+| Purchased products | 265 | 211 |
+| Top 1 share | 5.27% | 5.55% |
+| Top 5 share | 20.40% | 20.85% |
+| Top 10 share | 35.13% | 36.20% |
+| Top 20 share | 61.02% | 62.99% |
+| Products reaching at least 80% | 30 | 28 |
+| Share of products reaching threshold | 11.32% | 13.27% |
+| Cumulative spend immediately before threshold | 79.30% (29 products) | 78.36% (27 products) |
+| Cumulative spend at threshold | 80.68% | 80.29% |
+
+A small share of purchased products accounts for most recorded purchase value. The 28 highest-value completed-order products are a practical starting point for price and supplier reviews, but spend concentration alone does not establish supply dependency or inventory risk. Those questions require additional supplier and stock measures.
+
+![Cumulative product purchasing value](assets/figures/08_product_spend_pareto.png)
+
+[Spend concentration](reports/tables/08_spend_concentration.csv)
+
+#### Quantity versus purchasing value
+
+HL Crankarm has 67,100 recorded ordered units and ranks first by both quantity and value. Decal 1 and Decal 2 each have 56,250 ordered units, but only $11,812.50 in recorded line value each (spend ranks 78 and 79). Quantity rankings therefore tell a different story from value rankings. Recorded quantities are not standardized physical volumes; products may have different units of measure.
+
+![Quantity ranking compared with value ranking](assets/figures/08_product_quantity_vs_value.png)
+
+#### Product mix around the August 2013 activity change
+
+The temporal analysis identified a sharp change in purchasing activity between July and August 2013. This stage uses an outer join on product and category keys to preserve groups purchased in only one month. The completed-order line value increased from $69,961.1535 to $4,995,848.5080, a difference of $4,925,887.3545.
+
+| Category | July value | August value | Net change | Contribution |
+|:--|--:|--:|--:|--:|
+| Unclassified | $35,316.93 | $1,992,457.91 | $1,957,140.98 | 39.73% |
+| Components | $34,644.23 | $1,978,998.00 | $1,944,353.78 | 39.47% |
+| Accessories | $0.00 | $1,024,392.60 | $1,024,392.60 | 20.80% |
+| **Total** | **$69,961.15** | **$4,995,848.51** | **$4,925,887.35** | **100.00%** |
+
+Accessories has no completed-order baseline in July, so its growth rate is undefined rather than zero. All three groups have positive net changes. The largest product-level increase is HL Crankarm ($337,265.78). None of the 202 products observed in either month shows a negative net line-value change.
+
+| Product comparison group | Products (completed scope) | July value | August value | Net change | Share of net change |
+|:--|--:|--:|--:|--:|--:|
+| August only | 185 | $0.00 | $4,626,897.59 | $4,626,897.59 | 93.93% |
+| Both months | 17 | $69,961.15 | $368,950.92 | $298,989.77 | 6.07% |
+| July only | 0 | $0.00 | $0.00 | $0.00 | 0.00% |
+
+For the 17 shared products, using each product's July weighted unit value, the quantity effect sums to $298,250.5680 and the unit-value effect to $739.2000. Their sum reconciles exactly to the $298,989.7680 shared-product change. The unit-value effect includes changes in the mix of purchase lines and suppliers; it is not a pure price or causal effect. The 185 August-only products are new to this two-month completed-order comparison, not necessarily newly introduced products.
+
+All statuses show a similar pattern: 183 August-only products contribute $4,666,414.3365 (92.28%) of the $5,056,969.3650 net change. The 19 shared products contribute $390,555.0285 (7.72%). Product composition and higher ordered quantities explain the arithmetic change; the underlying demand or operating decisions cannot be determined from these aggregates alone.
+
+![July to August 2013 product and category changes](assets/figures/08_august_2013_spend_change.png)
+
+[Product change](reports/tables/08_product_spend_change.csv) · [Category change](reports/tables/08_category_spend_change.csv)
+
+#### Spend validation and outcome
+
+All 106 controls pass. The product, category and subcategory reports independently reconcile to the stage 06 ordered value, line count and four recorded quantity totals, and both monthly change reports reconcile to the July and August stage 07 controls. The all-status unclassified group also matches the stage 03 source-level join coverage exactly.
+
+The exported group totals, hierarchy rollups, rankings, weighted rates, cumulative shares, 80% thresholds, monthly changes and quantity/unit-value effects were independently recalculated from the reports. The source-derived distinct order and supplier counts pass the script checks; distinct counts cannot be reconstructed fully from grouped reports without the underlying line data.
+
+The purchasing baseline is ready for supplier performance analysis, where financial exposure can be compared with receipt fulfillment and quality outcomes.
+
+[Spend validation](reports/tables/08_spend_validation.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -879,6 +1002,10 @@ The temporal baseline is now ready for product and category purchasing analysis,
 | August 2013 marks a sharp increase in both order count and value. | Examine changes in product and supplier composition around that month; avoid causal conclusions from aggregates. |
 | August 2014 has 48 orders and zero completed orders. | Separate order-date cohorts from the recorded status and do not infer actual demand or delivery delays from the completed-only series. |
 | August is the highest average calendar month across only two complete years. | Treat the profile as descriptive; account for the major 2013 activity change before fitting seasonal forecasts. |
+| 28 products account for 80.29% of completed-order value. | Prioritize high-value products for pricing and supplier review; measure supplier dependency separately. |
+| Unclassified products account for $20.62M of completed-order value. | Improve classification coverage and retain unclassified products in financial denominators. |
+| Products appearing only in August explain 93.93% of the completed-order increase from July 2013. | Review product and supplier composition around the activity shift before attributing it to a change in prices or demand. |
+| High recorded quantities do not necessarily imply high purchasing value. | Compare unit value and financial importance, while retaining the limitations of recorded units of measure. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
@@ -892,6 +1019,8 @@ These observations guide the analysis. They do not yet identify a particular und
 - **Order value distribution:** the order mean, median and percentiles are calculated at order grain. Unusually large purchases are retained unless there is evidence of a source error.
 - **Time coverage:** the purchase-order observation window spans April 16, 2011 to September 22, 2014. The boundary months and years are partial. Complete calendar windows indicate dates within the observed range, not guaranteed completeness of operational activity. Zero-record months remain in the series.
 - **Time-based metrics:** purchase order date defines each cohort. Recorded status is not a history of status transitions. Growth requires comparable periods and a nonzero baseline; average order value requires orders. The arithmetic count/value decomposition uses the preceding average value and current order count. Two full calendar years are insufficient to establish recurring seasonality.
+- **Product spend and concentration:** rankings use the recorded line value in each scope and the observed purchased-product population, not all master products. The minimum count reaching 80% is calculated from exact cumulative amounts. The recorded classification is not reconstructed historically. Quantities pooled across products may mix different units of measure.
+- **Product mix change:** July-to-August 2013 comparisons retain products observed in only one month. Growth is undefined when the preceding amount is zero. The quantity effect holds each shared product's preceding weighted unit value constant; the residual unit-value effect includes purchase-line and supplier mix changes and does not establish a pure price effect.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
@@ -964,6 +1093,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [06_plot_procurement_kpis.py](scripts/06_plot_procurement_kpis.py) | Present purchase metrics, status mix, cost components and quantity-weighted receipt outcomes | Stage 06 CSV reports | Four procurement PNG figures in `assets/figures/` |
 | [07_analyze_procurement_trends.py](scripts/07_analyze_procurement_trends.py) | Aggregate calendar periods, handle zero and partial months, calculate MoM/YoY and moving averages, decompose changes and reconcile totals | Prepared purchase orders + stage 06 KPI baseline | [Monthly procurement](reports/tables/07_monthly_procurement.csv) · [Comparable years](reports/tables/07_comparable_years.csv) · [Trend validation](reports/tables/07_trend_validation.csv) |
 | [07_plot_procurement_trends.py](scripts/07_plot_procurement_trends.py) | Visualize purchase activity, comparable annual totals, growth, calendar-month profiles and peak/low months | Stage 07 CSV reports | Five temporal PNG figures in `assets/figures/` |
+| [08_analyze_product_spend.py](scripts/08_analyze_product_spend.py) | Group at multiple grains, calculate weighted prices and spend shares, rank products, find the Pareto threshold and compare monthly product mix | Prepared purchase-order lines + stages 03, 06 and 07 controls | [Product spend](reports/tables/08_product_spend.csv) · [Spend concentration](reports/tables/08_spend_concentration.csv) · [Spend validation](reports/tables/08_spend_validation.csv) |
+| [08_plot_product_spend.py](scripts/08_plot_product_spend.py) | Present product and category rankings, cumulative spend, quantity/value contrasts and signed monthly changes | Stage 08 CSV reports | Five PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -1071,8 +1202,24 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [07_procurement_seasonality.png](assets/figures/07_procurement_seasonality.png) | Descriptive average monthly values across the two full years |
 | [07_peak_low_months.png](assets/figures/07_peak_low_months.png) | Highest and lowest full calendar months |
 
-## Run locally
+### Stage 08 — Product and category spend output files
 
+| Report or figure | Contents |
+|:--|:--|
+| [08_product_spend.csv](reports/tables/08_product_spend.csv) | 476 product-scope rows with ranked spend, quantities, weighted unit value and cumulative shares |
+| [08_category_spend.csv](reports/tables/08_category_spend.csv) | Seven category-scope rows, including unclassified products |
+| [08_subcategory_spend.csv](reports/tables/08_subcategory_spend.csv) | 31 subcategory-scope rows |
+| [08_spend_concentration.csv](reports/tables/08_spend_concentration.csv) | Two scope-level summaries of top-product shares and exact 80% thresholds |
+| [08_product_spend_change.csv](reports/tables/08_product_spend_change.csv) | 404 product-scope rows comparing July and August 2013, including quantity and unit-value effects |
+| [08_category_spend_change.csv](reports/tables/08_category_spend_change.csv) | Six category-scope rows with net changes and growth contributions |
+| [08_spend_validation.csv](reports/tables/08_spend_validation.csv) | 106 controls compared with stages 03, 06 and 07 |
+| [08_top_products_by_spend.png](assets/figures/08_top_products_by_spend.png) | Top 10 completed-order products by recorded line value |
+| [08_category_spend.png](assets/figures/08_category_spend.png) | Category and subcategory purchasing value |
+| [08_product_spend_pareto.png](assets/figures/08_product_spend_pareto.png) | Cumulative value and 80% concentration thresholds in both scopes |
+| [08_product_quantity_vs_value.png](assets/figures/08_product_quantity_vs_value.png) | Comparison of raw recorded quantity and line-value rankings |
+| [08_august_2013_spend_change.png](assets/figures/08_august_2013_spend_change.png) | Category changes and largest absolute product changes |
+
+## Run locally
 ### 1. Restore the database
 
 - Install [SQL Server Developer](https://www.microsoft.com/en-us/sql-server/sql-server-downloads) (2022 or newer) and [SQL Server Management Studio](https://learn.microsoft.com/en-us/ssms/install/install).
@@ -1146,6 +1293,10 @@ Run `scripts/06_analyze_procurement_kpis.py` in PyCharm after the reconciliation
 
 After stage 06, run `scripts/07_analyze_procurement_trends.py` in PyCharm. It reads `dataset/processed/purchase_orders.csv` and the stage 06 KPI baseline, generates six time-series reports and checks 22 additive controls. Run `scripts/07_plot_procurement_trends.py` next to reproduce the five PNG figures. Neither script connects to SQL Server.
 
+### 10. Analyze product and category spend
+
+After stage 07, run `scripts/08_analyze_product_spend.py` in PyCharm. It reads `dataset/processed/purchase_order_lines.csv` and the stage 03, 06 and 07 control reports; it writes seven CSV reports to `reports/tables/`. Review the 106 spend validation checks before running `scripts/08_plot_product_spend.py`, which creates five figures. Neither script requires a connection to SQL Server.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -1156,7 +1307,7 @@ After stage 06, run `scripts/07_analyze_procurement_trends.py` in PyCharm. It re
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Sixteen figures across stages 03–07; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Twenty-one figures across stages 03–08; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
