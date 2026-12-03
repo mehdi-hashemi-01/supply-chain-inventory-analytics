@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_09_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_10_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first nine stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 52 exported reports and 26 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass.
+The first ten stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 59 exported reports and 32 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -69,6 +69,12 @@ One of the most important findings is that joining order lines directly to both 
 | Which supplier accounts for the most completed-order value? | **Superior Bicycles ($4.10M, 7.22%)**; the top ten suppliers account for $24.81M (43.66%). | [Supplier performance](reports/tables/09_supplier_performance.csv) |
 | Which suppliers merit performance review? | **38 of 51 eligible suppliers** fall outside at least one portfolio benchmark; their completed-order value totals $42.00M (73.92%). | [Supplier review](reports/tables/09_supplier_review.csv) |
 | Do supplier-level results reconcile? | **142 of 142** controls pass across the prepared row counts, procurement baselines, product detail, supplier-status rollups, coverage and review population. | [Supplier validation](reports/tables/09_supplier_validation.csv) |
+| How much material was rejected on completed orders? | **24,445 units (1.19%)**, with an estimated line-price value of $685,702.20, affecting 399 orders (10.82%). | [Quality summary](reports/tables/10_quality_summary.csv) |
+| Which supplier has the largest estimated value of rejected material? | **Superior Bicycles ($49,949.20)**; SUPERSALES INC. leads in quantity (1,061 units) but not value ($222.81). | [Supplier quality](reports/tables/10_supplier_quality.csv) |
+| Where is the strongest product-level quality exposure? | **LL Mountain Tire** has the highest rejected quantity (984) and estimated rejected value ($31,987.87). | [Product quality](reports/tables/10_product_quality.csv) |
+| Does overall supplier quality hide product-specific differences? | **41 of 86 eligible supplier–product pairs** have higher rejection rates than other recorded suppliers of the same product; Chicago City Saddles has the largest positive gap (+3.14 pp). | [Supplier–product quality](reports/tables/10_supplier_product_quality.csv) |
+| How concentrated is estimated rejected value? | **39 of 406 pairs (9.61%)** reach 81.25% of completed-order estimated rejected value. | [Rejection concentration](reports/tables/10_rejection_concentration.csv) |
+| Do quality measures reconcile across reports? | **284 of 284** controls pass, including supplier, product, pair, month and order-status rollups. | [Quality validation](reports/tables/10_quality_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -1067,6 +1073,149 @@ The supplier reports provide a reliable descriptive baseline for a more detailed
 
 [Supplier validation](reports/tables/09_supplier_validation.csv)
 
+
+### Supplier quality and rejection analysis
+
+The previous stage compares supplier-wide receipt and rejection rates. This stage investigates the affected material itself: how much was rejected, how frequently orders were affected, how much the rejected material was worth at the recorded purchase-line price, and whether the same product has different recorded quality outcomes across suppliers. All-status and completed-order populations remain separate.
+
+#### Rejection volume, incidence and estimated value
+
+| Metric | All statuses | Completed orders |
+|:--|--:|--:|
+| Recorded orders | 4,012 | 3,689 |
+| Purchase lines | 8,845 | 8,169 |
+| Received quantity | 2,327,299 | 2,060,051 |
+| Rejected quantity | 72,700 | 24,445 |
+| Received-unit rejection rate | 3.1238% | 1.1866% |
+| Lines with rejected material | 563 | 399 |
+| Rejection line rate | 6.37% | 4.88% |
+| Orders with rejected material | 507 | 399 |
+| Rejection order rate | 12.64% | 10.82% |
+| Estimated rejected value | $2,028,853.11 | $685,702.20 |
+| Rejected value / ordered line value | 3.18% | 1.21% |
+| Rejected value / estimated received value | 3.21% | 1.22% |
+
+Estimated rejected value is calculated at purchase-line grain as `RejectedQty × UnitPrice`, then summed. The same calculation with received and stocked quantities provides an exact valuation reconciliation: estimated received value equals estimated stocked value plus estimated rejected value. The amounts exclude tax and freight. They measure recorded material value, not net losses, returns, refunds, replacement costs or actual supplier credits.
+
+The completed orders contain 399 affected orders (10.82%) even though only 1.19% of received units are rejected. This difference is important when assessing operational workload: a small unit-level rejection rate does not mean only a small fraction of orders is affected.
+
+| Current order status | Rejected units | Estimated rejected value | Share of all rejected units | Share of all estimated rejected value |
+|:--|--:|--:|--:|--:|
+| Complete | 24,445 | $685,702.20 | 33.62% | 33.80% |
+| Rejected | 46,745 | $1,301,711.87 | 64.30% | 64.16% |
+| Pending | 1,510 | $41,439.05 | 2.08% | 2.04% |
+| Approved | 0 | $0.00 | 0.00% | 0.00% |
+
+Rejected-status orders alone contribute 64.16% of recorded estimated rejected value. Their receipt outcomes differ considerably from those of completed orders, so a single all-status quality rate is not a suitable operational baseline. Order status describes the recorded order state, not the cause or timing of material rejection. Amounts are rounded independently for display.
+
+![Rejection quantity and value by order status](assets/figures/10_rejection_by_status.png)
+
+[Quality summary](reports/tables/10_quality_summary.csv)
+
+#### Supplier rejection rankings
+
+| Supplier | Rejected units | Received-unit rejection rate | Estimated rejected value |
+|:--|--:|--:|--:|
+| Superior Bicycles | 603 | 1.23% | $49,949.20 |
+| Inline Accessories | 492 | 1.89% | $30,990.83 |
+| Victory Bikes | 739 | 1.01% | $28,516.98 |
+| Vista Road Bikes | 822 | 1.60% | $27,929.92 |
+| Vision Cycles, Inc. | 849 | 1.41% | $27,777.05 |
+
+Superior Bicycles accounts for 7.28% of the completed-order estimated rejected value, the largest supplier contribution. Its entire rejected value is associated with Front Brakes and Rear Brakes. SUPERSALES INC. leads the quantity ranking at 1,061 rejected units but has only $222.81 of estimated rejected value. Sport Playground records the highest rejection rate among volume-eligible suppliers (1.9767%), with 492 rejected units and an estimated value of $5,320.98.
+
+A supplier can have a relatively low rate but costly rejected material, or a substantial number of inexpensive rejected units. Quantity, rate and estimated value should therefore be reviewed together. Of the 79 suppliers observed in completed orders, 49 record a positive rejected quantity.
+
+![Supplier rankings by rejected quantity and estimated value](assets/figures/10_supplier_rejection_ranking.png)
+
+[Supplier quality report](reports/tables/10_supplier_quality.csv)
+
+#### Product rejection rankings
+
+| Product | Rejected units | Received-unit rejection rate | Estimated rejected value |
+|:--|--:|--:|--:|
+| LL Mountain Tire | 984 | 2.21% | $31,987.87 |
+| HL Mountain Pedal | 492 | 1.89% | $30,990.83 |
+| HL Crankarm | 628 | 0.94% | $29,171.56 |
+| LL Mountain Pedal | 902 | 1.81% | $28,403.53 |
+| LL Road Pedal | 902 | 2.06% | $28,403.53 |
+
+LL Mountain Tire ranks first by both rejected quantity and estimated rejected value. HL Crankarm, the largest purchased product by value in stage 08, has a below-portfolio rejection rate but still ranks third by estimated rejected value. Metal Sheet 1 has the highest rejection rate among volume-eligible products (3.45%, 247 of 7,150 received units), but its estimated rejected value is only $2,188.91. Sixty-five of 211 purchased products record any rejected quantity.
+
+These results point to different review priorities for product-specific quality and financial exposure. The individual quantities reflect source units of measure and are not standardized physical volumes across products. Equal ranking amounts are ordered by identifier.
+
+![Product rankings by rejected quantity and estimated value](assets/figures/10_product_rejection_ranking.png)
+
+[Product quality report](reports/tables/10_product_quality.csv)
+
+#### Same-product supplier comparisons
+
+Supplier-wide rates can conceal differences in the purchased product mix. The peer comparison calculates each observed supplier–product pair's rejection rate and compares it with the pooled rate for all other recorded suppliers of that same product within the same order scope. Both the pair and the pooled peers must have at least 10 orders and 1,000 received units. The signed difference is expressed in percentage points; a positive exact difference is a descriptive review flag rather than a statistical test.
+
+| Supplier | Product | Pair rate | Other suppliers' rate | Gap | Estimated rejected value |
+|:--|:--|--:|--:|--:|--:|
+| Chicago City Saddles | HL Road Seat/Saddle | 3.14% | 0.00% | +3.14 pp | $13,428.16 |
+| Victory Bikes | HL Road Tire | 2.29% | 0.14% | +2.15 pp | $17,818.40 |
+| American Bikes | HL Road Rim | 1.92% | 0.00% | +1.92 pp | $18,246.31 |
+| West Junction Cycles | HL Crankarm | 1.93% | 0.33% | +1.60 pp | $22,838.89 |
+| Victory Bikes | Touring Tire | 1.52% | 0.00% | +1.52 pp | $10,345.91 |
+
+Chicago City Saddles met both supplier-wide benchmarks in stage 09, with a rejection rate of 0.6599%. Its HL Road Seat/Saddle purchases, however, record 328 rejected units out of 10,450 received, while the other recorded suppliers have zero rejected units out of 20,900 received. That is a 3.14 percentage-point gap. This is a more specific quality review opportunity than treating the entire supplier as underperforming.
+
+| Peer comparison coverage | Pairs | Rejected quantity | Estimated rejected value |
+|:--|--:|--:|--:|
+| Eligible, above peer rejection rate | 41 | 11,297 | $342,007.24 |
+| Eligible, at or below peer rejection rate | 45 | 6,772 | $192,987.17 |
+| No eligible peer comparison | 320 | 6,376 | $150,707.79 |
+| **Total** | **406** | **24,445** | **$685,702.20** |
+
+The 41 positive-gap pairs account for almost half (49.88%) of estimated rejected value. The 320 non-eligible pairs must not be interpreted as meeting a quality benchmark. Of the 406 completed-order pairs, 59 have no other recorded completed-order supplier for that product. For example, Inline Accessories–HL Mountain Pedal accounts for $30,990.83 in estimated rejected value but has no observed peer within this scope. The absence of observed peers does not establish that alternative qualified suppliers are unavailable.
+
+![Supplier–product value rankings and peer rejection gaps](assets/figures/10_supplier_product_quality.png)
+
+[Supplier–product quality report](reports/tables/10_supplier_product_quality.csv)
+
+#### Monthly quality trends
+
+Quality outcomes are grouped by order date, not by actual receipt or rejection date. The time series retains the same 42-month calendar and partial-month flags established in stage 07. The three-month weighted rate sums rejected and received quantities over consecutive full calendar months before taking their ratio; months without received units have undefined monthly rates, not zero rejection rates.
+
+| Observation | Month | Rejection rate | Rejected quantity | Estimated rejected value |
+|:--|:--|--:|--:|--:|
+| Highest all-status monthly rate | September 2012 | 36.62% | 2,282 | $50,061.10 |
+| Highest completed-order monthly rate | February 2013 | 2.68% | 91 | $1,982.01 |
+| Highest completed-order monthly rejected value | August 2013 | 1.22% | 2,271 | $71,646.91 |
+| Highest completed-order monthly rejected quantity | June 2014 | 1.20% | 2,442 | $60,931.58 |
+
+From August 2013 through July 2014, the monthly completed-order rejection rates remain between 1.0574% and 1.3245%, yet this period contributes approximately 90.00% of the completed-order estimated rejected value. The sharp increase in purchasing activity identified in stage 07 helps explain why the financial value of rejected goods grew even when unit rejection rates remained comparatively stable. These are descriptive order cohorts; product mix, prices and recorded statuses may change across periods.
+
+![Monthly rejection rates and estimated rejected value](assets/figures/10_monthly_rejection_trends.png)
+
+[Monthly quality report](reports/tables/10_monthly_quality.csv)
+
+#### Pareto analysis of rejected material
+
+The concentration analysis ranks observed suppliers, products and supplier–product pairs independently by rejected quantity and estimated rejected value. The minimum groups reaching 80% are identified using exact cumulative values, including zero-rejection groups in the observed-population denominator.
+
+| Grain | Observed groups | Groups reaching 80% of rejected quantity | Quantity group share | Groups reaching 80% of estimated rejected value | Value group share |
+|:--|--:|--:|--:|--:|--:|
+| Suppliers | 79 | 29 | 36.71% | 23 | 29.11% |
+| Products | 211 | 33 | 15.64% | 25 | 11.85% |
+| Supplier–product pairs | 406 | 51 | 12.56% | 39 | 9.61% |
+
+In completed orders, 25 of 211 products reach 81.45% of estimated rejected value; 39 of 406 pairs reach 81.25%. At the supplier level, 23 of 79 suppliers reach 81.63%. The pair-level analysis is therefore a focused starting point for investigating the most economically significant recorded quality incidents. This is a concentration finding, not a forecast of savings from corrective actions.
+
+![Rejection concentration by analytical grain](assets/figures/10_rejection_pareto.png)
+
+[Rejection concentration report](reports/tables/10_rejection_concentration.csv)
+
+#### Quality validation and outcome
+
+All **284 of 284** stage 10 controls pass. The analysis checks the stage 06 procurement and order-status totals, the stage 07 monthly baseline, stage 08 product detail and stage 09 supplier detail. Supplier–product amounts reconcile to their parent grains; additive quantities and estimated values reconcile across scopes. The seven output reports include 165 observed supplier-scope records, 476 product-scope records, 866 observed pair-scope records and 84 monthly records. Unique order counts must not be added across product or pair groups because an order can contain multiple products.
+
+The exported summary, rollups, rates, peer calculations, rank order, concentration thresholds and rolling rates were also checked independently against the preceding CSV reports and each other. These report-level checks do not replace the original row-level validation performed when the prepared purchase lines were generated. No actual receipt timestamps, quality inspection reasons or supplier-credit records are available to establish root cause, delivery timing or realized loss.
+
+[Quality validation](reports/tables/10_quality_validation.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -1117,6 +1266,10 @@ The supplier reports provide a reliable descriptive baseline for a more detailed
 | Superior Bicycles has the highest completed-order value and both relative benchmark flags. | Start review with high-value suppliers, while keeping rate deviations and absolute affected quantities in context. |
 | 38 volume-eligible suppliers account for 73.92% of completed-order value and at least one benchmark flag. | Use the scorecard as a screening aid rather than treating exposure as a loss or the relative mean as a contractual target. |
 | SUPERSALES INC. has the most rejected units even though its rejection rate is below the portfolio rate. | Compare rejection rates, absolute quantities and product-specific monetary exposure before prioritizing quality follow-up. |
+| Completed orders contain $685,702.20 of estimated rejected material, with 399 affected orders. | Track both unit rejection and order incidence; investigate material value before estimating actual loss. |
+| Chicago City Saddles meets the portfolio benchmarks but records a +3.14 pp gap for HL Road Seat/Saddle. | Investigate the particular product and purchase conditions rather than assigning a blanket supplier rating. |
+| 39 supplier–product pairs reach 81.25% of completed-order estimated rejected value. | Focus quality review at the pair grain; retain high-value pairs with no eligible comparison as separate review candidates. |
+| Completed-order monthly rejection rates remain relatively stable after August 2013 while rejected value rises. | Review purchase volume, price and product mix alongside quality rates. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -1134,6 +1287,9 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **Product mix change:** July-to-August 2013 comparisons retain products observed in only one month. Growth is undefined when the preceding amount is zero. The quantity effect holds each shared product's preceding weighted unit value constant; the residual unit-value effect includes purchase-line and supplier mix changes and does not establish a pure price effect.
 - **Supplier benchmarking:** receipt and quality flags use exact weighted completed-order portfolio rates and minimum-volume thresholds (10 completed orders and 1,000 received units). These thresholds are analytical choices, not industry standards, contractual targets or statistical confidence tests. Pooling quantities across products can mix units and product quality characteristics; supplier comparisons are not adjusted for product mix. A supplier without completed orders has no completed-scope spend rank, receipt rate or unit rejection rate. Order completion rates use all recorded orders for the supplier.
 - **Supplier financial exposure:** value associated with a flagged supplier is not the value of rejected goods, an estimate of losses, or evidence of a financial liability. Supplier spend concentration does not establish product-level dependency.
+- **Estimated rejected value:** rejected quantity multiplied by the recorded line unit price, excluding tax and freight. It is an exposure estimate at purchase prices, not an actual cost of poor quality or realized financial loss. Rejection-order and rejection-line rates measure incident frequency and have distinct denominators.
+- **Same-product comparison:** peer rates pool other recorded suppliers of the same product within the same scope. The 10-order and 1,000-received-unit thresholds apply to both groups. Comparisons are not matched by date, batch, inspection process or contract; a positive gap does not demonstrate causation or a statistically significant difference. No observed peer does not prove a sole-source contract.
+- **Rejection trends and Pareto:** monthly outcomes belong to order-date cohorts. Rolling rejection rates use sums over three consecutive full calendar months and remain undefined for zero received quantity. Concentration rankings retain all observed groups at each grain; groups with no rejected material have no positive-amount rank.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
@@ -1210,6 +1366,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [08_plot_product_spend.py](scripts/08_plot_product_spend.py) | Present product and category rankings, cumulative spend, quantity/value contrasts and signed monthly changes | Stage 08 CSV reports | Five PNG figures in `assets/figures/` |
 | [09_analyze_supplier_performance.py](scripts/09_analyze_supplier_performance.py) | Preserve supplier coverage, aggregate order and line metrics at the correct grain, calculate weighted benchmarks and validate supplier/status rollups | Prepared purchase orders, lines and supplier master + stages 04, 06 and 08 controls | [Performance](reports/tables/09_supplier_performance.csv) · [Review](reports/tables/09_supplier_review.csv) · [Validation](reports/tables/09_supplier_validation.csv) |
 | [09_plot_supplier_performance.py](scripts/09_plot_supplier_performance.py) | Visualize supplier activity, financial exposure, order status and performance against relative benchmarks | Stage 09 CSV reports | Five supplier PNG figures in `assets/figures/` |
+| [10_analyze_supplier_quality.py](scripts/10_analyze_supplier_quality.py) | Calculate line-price rejection estimates, order and line incidence, quality rollups, peer rates, three-month weighted rates and Pareto thresholds | Prepared purchase-order lines + stages 06–09 controls | [Quality summary](reports/tables/10_quality_summary.csv) · [Supplier–product quality](reports/tables/10_supplier_product_quality.csv) · [Quality validation](reports/tables/10_quality_validation.csv) |
+| [10_plot_supplier_quality.py](scripts/10_plot_supplier_quality.py) | Compare status outcomes, rejection rankings, product-level peer gaps, monthly rates and concentration | Stage 10 CSV reports | Six quality PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -1349,6 +1507,24 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [09_supplier_receipt_quality.png](assets/figures/09_supplier_receipt_quality.png) | Quantity-weighted rates compared with the portfolio |
 | [09_supplier_spend_vs_rejection.png](assets/figures/09_supplier_spend_vs_rejection.png) | Spend, rejection rates and the five highest-value quality flags |
 
+### Stage 10 — Supplier quality and rejection output files
+
+| Report or figure | Contents |
+|:--|:--|
+| [10_quality_summary.csv](reports/tables/10_quality_summary.csv) | Five scope/status rows with unit, incident and line-price value measures |
+| [10_supplier_quality.csv](reports/tables/10_supplier_quality.csv) | 165 observed supplier-scope rows with quality rates, quantities and value rankings |
+| [10_product_quality.csv](reports/tables/10_product_quality.csv) | 476 observed product-scope rows with quality measures and rankings |
+| [10_supplier_product_quality.csv](reports/tables/10_supplier_product_quality.csv) | 866 observed supplier–product-scope records with peer coverage, rates and gaps |
+| [10_monthly_quality.csv](reports/tables/10_monthly_quality.csv) | 84 monthly scope records with boundary flags and three-month weighted rates |
+| [10_rejection_concentration.csv](reports/tables/10_rejection_concentration.csv) | 12 scope/grain/measure concentration summaries |
+| [10_quality_validation.csv](reports/tables/10_quality_validation.csv) | 284 reconciliation controls |
+| [10_rejection_by_status.png](assets/figures/10_rejection_by_status.png) | Share of recorded rejected quantities and estimated value by order status |
+| [10_supplier_rejection_ranking.png](assets/figures/10_supplier_rejection_ranking.png) | Top suppliers by rejected quantity and estimated value |
+| [10_product_rejection_ranking.png](assets/figures/10_product_rejection_ranking.png) | Top products by rejected quantity and estimated value |
+| [10_supplier_product_quality.png](assets/figures/10_supplier_product_quality.png) | Highest-value pairs and positive same-product peer gaps |
+| [10_monthly_rejection_trends.png](assets/figures/10_monthly_rejection_trends.png) | Monthly order cohorts and weighted three-month quality rates |
+| [10_rejection_pareto.png](assets/figures/10_rejection_pareto.png) | Concentration curves across suppliers, products and pairs |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -1431,6 +1607,10 @@ After stage 07, run `scripts/08_analyze_product_spend.py` in PyCharm. It reads `
 
 Run `scripts/09_analyze_supplier_performance.py` after stage 08. It reads `dataset/processed/purchase_orders.csv`, `purchase_order_lines.csv` and `suppliers.csv` alongside the stage 04, 06 and 08 control reports. Review the 142 control results and the five supplier reports in `reports/tables/`. Then run `scripts/09_plot_supplier_performance.py` to recreate the five figures. Neither script connects to SQL Server.
 
+### 12. Analyze supplier quality and rejection
+
+Run `scripts/10_analyze_supplier_quality.py` in PyCharm after stage 09. It reads `dataset/processed/purchase_order_lines.csv` together with the stage 06 procurement and status KPIs, stage 07 monthly reports, stage 08 product-spend report and stage 09 supplier-performance report. Review the 284 validation checks and seven quality reports in `reports/tables/`. Then run `scripts/10_plot_supplier_quality.py` to recreate the six quality charts in `assets/figures/`. Neither script needs a database connection.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -1441,7 +1621,7 @@ Run `scripts/09_analyze_supplier_performance.py` after stage 08. It reads `datas
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Twenty-six figures across stages 03–09; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Thirty-two figures across stages 03–10; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
