@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_08_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_09_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first eight stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 47 exported reports and 21 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass.
+The first nine stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 52 exported reports and 26 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -65,6 +65,10 @@ One of the most important findings is that joining order lines directly to both 
 | How concentrated is purchasing value? | **28 of 211 products (13.27%)** reach 80.29% of completed-order value; 30 of 265 reach 80.68% of all-status value. | [Spend concentration](reports/tables/08_spend_concentration.csv) |
 | Which products explain the August 2013 change? | **185 August-only products** account for $4.63M (93.93%) of the $4.93M completed-order increase; 17 products appear in both months. | [Product spend change](reports/tables/08_product_spend_change.csv) |
 | Do product and category reports reconcile? | **106 of 106** validation controls pass, including the stage 03 unclassified baseline and stage 06 and 07 totals. | [Spend validation](reports/tables/08_spend_validation.csv) |
+| How much supplier activity is recorded? | Of 104 master suppliers, **79 have completed orders**, seven have only approved orders and 18 have no recorded orders. | [Supplier coverage](reports/tables/09_supplier_coverage.csv) |
+| Which supplier accounts for the most completed-order value? | **Superior Bicycles ($4.10M, 7.22%)**; the top ten suppliers account for $24.81M (43.66%). | [Supplier performance](reports/tables/09_supplier_performance.csv) |
+| Which suppliers merit performance review? | **38 of 51 eligible suppliers** fall outside at least one portfolio benchmark; their completed-order value totals $42.00M (73.92%). | [Supplier review](reports/tables/09_supplier_review.csv) |
+| Do supplier-level results reconcile? | **142 of 142** controls pass across the prepared row counts, procurement baselines, product detail, supplier-status rollups, coverage and review population. | [Supplier validation](reports/tables/09_supplier_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -960,6 +964,109 @@ The purchasing baseline is ready for supplier performance analysis, where financ
 
 [Spend validation](reports/tables/08_spend_validation.csv)
 
+
+### Supplier performance analysis
+
+This stage moves from product purchasing patterns to the suppliers associated with those purchases. It combines the prepared order, order-line and supplier-master datasets without repeating header values at line grain. Financial measures are summed once per order or line at the appropriate level; receipt and rejection rates are calculated from the summed quantities rather than from an average of line-level percentages.
+
+The analysis preserves all 104 supplier-master records in both the all-status and completed-order reports, even when a supplier has no purchases in the relevant scope. The completed-order population is used for operational comparisons; status counts are available separately. Supplier master flags and product counts are recorded attributes, not reconstructed historical values.
+
+#### Supplier activity coverage
+
+| Supplier activity group | Suppliers | Share of master | All orders | All-status line value | Completed line value |
+|:--|--:|--:|--:|--:|--:|
+| Completed order activity | 79 | 75.96% | 4,000 | $61,627,655.92 | $56,820,056.53 |
+| Other statuses only | 7 | 6.73% | 12 | $2,164,338.92 | $0.00 |
+| No recorded orders | 18 | 17.31% | 0 | $0.00 | $0.00 |
+| **Total** | **104** | **100.00%** | **4,012** | **$63,791,994.84** | **$56,820,056.53** |
+
+The seven suppliers with no completed orders account for all 12 approved orders (and all $2.16M of approved-order line value) in the source. Integrated Sport Products alone accounts for $1,078,941.60 across four approved orders. Their recorded status warrants a separate review, but it does not establish a quality issue, a payment or an actual outstanding liability. The 18 suppliers without recorded orders are not necessarily inactive in every business process.
+
+![Supplier activity coverage](assets/figures/09_supplier_activity_coverage.png)
+
+[Supplier coverage report](reports/tables/09_supplier_coverage.csv) · [Supplier order status](reports/tables/09_supplier_order_status.csv)
+
+#### Highest-value purchasing suppliers
+
+| Rank | Supplier | Completed line value | Spend share | Completed orders | Completion rate |
+|--:|:--|--:|--:|--:|--:|
+| 1 | Superior Bicycles | $4,100,307.75 | 7.22% | 45 | 90.00% |
+| 2 | Professional Athletic Consultants | $2,931,505.50 | 5.16% | 47 | 94.00% |
+| 3 | Chicago City Saddles | $2,831,442.08 | 4.98% | 47 | 92.16% |
+| 4 | Jackson Authority | $2,317,871.33 | 4.08% | 47 | 92.16% |
+| 5 | Vision Cycles, Inc. | $2,315,809.65 | 4.08% | 46 | 92.00% |
+| 6 | Sport Fan Co. | $2,196,919.73 | 3.87% | 46 | 92.00% |
+| 7 | Proseware, Inc. | $2,104,664.10 | 3.70% | 46 | 90.20% |
+| 8 | Greenwood Athletic Company | $2,018,408.70 | 3.55% | 46 | 90.20% |
+| 9 | Crowley Sport | $2,018,408.70 | 3.55% | 46 | 90.20% |
+| 10 | Mitchell Sports | $1,974,530.25 | 3.48% | 45 | 90.00% |
+
+Superior Bicycles leads the recorded completed-order purchasing value with $4.10M (7.22%). The ten largest suppliers together contribute $24,809,867.7750 (43.66%) of completed-order line value. The all-status top ten account for $27,149,331.8250 (42.56%). The equally valued Greenwood Athletic Company and Crowley Sport are ordered by supplier ID. These figures represent monetary exposure, not supplier dependency at product level.
+
+![Top suppliers by recorded purchasing value](assets/figures/09_top_suppliers_by_spend.png)
+
+[Supplier performance report](reports/tables/09_supplier_performance.csv)
+
+#### Order status and completion
+
+Completion rates divide completed orders by **all recorded orders for the same supplier**. Among the ten highest-value completed-order suppliers, the range is 90% to 94%. Professional Athletic Consultants records 47 completed orders out of 50; Superior Bicycles records 45 out of 50. Status composition is descriptive, not a reconstruction of order status transitions. Rejected order status is also distinct from the rejected quantity among received units.
+
+![Supplier order status composition](assets/figures/09_supplier_order_status_mix.png)
+
+#### Relative receipt and quality benchmarking
+
+The completed-order portfolio has a receipt fulfillment rate of 99.0488% (received / ordered) and a received-unit rejection rate of 1.1866% (rejected / received). Supplier metrics use the same denominators. The review requires at least 10 completed orders and 1,000 recorded received units, a transparent screening rule rather than a statistical guarantee or contractual target. Flags compare exact ratios before rounding displayed values. A high rejection rate, a low receipt rate, or both can trigger a review; no composite score is assigned.
+
+| Supplier | Receipt fulfillment | Unit rejection | Review group |
+|:--|--:|--:|:--|
+| Superior Bicycles | 98.90% | 1.23% | Both benchmarks |
+| Professional Athletic Consultants | 99.31% | 0.96% | Meets both |
+| Chicago City Saddles | 99.32% | 0.66% | Meets both |
+| Jackson Authority | 99.14% | 1.20% | Quality benchmark |
+| Vision Cycles, Inc. | 99.28% | 1.41% | Quality benchmark |
+| Sport Fan Co. | 99.25% | 1.23% | Quality benchmark |
+| Proseware, Inc. | 99.26% | 1.36% | Quality benchmark |
+| Greenwood Athletic Company | 98.92% | 1.15% | Receipt benchmark |
+| Crowley Sport | 99.09% | 1.42% | Quality benchmark |
+| Mitchell Sports | 99.28% | 1.39% | Quality benchmark |
+
+Eight of the ten largest suppliers have at least one relative flag, accounting for $19.05M in completed-order line value. Superior Bicycles merits a closer review because of the recorded $4.10M exposure, 545-unit receipt shortfall and 603 rejected units. Professional Athletic Consultants and Chicago City Saddles meet both relative benchmarks despite their high purchasing values.
+
+![Receipt and rejection rates for the ten highest-value suppliers](assets/figures/09_supplier_receipt_quality.png)
+
+#### Review groups and financial exposure
+
+| Review group | Suppliers | Completed line value | Share of completed value | Rejected units |
+|:--|--:|--:|--:|--:|
+| Meets both benchmarks | 13 | $14,379,868.00 | 25.31% | 4,964 |
+| Quality benchmark only | 11 | $19,812,200.10 | 34.87% | 8,300 |
+| Receipt benchmark only | 7 | $7,798,016.63 | 13.72% | 4,266 |
+| Both benchmarks | 20 | $14,389,230.14 | 25.32% | 6,915 |
+| Insufficient volume | 28 | $440,741.68 | 0.78% | 0 |
+| **Total** | **79** | **$56,820,056.53** | **100.00%** | **24,445** |
+
+Fifty-one suppliers meet the review volume requirements, representing 99.22% of completed-order value. Of those, 38 have at least one relative flag and 13 meet both benchmarks. The 38 flagged suppliers account for $41,999,446.8600 (73.92% of completed-order value) and 19,481 rejected units (79.69% of completed-order rejected units). This is the recorded purchase value associated with those suppliers, not an estimate of loss or savings. The quality-specific flag covers 31 suppliers (11 quality-only and 20 both), $34.20M of completed value and 15,215 rejected units. The receipt-specific flag covers 27 suppliers, with overlap between the flag categories.
+
+The 28 suppliers below the review volume thresholds have zero recorded rejected units and represent only 0.78% of completed-order value. They are retained without assigning a favorable quality flag, because a zero observed rejection count is not evidence of perfect future quality.
+
+![Financial exposure versus received-unit rejection rate](assets/figures/09_supplier_spend_vs_rejection.png)
+
+[Supplier review report](reports/tables/09_supplier_review.csv)
+
+#### Rate versus incident volume
+
+Rate-based screening and absolute rejected quantities answer different questions. Among eligible suppliers, Sport Playground records the highest received-unit rejection rate (1.9767%, 492 of 24,890 received units). SUPERSALES INC. records the highest absolute rejected quantity (1,061 of 111,193 received units) despite a rejection rate of 0.9542%, below the portfolio rate. Vision Cycles, Inc. has 849 rejected units and a 1.4135% rejection rate while ranking fifth by completed-order purchasing value.
+
+These differences suggest examining both product mix and the quantities or monetary values associated with rejected material before prioritizing corrective actions. The available records do not distinguish root causes, actual return amounts, supplier credits or product-specific contractual tolerances.
+
+#### Supplier validation and outcome
+
+All 142 validation checks pass. The supplier-level totals reconcile to stage 06, status-level totals reconcile to the corresponding order-status KPI report, and the script compares product keys and six additive product metrics with stage 08. The supplier-status rollups reconcile to both supplier scopes, while the activity groups and review population preserve the expected counts and amounts. The exported totals, rates, flags, rankings and supplier-status relationships were independently recalculated from the reports. Product-level and distinct-product checks reported by the script depend on the underlying prepared lines, which cannot be reconstructed fully from supplier aggregates alone.
+
+The supplier reports provide a reliable descriptive baseline for a more detailed quality and rejection analysis.
+
+[Supplier validation](reports/tables/09_supplier_validation.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -1006,8 +1113,12 @@ The purchasing baseline is ready for supplier performance analysis, where financ
 | Unclassified products account for $20.62M of completed-order value. | Improve classification coverage and retain unclassified products in financial denominators. |
 | Products appearing only in August explain 93.93% of the completed-order increase from July 2013. | Review product and supplier composition around the activity shift before attributing it to a change in prices or demand. |
 | High recorded quantities do not necessarily imply high purchasing value. | Compare unit value and financial importance, while retaining the limitations of recorded units of measure. |
+| Seven suppliers have only approved orders, accounting for $2.16M in ordered line value. | Review the recorded approved-order population separately from supplier receipt and quality outcomes. |
+| Superior Bicycles has the highest completed-order value and both relative benchmark flags. | Start review with high-value suppliers, while keeping rate deviations and absolute affected quantities in context. |
+| 38 volume-eligible suppliers account for 73.92% of completed-order value and at least one benchmark flag. | Use the scorecard as a screening aid rather than treating exposure as a loss or the relative mean as a contractual target. |
+| SUPERSALES INC. has the most rejected units even though its rejection rate is below the portfolio rate. | Compare rejection rates, absolute quantities and product-specific monetary exposure before prioritizing quality follow-up. |
 
-These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
+These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
 ## Definitions and limitations
 
@@ -1021,6 +1132,8 @@ These observations guide the analysis. They do not yet identify a particular und
 - **Time-based metrics:** purchase order date defines each cohort. Recorded status is not a history of status transitions. Growth requires comparable periods and a nonzero baseline; average order value requires orders. The arithmetic count/value decomposition uses the preceding average value and current order count. Two full calendar years are insufficient to establish recurring seasonality.
 - **Product spend and concentration:** rankings use the recorded line value in each scope and the observed purchased-product population, not all master products. The minimum count reaching 80% is calculated from exact cumulative amounts. The recorded classification is not reconstructed historically. Quantities pooled across products may mix different units of measure.
 - **Product mix change:** July-to-August 2013 comparisons retain products observed in only one month. Growth is undefined when the preceding amount is zero. The quantity effect holds each shared product's preceding weighted unit value constant; the residual unit-value effect includes purchase-line and supplier mix changes and does not establish a pure price effect.
+- **Supplier benchmarking:** receipt and quality flags use exact weighted completed-order portfolio rates and minimum-volume thresholds (10 completed orders and 1,000 received units). These thresholds are analytical choices, not industry standards, contractual targets or statistical confidence tests. Pooling quantities across products can mix units and product quality characteristics; supplier comparisons are not adjusted for product mix. A supplier without completed orders has no completed-scope spend rank, receipt rate or unit rejection rate. Order completion rates use all recorded orders for the supplier.
+- **Supplier financial exposure:** value associated with a flagged supplier is not the value of rejected goods, an estimate of losses, or evidence of a financial liability. Supplier spend concentration does not establish product-level dependency.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
@@ -1095,6 +1208,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [07_plot_procurement_trends.py](scripts/07_plot_procurement_trends.py) | Visualize purchase activity, comparable annual totals, growth, calendar-month profiles and peak/low months | Stage 07 CSV reports | Five temporal PNG figures in `assets/figures/` |
 | [08_analyze_product_spend.py](scripts/08_analyze_product_spend.py) | Group at multiple grains, calculate weighted prices and spend shares, rank products, find the Pareto threshold and compare monthly product mix | Prepared purchase-order lines + stages 03, 06 and 07 controls | [Product spend](reports/tables/08_product_spend.csv) · [Spend concentration](reports/tables/08_spend_concentration.csv) · [Spend validation](reports/tables/08_spend_validation.csv) |
 | [08_plot_product_spend.py](scripts/08_plot_product_spend.py) | Present product and category rankings, cumulative spend, quantity/value contrasts and signed monthly changes | Stage 08 CSV reports | Five PNG figures in `assets/figures/` |
+| [09_analyze_supplier_performance.py](scripts/09_analyze_supplier_performance.py) | Preserve supplier coverage, aggregate order and line metrics at the correct grain, calculate weighted benchmarks and validate supplier/status rollups | Prepared purchase orders, lines and supplier master + stages 04, 06 and 08 controls | [Performance](reports/tables/09_supplier_performance.csv) · [Review](reports/tables/09_supplier_review.csv) · [Validation](reports/tables/09_supplier_validation.csv) |
+| [09_plot_supplier_performance.py](scripts/09_plot_supplier_performance.py) | Visualize supplier activity, financial exposure, order status and performance against relative benchmarks | Stage 09 CSV reports | Five supplier PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -1219,6 +1334,21 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [08_product_quantity_vs_value.png](assets/figures/08_product_quantity_vs_value.png) | Comparison of raw recorded quantity and line-value rankings |
 | [08_august_2013_spend_change.png](assets/figures/08_august_2013_spend_change.png) | Category changes and largest absolute product changes |
 
+### Stage 09 — Supplier performance output files
+
+| Report or figure | Contents |
+|:--|:--|
+| [09_supplier_performance.csv](reports/tables/09_supplier_performance.csv) | 208 supplier-scope rows, including master-only suppliers, spend ranks and weighted receipt metrics |
+| [09_supplier_order_status.csv](reports/tables/09_supplier_order_status.csv) | 231 observed supplier-status combinations |
+| [09_supplier_coverage.csv](reports/tables/09_supplier_coverage.csv) | Three mutually exclusive supplier activity groups |
+| [09_supplier_review.csv](reports/tables/09_supplier_review.csv) | 79 completed-order supplier scorecards with eligibility and exact-ratio flags |
+| [09_supplier_validation.csv](reports/tables/09_supplier_validation.csv) | 142 reconciliation controls |
+| [09_top_suppliers_by_spend.png](assets/figures/09_top_suppliers_by_spend.png) | Top completed-order supplier spend rankings |
+| [09_supplier_activity_coverage.png](assets/figures/09_supplier_activity_coverage.png) | Master coverage and recorded all-status line value |
+| [09_supplier_order_status_mix.png](assets/figures/09_supplier_order_status_mix.png) | All-status order-count composition of top completed-order suppliers |
+| [09_supplier_receipt_quality.png](assets/figures/09_supplier_receipt_quality.png) | Quantity-weighted rates compared with the portfolio |
+| [09_supplier_spend_vs_rejection.png](assets/figures/09_supplier_spend_vs_rejection.png) | Spend, rejection rates and the five highest-value quality flags |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -1297,6 +1427,10 @@ After stage 06, run `scripts/07_analyze_procurement_trends.py` in PyCharm. It re
 
 After stage 07, run `scripts/08_analyze_product_spend.py` in PyCharm. It reads `dataset/processed/purchase_order_lines.csv` and the stage 03, 06 and 07 control reports; it writes seven CSV reports to `reports/tables/`. Review the 106 spend validation checks before running `scripts/08_plot_product_spend.py`, which creates five figures. Neither script requires a connection to SQL Server.
 
+### 11. Analyze supplier performance
+
+Run `scripts/09_analyze_supplier_performance.py` after stage 08. It reads `dataset/processed/purchase_orders.csv`, `purchase_order_lines.csv` and `suppliers.csv` alongside the stage 04, 06 and 08 control reports. Review the 142 control results and the five supplier reports in `reports/tables/`. Then run `scripts/09_plot_supplier_performance.py` to recreate the five figures. Neither script connects to SQL Server.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -1307,7 +1441,7 @@ After stage 07, run `scripts/08_analyze_product_spend.py` in PyCharm. It reads `
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Twenty-one figures across stages 03–08; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Twenty-six figures across stages 03–09; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
