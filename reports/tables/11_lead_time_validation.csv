@@ -1,0 +1,452 @@
+﻿scope,check_group,metric,expected,actual,difference,status
+All statuses,Header and line keys,orphan_lines,0,0,0,PASS
+All statuses,Header and line keys,orders_without_lines,0,0,0,PASS
+All statuses,Header and line attributes,vendor_id_mismatches,0,0,0,PASS
+All statuses,Header and line attributes,vendor_name_mismatches,0,0,0,PASS
+All statuses,Header and line attributes,status_id_mismatches,0,0,0,PASS
+All statuses,Header and line attributes,order_date_mismatches,0,0,0,PASS
+All statuses,Header and line attributes,estimated_ship_date_mismatches,0,0,0,PASS
+All statuses,Prepared interval checks,estimated_ship_days_mismatches,0,0,0,PASS
+All statuses,Prepared interval checks,planned_due_days_mismatches,0,0,0,PASS
+All statuses,Prepared interval checks,invalid_ship_flag_mismatches,0,0,0,PASS
+All statuses,Prepared interval checks,invalid_due_flag_mismatches,0,0,0,PASS
+All statuses,Prepared interval checks,interval_identity_mismatches,0,0,0,PASS
+All statuses,Stage 04 profile,completed_orders,3689,3689,0,PASS
+All statuses,Stage 04 profile,missing_estimated_ship_date,0,0,0,PASS
+All statuses,Stage 04 profile,invalid_ship_dates,0,0,0,PASS
+All statuses,Stage 04 profile,invalid_due_dates,7,7,0,PASS
+All statuses,Stage 04 profile,missing_current_vendor_pair,0,0,0,PASS
+All statuses,Stage 06 KPIs,order_count,4012,4012,0,PASS
+All statuses,Stage 06 KPIs,line_count,8845,8845,0,PASS
+All statuses,Stage 06 KPIs,suppliers_with_orders,86,86,0,PASS
+All statuses,Stage 06 KPIs,purchased_products,265,265,0,PASS
+All statuses,Stage 06 KPIs,ordered_line_value,63791994.8380,63791994.8380,0.0000,PASS
+All statuses,Distribution,estimated_ship_days_count,4012,4012,0,PASS
+All statuses,Distribution,estimated_ship_days_sum_days,36300,36300,0,PASS
+All statuses,Coverage,estimated_ship_days_partition,4012,4012,0,PASS
+All statuses,Distribution,planned_due_days_count,8838,8838,0,PASS
+All statuses,Distribution,planned_due_days_sum_days,125100.0,125100.0,0.0,PASS
+All statuses,Coverage,planned_due_days_partition,8845,8845,0,PASS
+All statuses,Distribution,scheduled_ship_to_due_days_count,8838,8838,0,PASS
+All statuses,Distribution,scheduled_ship_to_due_days_sum_days,44758.0,44758.0,0.0,PASS
+All statuses,Coverage,scheduled_ship_to_due_days_partition,8845,8845,0,PASS
+All statuses,Distribution,reference_lead_days_count,460,460,0,PASS
+All statuses,Distribution,reference_lead_days_sum_days,8947,8947,0,PASS
+All statuses,Coverage,reference_lead_days_partition,460,460,0,PASS
+All statuses,Distribution,planned_reference_gap_days_count,8838,8838,0,PASS
+All statuses,Distribution,planned_reference_gap_days_sum_days,-26151.0,-26151.0,0.0,PASS
+All statuses,Coverage,planned_reference_gap_days_partition,8845,8845,0,PASS
+All statuses,Stage 09 supplier coverage,key_differences,0,0,0,PASS
+All statuses,Stage 09 supplier coverage,order_count_mismatches,0,0,0,PASS
+All statuses,Stage 09 supplier coverage,line_count_mismatches,0,0,0,PASS
+All statuses,Stage 09 supplier coverage,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Stage 10 pair coverage,key_differences,0,0,0,PASS
+All statuses,Stage 10 pair coverage,order_count_mismatches,0,0,0,PASS
+All statuses,Stage 10 pair coverage,line_count_mismatches,0,0,0,PASS
+All statuses,Stage 10 pair coverage,ordered_line_value_mismatches,0,0,0,PASS
+All statuses,Monthly scope,months_outside_calendar,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-04_orders,8,8,0,PASS
+All statuses,Stage 07 monthly counts,2011-04_lines,15,15,0,PASS
+All statuses,Stage 07 monthly counts,2011-05_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-05_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-06_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-06_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-07_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-07_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-08_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-08_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-09_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-09_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-10_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-10_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-11_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-11_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2011-12_orders,20,20,0,PASS
+All statuses,Stage 07 monthly counts,2011-12_lines,53,53,0,PASS
+All statuses,Stage 07 monthly counts,2012-01_orders,44,44,0,PASS
+All statuses,Stage 07 monthly counts,2012-01_lines,97,97,0,PASS
+All statuses,Stage 07 monthly counts,2012-02_orders,24,24,0,PASS
+All statuses,Stage 07 monthly counts,2012-02_lines,52,52,0,PASS
+All statuses,Stage 07 monthly counts,2012-03_orders,40,40,0,PASS
+All statuses,Stage 07 monthly counts,2012-03_lines,109,109,0,PASS
+All statuses,Stage 07 monthly counts,2012-04_orders,16,16,0,PASS
+All statuses,Stage 07 monthly counts,2012-04_lines,39,39,0,PASS
+All statuses,Stage 07 monthly counts,2012-05_orders,20,20,0,PASS
+All statuses,Stage 07 monthly counts,2012-05_lines,46,46,0,PASS
+All statuses,Stage 07 monthly counts,2012-06_orders,28,28,0,PASS
+All statuses,Stage 07 monthly counts,2012-06_lines,69,69,0,PASS
+All statuses,Stage 07 monthly counts,2012-07_orders,12,12,0,PASS
+All statuses,Stage 07 monthly counts,2012-07_lines,27,27,0,PASS
+All statuses,Stage 07 monthly counts,2012-08_orders,24,24,0,PASS
+All statuses,Stage 07 monthly counts,2012-08_lines,53,53,0,PASS
+All statuses,Stage 07 monthly counts,2012-09_orders,20,20,0,PASS
+All statuses,Stage 07 monthly counts,2012-09_lines,42,42,0,PASS
+All statuses,Stage 07 monthly counts,2012-10_orders,24,24,0,PASS
+All statuses,Stage 07 monthly counts,2012-10_lines,42,42,0,PASS
+All statuses,Stage 07 monthly counts,2012-11_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2012-11_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2012-12_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2012-12_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2013-01_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2013-01_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2013-02_orders,16,16,0,PASS
+All statuses,Stage 07 monthly counts,2013-02_lines,32,32,0,PASS
+All statuses,Stage 07 monthly counts,2013-03_orders,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2013-03_lines,0,0,0,PASS
+All statuses,Stage 07 monthly counts,2013-04_orders,40,40,0,PASS
+All statuses,Stage 07 monthly counts,2013-04_lines,91,91,0,PASS
+All statuses,Stage 07 monthly counts,2013-05_orders,56,56,0,PASS
+All statuses,Stage 07 monthly counts,2013-05_lines,111,111,0,PASS
+All statuses,Stage 07 monthly counts,2013-06_orders,12,12,0,PASS
+All statuses,Stage 07 monthly counts,2013-06_lines,22,22,0,PASS
+All statuses,Stage 07 monthly counts,2013-07_orders,12,12,0,PASS
+All statuses,Stage 07 monthly counts,2013-07_lines,22,22,0,PASS
+All statuses,Stage 07 monthly counts,2013-08_orders,340,340,0,PASS
+All statuses,Stage 07 monthly counts,2013-08_lines,755,755,0,PASS
+All statuses,Stage 07 monthly counts,2013-09_orders,240,240,0,PASS
+All statuses,Stage 07 monthly counts,2013-09_lines,541,541,0,PASS
+All statuses,Stage 07 monthly counts,2013-10_orders,96,96,0,PASS
+All statuses,Stage 07 monthly counts,2013-10_lines,244,244,0,PASS
+All statuses,Stage 07 monthly counts,2013-11_orders,223,223,0,PASS
+All statuses,Stage 07 monthly counts,2013-11_lines,526,526,0,PASS
+All statuses,Stage 07 monthly counts,2013-12_orders,272,272,0,PASS
+All statuses,Stage 07 monthly counts,2013-12_lines,579,579,0,PASS
+All statuses,Stage 07 monthly counts,2014-01_orders,278,278,0,PASS
+All statuses,Stage 07 monthly counts,2014-01_lines,622,622,0,PASS
+All statuses,Stage 07 monthly counts,2014-02_orders,293,293,0,PASS
+All statuses,Stage 07 monthly counts,2014-02_lines,616,616,0,PASS
+All statuses,Stage 07 monthly counts,2014-03_orders,309,309,0,PASS
+All statuses,Stage 07 monthly counts,2014-03_lines,670,670,0,PASS
+All statuses,Stage 07 monthly counts,2014-04_orders,337,337,0,PASS
+All statuses,Stage 07 monthly counts,2014-04_lines,766,766,0,PASS
+All statuses,Stage 07 monthly counts,2014-05_orders,349,349,0,PASS
+All statuses,Stage 07 monthly counts,2014-05_lines,734,734,0,PASS
+All statuses,Stage 07 monthly counts,2014-06_orders,378,378,0,PASS
+All statuses,Stage 07 monthly counts,2014-06_lines,860,860,0,PASS
+All statuses,Stage 07 monthly counts,2014-07_orders,432,432,0,PASS
+All statuses,Stage 07 monthly counts,2014-07_lines,904,904,0,PASS
+All statuses,Stage 07 monthly counts,2014-08_orders,48,48,0,PASS
+All statuses,Stage 07 monthly counts,2014-08_lines,104,104,0,PASS
+All statuses,Stage 07 monthly counts,2014-09_orders,1,1,0,PASS
+All statuses,Stage 07 monthly counts,2014-09_lines,2,2,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_observations,4012,4012,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_valid_observations,4012,4012,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_excluded_observations,0,0,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_sum_days,36300,36300,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_negative_count,0,0,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_zero_count,0,0,0,PASS
+All statuses,Supplier rollup,estimated_ship_days_positive_count,4012,4012,0,PASS
+All statuses,Supplier rollup,planned_due_days_observations,8845,8845,0,PASS
+All statuses,Supplier rollup,planned_due_days_valid_observations,8838,8838,0,PASS
+All statuses,Supplier rollup,planned_due_days_excluded_observations,7,7,0,PASS
+All statuses,Supplier rollup,planned_due_days_sum_days,125100.0,125100.0,0.0,PASS
+All statuses,Supplier rollup,planned_due_days_negative_count,0,0,0,PASS
+All statuses,Supplier rollup,planned_due_days_zero_count,0,0,0,PASS
+All statuses,Supplier rollup,planned_due_days_positive_count,8838,8838,0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_observations,8845,8845,0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_valid_observations,8838,8838,0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_excluded_observations,7,7,0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_sum_days,44758.0,44758.0,0.0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_negative_count,0,0,0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_zero_count,0,0,0,PASS
+All statuses,Supplier rollup,scheduled_ship_to_due_days_positive_count,8838,8838,0,PASS
+All statuses,Supplier rollup,reference_lead_days_observations,460,460,0,PASS
+All statuses,Supplier rollup,reference_lead_days_valid_observations,460,460,0,PASS
+All statuses,Supplier rollup,reference_lead_days_excluded_observations,0,0,0,PASS
+All statuses,Supplier rollup,reference_lead_days_sum_days,8947,8947,0,PASS
+All statuses,Supplier rollup,reference_lead_days_negative_count,0,0,0,PASS
+All statuses,Supplier rollup,reference_lead_days_zero_count,0,0,0,PASS
+All statuses,Supplier rollup,reference_lead_days_positive_count,460,460,0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_observations,8845,8845,0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_valid_observations,8838,8838,0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_excluded_observations,7,7,0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_sum_days,-26151.0,-26151.0,0.0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_negative_count,8812,8812,0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_zero_count,5,5,0,PASS
+All statuses,Supplier rollup,planned_reference_gap_days_positive_count,21,21,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_observations,4012,4012,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_valid_observations,4012,4012,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_excluded_observations,0,0,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_sum_days,36300,36300,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_negative_count,0,0,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_zero_count,0,0,0,PASS
+All statuses,Monthly rollup,estimated_ship_days_positive_count,4012,4012,0,PASS
+All statuses,Monthly rollup,planned_due_days_observations,8845,8845,0,PASS
+All statuses,Monthly rollup,planned_due_days_valid_observations,8838,8838,0,PASS
+All statuses,Monthly rollup,planned_due_days_excluded_observations,7,7,0,PASS
+All statuses,Monthly rollup,planned_due_days_sum_days,125100.0,125100.0,0.0,PASS
+All statuses,Monthly rollup,planned_due_days_negative_count,0,0,0,PASS
+All statuses,Monthly rollup,planned_due_days_zero_count,0,0,0,PASS
+All statuses,Monthly rollup,planned_due_days_positive_count,8838,8838,0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_observations,8845,8845,0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_valid_observations,8838,8838,0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_excluded_observations,7,7,0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_sum_days,44758.0,44758.0,0.0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_negative_count,0,0,0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_zero_count,0,0,0,PASS
+All statuses,Monthly rollup,scheduled_ship_to_due_days_positive_count,8838,8838,0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_observations,8845,8845,0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_valid_observations,8838,8838,0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_excluded_observations,7,7,0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_sum_days,-26151.0,-26151.0,0.0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_negative_count,8812,8812,0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_zero_count,5,5,0,PASS
+All statuses,Monthly rollup,planned_reference_gap_days_positive_count,21,21,0,PASS
+Completed orders,Stage 06 KPIs,order_count,3689,3689,0,PASS
+Completed orders,Stage 06 KPIs,line_count,8169,8169,0,PASS
+Completed orders,Stage 06 KPIs,suppliers_with_orders,79,79,0,PASS
+Completed orders,Stage 06 KPIs,purchased_products,211,211,0,PASS
+Completed orders,Stage 06 KPIs,ordered_line_value,56820056.5345,56820056.5345,0.0000,PASS
+Completed orders,Distribution,estimated_ship_days_count,3689,3689,0,PASS
+Completed orders,Distribution,estimated_ship_days_sum_days,33201,33201,0,PASS
+Completed orders,Coverage,estimated_ship_days_partition,3689,3689,0,PASS
+Completed orders,Distribution,planned_due_days_count,8169,8169,0,PASS
+Completed orders,Distribution,planned_due_days_sum_days,114366.0,114366.0,0.0,PASS
+Completed orders,Coverage,planned_due_days_partition,8169,8169,0,PASS
+Completed orders,Distribution,scheduled_ship_to_due_days_count,8169,8169,0,PASS
+Completed orders,Distribution,scheduled_ship_to_due_days_sum_days,40845.0,40845.0,0.0,PASS
+Completed orders,Coverage,scheduled_ship_to_due_days_partition,8169,8169,0,PASS
+Completed orders,Distribution,reference_lead_days_count,406,406,0,PASS
+Completed orders,Distribution,reference_lead_days_sum_days,6878,6878,0,PASS
+Completed orders,Coverage,reference_lead_days_partition,406,406,0,PASS
+Completed orders,Distribution,planned_reference_gap_days_count,8169,8169,0,PASS
+Completed orders,Distribution,planned_reference_gap_days_sum_days,-24422.0,-24422.0,0.0,PASS
+Completed orders,Coverage,planned_reference_gap_days_partition,8169,8169,0,PASS
+Completed orders,Stage 09 supplier coverage,key_differences,0,0,0,PASS
+Completed orders,Stage 09 supplier coverage,order_count_mismatches,0,0,0,PASS
+Completed orders,Stage 09 supplier coverage,line_count_mismatches,0,0,0,PASS
+Completed orders,Stage 09 supplier coverage,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Stage 10 pair coverage,key_differences,0,0,0,PASS
+Completed orders,Stage 10 pair coverage,order_count_mismatches,0,0,0,PASS
+Completed orders,Stage 10 pair coverage,line_count_mismatches,0,0,0,PASS
+Completed orders,Stage 10 pair coverage,ordered_line_value_mismatches,0,0,0,PASS
+Completed orders,Monthly scope,months_outside_calendar,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-04_orders,6,6,0,PASS
+Completed orders,Stage 07 monthly counts,2011-04_lines,12,12,0,PASS
+Completed orders,Stage 07 monthly counts,2011-05_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-05_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-06_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-06_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-07_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-07_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-08_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-08_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-09_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-09_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-10_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-10_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-11_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-11_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2011-12_orders,18,18,0,PASS
+Completed orders,Stage 07 monthly counts,2011-12_lines,50,50,0,PASS
+Completed orders,Stage 07 monthly counts,2012-01_orders,40,40,0,PASS
+Completed orders,Stage 07 monthly counts,2012-01_lines,91,91,0,PASS
+Completed orders,Stage 07 monthly counts,2012-02_orders,21,21,0,PASS
+Completed orders,Stage 07 monthly counts,2012-02_lines,48,48,0,PASS
+Completed orders,Stage 07 monthly counts,2012-03_orders,36,36,0,PASS
+Completed orders,Stage 07 monthly counts,2012-03_lines,103,103,0,PASS
+Completed orders,Stage 07 monthly counts,2012-04_orders,15,15,0,PASS
+Completed orders,Stage 07 monthly counts,2012-04_lines,37,37,0,PASS
+Completed orders,Stage 07 monthly counts,2012-05_orders,18,18,0,PASS
+Completed orders,Stage 07 monthly counts,2012-05_lines,43,43,0,PASS
+Completed orders,Stage 07 monthly counts,2012-06_orders,25,25,0,PASS
+Completed orders,Stage 07 monthly counts,2012-06_lines,65,65,0,PASS
+Completed orders,Stage 07 monthly counts,2012-07_orders,11,11,0,PASS
+Completed orders,Stage 07 monthly counts,2012-07_lines,26,26,0,PASS
+Completed orders,Stage 07 monthly counts,2012-08_orders,21,21,0,PASS
+Completed orders,Stage 07 monthly counts,2012-08_lines,47,47,0,PASS
+Completed orders,Stage 07 monthly counts,2012-09_orders,18,18,0,PASS
+Completed orders,Stage 07 monthly counts,2012-09_lines,38,38,0,PASS
+Completed orders,Stage 07 monthly counts,2012-10_orders,22,22,0,PASS
+Completed orders,Stage 07 monthly counts,2012-10_lines,38,38,0,PASS
+Completed orders,Stage 07 monthly counts,2012-11_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2012-11_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2012-12_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2012-12_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2013-01_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2013-01_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2013-02_orders,14,14,0,PASS
+Completed orders,Stage 07 monthly counts,2013-02_lines,28,28,0,PASS
+Completed orders,Stage 07 monthly counts,2013-03_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2013-03_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2013-04_orders,36,36,0,PASS
+Completed orders,Stage 07 monthly counts,2013-04_lines,84,84,0,PASS
+Completed orders,Stage 07 monthly counts,2013-05_orders,51,51,0,PASS
+Completed orders,Stage 07 monthly counts,2013-05_lines,102,102,0,PASS
+Completed orders,Stage 07 monthly counts,2013-06_orders,10,10,0,PASS
+Completed orders,Stage 07 monthly counts,2013-06_lines,18,18,0,PASS
+Completed orders,Stage 07 monthly counts,2013-07_orders,11,11,0,PASS
+Completed orders,Stage 07 monthly counts,2013-07_lines,20,20,0,PASS
+Completed orders,Stage 07 monthly counts,2013-08_orders,328,328,0,PASS
+Completed orders,Stage 07 monthly counts,2013-08_lines,736,736,0,PASS
+Completed orders,Stage 07 monthly counts,2013-09_orders,237,237,0,PASS
+Completed orders,Stage 07 monthly counts,2013-09_lines,536,536,0,PASS
+Completed orders,Stage 07 monthly counts,2013-10_orders,94,94,0,PASS
+Completed orders,Stage 07 monthly counts,2013-10_lines,242,242,0,PASS
+Completed orders,Stage 07 monthly counts,2013-11_orders,217,217,0,PASS
+Completed orders,Stage 07 monthly counts,2013-11_lines,513,513,0,PASS
+Completed orders,Stage 07 monthly counts,2013-12_orders,270,270,0,PASS
+Completed orders,Stage 07 monthly counts,2013-12_lines,575,575,0,PASS
+Completed orders,Stage 07 monthly counts,2014-01_orders,273,273,0,PASS
+Completed orders,Stage 07 monthly counts,2014-01_lines,609,609,0,PASS
+Completed orders,Stage 07 monthly counts,2014-02_orders,289,289,0,PASS
+Completed orders,Stage 07 monthly counts,2014-02_lines,608,608,0,PASS
+Completed orders,Stage 07 monthly counts,2014-03_orders,305,305,0,PASS
+Completed orders,Stage 07 monthly counts,2014-03_lines,656,656,0,PASS
+Completed orders,Stage 07 monthly counts,2014-04_orders,333,333,0,PASS
+Completed orders,Stage 07 monthly counts,2014-04_lines,745,745,0,PASS
+Completed orders,Stage 07 monthly counts,2014-05_orders,344,344,0,PASS
+Completed orders,Stage 07 monthly counts,2014-05_lines,726,726,0,PASS
+Completed orders,Stage 07 monthly counts,2014-06_orders,372,372,0,PASS
+Completed orders,Stage 07 monthly counts,2014-06_lines,844,844,0,PASS
+Completed orders,Stage 07 monthly counts,2014-07_orders,254,254,0,PASS
+Completed orders,Stage 07 monthly counts,2014-07_lines,529,529,0,PASS
+Completed orders,Stage 07 monthly counts,2014-08_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2014-08_lines,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2014-09_orders,0,0,0,PASS
+Completed orders,Stage 07 monthly counts,2014-09_lines,0,0,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_observations,3689,3689,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_valid_observations,3689,3689,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_excluded_observations,0,0,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_sum_days,33201,33201,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_negative_count,0,0,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_zero_count,0,0,0,PASS
+Completed orders,Supplier rollup,estimated_ship_days_positive_count,3689,3689,0,PASS
+Completed orders,Supplier rollup,planned_due_days_observations,8169,8169,0,PASS
+Completed orders,Supplier rollup,planned_due_days_valid_observations,8169,8169,0,PASS
+Completed orders,Supplier rollup,planned_due_days_excluded_observations,0,0,0,PASS
+Completed orders,Supplier rollup,planned_due_days_sum_days,114366.0,114366.0,0.0,PASS
+Completed orders,Supplier rollup,planned_due_days_negative_count,0,0,0,PASS
+Completed orders,Supplier rollup,planned_due_days_zero_count,0,0,0,PASS
+Completed orders,Supplier rollup,planned_due_days_positive_count,8169,8169,0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_observations,8169,8169,0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_valid_observations,8169,8169,0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_excluded_observations,0,0,0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_sum_days,40845.0,40845.0,0.0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_negative_count,0,0,0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_zero_count,0,0,0,PASS
+Completed orders,Supplier rollup,scheduled_ship_to_due_days_positive_count,8169,8169,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_observations,406,406,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_valid_observations,406,406,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_excluded_observations,0,0,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_sum_days,6878,6878,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_negative_count,0,0,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_zero_count,0,0,0,PASS
+Completed orders,Supplier rollup,reference_lead_days_positive_count,406,406,0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_observations,8169,8169,0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_valid_observations,8169,8169,0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_excluded_observations,0,0,0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_sum_days,-24422.0,-24422.0,0.0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_negative_count,8169,8169,0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_zero_count,0,0,0,PASS
+Completed orders,Supplier rollup,planned_reference_gap_days_positive_count,0,0,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_observations,3689,3689,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_valid_observations,3689,3689,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_excluded_observations,0,0,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_sum_days,33201,33201,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_negative_count,0,0,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_zero_count,0,0,0,PASS
+Completed orders,Monthly rollup,estimated_ship_days_positive_count,3689,3689,0,PASS
+Completed orders,Monthly rollup,planned_due_days_observations,8169,8169,0,PASS
+Completed orders,Monthly rollup,planned_due_days_valid_observations,8169,8169,0,PASS
+Completed orders,Monthly rollup,planned_due_days_excluded_observations,0,0,0,PASS
+Completed orders,Monthly rollup,planned_due_days_sum_days,114366.0,114366.0,0.0,PASS
+Completed orders,Monthly rollup,planned_due_days_negative_count,0,0,0,PASS
+Completed orders,Monthly rollup,planned_due_days_zero_count,0,0,0,PASS
+Completed orders,Monthly rollup,planned_due_days_positive_count,8169,8169,0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_observations,8169,8169,0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_valid_observations,8169,8169,0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_excluded_observations,0,0,0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_sum_days,40845.0,40845.0,0.0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_negative_count,0,0,0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_zero_count,0,0,0,PASS
+Completed orders,Monthly rollup,scheduled_ship_to_due_days_positive_count,8169,8169,0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_observations,8169,8169,0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_valid_observations,8169,8169,0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_excluded_observations,0,0,0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_sum_days,-24422.0,-24422.0,0.0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_negative_count,8169,8169,0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_zero_count,0,0,0,PASS
+Completed orders,Monthly rollup,planned_reference_gap_days_positive_count,0,0,0,PASS
+Pending,Stage 06 KPIs,order_count,225,225,0,PASS
+Pending,Stage 06 KPIs,line_count,477,477,0,PASS
+Pending,Stage 06 KPIs,suppliers_with_orders,79,79,0,PASS
+Pending,Stage 06 KPIs,purchased_products,195,195,0,PASS
+Pending,Stage 06 KPIs,ordered_line_value,3505773.4680,3505773.4680,0.0000,PASS
+Pending,Distribution,estimated_ship_days_count,225,225,0,PASS
+Pending,Distribution,estimated_ship_days_sum_days,2025,2025,0,PASS
+Pending,Coverage,estimated_ship_days_partition,225,225,0,PASS
+Pending,Distribution,planned_due_days_count,477,477,0,PASS
+Pending,Distribution,planned_due_days_sum_days,6678.0,6678.0,0.0,PASS
+Pending,Coverage,planned_due_days_partition,477,477,0,PASS
+Pending,Distribution,scheduled_ship_to_due_days_count,477,477,0,PASS
+Pending,Distribution,scheduled_ship_to_due_days_sum_days,2385.0,2385.0,0.0,PASS
+Pending,Coverage,scheduled_ship_to_due_days_partition,477,477,0,PASS
+Pending,Distribution,reference_lead_days_count,289,289,0,PASS
+Pending,Distribution,reference_lead_days_sum_days,4892,4892,0,PASS
+Pending,Coverage,reference_lead_days_partition,289,289,0,PASS
+Pending,Distribution,planned_reference_gap_days_count,477,477,0,PASS
+Pending,Distribution,planned_reference_gap_days_sum_days,-1398.0,-1398.0,0.0,PASS
+Pending,Coverage,planned_reference_gap_days_partition,477,477,0,PASS
+Approved,Stage 06 KPIs,order_count,12,12,0,PASS
+Approved,Stage 06 KPIs,line_count,57,57,0,PASS
+Approved,Stage 06 KPIs,suppliers_with_orders,7,7,0,PASS
+Approved,Stage 06 KPIs,purchased_products,54,54,0,PASS
+Approved,Stage 06 KPIs,ordered_line_value,2164338.9150,2164338.9150,0.0000,PASS
+Approved,Distribution,estimated_ship_days_count,12,12,0,PASS
+Approved,Distribution,estimated_ship_days_sum_days,300,300,0,PASS
+Approved,Coverage,estimated_ship_days_partition,12,12,0,PASS
+Approved,Distribution,planned_due_days_count,50,50,0,PASS
+Approved,Distribution,planned_due_days_sum_days,2068.0,2068.0,0.0,PASS
+Approved,Coverage,planned_due_days_partition,57,57,0,PASS
+Approved,Distribution,scheduled_ship_to_due_days_count,50,50,0,PASS
+Approved,Distribution,scheduled_ship_to_due_days_sum_days,818.0,818.0,0.0,PASS
+Approved,Coverage,scheduled_ship_to_due_days_partition,57,57,0,PASS
+Approved,Distribution,reference_lead_days_count,54,54,0,PASS
+Approved,Distribution,reference_lead_days_sum_days,2069,2069,0,PASS
+Approved,Coverage,reference_lead_days_partition,54,54,0,PASS
+Approved,Distribution,planned_reference_gap_days_count,50,50,0,PASS
+Approved,Distribution,planned_reference_gap_days_sum_days,104.0,104.0,0.0,PASS
+Approved,Coverage,planned_reference_gap_days_partition,57,57,0,PASS
+Rejected,Stage 06 KPIs,order_count,86,86,0,PASS
+Rejected,Stage 06 KPIs,line_count,142,142,0,PASS
+Rejected,Stage 06 KPIs,suppliers_with_orders,66,66,0,PASS
+Rejected,Stage 06 KPIs,purchased_products,77,77,0,PASS
+Rejected,Stage 06 KPIs,ordered_line_value,1301825.9205,1301825.9205,0.0000,PASS
+Rejected,Distribution,estimated_ship_days_count,86,86,0,PASS
+Rejected,Distribution,estimated_ship_days_sum_days,774,774,0,PASS
+Rejected,Coverage,estimated_ship_days_partition,86,86,0,PASS
+Rejected,Distribution,planned_due_days_count,142,142,0,PASS
+Rejected,Distribution,planned_due_days_sum_days,1988.0,1988.0,0.0,PASS
+Rejected,Coverage,planned_due_days_partition,142,142,0,PASS
+Rejected,Distribution,scheduled_ship_to_due_days_count,142,142,0,PASS
+Rejected,Distribution,scheduled_ship_to_due_days_sum_days,710.0,710.0,0.0,PASS
+Rejected,Coverage,scheduled_ship_to_due_days_partition,142,142,0,PASS
+Rejected,Distribution,reference_lead_days_count,110,110,0,PASS
+Rejected,Distribution,reference_lead_days_sum_days,1867,1867,0,PASS
+Rejected,Coverage,reference_lead_days_partition,110,110,0,PASS
+Rejected,Distribution,planned_reference_gap_days_count,142,142,0,PASS
+Rejected,Distribution,planned_reference_gap_days_sum_days,-435.0,-435.0,0.0,PASS
+Rejected,Coverage,planned_reference_gap_days_partition,142,142,0,PASS
+All statuses,Exception detail,Missing estimated shipment date,0,0,0,PASS
+All statuses,Exception detail,Estimated shipment before order,0,0,0,PASS
+All statuses,Exception detail,Missing expected receipt date,0,0,0,PASS
+All statuses,Exception detail,Expected receipt before order,7,7,0,PASS
+All statuses,Exception detail,Expected receipt before estimated shipment,0,0,0,PASS
+All statuses,Exception detail,Missing or invalid lead-time reference,0,0,0,PASS
+All statuses,Status partition,estimated_ship_days_observations,4012,4012,0,PASS
+All statuses,Status partition,estimated_ship_days_valid_observations,4012,4012,0,PASS
+All statuses,Status partition,estimated_ship_days_excluded_observations,0,0,0,PASS
+All statuses,Status partition,estimated_ship_days_sum_days,36300.0,36300.0,0.0,PASS
+All statuses,Status partition,planned_due_days_observations,8845,8845,0,PASS
+All statuses,Status partition,planned_due_days_valid_observations,8838,8838,0,PASS
+All statuses,Status partition,planned_due_days_excluded_observations,7,7,0,PASS
+All statuses,Status partition,planned_due_days_sum_days,125100.0,125100.0,0.0,PASS
+All statuses,Status partition,scheduled_ship_to_due_days_observations,8845,8845,0,PASS
+All statuses,Status partition,scheduled_ship_to_due_days_valid_observations,8838,8838,0,PASS
+All statuses,Status partition,scheduled_ship_to_due_days_excluded_observations,7,7,0,PASS
+All statuses,Status partition,scheduled_ship_to_due_days_sum_days,44758.0,44758.0,0.0,PASS
+All statuses,Status partition,planned_reference_gap_days_observations,8845,8845,0,PASS
+All statuses,Status partition,planned_reference_gap_days_valid_observations,8838,8838,0,PASS
+All statuses,Status partition,planned_reference_gap_days_excluded_observations,7,7,0,PASS
+All statuses,Status partition,planned_reference_gap_days_sum_days,-26151.0,-26151.0,0.0,PASS

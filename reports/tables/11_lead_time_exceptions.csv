@@ -1,0 +1,8 @@
+﻿issue,grain,purchase_order_id,purchase_order_detail_id,vendor_id,vendor_name,product_id,product_name,status_id,order_date,estimated_ship_date,due_date,raw_ship_days,raw_due_days,ship_to_due_days,reference_average_lead_time
+Expected receipt before order,line,4003,8795,1636,Integrated Sport Products,713,"Long-Sleeve Logo Jersey, S",2,2014-05-14,2014-06-08,2013-12-03,25,-162,,45
+Expected receipt before order,line,4006,8801,1518,International Trek Center,843,Cable Lock,2,2014-01-18,2014-02-12,2014-01-11,25,-7,,10
+Expected receipt before order,line,4006,8802,1518,International Trek Center,844,Minipump,2,2014-01-18,2014-02-12,2014-01-11,25,-7,,25
+Expected receipt before order,line,4006,8803,1518,International Trek Center,845,Mountain Pump,2,2014-01-18,2014-02-12,2014-01-11,25,-7,,25
+Expected receipt before order,line,4006,8804,1518,International Trek Center,846,Taillights - Battery-Powered,2,2014-01-18,2014-02-12,2014-01-11,25,-7,,30
+Expected receipt before order,line,4006,8805,1518,International Trek Center,847,Headlights - Dual-Beam,2,2014-01-18,2014-02-12,2014-01-11,25,-7,,30
+Expected receipt before order,line,4006,8806,1518,International Trek Center,848,Headlights - Weatherproof,2,2014-01-18,2014-02-12,2014-01-11,25,-7,,45

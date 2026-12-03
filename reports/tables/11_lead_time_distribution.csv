@@ -1,0 +1,108 @@
+﻿scope,metric,grain,days,count,share_pct
+All statuses,estimated_ship_days,order,9.0000,4000,99.7009
+All statuses,estimated_ship_days,order,25.0000,12,0.2991
+All statuses,planned_due_days,line,14.0000,8788,99.4343
+All statuses,planned_due_days,line,30.0000,42,0.4752
+All statuses,planned_due_days,line,74.0000,6,0.0679
+All statuses,planned_due_days,line,141.0000,1,0.0113
+All statuses,planned_due_days,line,223.0000,1,0.0113
+All statuses,scheduled_ship_to_due_days,line,5.0000,8830,99.9095
+All statuses,scheduled_ship_to_due_days,line,49.0000,6,0.0679
+All statuses,scheduled_ship_to_due_days,line,116.0000,1,0.0113
+All statuses,scheduled_ship_to_due_days,line,198.0000,1,0.0113
+All statuses,reference_lead_days,supplier_product,10.0000,1,0.2174
+All statuses,reference_lead_days,supplier_product,12.0000,2,0.4348
+All statuses,reference_lead_days,supplier_product,15.0000,85,18.4783
+All statuses,reference_lead_days,supplier_product,16.0000,88,19.1304
+All statuses,reference_lead_days,supplier_product,17.0000,109,23.6957
+All statuses,reference_lead_days,supplier_product,18.0000,26,5.6522
+All statuses,reference_lead_days,supplier_product,19.0000,101,21.9565
+All statuses,reference_lead_days,supplier_product,25.0000,10,2.1739
+All statuses,reference_lead_days,supplier_product,30.0000,8,1.7391
+All statuses,reference_lead_days,supplier_product,35.0000,3,0.6522
+All statuses,reference_lead_days,supplier_product,45.0000,19,4.1304
+All statuses,reference_lead_days,supplier_product,60.0000,7,1.5217
+All statuses,reference_lead_days,supplier_product,120.0000,1,0.2174
+All statuses,planned_reference_gap_days,line,-90.0000,1,0.0113
+All statuses,planned_reference_gap_days,line,-30.0000,1,0.0113
+All statuses,planned_reference_gap_days,line,-15.0000,16,0.1810
+All statuses,planned_reference_gap_days,line,-5.0000,2290,25.9108
+All statuses,planned_reference_gap_days,line,-4.0000,850,9.6176
+All statuses,planned_reference_gap_days,line,-3.0000,2128,24.0778
+All statuses,planned_reference_gap_days,line,-2.0000,1525,17.2550
+All statuses,planned_reference_gap_days,line,-1.0000,2001,22.6409
+All statuses,planned_reference_gap_days,line,0.0000,5,0.0566
+All statuses,planned_reference_gap_days,line,5.0000,8,0.0905
+All statuses,planned_reference_gap_days,line,14.0000,6,0.0679
+All statuses,planned_reference_gap_days,line,15.0000,3,0.0339
+All statuses,planned_reference_gap_days,line,18.0000,2,0.0226
+All statuses,planned_reference_gap_days,line,96.0000,1,0.0113
+All statuses,planned_reference_gap_days,line,193.0000,1,0.0113
+Completed orders,estimated_ship_days,order,9.0000,3689,100.0000
+Completed orders,planned_due_days,line,14.0000,8169,100.0000
+Completed orders,scheduled_ship_to_due_days,line,5.0000,8169,100.0000
+Completed orders,reference_lead_days,supplier_product,15.0000,82,20.1970
+Completed orders,reference_lead_days,supplier_product,16.0000,88,21.6749
+Completed orders,reference_lead_days,supplier_product,17.0000,109,26.8473
+Completed orders,reference_lead_days,supplier_product,18.0000,26,6.4039
+Completed orders,reference_lead_days,supplier_product,19.0000,101,24.8768
+Completed orders,planned_reference_gap_days,line,-5.0000,2132,26.0987
+Completed orders,planned_reference_gap_days,line,-4.0000,780,9.5483
+Completed orders,planned_reference_gap_days,line,-3.0000,1986,24.3114
+Completed orders,planned_reference_gap_days,line,-2.0000,1413,17.2971
+Completed orders,planned_reference_gap_days,line,-1.0000,1858,22.7445
+Pending,estimated_ship_days,order,9.0000,225,100.0000
+Pending,planned_due_days,line,14.0000,477,100.0000
+Pending,scheduled_ship_to_due_days,line,5.0000,477,100.0000
+Pending,reference_lead_days,supplier_product,15.0000,66,22.8374
+Pending,reference_lead_days,supplier_product,16.0000,55,19.0311
+Pending,reference_lead_days,supplier_product,17.0000,72,24.9135
+Pending,reference_lead_days,supplier_product,18.0000,26,8.9965
+Pending,reference_lead_days,supplier_product,19.0000,70,24.2215
+Pending,planned_reference_gap_days,line,-5.0000,114,23.8994
+Pending,planned_reference_gap_days,line,-4.0000,53,11.1111
+Pending,planned_reference_gap_days,line,-3.0000,109,22.8512
+Pending,planned_reference_gap_days,line,-2.0000,88,18.4486
+Pending,planned_reference_gap_days,line,-1.0000,113,23.6897
+Approved,estimated_ship_days,order,25.0000,12,100.0000
+Approved,planned_due_days,line,30.0000,42,84.0000
+Approved,planned_due_days,line,74.0000,6,12.0000
+Approved,planned_due_days,line,141.0000,1,2.0000
+Approved,planned_due_days,line,223.0000,1,2.0000
+Approved,scheduled_ship_to_due_days,line,5.0000,42,84.0000
+Approved,scheduled_ship_to_due_days,line,49.0000,6,12.0000
+Approved,scheduled_ship_to_due_days,line,116.0000,1,2.0000
+Approved,scheduled_ship_to_due_days,line,198.0000,1,2.0000
+Approved,reference_lead_days,supplier_product,10.0000,1,1.8519
+Approved,reference_lead_days,supplier_product,12.0000,2,3.7037
+Approved,reference_lead_days,supplier_product,15.0000,3,5.5556
+Approved,reference_lead_days,supplier_product,25.0000,10,18.5185
+Approved,reference_lead_days,supplier_product,30.0000,8,14.8148
+Approved,reference_lead_days,supplier_product,35.0000,3,5.5556
+Approved,reference_lead_days,supplier_product,45.0000,19,35.1852
+Approved,reference_lead_days,supplier_product,60.0000,7,12.9630
+Approved,reference_lead_days,supplier_product,120.0000,1,1.8519
+Approved,planned_reference_gap_days,line,-90.0000,1,2.0000
+Approved,planned_reference_gap_days,line,-30.0000,1,2.0000
+Approved,planned_reference_gap_days,line,-15.0000,16,32.0000
+Approved,planned_reference_gap_days,line,-5.0000,6,12.0000
+Approved,planned_reference_gap_days,line,0.0000,5,10.0000
+Approved,planned_reference_gap_days,line,5.0000,8,16.0000
+Approved,planned_reference_gap_days,line,14.0000,6,12.0000
+Approved,planned_reference_gap_days,line,15.0000,3,6.0000
+Approved,planned_reference_gap_days,line,18.0000,2,4.0000
+Approved,planned_reference_gap_days,line,96.0000,1,2.0000
+Approved,planned_reference_gap_days,line,193.0000,1,2.0000
+Rejected,estimated_ship_days,order,9.0000,86,100.0000
+Rejected,planned_due_days,line,14.0000,142,100.0000
+Rejected,scheduled_ship_to_due_days,line,5.0000,142,100.0000
+Rejected,reference_lead_days,supplier_product,15.0000,26,23.6364
+Rejected,reference_lead_days,supplier_product,16.0000,18,16.3636
+Rejected,reference_lead_days,supplier_product,17.0000,26,23.6364
+Rejected,reference_lead_days,supplier_product,18.0000,13,11.8182
+Rejected,reference_lead_days,supplier_product,19.0000,27,24.5455
+Rejected,planned_reference_gap_days,line,-5.0000,38,26.7606
+Rejected,planned_reference_gap_days,line,-4.0000,17,11.9718
+Rejected,planned_reference_gap_days,line,-3.0000,33,23.2394
+Rejected,planned_reference_gap_days,line,-2.0000,24,16.9014
+Rejected,planned_reference_gap_days,line,-1.0000,30,21.1268
