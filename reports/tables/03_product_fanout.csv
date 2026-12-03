@@ -1,0 +1,505 @@
+﻿ProductID,product_name,purchase_lines,vendor_records,inventory_records,rows_after_vendor_join,rows_after_inventory_join,rows_after_both_joins
+319,HL Crankarm,130,3,3,390,390,1170
+320,Chainring Bolts,125,3,3,375,375,1125
+321,Chainring Nut,125,3,3,375,375,1125
+322,Chainring,124,3,3,372,372,1116
+523,LL Spindle/Axle,102,2,3,204,306,612
+524,HL Spindle/Axle,102,2,3,204,306,612
+935,LL Mountain Pedal,102,2,3,204,306,612
+936,ML Mountain Pedal,102,2,3,204,306,612
+356,LL Grip Tape,101,2,3,202,303,606
+357,ML Grip Tape,101,2,3,202,303,606
+491,HL Nipple,101,2,3,202,303,606
+490,LL Nipple,100,2,3,200,300,600
+938,LL Road Pedal,90,2,3,180,270,540
+939,ML Road Pedal,90,2,3,180,270,540
+341,Flat Washer 1,59,3,3,177,177,531
+342,Flat Washer 6,59,3,3,177,177,531
+343,Flat Washer 2,58,3,3,174,174,522
+344,Flat Washer 9,58,3,3,174,174,522
+345,Flat Washer 4,58,3,3,174,174,522
+346,Flat Washer 3,58,3,3,174,174,522
+347,Flat Washer 8,57,3,3,171,171,513
+348,Flat Washer 5,57,3,3,171,171,513
+349,Flat Washer 7,57,3,3,171,171,513
+351,Front Derailleur Cage,84,2,3,168,252,504
+352,Front Derailleur Linkage,84,2,3,168,252,504
+679,Rear Derailleur Cage,83,2,3,166,249,498
+317,LL Crankarm,80,2,3,160,240,480
+318,ML Crankarm,80,2,3,160,240,480
+910,HL Mountain Seat/Saddle,71,2,3,142,213,426
+911,LL Road Seat/Saddle,71,2,3,142,213,426
+912,ML Road Seat/Saddle,71,2,3,142,213,426
+507,LL Mountain Rim,102,2,2,204,204,408
+508,ML Mountain Rim,102,2,2,204,204,408
+513,Touring Rim,101,2,2,202,202,404
+403,External Lock Washer 3,44,3,3,132,132,396
+404,External Lock Washer 4,44,3,3,132,132,396
+405,External Lock Washer 9,44,3,3,132,132,396
+406,External Lock Washer 5,44,3,3,132,132,396
+407,External Lock Washer 7,44,3,3,132,132,396
+408,External Lock Washer 6,42,3,3,126,126,378
+409,External Lock Washer 1,42,3,3,126,126,378
+492,Paint - Black,63,2,3,126,189,378
+493,Paint - Red,63,2,3,126,189,378
+494,Paint - Silver,63,2,3,126,189,378
+495,Paint - Blue,63,2,3,126,189,378
+496,Paint - Yellow,63,2,3,126,189,378
+510,LL Road Rim,92,2,2,184,184,368
+511,ML Road Rim,92,2,2,184,184,368
+908,LL Mountain Seat/Saddle,61,2,3,122,183,366
+909,ML Mountain Seat/Saddle,61,2,3,122,183,366
+913,HL Road Seat/Saddle,61,2,3,122,183,366
+512,HL Road Rim,91,2,2,182,182,364
+928,LL Mountain Tire,89,2,2,178,178,356
+929,ML Mountain Tire,89,2,2,178,178,356
+930,HL Mountain Tire,89,2,2,178,178,356
+931,LL Road Tire,86,2,2,172,172,344
+932,ML Road Tire,86,2,2,172,172,344
+422,Thin-Jam Lock Nut 9,34,3,3,102,102,306
+423,Thin-Jam Lock Nut 10,34,3,3,102,102,306
+424,Thin-Jam Lock Nut 1,34,3,3,102,102,306
+425,Thin-Jam Lock Nut 2,34,3,3,102,102,306
+426,Thin-Jam Lock Nut 15,34,3,3,102,102,306
+427,Thin-Jam Lock Nut 16,33,3,3,99,99,297
+428,Thin-Jam Lock Nut 5,33,3,3,99,99,297
+429,Thin-Jam Lock Nut 6,33,3,3,99,99,297
+430,Thin-Jam Lock Nut 3,33,3,3,99,99,297
+431,Thin-Jam Lock Nut 4,33,3,3,99,99,297
+432,Thin-Jam Lock Nut 13,33,3,3,99,99,297
+433,Thin-Jam Lock Nut 14,33,3,3,99,99,297
+434,Thin-Jam Lock Nut 7,33,3,3,99,99,297
+435,Thin-Jam Lock Nut 8,33,3,3,99,99,297
+436,Thin-Jam Lock Nut 12,32,3,3,96,96,288
+437,Thin-Jam Lock Nut 11,32,3,3,96,96,288
+933,HL Road Tire,71,2,2,142,142,284
+934,Touring Tire,71,2,2,142,142,284
+375,Hex Nut 5,30,3,3,90,90,270
+376,Hex Nut 6,30,3,3,90,90,270
+377,Hex Nut 16,30,3,3,90,90,270
+378,Hex Nut 17,30,3,3,90,90,270
+379,Hex Nut 7,29,3,3,87,87,261
+380,Hex Nut 8,29,3,3,87,87,261
+381,Hex Nut 9,29,3,3,87,87,261
+914,LL Touring Seat/Saddle,40,2,3,80,120,240
+915,ML Touring Seat/Saddle,40,2,3,80,120,240
+916,HL Touring Seat/Saddle,39,2,3,78,117,234
+1,Adjustable Race,51,1,3,51,153,153
+4,Headset Ball Bearings,51,1,3,51,153,153
+323,Crown Race,51,1,3,51,153,153
+402,Keyed Washer,51,1,3,51,153,153
+462,Lower Head Race,51,1,3,51,153,153
+497,Pinch Bolt,51,1,3,51,153,153
+504,Cup-Shaped Race,51,1,3,51,153,153
+506,Reflector,51,1,3,51,153,153
+937,HL Mountain Pedal,51,1,3,51,153,153
+941,Touring Pedal,51,1,3,51,153,153
+2,Bearing Ball,50,1,3,50,150,150
+325,Decal 1,50,1,3,50,150,150
+326,Decal 2,50,1,3,50,150,150
+332,Freewheel,50,1,3,50,150,150
+358,HL Grip Tape,50,1,3,50,150,150
+505,Cone-Shaped Race,50,1,3,50,150,150
+907,Rear Brakes,50,1,3,50,150,150
+952,Chain,50,1,3,50,150,150
+359,Thin-Jam Hex Nut 9,24,2,3,48,72,144
+360,Thin-Jam Hex Nut 10,24,2,3,48,72,144
+361,Thin-Jam Hex Nut 1,24,2,3,48,72,144
+362,Thin-Jam Hex Nut 2,24,2,3,48,72,144
+363,Thin-Jam Hex Nut 15,24,2,3,48,72,144
+364,Thin-Jam Hex Nut 16,24,2,3,48,72,144
+365,Thin-Jam Hex Nut 5,24,2,3,48,72,144
+366,Thin-Jam Hex Nut 6,23,2,3,46,69,138
+367,Thin-Jam Hex Nut 3,23,2,3,46,69,138
+368,Thin-Jam Hex Nut 4,23,2,3,46,69,138
+369,Thin-Jam Hex Nut 13,23,2,3,46,69,138
+370,Thin-Jam Hex Nut 14,23,2,3,46,69,138
+371,Thin-Jam Hex Nut 7,23,2,3,46,69,138
+372,Thin-Jam Hex Nut 8,23,2,3,46,69,138
+373,Thin-Jam Hex Nut 12,23,2,3,46,69,138
+374,Thin-Jam Hex Nut 11,23,2,3,46,69,138
+410,External Lock Washer 8,22,2,3,44,66,132
+411,External Lock Washer 2,22,2,3,44,66,132
+412,Internal Lock Washer 3,22,2,3,44,66,132
+413,Internal Lock Washer 4,22,2,3,44,66,132
+355,Guide Pulley,42,1,3,42,126,126
+414,Internal Lock Washer 9,21,2,3,42,63,126
+415,Internal Lock Washer 5,21,2,3,42,63,126
+416,Internal Lock Washer 7,21,2,3,42,63,126
+417,Internal Lock Washer 6,21,2,3,42,63,126
+418,Internal Lock Washer 10,21,2,3,42,63,126
+419,Internal Lock Washer 1,21,2,3,42,63,126
+420,Internal Lock Washer 8,21,2,3,42,63,126
+421,Internal Lock Washer 2,21,2,3,42,63,126
+438,Lock Nut 5,21,2,3,42,63,126
+439,Lock Nut 6,21,2,3,42,63,126
+440,Lock Nut 16,21,2,3,42,63,126
+441,Lock Nut 17,21,2,3,42,63,126
+442,Lock Nut 7,21,2,3,42,63,126
+443,Lock Nut 8,21,2,3,42,63,126
+444,Lock Nut 9,21,2,3,42,63,126
+445,Lock Nut 22,21,2,3,42,63,126
+446,Lock Nut 23,21,2,3,42,63,126
+447,Lock Nut 12,21,2,3,42,63,126
+448,Lock Nut 13,21,2,3,42,63,126
+940,HL Road Pedal,42,1,3,42,126,126
+382,Hex Nut 22,20,2,3,40,60,120
+383,Hex Nut 23,20,2,3,40,60,120
+384,Hex Nut 12,20,2,3,40,60,120
+385,Hex Nut 13,20,2,3,40,60,120
+386,Hex Nut 1,20,2,3,40,60,120
+387,Hex Nut 10,20,2,3,40,60,120
+388,Hex Nut 11,20,2,3,40,60,120
+389,Hex Nut 2,20,2,3,40,60,120
+390,Hex Nut 20,20,2,3,40,60,120
+391,Hex Nut 21,20,2,3,40,60,120
+392,Hex Nut 3,20,2,3,40,60,120
+393,Hex Nut 14,20,2,3,40,60,120
+449,Lock Nut 1,20,2,3,40,60,120
+450,Lock Nut 10,20,2,3,40,60,120
+451,Lock Nut 11,20,2,3,40,60,120
+452,Lock Nut 2,20,2,3,40,60,120
+453,Lock Nut 20,20,2,3,40,60,120
+454,Lock Nut 21,20,2,3,40,60,120
+455,Lock Nut 3,20,2,3,40,60,120
+456,Lock Nut 14,20,2,3,40,60,120
+457,Lock Nut 15,20,2,3,40,60,120
+458,Lock Nut 4,20,2,3,40,60,120
+459,Lock Nut 19,20,2,3,40,60,120
+460,Lock Nut 18,20,2,3,40,60,120
+394,Hex Nut 15,19,2,3,38,57,114
+395,Hex Nut 4,19,2,3,38,57,114
+396,Hex Nut 18,19,2,3,38,57,114
+397,Hex Nut 19,19,2,3,38,57,114
+525,LL Shell,51,1,2,51,102,102
+526,HL Shell,51,1,2,51,102,102
+527,Spokes,51,1,2,51,102,102
+530,Seat Post,51,1,2,51,102,102
+528,Seat Lug,50,1,2,50,100,100
+921,Mountain Tire Tube,50,1,2,50,100,100
+948,Front Brakes,50,1,2,50,100,100
+535,Tension Pulley,42,1,2,42,84,84
+509,HL Mountain Rim,40,1,2,40,80,80
+922,Road Tire Tube,36,1,2,36,72,72
+923,Touring Tire Tube,36,1,2,36,72,72
+463,Lock Washer 4,15,1,3,15,45,45
+464,Lock Washer 5,15,1,3,15,45,45
+465,Lock Washer 10,15,1,3,15,45,45
+466,Lock Washer 6,15,1,3,15,45,45
+467,Lock Washer 13,15,1,3,15,45,45
+476,Metal Angle,15,1,3,15,45,45
+477,Metal Bar 1,15,1,3,15,45,45
+478,Metal Bar 2,15,1,3,15,45,45
+479,Metal Plate 2,15,1,3,15,45,45
+480,Metal Plate 1,15,1,3,15,45,45
+481,Metal Plate 3,15,1,3,15,45,45
+482,Metal Sheet 2,15,1,3,15,45,45
+483,Metal Sheet 3,15,1,3,15,45,45
+484,Metal Sheet 7,15,1,3,15,45,45
+485,Metal Sheet 4,15,1,3,15,45,45
+486,Metal Sheet 5,15,1,3,15,45,45
+487,Metal Sheet 6,15,1,3,15,45,45
+488,Metal Sheet 1,15,1,3,15,45,45
+489,Metal Tread Plate,15,1,3,15,45,45
+468,Lock Washer 8,14,1,3,14,42,42
+469,Lock Washer 1,14,1,3,14,42,42
+470,Lock Washer 7,14,1,3,14,42,42
+471,Lock Washer 12,14,1,3,14,42,42
+472,Lock Washer 2,14,1,3,14,42,42
+473,Lock Washer 9,14,1,3,14,42,42
+474,Lock Washer 3,14,1,3,14,42,42
+475,Lock Washer 11,14,1,3,14,42,42
+461,Lock Ring,11,1,3,11,33,33
+865,"Classic Vest, M",3,1,1,3,3,3
+866,"Classic Vest, L",2,1,1,2,2,2
+707,"Sport-100 Helmet, Red",1,1,1,1,1,1
+708,"Sport-100 Helmet, Black",1,1,1,1,1,1
+709,"Mountain Bike Socks, M",1,1,1,1,1,1
+710,"Mountain Bike Socks, L",1,1,1,1,1,1
+711,"Sport-100 Helmet, Blue",1,1,1,1,1,1
+712,AWC Logo Cap,1,1,1,1,1,1
+713,"Long-Sleeve Logo Jersey, S",1,1,1,1,1,1
+714,"Long-Sleeve Logo Jersey, M",1,1,1,1,1,1
+715,"Long-Sleeve Logo Jersey, L",1,1,1,1,1,1
+716,"Long-Sleeve Logo Jersey, XL",1,1,1,1,1,1
+841,"Men's Sports Shorts, S",1,1,1,1,1,1
+842,"Touring-Panniers, Large",1,1,1,1,1,1
+843,Cable Lock,1,1,1,1,1,1
+844,Minipump,1,1,1,1,1,1
+845,Mountain Pump,1,1,1,1,1,1
+846,Taillights - Battery-Powered,1,1,1,1,1,1
+847,Headlights - Dual-Beam,1,1,1,1,1,1
+848,Headlights - Weatherproof,1,1,1,1,1,1
+849,"Men's Sports Shorts, M",1,1,1,1,1,1
+850,"Men's Sports Shorts, L",1,1,1,1,1,1
+851,"Men's Sports Shorts, XL",1,1,1,1,1,1
+852,"Women's Tights, S",1,1,1,1,1,1
+853,"Women's Tights, M",1,1,1,1,1,1
+854,"Women's Tights, L",1,1,1,1,1,1
+855,"Men's Bib-Shorts, S",1,1,1,1,1,1
+856,"Men's Bib-Shorts, M",1,1,1,1,1,1
+857,"Men's Bib-Shorts, L",1,1,1,1,1,1
+858,"Half-Finger Gloves, S",1,1,1,1,1,1
+859,"Half-Finger Gloves, M",1,1,1,1,1,1
+860,"Half-Finger Gloves, L",1,1,1,1,1,1
+861,"Full-Finger Gloves, S",1,1,1,1,1,1
+862,"Full-Finger Gloves, M",1,1,1,1,1,1
+863,"Full-Finger Gloves, L",1,1,1,1,1,1
+864,"Classic Vest, S",1,1,1,1,1,1
+867,"Women's Mountain Shorts, S",1,1,1,1,1,1
+868,"Women's Mountain Shorts, M",1,1,1,1,1,1
+869,"Women's Mountain Shorts, L",1,1,1,1,1,1
+870,Water Bottle - 30 oz.,1,1,1,1,1,1
+871,Mountain Bottle Cage,1,1,1,1,1,1
+872,Road Bottle Cage,1,1,1,1,1,1
+873,Patch Kit/8 Patches,1,1,1,1,1,1
+874,"Racing Socks, M",1,1,1,1,1,1
+875,"Racing Socks, L",1,1,1,1,1,1
+876,Hitch Rack - 4-Bike,1,1,1,1,1,1
+877,Bike Wash - Dissolver,1,1,1,1,1,1
+878,Fender Set - Mountain,1,1,1,1,1,1
+879,All-Purpose Bike Stand,1,1,1,1,1,1
+880,Hydration Pack - 70 oz.,1,1,1,1,1,1
+881,"Short-Sleeve Classic Jersey, S",1,1,1,1,1,1
+882,"Short-Sleeve Classic Jersey, M",1,1,1,1,1,1
+883,"Short-Sleeve Classic Jersey, L",1,1,1,1,1,1
+884,"Short-Sleeve Classic Jersey, XL",1,1,1,1,1,1
+3,BB Ball Bearing,0,0,3,0,0,0
+316,Blade,0,0,3,0,0,0
+324,Chain Stays,0,0,3,0,0,0
+327,Down Tube,0,0,3,0,0,0
+328,Mountain End Caps,0,0,3,0,0,0
+329,Road End Caps,0,0,3,0,0,0
+330,Touring End Caps,0,0,3,0,0,0
+331,Fork End,0,0,3,0,0,0
+350,Fork Crown,0,0,3,0,0,0
+398,Handlebar Tube,0,0,3,0,0,0
+399,Head Tube,0,0,3,0,0,0
+400,LL Hub,0,0,3,0,0,0
+401,HL Hub,0,0,3,0,0,0
+514,LL Mountain Seat Assembly,0,0,3,0,0,0
+515,ML Mountain Seat Assembly,0,0,3,0,0,0
+516,HL Mountain Seat Assembly,0,0,3,0,0,0
+517,LL Road Seat Assembly,0,0,3,0,0,0
+518,ML Road Seat Assembly,0,0,3,0,0,0
+519,HL Road Seat Assembly,0,0,3,0,0,0
+520,LL Touring Seat Assembly,0,0,3,0,0,0
+521,ML Touring Seat Assembly,0,0,3,0,0,0
+522,HL Touring Seat Assembly,0,0,3,0,0,0
+529,Stem,0,0,2,0,0,0
+531,Steerer,0,0,2,0,0,0
+532,Seat Stays,0,0,2,0,0,0
+533,Seat Tube,0,0,2,0,0,0
+534,Top Tube,0,0,2,0,0,0
+680,"HL Road Frame - Black, 58",0,0,0,0,0,0
+706,"HL Road Frame - Red, 58",0,0,0,0,0,0
+717,"HL Road Frame - Red, 62",0,0,0,0,0,0
+718,"HL Road Frame - Red, 44",0,0,0,0,0,0
+719,"HL Road Frame - Red, 48",0,0,0,0,0,0
+720,"HL Road Frame - Red, 52",0,0,0,0,0,0
+721,"HL Road Frame - Red, 56",0,0,0,0,0,0
+722,"LL Road Frame - Black, 58",0,0,0,0,0,0
+723,"LL Road Frame - Black, 60",0,0,0,0,0,0
+724,"LL Road Frame - Black, 62",0,0,0,0,0,0
+725,"LL Road Frame - Red, 44",0,0,0,0,0,0
+726,"LL Road Frame - Red, 48",0,0,0,0,0,0
+727,"LL Road Frame - Red, 52",0,0,0,0,0,0
+728,"LL Road Frame - Red, 58",0,0,0,0,0,0
+729,"LL Road Frame - Red, 60",0,0,0,0,0,0
+730,"LL Road Frame - Red, 62",0,0,0,0,0,0
+731,"ML Road Frame - Red, 44",0,0,0,0,0,0
+732,"ML Road Frame - Red, 48",0,0,0,0,0,0
+733,"ML Road Frame - Red, 52",0,0,0,0,0,0
+734,"ML Road Frame - Red, 58",0,0,0,0,0,0
+735,"ML Road Frame - Red, 60",0,0,0,0,0,0
+736,"LL Road Frame - Black, 44",0,0,0,0,0,0
+737,"LL Road Frame - Black, 48",0,0,0,0,0,0
+738,"LL Road Frame - Black, 52",0,0,0,0,0,0
+739,"HL Mountain Frame - Silver, 42",0,0,0,0,0,0
+740,"HL Mountain Frame - Silver, 44",0,0,0,0,0,0
+741,"HL Mountain Frame - Silver, 48",0,0,0,0,0,0
+742,"HL Mountain Frame - Silver, 46",0,0,0,0,0,0
+743,"HL Mountain Frame - Black, 42",0,0,0,0,0,0
+744,"HL Mountain Frame - Black, 44",0,0,0,0,0,0
+745,"HL Mountain Frame - Black, 48",0,0,0,0,0,0
+746,"HL Mountain Frame - Black, 46",0,0,0,0,0,0
+747,"HL Mountain Frame - Black, 38",0,0,6,0,0,0
+748,"HL Mountain Frame - Silver, 38",0,0,6,0,0,0
+749,"Road-150 Red, 62",0,0,2,0,0,0
+750,"Road-150 Red, 44",0,0,2,0,0,0
+751,"Road-150 Red, 48",0,0,2,0,0,0
+752,"Road-150 Red, 52",0,0,2,0,0,0
+753,"Road-150 Red, 56",0,0,2,0,0,0
+754,"Road-450 Red, 58",0,0,2,0,0,0
+755,"Road-450 Red, 60",0,0,2,0,0,0
+756,"Road-450 Red, 44",0,0,2,0,0,0
+757,"Road-450 Red, 48",0,0,2,0,0,0
+758,"Road-450 Red, 52",0,0,2,0,0,0
+759,"Road-650 Red, 58",0,0,2,0,0,0
+760,"Road-650 Red, 60",0,0,2,0,0,0
+761,"Road-650 Red, 62",0,0,2,0,0,0
+762,"Road-650 Red, 44",0,0,2,0,0,0
+763,"Road-650 Red, 48",0,0,2,0,0,0
+764,"Road-650 Red, 52",0,0,2,0,0,0
+765,"Road-650 Black, 58",0,0,2,0,0,0
+766,"Road-650 Black, 60",0,0,2,0,0,0
+767,"Road-650 Black, 62",0,0,2,0,0,0
+768,"Road-650 Black, 44",0,0,2,0,0,0
+769,"Road-650 Black, 48",0,0,2,0,0,0
+770,"Road-650 Black, 52",0,0,2,0,0,0
+771,"Mountain-100 Silver, 38",0,0,2,0,0,0
+772,"Mountain-100 Silver, 42",0,0,2,0,0,0
+773,"Mountain-100 Silver, 44",0,0,2,0,0,0
+774,"Mountain-100 Silver, 48",0,0,2,0,0,0
+775,"Mountain-100 Black, 38",0,0,2,0,0,0
+776,"Mountain-100 Black, 42",0,0,2,0,0,0
+777,"Mountain-100 Black, 44",0,0,2,0,0,0
+778,"Mountain-100 Black, 48",0,0,2,0,0,0
+779,"Mountain-200 Silver, 38",0,0,2,0,0,0
+780,"Mountain-200 Silver, 42",0,0,2,0,0,0
+781,"Mountain-200 Silver, 46",0,0,2,0,0,0
+782,"Mountain-200 Black, 38",0,0,2,0,0,0
+783,"Mountain-200 Black, 42",0,0,2,0,0,0
+784,"Mountain-200 Black, 46",0,0,2,0,0,0
+785,"Mountain-300 Black, 38",0,0,2,0,0,0
+786,"Mountain-300 Black, 40",0,0,2,0,0,0
+787,"Mountain-300 Black, 44",0,0,2,0,0,0
+788,"Mountain-300 Black, 48",0,0,2,0,0,0
+789,"Road-250 Red, 44",0,0,2,0,0,0
+790,"Road-250 Red, 48",0,0,2,0,0,0
+791,"Road-250 Red, 52",0,0,2,0,0,0
+792,"Road-250 Red, 58",0,0,2,0,0,0
+793,"Road-250 Black, 44",0,0,2,0,0,0
+794,"Road-250 Black, 48",0,0,2,0,0,0
+795,"Road-250 Black, 52",0,0,2,0,0,0
+796,"Road-250 Black, 58",0,0,2,0,0,0
+797,"Road-550-W Yellow, 38",0,0,2,0,0,0
+798,"Road-550-W Yellow, 40",0,0,2,0,0,0
+799,"Road-550-W Yellow, 42",0,0,2,0,0,0
+800,"Road-550-W Yellow, 44",0,0,2,0,0,0
+801,"Road-550-W Yellow, 48",0,0,2,0,0,0
+802,LL Fork,0,0,3,0,0,0
+803,ML Fork,0,0,3,0,0,0
+804,HL Fork,0,0,3,0,0,0
+805,LL Headset,0,0,3,0,0,0
+806,ML Headset,0,0,3,0,0,0
+807,HL Headset,0,0,3,0,0,0
+808,LL Mountain Handlebars,0,0,3,0,0,0
+809,ML Mountain Handlebars,0,0,3,0,0,0
+810,HL Mountain Handlebars,0,0,3,0,0,0
+811,LL Road Handlebars,0,0,3,0,0,0
+812,ML Road Handlebars,0,0,3,0,0,0
+813,HL Road Handlebars,0,0,3,0,0,0
+814,"ML Mountain Frame - Black, 38",0,0,6,0,0,0
+815,LL Mountain Front Wheel,0,0,2,0,0,0
+816,ML Mountain Front Wheel,0,0,2,0,0,0
+817,HL Mountain Front Wheel,0,0,2,0,0,0
+818,LL Road Front Wheel,0,0,2,0,0,0
+819,ML Road Front Wheel,0,0,2,0,0,0
+820,HL Road Front Wheel,0,0,2,0,0,0
+821,Touring Front Wheel,0,0,2,0,0,0
+822,"ML Road Frame-W - Yellow, 38",0,0,6,0,0,0
+823,LL Mountain Rear Wheel,0,0,2,0,0,0
+824,ML Mountain Rear Wheel,0,0,2,0,0,0
+825,HL Mountain Rear Wheel,0,0,2,0,0,0
+826,LL Road Rear Wheel,0,0,2,0,0,0
+827,ML Road Rear Wheel,0,0,2,0,0,0
+828,HL Road Rear Wheel,0,0,2,0,0,0
+829,Touring Rear Wheel,0,0,2,0,0,0
+830,"ML Mountain Frame - Black, 40",0,0,0,0,0,0
+831,"ML Mountain Frame - Black, 44",0,0,0,0,0,0
+832,"ML Mountain Frame - Black, 48",0,0,0,0,0,0
+833,"ML Road Frame-W - Yellow, 40",0,0,0,0,0,0
+834,"ML Road Frame-W - Yellow, 42",0,0,0,0,0,0
+835,"ML Road Frame-W - Yellow, 44",0,0,0,0,0,0
+836,"ML Road Frame-W - Yellow, 48",0,0,0,0,0,0
+837,"HL Road Frame - Black, 62",0,0,0,0,0,0
+838,"HL Road Frame - Black, 44",0,0,0,0,0,0
+839,"HL Road Frame - Black, 48",0,0,0,0,0,0
+840,"HL Road Frame - Black, 52",0,0,0,0,0,0
+885,"HL Touring Frame - Yellow, 60",0,0,0,0,0,0
+886,"LL Touring Frame - Yellow, 62",0,0,0,0,0,0
+887,"HL Touring Frame - Yellow, 46",0,0,0,0,0,0
+888,"HL Touring Frame - Yellow, 50",0,0,0,0,0,0
+889,"HL Touring Frame - Yellow, 54",0,0,0,0,0,0
+890,"HL Touring Frame - Blue, 46",0,0,0,0,0,0
+891,"HL Touring Frame - Blue, 50",0,0,0,0,0,0
+892,"HL Touring Frame - Blue, 54",0,0,0,0,0,0
+893,"HL Touring Frame - Blue, 60",0,0,0,0,0,0
+894,Rear Derailleur,0,0,3,0,0,0
+895,"LL Touring Frame - Blue, 50",0,0,0,0,0,0
+896,"LL Touring Frame - Blue, 54",0,0,0,0,0,0
+897,"LL Touring Frame - Blue, 58",0,0,0,0,0,0
+898,"LL Touring Frame - Blue, 62",0,0,0,0,0,0
+899,"LL Touring Frame - Yellow, 44",0,0,0,0,0,0
+900,"LL Touring Frame - Yellow, 50",0,0,0,0,0,0
+901,"LL Touring Frame - Yellow, 54",0,0,0,0,0,0
+902,"LL Touring Frame - Yellow, 58",0,0,0,0,0,0
+903,"LL Touring Frame - Blue, 44",0,0,0,0,0,0
+904,"ML Mountain Frame-W - Silver, 40",0,0,0,0,0,0
+905,"ML Mountain Frame-W - Silver, 42",0,0,0,0,0,0
+906,"ML Mountain Frame-W - Silver, 46",0,0,0,0,0,0
+917,"LL Mountain Frame - Silver, 42",0,0,0,0,0,0
+918,"LL Mountain Frame - Silver, 44",0,0,0,0,0,0
+919,"LL Mountain Frame - Silver, 48",0,0,0,0,0,0
+920,"LL Mountain Frame - Silver, 52",0,0,0,0,0,0
+924,"LL Mountain Frame - Black, 42",0,0,0,0,0,0
+925,"LL Mountain Frame - Black, 44",0,0,0,0,0,0
+926,"LL Mountain Frame - Black, 48",0,0,0,0,0,0
+927,"LL Mountain Frame - Black, 52",0,0,0,0,0,0
+942,"ML Mountain Frame-W - Silver, 38",0,0,6,0,0,0
+943,"LL Mountain Frame - Black, 40",0,0,6,0,0,0
+944,"LL Mountain Frame - Silver, 40",0,0,6,0,0,0
+945,Front Derailleur,0,0,3,0,0,0
+946,LL Touring Handlebars,0,0,3,0,0,0
+947,HL Touring Handlebars,0,0,3,0,0,0
+949,LL Crankset,0,0,3,0,0,0
+950,ML Crankset,0,0,3,0,0,0
+951,HL Crankset,0,0,3,0,0,0
+953,"Touring-2000 Blue, 60",0,0,2,0,0,0
+954,"Touring-1000 Yellow, 46",0,0,2,0,0,0
+955,"Touring-1000 Yellow, 50",0,0,2,0,0,0
+956,"Touring-1000 Yellow, 54",0,0,2,0,0,0
+957,"Touring-1000 Yellow, 60",0,0,2,0,0,0
+958,"Touring-3000 Blue, 54",0,0,2,0,0,0
+959,"Touring-3000 Blue, 58",0,0,2,0,0,0
+960,"Touring-3000 Blue, 62",0,0,2,0,0,0
+961,"Touring-3000 Yellow, 44",0,0,2,0,0,0
+962,"Touring-3000 Yellow, 50",0,0,2,0,0,0
+963,"Touring-3000 Yellow, 54",0,0,2,0,0,0
+964,"Touring-3000 Yellow, 58",0,0,2,0,0,0
+965,"Touring-3000 Yellow, 62",0,0,2,0,0,0
+966,"Touring-1000 Blue, 46",0,0,2,0,0,0
+967,"Touring-1000 Blue, 50",0,0,2,0,0,0
+968,"Touring-1000 Blue, 54",0,0,2,0,0,0
+969,"Touring-1000 Blue, 60",0,0,2,0,0,0
+970,"Touring-2000 Blue, 46",0,0,2,0,0,0
+971,"Touring-2000 Blue, 50",0,0,2,0,0,0
+972,"Touring-2000 Blue, 54",0,0,2,0,0,0
+973,"Road-350-W Yellow, 40",0,0,2,0,0,0
+974,"Road-350-W Yellow, 42",0,0,2,0,0,0
+975,"Road-350-W Yellow, 44",0,0,2,0,0,0
+976,"Road-350-W Yellow, 48",0,0,2,0,0,0
+977,"Road-750 Black, 58",0,0,2,0,0,0
+978,"Touring-3000 Blue, 44",0,0,2,0,0,0
+979,"Touring-3000 Blue, 50",0,0,2,0,0,0
+980,"Mountain-400-W Silver, 38",0,0,2,0,0,0
+981,"Mountain-400-W Silver, 40",0,0,2,0,0,0
+982,"Mountain-400-W Silver, 42",0,0,2,0,0,0
+983,"Mountain-400-W Silver, 46",0,0,2,0,0,0
+984,"Mountain-500 Silver, 40",0,0,2,0,0,0
+985,"Mountain-500 Silver, 42",0,0,2,0,0,0
+986,"Mountain-500 Silver, 44",0,0,2,0,0,0
+987,"Mountain-500 Silver, 48",0,0,2,0,0,0
+988,"Mountain-500 Silver, 52",0,0,2,0,0,0
+989,"Mountain-500 Black, 40",0,0,2,0,0,0
+990,"Mountain-500 Black, 42",0,0,2,0,0,0
+991,"Mountain-500 Black, 44",0,0,2,0,0,0
+992,"Mountain-500 Black, 48",0,0,2,0,0,0
+993,"Mountain-500 Black, 52",0,0,2,0,0,0
+994,LL Bottom Bracket,0,0,3,0,0,0
+995,ML Bottom Bracket,0,0,3,0,0,0
+996,HL Bottom Bracket,0,0,3,0,0,0
+997,"Road-750 Black, 44",0,0,2,0,0,0
+998,"Road-750 Black, 48",0,0,2,0,0,0
+999,"Road-750 Black, 52",0,0,2,0,0,0

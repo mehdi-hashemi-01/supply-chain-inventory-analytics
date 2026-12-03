@@ -1,0 +1,13 @@
+﻿relationship,parent_rows,parents_without_children,parents_with_one_child,parents_with_many_children,matched_child_rows,max_children_per_parent,avg_children_per_parent
+Location -> ProductInventory,14,0,0,14,1069,251,76.36
+Product -> ProductInventory,504,72,54,378,1069,6,2.12
+Product -> ProductVendor,504,239,113,152,460,3,0.91
+Product -> PurchaseOrderDetail,504,239,52,213,8845,130,17.55
+Product -> TransactionHistory,504,63,3,438,113443,4187,225.09
+Product -> TransactionHistoryArchive,504,7,24,473,89253,1034,177.09
+Product -> WorkOrder,504,266,0,238,72591,1105,144.03
+ProductCategory -> ProductSubcategory,4,0,0,4,37,14,9.25
+ProductSubcategory -> Product,37,0,9,28,295,43,7.97
+PurchaseOrderHeader -> PurchaseOrderDetail,4012,0,1650,2362,8845,30,2.20
+Vendor -> ProductVendor,104,18,29,57,460,30,4.42
+Vendor -> PurchaseOrderHeader,104,18,4,82,4012,51,38.58

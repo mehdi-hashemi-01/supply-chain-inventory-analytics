@@ -1,0 +1,11 @@
+﻿test_id,data_grain,join_path,amount_field,base_rows,joined_rows,row_difference,row_multiplier,base_amount,joined_amount,amount_difference
+1,Order header,Header + raw detail (inner join),TotalDue,4012,8845,4833,2.2046,70479332.6383,180741104.4891,110261771.8508
+2,Order header,Header + grouped detail (left join),TotalDue,4012,4012,0,1.0000,70479332.6383,70479332.6383,0.0000
+3,Order line,Detail + header + vendor + product (inner joins),LineTotal,8845,8845,0,1.0000,63791994.8380,63791994.8380,0.0000
+4,Order line,Detail + product + category (inner joins),LineTotal,8845,1953,-6892,0.2208,63791994.8380,41482429.4400,-22309565.3980
+5,Order line,Detail + product + category (left joins),LineTotal,8845,8845,0,1.0000,63791994.8380,63791994.8380,0.0000
+6,Order line,Detail + ProductVendor (ProductID only),LineTotal,8845,17790,8945,2.0113,63791994.8380,115839961.0330,52047966.1950
+7,Order line,Detail + ProductVendor (ProductID and VendorID),LineTotal,8845,8845,0,1.0000,63791994.8380,63791994.8380,0.0000
+8,Order line,Detail + raw inventory by ProductID,LineTotal,8845,24752,15907,2.7984,63791994.8380,161373810.2340,97581815.3960
+9,Order line,Detail + grouped inventory by ProductID,LineTotal,8845,8845,0,1.0000,63791994.8380,63791994.8380,0.0000
+10,Order line,Detail + raw ProductVendor and inventory by ProductID,LineTotal,8845,50426,41581,5.7011,63791994.8380,296219780.2440,232427785.4060

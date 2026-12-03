@@ -1,0 +1,5 @@
+﻿coverage_group,order_lines,distinct_orders,distinct_products,ordered_line_value
+All purchase lines,8845,4012,265,63791994.8380
+Product has no subcategory,6892,3123,182,22309565.3980
+Product-vendor pair not in current master,0,0,0,0.0000
+Product has no inventory record,0,0,0,0.0000

@@ -1,0 +1,40 @@
+﻿schema_name,table_name,column_name,column_description
+Production,Product,FinishedGoodsFlag,0 = Product is not a salable item. 1 = Product is salable.
+Production,Product,ReorderPoint,Inventory level that triggers a purchase order or work order. 
+Production,Product,SafetyStockLevel,Minimum inventory quantity. 
+Production,Product,SellEndDate,Date the product was no longer available for sale.
+Production,Product,StandardCost,Standard cost of the product.
+Production,ProductInventory,LocationID,Inventory location identification number. Foreign key to Location.LocationID. 
+Production,ProductInventory,ModifiedDate,Date and time the record was last updated.
+Production,ProductInventory,Quantity,Quantity of products in the inventory location.
+Production,TransactionHistory,ActualCost,Product cost.
+Production,TransactionHistory,Quantity,Product quantity.
+Production,TransactionHistory,ReferenceOrderID,"Purchase order, sales order, or work order identification number."
+Production,TransactionHistory,ReferenceOrderLineID,"Line number associated with the purchase order, sales order, or work order."
+Production,TransactionHistory,TransactionType,"W = WorkOrder, S = SalesOrder, P = PurchaseOrder"
+Production,TransactionHistoryArchive,ActualCost,Product cost.
+Production,TransactionHistoryArchive,Quantity,Product quantity.
+Production,TransactionHistoryArchive,ReferenceOrderID,"Purchase order, sales order, or work order identification number."
+Production,TransactionHistoryArchive,ReferenceOrderLineID,"Line number associated with the purchase order, sales order, or work order."
+Production,TransactionHistoryArchive,TransactionType,"W = Work Order, S = Sales Order, P = Purchase Order"
+Production,WorkOrder,OrderQty,Product quantity to build.
+Production,WorkOrder,ScrappedQty,Quantity that failed inspection.
+Production,WorkOrder,ScrapReasonID,Reason for inspection failure.
+Production,WorkOrder,StockedQty,Quantity built and put in inventory.
+Purchasing,ProductVendor,AverageLeadTime,The average span of time (in days) between placing an order with the vendor and receiving the purchased product.
+Purchasing,ProductVendor,LastReceiptCost,The selling price when last purchased.
+Purchasing,ProductVendor,LastReceiptDate,Date the product was last received by the vendor.
+Purchasing,ProductVendor,OnOrderQty,The quantity currently on order.
+Purchasing,ProductVendor,StandardPrice,The vendor's usual selling price.
+Purchasing,PurchaseOrderDetail,DueDate,Date the product is expected to be received.
+Purchasing,PurchaseOrderDetail,LineTotal,Per product subtotal. Computed as OrderQty * UnitPrice.
+Purchasing,PurchaseOrderDetail,OrderQty,Quantity ordered.
+Purchasing,PurchaseOrderDetail,ReceivedQty,Quantity actually received from the vendor.
+Purchasing,PurchaseOrderDetail,RejectedQty,Quantity rejected during inspection.
+Purchasing,PurchaseOrderDetail,StockedQty,Quantity accepted into inventory. Computed as ReceivedQty - RejectedQty.
+Purchasing,PurchaseOrderDetail,UnitPrice,Vendor's selling price of a single product.
+Purchasing,PurchaseOrderHeader,OrderDate,Purchase order creation date.
+Purchasing,PurchaseOrderHeader,ShipDate,Estimated shipment date from the vendor.
+Purchasing,PurchaseOrderHeader,Status,Order current status. 1 = Pending; 2 = Approved; 3 = Rejected; 4 = Complete
+Purchasing,PurchaseOrderHeader,SubTotal,Purchase order subtotal. Computed as SUM(PurchaseOrderDetail.LineTotal)for the appropriate PurchaseOrderID.
+Purchasing,PurchaseOrderHeader,TotalDue,Total due to vendor. Computed as Subtotal + TaxAmt + Freight.
