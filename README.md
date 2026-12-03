@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_02_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_03_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,9 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first two stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks and 16 exported reports**. The initial inspection establishes the scope of the dataset, while the quality assessment tests keys, relationships, dates, numeric ranges and financial calculations. The main joins and all five reconciliation checks passed. Seven purchase order lines have a due date earlier than the order date; missing product attributes and the meaning of recorded stock thresholds also need care in the later analysis.
+The first three stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests and 23 exported reports**. The database inspection and quality assessment establish the scope and consistency of the source data. The relationship assessment then tests how different joins affect the number of records and the recorded purchase amounts. Five figures illustrate the results.
+
+One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
 ## Results
 
@@ -38,6 +40,10 @@ The first two stages are complete. They cover **12 source tables, 117 columns, 8
 | Are there date exceptions? | **7 of 8,845 lines (0.08%)** have a due date before the associated order date. | [Date checks](reports/tables/02_date_checks.csv) |
 | How often does a line record a receipt shortfall or a rejection? | **380 lines (4.30%)** received fewer units than ordered; **563 lines (6.37%)** have a positive rejected quantity. | [Operational observations](reports/tables/02_business_review.csv) |
 | How complete are product classification and inventory coverage? | **295 of 504 products** have a subcategory, while **432 of 504** have at least one inventory record. | [Missing values](reports/tables/02_missing_values.csv) · [Operational observations](reports/tables/02_business_review.csv) |
+| Can raw joins change purchasing totals? | Joining both raw product-vendor and inventory records raises the line count from 8,845 to **50,426 (5.70×)** and the line value from $63.79M to $296.22M. | [Join impact](reports/tables/03_join_impact.csv) |
+| What happens when unclassified products are dropped? | An inner category join removes **6,892 lines (77.92%)** and $22.31M in ordered line value. | [Join coverage](reports/tables/03_line_join_coverage.csv) |
+| Are the declared foreign keys active? | All **19 declared foreign keys** from the selected tables are enabled and trusted: 11 within the project scope and eight to other tables. | [Foreign keys](reports/tables/03_foreign_keys.csv) |
+| How many suppliers and products have recorded purchase activity? | **86 of 104 vendors** and **265 of 504 products** appear in purchase orders or lines. | [Relationship cardinality](reports/tables/03_relationship_cardinality.csv) |
 
 ### Database coverage and initial checks
 
@@ -266,6 +272,167 @@ Every product has a recorded reorder point lower than its safety stock level. Ra
 
 [Operational observations](reports/tables/02_business_review.csv)
 
+### Table relationships and join integrity
+
+The third stage examines how the source tables connect and how their grain affects financial and operational analysis. It extracts declared keys from SQL Server, profiles 12 parent-to-child paths and compares ten alternative joins against their original row counts and amounts. All queries are read-only.
+
+#### Primary keys and foreign keys
+
+All 12 selected tables have a declared primary key: nine use a single column and three use a composite key.
+
+| Table | Composite primary key | Grain |
+|:--|:--|:--|
+| PurchaseOrderDetail | PurchaseOrderID, PurchaseOrderDetailID | One item line within an order |
+| ProductVendor | ProductID, BusinessEntityID | One product-vendor association |
+| ProductInventory | ProductID, LocationID | One product-location association |
+
+The foreign-key report contains 19 declared constraints originating in the selected tables. Eleven reference tables within the project scope and eight reference tables outside it. All 19 are enabled and trusted. The archived transaction table is an exception to the declared relationship pattern: its product references were checked against the product master in stage 02, but the archive-to-product link is not a declared foreign key in the extracted metadata.
+
+![Table relationships showing 12 selected tables and their parent-to-child paths](assets/figures/03_table_relationships.png)
+
+[Primary keys](reports/tables/03_primary_keys.csv) · [Foreign keys](reports/tables/03_foreign_keys.csv)
+
+#### Relationship cardinality
+
+The following profile measures actual data coverage rather than relying only on schema definitions. Parent records without children are included in the parent counts.
+
+| Parent → Child | Parents | Parents without children | Parents with multiple children | Maximum children per parent |
+|:--|--:|--:|--:|--:|
+| ProductCategory → ProductSubcategory | 4 | 0 | 4 | 14 |
+| ProductSubcategory → Product | 37 | 0 | 28 | 43 |
+| Vendor → PurchaseOrderHeader | 104 | 18 | 82 | 51 |
+| PurchaseOrderHeader → PurchaseOrderDetail | 4,012 | 0 | 2,362 | 30 |
+| Vendor → ProductVendor | 104 | 18 | 57 | 30 |
+| Product → ProductVendor | 504 | 239 | 152 | 3 |
+| Product → PurchaseOrderDetail | 504 | 239 | 213 | 130 |
+| Product → ProductInventory | 504 | 72 | 378 | 6 |
+| Location → ProductInventory | 14 | 0 | 14 | 251 |
+| Product → TransactionHistory | 504 | 63 | 438 | 4,187 |
+| Product → TransactionHistoryArchive | 504 | 7 | 473 | 1,034 |
+| Product → WorkOrder | 504 | 266 | 238 | 1,105 |
+
+Of the 504 products, 265 have purchase lines and 152 have multiple vendor associations. A further 378 have inventory records at more than one location. Eighty-six vendors have at least one purchase order. The absence of purchasing activity does not establish that a vendor or product is inactive.
+
+Every purchase order has at least one line: 1,650 orders have exactly one line and 2,362 have multiple lines. The largest order contains 30 lines, making it particularly important to keep the order and line grains separate.
+
+[Relationship cardinality](reports/tables/03_relationship_cardinality.csv)
+
+#### Join impact on record counts
+
+Referential integrity alone does not guarantee a safe analytical join. A one-to-many relationship can create additional rows even when every foreign key is valid. An inner join can also remove eligible records when a dimension attribute is optional.
+
+| Join strategy | Before | After | Row change | Result |
+|:--|--:|--:|--:|:--|
+| Header + raw order detail | 4,012 | 8,845 | +120.46% | Header grain lost |
+| Header + grouped order detail | 4,012 | 4,012 | 0.00% | Preserved |
+| Detail + header + vendor + product | 8,845 | 8,845 | 0.00% | Preserved |
+| Detail + category (inner joins) | 8,845 | 1,953 | −77.92% | Unclassified lines removed |
+| Detail + category (left joins) | 8,845 | 8,845 | 0.00% | Preserved |
+| Detail + ProductVendor (ProductID only) | 8,845 | 17,790 | +101.13% | Fan-out |
+| Detail + ProductVendor (product and vendor) | 8,845 | 8,845 | 0.00% | Preserved |
+| Detail + raw inventory | 8,845 | 24,752 | +179.84% | Fan-out |
+| Detail + product-level inventory summary | 8,845 | 8,845 | 0.00% | Preserved |
+| Detail + raw ProductVendor and raw inventory | 8,845 | 50,426 | +470.11% | Compounded fan-out |
+
+![Order-line counts after alternative joins](assets/figures/03_join_row_impact.png)
+
+Five of the ten tested join strategies preserve the intended grain and amount. The other five either remove valid records or multiply existing ones. The dashed line in the figure marks the expected order-line count of 8,845.
+
+[Join impact tests](reports/tables/03_join_impact.csv)
+
+#### Financial consequences of incorrect joins
+
+The order-header tests sum `TotalDue`, whereas the order-line tests sum `LineTotal`. These measures have different grains and include different components; they are compared within their own groups, not added together.
+
+| Join strategy | Correct amount | Amount after join | Amount change |
+|:--|--:|--:|--:|
+| Header + raw order detail (TotalDue) | $70,479,332.64 | $180,741,104.49 | +156.45% |
+| Header + grouped order detail (TotalDue) | $70,479,332.64 | $70,479,332.64 | 0.00% |
+| Detail + category, inner joins (LineTotal) | $63,791,994.84 | $41,482,429.44 | −34.97% |
+| Detail + raw ProductVendor (LineTotal) | $63,791,994.84 | $115,839,961.03 | +81.59% |
+| Detail + raw inventory (LineTotal) | $63,791,994.84 | $161,373,810.23 | +152.97% |
+| Detail + both raw tables (LineTotal) | $63,791,994.84 | $296,219,780.24 | +364.35% |
+
+![Financial impact of incorrect joins at order and order-line grain](assets/figures/03_join_amount_impact.png)
+
+Summing repeated header totals after joining the raw order detail table adds $110.26 million to the reported `TotalDue`. Joining both raw product-vendor and inventory records to purchase lines is even more damaging: it adds **$232,427,785.41** to the line value and creates 41,581 additional rows. The correctly grouped or keyed joins return the original financial totals.
+
+All amounts in these tests include every order status. They demonstrate the effect of join design and should not be interpreted as completed purchases, actual payments or financial losses.
+
+[Join impact tests](reports/tables/03_join_impact.csv)
+
+#### Product classification and join coverage
+
+| Coverage group | Purchase lines | Distinct orders | Distinct products | Ordered line value |
+|:--|--:|--:|--:|--:|
+| All purchase lines | 8,845 | 4,012 | 265 | $63,791,994.84 |
+| Product without a subcategory | 6,892 | 3,123 | 182 | $22,309,565.40 |
+| Product-vendor pair missing from current master | 0 | 0 | 0 | $0.00 |
+| Purchased product without an inventory record | 0 | 0 | 0 | $0.00 |
+
+![Share of purchase lines and ordered value associated with unclassified products](assets/figures/03_classification_coverage.png)
+
+Although 41.47% of all product master records lack a subcategory, those products represent 77.92% of purchase lines and 34.97% of ordered line value. An inner join would therefore remove a substantial part of the purchasing history. Category fields will be joined using left joins, with missing classifications displayed as **Unclassified** while retaining the original null keys.
+
+Every purchase line matches a product-vendor pair in the current master, and all 265 purchased products have at least one inventory record. This confirms join coverage at the time of the source snapshot; it does not prove that the supplier relationship or stock quantity was the same when each historical purchase occurred. The 72 master products without inventory records must still be retained in product-level analyses.
+
+[Line join coverage](reports/tables/03_line_join_coverage.csv)
+
+#### Product-level join fan-out
+
+Fan-out occurs when multiple records match the same base record. Joining a purchase line to all vendors for a product and then to all inventory locations multiplies both sets of matches.
+
+| Product | Purchase lines | Vendor records | Inventory records | Rows after both raw joins |
+|:--|--:|--:|--:|--:|
+| HL Crankarm | 130 | 3 | 3 | 1,170 |
+| Chainring Bolts | 125 | 3 | 3 | 1,125 |
+| Chainring Nut | 125 | 3 | 3 | 1,125 |
+| Chainring | 124 | 3 | 3 | 1,116 |
+| LL Spindle/Axle | 102 | 2 | 3 | 612 |
+
+![Product-level example of join fan-out and the five largest projected row counts](assets/figures/03_product_fanout.png)
+
+For HL Crankarm (ProductID 319), the raw join creates nine records for each original purchase line: 130 × 3 × 3 = 1,170 rows. The other products follow the same multiplication principle. Across all 504 master products, the projected counts of 17,790, 24,752 and 50,426 match the direct vendor, inventory and combined join tests exactly.
+
+The product-vendor join must use both `ProductID` and the order header's `VendorID` (matching `ProductVendor.BusinessEntityID`). Inventory must be aggregated to the product level before it is attached to product-level measures. Even aggregated stock should not be summed after it has been repeated across purchase lines.
+
+[Product fan-out report](reports/tables/03_product_fanout.csv)
+
+#### Source column definitions
+
+The assessment retrieves descriptions for 39 columns directly from the database's extended properties. These definitions clarify several business metrics:
+
+| Field | Source meaning | Analytical treatment |
+|:--|:--|:--|
+| PurchaseOrderHeader.ShipDate | Estimated shipment date from the vendor | Scheduled shipment interval, not actual delivery |
+| PurchaseOrderDetail.DueDate | Expected receipt date | Planned order-to-due-date interval |
+| ProductVendor.AverageLeadTime | Recorded average days from order placement to receipt | Supplier master attribute, not a measured lead time for each order |
+| ProductVendor.StandardPrice | Usual selling price from the vendor | Reference price; not necessarily the historical price at the order date |
+| PurchaseOrderDetail.ReceivedQty | Quantity actually received | Receipt volume |
+| PurchaseOrderDetail.RejectedQty | Quantity rejected during inspection | Rejection measure using eligible received units |
+| PurchaseOrderDetail.StockedQty | Received quantity less rejected quantity | Accepted units |
+| Product.ReorderPoint | Inventory level triggering purchase or work order | Product-level replenishment threshold |
+| Product.SafetyStockLevel | Minimum inventory quantity | Product-level safety threshold |
+| ProductInventory.ModifiedDate | Last record update time | Not a series of historical stock balances |
+| TransactionHistory.TransactionType | P = PurchaseOrder, S = SalesOrder, W = WorkOrder | Separate business activities before calculating flows |
+| TransactionHistory.ReferenceOrderID | Related purchase, sales or work order ID | Interpret in the context of transaction type |
+
+An estimated shipment date cannot establish whether a supplier met a receipt deadline. Actual on-time delivery and per-order receipt lead time require receipt timestamps that have not been established in the selected purchasing tables.
+
+[Source column definitions](reports/tables/03_column_definitions.csv)
+
+#### Rules for the preparation stage
+
+| Analytical dataset | Grain | Join and aggregation rule |
+|:--|:--|:--|
+| Purchase orders | One order | Keep TotalDue at order grain; aggregate line quantities separately before attaching them |
+| Purchase order lines | One order line | Join header, vendor and product on their keys; left join optional classification |
+| Supplier master | One vendor | Use BusinessEntityID; count product relationships separately |
+| Product master | One product | Retain all products and use left joins for optional category attributes |
+| Inventory summary | One product | Aggregate location rows by ProductID; preserve missing-stock coverage separately |
+
+These rules are based on the observed join tests. The next stage will build the prepared analytical datasets and check that their row counts, keys and applicable amounts reconcile with the source.
+
 ## Business questions
 
 | Area | Question |
@@ -280,7 +447,7 @@ Every product has a recorded reorder point lower than its safety stock level. Ra
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
-### Business implications of the initial inspection and quality assessment
+### Business implications of the inspection, quality and relationship assessments
 
 | Observation | Implication for the analysis |
 |:--|:--|
@@ -294,20 +461,24 @@ Every product has a recorded reorder point lower than its safety stock level. Ra
 | 380 lines show receipt shortfalls and 563 contain rejected units. | Segment by supplier, volume and order status before interpreting supplier performance. |
 | 72 products have no inventory record. | Separate missing stock coverage from recorded zero quantity and measured stock risk. |
 | Reorder points are below safety stock levels for all products. | Use the recorded thresholds separately and document their overlap. |
+| Joining both raw product-vendor and inventory tables by product alone adds 41,581 rows. | Correct the join keys and grain before measuring procurement spend. |
+| 77.92% of lines have no product subcategory. | Preserve the $22.31M of ordered line value associated with unclassified products. |
+| The source defines ShipDate as estimated shipment. | Do not report the difference between shipment and due dates as actual delivery punctuality. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
 ## Definitions and limitations
 
 - **Purchase spend:** ordered line value and header totals describe purchase commitments recorded in the source. They do not establish paid expenditure or cash flow. Tax and freight are kept separate from line amounts when required by the metric.
-- **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows.
+- **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows. The ten join-impact tests show why row counts and amount reconciliation are both needed.
+- **Master data:** product-vendor associations, reference prices and inventory quantities describe the available source records. Joining them to historical purchases does not establish their historical values or effective dates.
 - **Receipt and quality measures:** ordered, received, rejected and stocked quantities measure different outcomes. A received-unit rejection rate should use received units as its denominator and handle zero-receipt cases explicitly.
-- **Lead time:** purchase and scheduled dates can support interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Neither establishes actual delivery punctuality without reliable receipt timestamps.
+- **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
 - **Missing values:** the project retains optional and inapplicable values. Products without a subcategory are included as unclassified, not discarded. A missing inventory record and a missing on-order quantity are distinct from an explicitly recorded zero.
 - **Date exceptions:** seven order lines have a due date earlier than the order date. They remain eligible for financial measures when the applicable order-status criteria are met, but not for valid order-to-due-date intervals.
-- **Coverage and quality:** 81 checks have been completed, including uniqueness, selected relationships and reconciliation on the full source tables. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality. The transaction-type meanings and quantity definitions still need to be established before historical flow metrics are calculated.
+- **Coverage and quality:** 81 checks have been completed, including uniqueness, selected relationships and reconciliation on the full source tables. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality. The stage 03 metadata identifies transaction types P (purchase), S (sales) and W (work order); the directions and treatment of their quantities still need to be verified before historical flow metrics are calculated.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
 ## Dataset
@@ -351,7 +522,7 @@ flowchart TD
     P -->|"ProductID"| W["Work Order"]
 ```
 
-The diagram shows the main join paths used in the project. The quality assessment confirms there are no orphan rows along the checked relationships, but this is not yet a complete inventory of declared foreign key constraints. Product-vendor relationships and product inventory each contain multiple rows per product, so joining them directly to order lines can multiply quantities and spend.
+The diagram shows the main join paths used in the project. Stage 03 extracts the declared foreign key inventory for these source tables and checks observed cardinality. The archive-to-product connection is logical rather than a declared foreign key. Product-vendor and inventory tables each contain multiple records per product; the verified join strategies above preserve the intended grain.
 
 ## Script guide
 
@@ -361,6 +532,9 @@ The diagram shows the main join paths used in the project. The quality assessmen
 | [01_export_data_understanding.py](scripts/01_export_data_understanding.py) | Connect with pyodbc, execute a SQL batch, read multiple result sets and export CSV reports | SQL script + AdventureWorks2022 | [Table inventory](reports/tables/01_table_inventory.csv) · [Column profile](reports/tables/01_column_profile.csv) · [Date coverage](reports/tables/01_date_coverage.csv) |
 | [02_data_quality.sql](sql/02_data_quality.sql) | Profile actual nulls, use GROUP BY and HAVING for composite keys, check joins and date ranges, reconcile amounts | AdventureWorks2022 | Seven SQL result sets covering 81 checks |
 | [02_export_data_quality.py](scripts/02_export_data_quality.py) | Export quality checks to CSV and distinguish checks with findings from counts of affected records | SQL script + AdventureWorks2022 | [Quality reports](reports/tables/02_business_review.csv) · [Date checks](reports/tables/02_date_checks.csv) · [Reconciliation](reports/tables/02_reconciliation_checks.csv) |
+| [03_table_relationships.sql](sql/03_table_relationships.sql) | Inspect key metadata, profile relationship cardinality, compare joins and test fan-out | AdventureWorks2022 | Seven SQL result sets |
+| [03_export_table_relationships.py](scripts/03_export_table_relationships.py) | Export relationship checks and column definitions to CSV | SQL script + AdventureWorks2022 | [Join impact](reports/tables/03_join_impact.csv) · [Relationship cardinality](reports/tables/03_relationship_cardinality.csv) |
+| [03_plot_relationships.py](scripts/03_plot_relationships.py) | Visualize verified join behavior, missing classification and product fan-out with Matplotlib | Stage 03 CSV reports | Five PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -387,6 +561,28 @@ The diagram shows the main join paths used in the project. The quality assessmen
 | [02_numeric_checks.csv](reports/tables/02_numeric_checks.csv) | Seventeen numeric-range and code checks |
 | [02_reconciliation_checks.csv](reports/tables/02_reconciliation_checks.csv) | Five checks of financial and quantity identities |
 | [02_business_review.csv](reports/tables/02_business_review.csv) | Eleven operational observations, including receipt shortfalls, inventory coverage and archive overlap |
+
+### Stage 03 — Table relationships output files
+
+| Report | Contents |
+|:--|:--|
+| [03_primary_keys.csv](reports/tables/03_primary_keys.csv) | Declared primary key columns and their positions |
+| [03_foreign_keys.csv](reports/tables/03_foreign_keys.csv) | Declared foreign keys, parent/child columns and constraint status |
+| [03_relationship_cardinality.csv](reports/tables/03_relationship_cardinality.csv) | Observed coverage and child counts for 12 parent-to-child paths |
+| [03_join_impact.csv](reports/tables/03_join_impact.csv) | Ten join comparisons at order and order-line grain |
+| [03_line_join_coverage.csv](reports/tables/03_line_join_coverage.csv) | Purchase-line coverage for category, product-vendor and inventory joins |
+| [03_product_fanout.csv](reports/tables/03_product_fanout.csv) | Product-level vendor, inventory and purchase-line counts with projected fan-out |
+| [03_column_definitions.csv](reports/tables/03_column_definitions.csv) | Source descriptions for 39 selected columns |
+
+### Stage 03 — Figures
+
+| Figure | Purpose |
+|:--|:--|
+| [03_table_relationships.png](assets/figures/03_table_relationships.png) | Main parent-to-child relationships and source table counts |
+| [03_join_row_impact.png](assets/figures/03_join_row_impact.png) | Row retention and multiplication by join strategy |
+| [03_join_amount_impact.png](assets/figures/03_join_amount_impact.png) | Financial distortion at both order and order-line grain |
+| [03_classification_coverage.png](assets/figures/03_classification_coverage.png) | Unclassified share of purchase lines and ordered value |
+| [03_product_fanout.png](assets/figures/03_product_fanout.png) | Worked example of compounded joins and the five largest fan-outs |
 
 ## Run locally
 
@@ -437,6 +633,12 @@ python scripts/02_export_data_quality.py
 
 The Python script executes `sql/02_data_quality.sql` and exports the seven quality reports to `reports/tables/`. The query can also be executed directly from SSMS or DataGrip using the AdventureWorks2022 database. The source remains read-only. Check the findings CSVs before joining tables or deciding how to handle missing values.
 
+### 5. Inspect relationships and generate figures
+
+Use the same database connection settings in `scripts/03_export_table_relationships.py`. Run the file in PyCharm to export all seven stage 03 reports. The SQL script reads key metadata and source tables without modifying them.
+
+After the reports have been generated, run `scripts/03_plot_relationships.py` in PyCharm. This script reads the CSV reports and saves five PNG figures to `assets/figures/`. It does not need a database connection. The plotting dependencies are already listed in `requirements.txt`.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -446,7 +648,7 @@ The Python script executes `sql/02_data_quality.sql` and exports the seven quali
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Analysis charts and dashboard previews, added as the analysis progresses |
+| `assets/figures/` | Five stage 03 analysis figures; subsequent charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
