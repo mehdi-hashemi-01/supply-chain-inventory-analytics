@@ -1,0 +1,6 @@
+﻿dataset,source_rows,prepared_rows,matched_keys,missing_source_keys,unexpected_prepared_keys,source_missing_key_rows,source_duplicate_key_rows,prepared_missing_key_rows,prepared_duplicate_key_rows,missing_columns,extra_columns,malformed_csv_issues,mismatched_rows,mismatched_values,status
+purchase_orders.csv,4012,4012,4012,0,0,0,0,0,0,0,0,0,0,0,PASS
+purchase_order_lines.csv,8845,8845,8845,0,0,0,0,0,0,0,0,0,0,0,PASS
+suppliers.csv,104,104,104,0,0,0,0,0,0,0,0,0,0,0,PASS
+products.csv,504,504,504,0,0,0,0,0,0,0,0,0,0,0,PASS
+inventory_summary.csv,504,504,504,0,0,0,0,0,0,0,0,0,0,0,PASS

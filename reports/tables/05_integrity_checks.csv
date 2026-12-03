@@ -1,0 +1,18 @@
+﻿check,checked_rows,issue_count,status
+Orders reference supplier master,4012,0,PASS
+Lines reference order header,8845,0,PASS
+Lines reference supplier master,8845,0,PASS
+Lines reference product master,8845,0,PASS
+Inventory references product master,504,0,PASS
+Every product has inventory summary row,504,0,PASS
+Order vendor name matches supplier,4012,0,PASS
+"Line vendor, status and dates match order",8845,0,PASS
+Line product and classification match master,8845,0,PASS
+Inventory attributes match product master,504,0,PASS
+Order quantities and line value match detail,4012,0,PASS
+Header subtotal equals grouped line value,4012,0,PASS
+Header total equals subtotal plus tax and freight,4012,0,PASS
+Line total equals ordered quantity times price,8845,0,PASS
+Stocked quantity equals received minus rejected,8845,0,PASS
+Missing inventory is distinct from recorded zero,504,0,PASS
+Invalid due dates have no planned interval,8845,0,PASS

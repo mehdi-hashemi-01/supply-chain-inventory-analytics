@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_04_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_05_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first four stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets and 25 exported reports**. The initial inspection and quality assessment establish the scope and consistency of the source. The relationship assessment tests how different joins affect record counts and financial totals. The preparation stage uses those findings to build a repeatable, read-only extraction of purchasing, supplier, product and inventory data. All five prepared datasets passed the initial row-count and key checks.
+The first five stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets and 29 exported reports**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -47,6 +47,10 @@ One of the most important findings is that joining order lines directly to both 
 | Did the prepared datasets preserve the intended grain? | **5 of 5 passed** the row-count and key checks; 13,969 rows across the five exports, with no missing or duplicate keys. | [Preparation summary](reports/tables/04_preparation_summary.csv) |
 | Did preparation preserve the financial control totals? | The order total of **$70.48M** and line value of **$63.79M** match the stage 03 baseline exactly. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
 | How many products have recorded zero stock? | **4 of 432** covered products (0.93%) have zero recorded quantity; 72 products have no inventory record. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
+| Have the prepared files been reconciled independently? | **13,969 matched keys**, 428,767 compared field values, no discrepancies, and 94 control totals and 17 integrity checks passed. | [Reconciliation summary](reports/tables/05_reconciliation_summary.csv) · [Integrity checks](reports/tables/05_integrity_checks.csv) |
+| How much ordered value is associated with completed orders? | **$56.82M** in line value and **$62.79M** in header total due across 3,689 completed orders. | [Control totals](reports/tables/05_control_totals.csv) |
+| Does order status change the recorded rejection rate? | **3.12%** across all received units versus **1.19%** for completed orders; rejected-status orders account for 64.30% of rejected units. | [Control totals](reports/tables/05_control_totals.csv) |
+| What is the recorded inventory estimate? | **335,974 recorded units** across covered products, valued at **$20.09M** using standard cost. This is not a verified accounting balance. | [Control totals](reports/tables/05_control_totals.csv) |
 
 ### Database coverage and initial checks
 
@@ -463,7 +467,7 @@ The order export aggregates line quantities before joining them to header record
 | TotalDue, all order statuses | $70,479,332.6383 | $70,479,332.6383 | $0.0000 |
 | LineTotal, all order statuses | $63,791,994.8380 | $63,791,994.8380 | $0.0000 |
 
-Both control totals match exactly at the source's four-decimal precision. This is consistent with the join-impact findings and provides a useful check against fan-out or omitted purchase lines. It does not replace the per-key and quantity reconciliation planned for stage 05. These totals count all order statuses and are neither actual payments nor completed-order spend.
+Both control totals match exactly at the source's four-decimal precision. This is consistent with the join-impact findings and provides a useful check against fan-out or omitted purchase lines. The independent per-key and quantity reconciliation was subsequently completed in stage 05. These totals count all order statuses and are neither actual payments nor completed-order spend.
 
 #### Coverage and preparation decisions
 
@@ -502,7 +506,114 @@ For the other 72 products, stock quantity and estimated inventory value remain n
 
 #### Preparation outcome
 
-The five exports provide the inputs for the next reconciliation stage. All preliminary checks passed and the financial control totals match the earlier reports. Detailed source-to-export comparisons, including keys, per-order amounts, quantities and inventory by product, are still required before treating the prepared datasets as fully reconciled.
+The five exports passed the initial preparation checks. Stage 05 independently reconciles them to the source at the row and field level, in addition to the aggregate checks below.
+
+### Source-to-export reconciliation and validation
+
+The fifth stage independently validates the prepared CSV files against the original database. Instead of rerunning the stage 04 joins, the SQL query reads eight raw source tables. Python reconstructs the expected classifications, date features, grouped order quantities, supplier associations and inventory balances, then compares them to the existing exports. Neither the database nor the prepared files are modified.
+
+#### Key and field reconciliation
+
+| Dataset | Source rows | Matched keys | Compared fields per row | Compared field values | Mismatched values |
+|:--|--:|--:|--:|--:|--:|
+| purchase_orders.csv | 4,012 | 4,012 | 24 | 96,288 | 0 |
+| purchase_order_lines.csv | 8,845 | 8,845 | 35 | 309,575 | 0 |
+| suppliers.csv | 104 | 104 | 7 | 728 | 0 |
+| products.csv | 504 | 504 | 27 | 13,608 | 0 |
+| inventory_summary.csv | 504 | 504 | 17 | 8,568 | 0 |
+| **Total** | **13,969** | **13,969** | | **428,767** | **0** |
+
+All five datasets passed. No source keys are missing, no unexpected keys are present and neither the reconstructed records nor the prepared files contain missing or duplicate key rows. No columns are missing or additional, no malformed CSV issues were found and no field values differ. The discrepancy file contains its header only.
+
+These field comparisons include the keys and nullable fields. The total row count is the sum of the five file sizes, not a count of unique business events. Reconciliation supports the consistency of the prepared data with the selected source and transformation rules, not the completeness of the underlying operational history.
+
+[Reconciliation summary](reports/tables/05_reconciliation_summary.csv) · [Row differences](reports/tables/05_row_differences.csv)
+
+#### Financial control totals
+
+All 94 aggregate comparisons passed. Costs, order counts and quantities were checked for each order status as well as across all order statuses. Financial comparisons use decimal arithmetic at the recorded four-decimal precision.
+
+| Measure | Source | Prepared | Difference |
+|:--|--:|--:|--:|
+| Purchase orders | 4,012 | 4,012 | 0 |
+| Purchase lines | 8,845 | 8,845 | 0 |
+| Subtotal / ordered line value | $63,791,994.8380 | $63,791,994.8380 | $0.0000 |
+| Tax amount | $5,103,359.5740 | $5,103,359.5740 | $0.0000 |
+| Freight | $1,583,978.2263 | $1,583,978.2263 | $0.0000 |
+| Total due | $70,479,332.6383 | $70,479,332.6383 | $0.0000 |
+
+| Order status | Orders | Lines | Ordered line value | Total due |
+|:--|--:|--:|--:|--:|
+| Pending | 225 | 477 | $3,505,773.4680 | $3,873,879.6844 |
+| Approved | 12 | 57 | $2,164,338.9150 | $2,380,772.8065 |
+| Rejected | 86 | 142 | $1,301,825.9205 | $1,438,517.6426 |
+| Complete | 3,689 | 8,169 | $56,820,056.5345 | $62,786,162.5048 |
+| **All statuses** | **4,012** | **8,845** | **$63,791,994.8380** | **$70,479,332.6383** |
+
+Completed orders represent 91.95% of the recorded order count and 89.08% of the total due. Their ordered line value and header total are different measures because the latter includes tax and freight. Neither should be described as actual cash payments. The later purchasing KPI analysis will distinguish completed orders from the wider order population explicitly.
+
+[Control totals](reports/tables/05_control_totals.csv)
+
+#### Quantity reconciliation and receipt outcomes
+
+| Order status | Ordered | Received | Rejected units | Stocked units |
+|:--|--:|--:|--:|--:|
+| Pending | 125,801 | 124,537 | 1,510 | 123,027 |
+| Approved | 96,255 | 95,965 | 0 | 95,965 |
+| Rejected | 46,747 | 46,746 | 46,745 | 1 |
+| Complete | 2,079,834 | 2,060,051 | 24,445 | 2,035,606 |
+| **All statuses** | **2,348,637** | **2,327,299** | **72,700** | **2,254,599** |
+
+The prepared orders and lines both reproduce these source quantity totals. Across all statuses, the recorded receipt quantity is 21,338 units below the ordered quantity. On completed orders, the difference is 19,783 units. These are aggregate item quantities as recorded in the source; they are not physical weights or volumes.
+
+A useful finding is the difference between line-level rejection incidence (6.37% of lines in stage 02) and the received-unit rejection rate. The denominator for the latter is the summed received quantity, not the number of lines or orders.
+
+| Measure | All order statuses | Completed orders |
+|:--|--:|--:|
+| Received units / ordered units | 99.09% | 99.05% |
+| Rejected units / received units | 3.12% | 1.19% |
+| Accepted units / received units | 96.88% | 98.81% |
+| Accepted units / ordered units | 96.00% | 97.87% |
+
+![Recorded rejection quantities and received-unit rejection rates by order status](assets/figures/05_rejection_by_order_status.png)
+
+Only 86 orders have rejected status, but those orders account for 46,745 of the 72,700 rejected units (**64.30%**). In that group, almost every recorded received unit was rejected during inspection. Filtering by completed status reduces the observed received-unit rejection rate from 3.12% to 1.19%. This demonstrates why the order population must be defined before interpreting supplier-quality KPIs. It does not establish an independent measure of overall supplier performance or a causal explanation for the rejected order status.
+
+[Control totals](reports/tables/05_control_totals.csv)
+
+#### Inventory and master-data reconciliation
+
+| Measure | Source | Prepared | Difference |
+|:--|--:|--:|--:|
+| Vendors | 104 | 104 | 0 |
+| Products | 504 | 504 | 0 |
+| Product-vendor associations (by supplier) | 460 | 460 | 0 |
+| Product-vendor associations (by product) | 460 | 460 | 0 |
+| Product-level inventory rows | 504 | 504 | 0 |
+| Location-level inventory records represented | 1,069 | 1,069 | 0 |
+| Products with inventory records | 432 | 432 | 0 |
+| Recorded stock quantity | 335,974 | 335,974 | 0 |
+| Estimated stock value at standard cost | $20,092,679.1712 | $20,092,679.1712 | $0.0000 |
+
+The inventory quantity and estimated value reconcile at product level as well as in aggregate. The valuation includes recorded inventory quantities multiplied by the product's standard cost and excludes the 72 products without inventory records. The four products with recorded zero quantity contribute zero stock value rather than being classified as missing. Summing location records is necessary to reconcile the stock quantity, but aggregating the value does not establish an accounting balance or the amount of excess stock.
+
+#### Cross-file integrity and business-rule checks
+
+All 17 integrity checks passed with zero issues across 92,836 row-check evaluations. The same record may be evaluated by several rules.
+
+| Check group | Checks | Result |
+|:--|--:|:--|
+| References between orders, lines, suppliers, products and inventory | 6 | 6 passed |
+| Names, classification, header attributes and product attributes | 4 | 4 passed |
+| Header and line quantity/financial identities | 5 | 5 passed |
+| Missing-inventory and invalid-date handling | 2 | 2 passed |
+| **Total** | **17** | **17 passed** |
+
+All order lines link to their order, supplier and product. Vendor names, product attributes, status labels and dates agree across the relevant exports. The order-level aggregates match their line-level quantities and financial values. The checks also confirm that missing inventory is kept distinct from zero stock, and that all seven invalid due-date sequences retain their original dates while leaving the derived planned interval null.
+
+[Integrity checks](reports/tables/05_integrity_checks.csv)
+
+The five prepared datasets, 94 control totals and 17 cross-file checks are now reconciled against the selected source and rules. This completes the data foundation for procurement KPI analysis. The known source limitations remain relevant, including incomplete classification, planned rather than actual shipment information, and inventory available only as recorded stock balances.
 
 ## Business questions
 
@@ -518,7 +629,7 @@ The five exports provide the inputs for the next reconciliation stage. All preli
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
-### Business implications of the inspection, quality, relationship and preparation stages
+### Business implications of the data foundation stages
 
 | Observation | Implication for the analysis |
 |:--|:--|
@@ -536,14 +647,16 @@ The five exports provide the inputs for the next reconciliation stage. All preli
 | 77.92% of lines have no product subcategory. | Preserve the $22.31M of ordered line value associated with unclassified products. |
 | The source defines ShipDate as estimated shipment. | Do not report the difference between shipment and due dates as actual delivery punctuality. |
 | Four products have recorded zero stock, while 72 have no stock record. | Use distinct coverage and zero-stock flags; do not impute missing quantities as zero. |
-| Five prepared datasets passed initial grain checks and both financial control totals match. | Proceed to detailed reconciliation before publishing the purchasing and inventory KPIs. |
+| Five prepared datasets passed initial grain checks and both financial control totals match. | Use the independently reconciled exports for KPI analysis while retaining the documented source limitations. |
+| Rejected-status orders account for 64.30% of rejected units. | Report received-unit rejection rates by order status before comparing suppliers. |
+| Inventory reconciles to 335,974 recorded units and $20.09M at standard cost. | Use the covered product population and label estimated valuation separately from actual inventory accounting. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
 ## Definitions and limitations
 
 - **Purchase spend:** ordered line value and header totals describe purchase commitments recorded in the source. They do not establish paid expenditure or cash flow. Tax and freight are kept separate from line amounts when required by the metric.
-- **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows. The ten join-impact tests show why row counts and amount reconciliation are both needed. All five prepared datasets passed their initial row-count and key checks, but those checks alone do not prove row-level equality with the source.
+- **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows. The ten join-impact tests show why row counts and amount reconciliation are both needed. All five prepared datasets passed the initial checks and the independent source-to-export comparison in stage 05. Row-level reconciliation and aggregate controls are reported separately.
 - **Master data:** product-vendor associations, reference prices and inventory quantities describe the available source records. Joining them to historical purchases does not establish their historical values or effective dates.
 - **Receipt and quality measures:** ordered, received, rejected and stocked quantities measure different outcomes. A received-unit rejection rate should use received units as its denominator and handle zero-receipt cases explicitly.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
@@ -611,6 +724,9 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [04_data_preparation.sql](sql/04_data_preparation.sql) | Build separate analytical grains with CTEs, grouped summaries, keyed joins and date features | AdventureWorks2022 | Five datasets and a source row-count result set |
 | [04_export_prepared_data.py](scripts/04_export_prepared_data.py) | Compare source and output counts, validate keys and export prepared CSVs | SQL script + AdventureWorks2022 | [Preparation summary](reports/tables/04_preparation_summary.csv) · [Preparation profile](reports/tables/04_preparation_profile.csv) |
 | [04_plot_preparation.py](scripts/04_plot_preparation.py) | Visualize recorded inventory coverage and distinguish zero from missing stock | Stage 04 profile | [Inventory coverage](assets/figures/04_inventory_coverage.png) |
+| [05_reconciliation_source.sql](sql/05_reconciliation_source.sql) | Extract raw source records independently of the preparation joins | AdventureWorks2022 | Eight source result sets |
+| [05_reconcile_prepared_data.py](scripts/05_reconcile_prepared_data.py) | Compare exact key sets, field values, decimal totals and cross-file rules | Stage 04 datasets + raw source records | [Reconciliation summary](reports/tables/05_reconciliation_summary.csv) · [Control totals](reports/tables/05_control_totals.csv) · [Integrity checks](reports/tables/05_integrity_checks.csv) |
+| [05_plot_reconciliation.py](scripts/05_plot_reconciliation.py) | Compare recorded receipt outcomes by status using reconciled totals | Stage 05 control totals | [Status and rejection comparison](assets/figures/05_rejection_by_order_status.png) |
 
 ### Stage 01 — Data understanding output files
 
@@ -678,6 +794,16 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [04_preparation_profile.csv](reports/tables/04_preparation_profile.csv) | Sixteen preparation metrics, including baseline amounts, null coverage, date flags and recorded zero stock |
 | [04_inventory_coverage.png](assets/figures/04_inventory_coverage.png) | Inventory coverage split into positive stock, recorded zero and missing inventory records |
 
+### Stage 05 — Reconciliation output files
+
+| Report or figure | Contents |
+|:--|:--|
+| [05_reconciliation_summary.csv](reports/tables/05_reconciliation_summary.csv) | Key, schema and row-level comparison status for all five prepared datasets |
+| [05_row_differences.csv](reports/tables/05_row_differences.csv) | Individual mismatched keys, fields and other discrepancies; empty apart from the header when all match |
+| [05_control_totals.csv](reports/tables/05_control_totals.csv) | 94 source-to-export aggregate checks, including status-level amounts and quantities |
+| [05_integrity_checks.csv](reports/tables/05_integrity_checks.csv) | 17 cross-file relationship, calculation and missing-data checks |
+| [05_rejection_by_order_status.png](assets/figures/05_rejection_by_order_status.png) | Recorded rejected units and received-unit rejection rate by order status |
+
 ## Run locally
 
 ### 1. Restore the database
@@ -739,6 +865,12 @@ Run `scripts/04_export_prepared_data.py` in PyCharm using the same SQL Server co
 
 Review the preparation summary before analyzing the exports. The five prepared CSV files remain local; they can be regenerated from the original database. Run `scripts/04_plot_preparation.py` to recreate the inventory coverage figure from the profile report.
 
+### 7. Reconcile the prepared datasets
+
+Run `scripts/05_reconcile_prepared_data.py` in PyCharm after stage 04. It reads the five existing CSV datasets and the raw source records from AdventureWorks2022, independently reconstructs the expected values, and writes four reconciliation reports to `reports/tables/`. The prepared files remain unchanged.
+
+Review all failed checks or individual differences before proceeding to KPI calculations. A successful run reports five datasets, 94 control totals and 17 integrity checks passed, with zero row-difference records. Run `scripts/05_plot_reconciliation.py` to recreate the status-level rejection figure from the reconciled control totals.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -749,7 +881,7 @@ Review the preparation summary before analyzing the exports. The five prepared C
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Five stage 03 figures and one stage 04 inventory coverage figure; subsequent dashboard previews |
+| `assets/figures/` | Seven figures across stages 03–05; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.

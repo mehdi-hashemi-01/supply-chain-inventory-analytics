@@ -1,0 +1,95 @@
+﻿group,metric,source_value,prepared_value,difference,status
+purchase_orders / All statuses,row_count,4012,4012,0,PASS
+purchase_orders / All statuses,subtotal,63791994.8380,63791994.8380,0.0000,PASS
+purchase_orders / All statuses,tax_amount,5103359.5740,5103359.5740,0.0000,PASS
+purchase_orders / All statuses,freight,1583978.2263,1583978.2263,0.0000,PASS
+purchase_orders / All statuses,total_due,70479332.6383,70479332.6383,0.0000,PASS
+purchase_orders / All statuses,line_count,8845,8845,0,PASS
+purchase_orders / All statuses,line_total_sum,63791994.8380,63791994.8380,0.0000,PASS
+purchase_orders / All statuses,ordered_quantity,2348637,2348637,0,PASS
+purchase_orders / All statuses,received_quantity,2327299.00,2327299.00,0.00,PASS
+purchase_orders / All statuses,rejected_quantity,72700.00,72700.00,0.00,PASS
+purchase_orders / All statuses,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+purchase_orders / Pending,row_count,225,225,0,PASS
+purchase_orders / Pending,subtotal,3505773.4680,3505773.4680,0.0000,PASS
+purchase_orders / Pending,tax_amount,280461.8766,280461.8766,0.0000,PASS
+purchase_orders / Pending,freight,87644.3398,87644.3398,0.0000,PASS
+purchase_orders / Pending,total_due,3873879.6844,3873879.6844,0.0000,PASS
+purchase_orders / Pending,line_count,477,477,0,PASS
+purchase_orders / Pending,line_total_sum,3505773.4680,3505773.4680,0.0000,PASS
+purchase_orders / Pending,ordered_quantity,125801,125801,0,PASS
+purchase_orders / Pending,received_quantity,124537.00,124537.00,0.00,PASS
+purchase_orders / Pending,rejected_quantity,1510.00,1510.00,0.00,PASS
+purchase_orders / Pending,stocked_quantity,123027.00,123027.00,0.00,PASS
+purchase_orders / Approved,row_count,12,12,0,PASS
+purchase_orders / Approved,subtotal,2164338.9150,2164338.9150,0.0000,PASS
+purchase_orders / Approved,tax_amount,173147.1132,173147.1132,0.0000,PASS
+purchase_orders / Approved,freight,43286.7783,43286.7783,0.0000,PASS
+purchase_orders / Approved,total_due,2380772.8065,2380772.8065,0.0000,PASS
+purchase_orders / Approved,line_count,57,57,0,PASS
+purchase_orders / Approved,line_total_sum,2164338.9150,2164338.9150,0.0000,PASS
+purchase_orders / Approved,ordered_quantity,96255,96255,0,PASS
+purchase_orders / Approved,received_quantity,95965.00,95965.00,0.00,PASS
+purchase_orders / Approved,rejected_quantity,0.00,0.00,0.00,PASS
+purchase_orders / Approved,stocked_quantity,95965.00,95965.00,0.00,PASS
+purchase_orders / Rejected,row_count,86,86,0,PASS
+purchase_orders / Rejected,subtotal,1301825.9205,1301825.9205,0.0000,PASS
+purchase_orders / Rejected,tax_amount,104146.0729,104146.0729,0.0000,PASS
+purchase_orders / Rejected,freight,32545.6492,32545.6492,0.0000,PASS
+purchase_orders / Rejected,total_due,1438517.6426,1438517.6426,0.0000,PASS
+purchase_orders / Rejected,line_count,142,142,0,PASS
+purchase_orders / Rejected,line_total_sum,1301825.9205,1301825.9205,0.0000,PASS
+purchase_orders / Rejected,ordered_quantity,46747,46747,0,PASS
+purchase_orders / Rejected,received_quantity,46746.00,46746.00,0.00,PASS
+purchase_orders / Rejected,rejected_quantity,46745.00,46745.00,0.00,PASS
+purchase_orders / Rejected,stocked_quantity,1.00,1.00,0.00,PASS
+purchase_orders / Complete,row_count,3689,3689,0,PASS
+purchase_orders / Complete,subtotal,56820056.5345,56820056.5345,0.0000,PASS
+purchase_orders / Complete,tax_amount,4545604.5113,4545604.5113,0.0000,PASS
+purchase_orders / Complete,freight,1420501.4590,1420501.4590,0.0000,PASS
+purchase_orders / Complete,total_due,62786162.5048,62786162.5048,0.0000,PASS
+purchase_orders / Complete,line_count,8169,8169,0,PASS
+purchase_orders / Complete,line_total_sum,56820056.5345,56820056.5345,0.0000,PASS
+purchase_orders / Complete,ordered_quantity,2079834,2079834,0,PASS
+purchase_orders / Complete,received_quantity,2060051.00,2060051.00,0.00,PASS
+purchase_orders / Complete,rejected_quantity,24445.00,24445.00,0.00,PASS
+purchase_orders / Complete,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+purchase_order_lines / All statuses,row_count,8845,8845,0,PASS
+purchase_order_lines / All statuses,line_total,63791994.8380,63791994.8380,0.0000,PASS
+purchase_order_lines / All statuses,ordered_quantity,2348637,2348637,0,PASS
+purchase_order_lines / All statuses,received_quantity,2327299.00,2327299.00,0.00,PASS
+purchase_order_lines / All statuses,rejected_quantity,72700.00,72700.00,0.00,PASS
+purchase_order_lines / All statuses,stocked_quantity,2254599.00,2254599.00,0.00,PASS
+purchase_order_lines / Pending,row_count,477,477,0,PASS
+purchase_order_lines / Pending,line_total,3505773.4680,3505773.4680,0.0000,PASS
+purchase_order_lines / Pending,ordered_quantity,125801,125801,0,PASS
+purchase_order_lines / Pending,received_quantity,124537.00,124537.00,0.00,PASS
+purchase_order_lines / Pending,rejected_quantity,1510.00,1510.00,0.00,PASS
+purchase_order_lines / Pending,stocked_quantity,123027.00,123027.00,0.00,PASS
+purchase_order_lines / Approved,row_count,57,57,0,PASS
+purchase_order_lines / Approved,line_total,2164338.9150,2164338.9150,0.0000,PASS
+purchase_order_lines / Approved,ordered_quantity,96255,96255,0,PASS
+purchase_order_lines / Approved,received_quantity,95965.00,95965.00,0.00,PASS
+purchase_order_lines / Approved,rejected_quantity,0.00,0.00,0.00,PASS
+purchase_order_lines / Approved,stocked_quantity,95965.00,95965.00,0.00,PASS
+purchase_order_lines / Rejected,row_count,142,142,0,PASS
+purchase_order_lines / Rejected,line_total,1301825.9205,1301825.9205,0.0000,PASS
+purchase_order_lines / Rejected,ordered_quantity,46747,46747,0,PASS
+purchase_order_lines / Rejected,received_quantity,46746.00,46746.00,0.00,PASS
+purchase_order_lines / Rejected,rejected_quantity,46745.00,46745.00,0.00,PASS
+purchase_order_lines / Rejected,stocked_quantity,1.00,1.00,0.00,PASS
+purchase_order_lines / Complete,row_count,8169,8169,0,PASS
+purchase_order_lines / Complete,line_total,56820056.5345,56820056.5345,0.0000,PASS
+purchase_order_lines / Complete,ordered_quantity,2079834,2079834,0,PASS
+purchase_order_lines / Complete,received_quantity,2060051.00,2060051.00,0.00,PASS
+purchase_order_lines / Complete,rejected_quantity,24445.00,24445.00,0.00,PASS
+purchase_order_lines / Complete,stocked_quantity,2035606.00,2035606.00,0.00,PASS
+suppliers,row_count,104,104,0,PASS
+suppliers,current_product_count,460,460,0,PASS
+products,row_count,504,504,0,PASS
+products,current_vendor_count,460,460,0,PASS
+inventory_summary,row_count,504,504,0,PASS
+inventory_summary,inventory_location_count,1069,1069,0,PASS
+inventory_summary,has_inventory_record,432,432,0,PASS
+inventory_summary,stock_quantity,335974,335974,0,PASS
+inventory_summary,estimated_inventory_value,20092679.1712,20092679.1712,0.0000,PASS
