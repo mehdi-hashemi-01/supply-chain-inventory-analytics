@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_10_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_11_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first ten stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 59 exported reports and 32 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass.
+The first eleven stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 66 exported reports and 37 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -75,6 +75,11 @@ One of the most important findings is that joining order lines directly to both 
 | Does overall supplier quality hide product-specific differences? | **41 of 86 eligible supplier–product pairs** have higher rejection rates than other recorded suppliers of the same product; Chicago City Saddles has the largest positive gap (+3.14 pp). | [Supplier–product quality](reports/tables/10_supplier_product_quality.csv) |
 | How concentrated is estimated rejected value? | **39 of 406 pairs (9.61%)** reach 81.25% of completed-order estimated rejected value. | [Rejection concentration](reports/tables/10_rejection_concentration.csv) |
 | Do quality measures reconcile across reports? | **284 of 284** controls pass, including supplier, product, pair, month and order-status rollups. | [Quality validation](reports/tables/10_quality_validation.csv) |
+| What lead times are recorded for completed orders? | **9 calendar days** to estimated shipment, **14 days** to expected receipt, and **5 days** between those dates; no variation within the completed population. | [Lead-time summary](reports/tables/11_lead_time_summary.csv) |
+| Do planned receipt intervals match the master-data lead time? | All **8,169 completed lines** are scheduled 1–5 days shorter than their reference; 406 observed pairs have reference lead times of 15–19 days. | [Reference comparisons](reports/tables/11_supplier_product_lead_time.csv) |
+| Where are timing exceptions concentrated? | **7 lines in 2 approved orders**, with due dates 7 or 162 days before the order date; no completed lines are excluded. | [Scheduling exceptions](reports/tables/11_lead_time_exceptions.csv) |
+| Can timing distinguish the major suppliers? | All 79 suppliers with completed orders meet the 10-observation rule for both intervals and have identical median and P90 values (9 and 14 days). | [Supplier timing](reports/tables/11_supplier_lead_time.csv) |
+| Do timing reports reconcile? | **451 of 451** validation controls pass, including the preceding stages' order, line, supplier and pair counts. | [Lead-time validation](reports/tables/11_lead_time_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -1216,6 +1221,99 @@ The exported summary, rollups, rates, peer calculations, rank order, concentrati
 
 [Quality validation](reports/tables/10_quality_validation.csv)
 
+### Lead time and delivery interval analysis
+
+The timing analysis distinguishes purchase-order scheduling from observed delivery performance. The source supplies an order date, an estimated shipment date, an expected receipt date and a supplier–product reference average lead time. There is no reliable actual receipt timestamp for each order line, so these measures are not on-time delivery or actual lead-time KPIs.
+
+#### Metric definitions and observation grain
+
+| Metric | Calculation | Grain |
+|:--|:--|:--|
+| Order to estimated shipment | Estimated shipment date − order date | One observation per purchase order |
+| Order to expected receipt | Due date − order date | One observation per purchase line |
+| Estimated shipment to due date | Due date − estimated shipment date | One observation per line with both order-to-date intervals valid |
+| Reference average lead time | Recorded supplier–product `AverageLeadTime` | One observation per distinct observed pair |
+| Planned-reference gap | Planned order-to-due interval − recorded reference lead time | One comparable purchase line |
+
+All intervals are calendar days. Missing dates and negative order-to-date intervals are excluded from the relevant timing statistics, not replaced with zero. A negative shipment-to-due interval, if the two underlying order-to-date intervals are valid, is retained and flagged as a scheduling inconsistency. Reference values must be positive and linked to the recorded supplier–product pair.
+
+#### Planned intervals and their variability
+
+| Population and metric | Valid / observed | Mean (days) | Median | P90 | Min–max | Sample SD |
+|:--|--:|--:|--:|--:|:--|--:|
+| All statuses: order to estimated shipment | 4,012 / 4,012 | 9.05 | 9 | 9 | 9–25 | 0.87 |
+| All statuses: order to expected receipt | 8,838 / 8,845 | 14.15 | 14 | 14 | 14–223 | 3.23 |
+| All statuses: estimated shipment to due date | 8,838 / 8,845 | 5.06 | 5 | 5 | 5–198 | 2.63 |
+| Completed: order to estimated shipment | 3,689 / 3,689 | 9.00 | 9 | 9 | 9–9 | 0.00 |
+| Completed: order to expected receipt | 8,169 / 8,169 | 14.00 | 14 | 14 | 14–14 | 0.00 |
+| Completed: estimated shipment to due date | 8,169 / 8,169 | 5.00 | 5 | 5 | 5–5 | 0.00 |
+
+![Exact-day scheduling distributions](assets/figures/11_interval_distributions.png)
+
+The zero standard deviations in the completed population reflect identical recorded planned intervals, not guaranteed supplier reliability. The all-status population contains 4,000 nine-day shipment schedules (99.70%) and 12 schedules of 25 days (all approved orders). Of the 8,838 valid expected-receipt intervals, 8,788 (99.43%) equal 14 days. The remaining 50 belong to approved orders: 42 at 30 days, six at 74 days, one at 141 days and one at 223 days. Unusual positive intervals are retained rather than declared errors solely because they are large.
+
+[Lead-time summary](reports/tables/11_lead_time_summary.csv) · [Exact-day distributions](reports/tables/11_lead_time_distribution.csv)
+
+#### Supplier timing comparison
+
+The ten highest-value suppliers meeting the minimum of ten valid observations for both intervals are displayed below. All 79 completed-order suppliers meet that rule, and they all have a median and P90 of nine days to estimated shipment and 14 days to expected receipt. The P90 is the 90th percentile; the coincident median and P90 markers reflect equality in the underlying records.
+
+![Supplier timing](assets/figures/11_supplier_timing.png)
+
+The planned timing fields cannot distinguish actual delivery reliability among suppliers in this population. The receipt and quality differences identified in stages 09 and 10 therefore remain separate from timing performance.
+
+[Supplier lead-time report](reports/tables/11_supplier_lead_time.csv)
+
+#### Planned receipt versus supplier–product reference
+
+The 406 distinct pairs observed in completed orders have recorded reference values of 15–19 days (pair-weighted mean 16.94, median 17). All their planned receipt intervals equal 14 days. The signed difference is therefore negative on every one of the 8,169 comparable lines, averaging −2.99 days with a median of −3 days.
+
+| Reference (days) | Observed pairs | Comparable lines | Planned minus reference | Share of valid lines |
+|--:|--:|--:|--:|--:|
+| 15 | 82 | 1,858 | −1 | 22.74% |
+| 16 | 88 | 1,413 | −2 | 17.30% |
+| 17 | 109 | 1,986 | −3 | 24.31% |
+| 18 | 26 | 780 | −4 | 9.55% |
+| 19 | 101 | 2,132 | −5 | 26.10% |
+| **Total** | **406** | **8,169** | | **100.00%** |
+
+![Reference lead-time alignment](assets/figures/11_reference_lead_time.png)
+
+The largest gap group (−5 days) accounts for $20.83M in completed ordered line value (36.66%). Of all completed pairs, 343 have at least ten comparable lines and 63 have fewer. The volume threshold is a descriptive review rule, not a significance test. Reference values are counted once at pair grain; signed gaps are weighted by purchase-line frequency. These differences justify reviewing planning assumptions and the effective dates of master-data references, not claiming late deliveries. The reference values were not necessarily in effect when the historical orders were placed.
+
+[Supplier–product lead time](reports/tables/11_supplier_product_lead_time.csv)
+
+#### Monthly order cohorts
+
+![Monthly planned timing](assets/figures/11_monthly_timing.png)
+
+There are 42 calendar months from April 2011 to September 2014, including two partial boundary months. The 29 months with completed orders show the same median and P90 intervals: nine and 14 days. Months without valid observations remain gaps rather than zero-day intervals. The final partial month, September 2014, has just one approved order and two valid lines: 25 days to estimated shipment and 30 days to expected receipt. Its difference from earlier monthly medians does not establish a deterioration in delivery service.
+
+[Monthly lead-time report](reports/tables/11_monthly_lead_time.csv)
+
+#### Scheduling exceptions
+
+All seven invalid expected-receipt dates occur in approved orders (status 2), representing 0.08% of all 8,845 lines and 12.28% of the 57 approved lines. They are concentrated in two orders:
+
+| Order ID | Supplier | Invalid lines | Raw order-to-due interval |
+|--:|:--|--:|--:|
+| 4003 | Integrated Sport Products | 1 | −162 days |
+| 4006 | International Trek Center | 6 | −7 days |
+
+There are no missing estimated shipment or expected receipt dates, negative order-to-ship intervals, or missing/invalid lead-time references. No negative shipment-to-due intervals occur among lines with both valid order-to-date intervals. The seven invalid lines are excluded from planned due, shipment-to-due and reference-gap calculations, but their recorded financial amounts and order membership are preserved.
+
+![Scheduling exception review](assets/figures/11_scheduling_exceptions.png)
+
+[Exception details](reports/tables/11_lead_time_exceptions.csv)
+
+#### Timing validation and outcome
+
+All **451 of 451** stage 11 controls pass. The analysis checks prepared interval calculations, source keys and attributes, stage 04 coverage, stage 06 population totals, stage 07 monthly counts, and stage 09 and 10 supplier/pair baselines. It reconciles valid and excluded observation counts, exact-day frequencies and additive interval statistics without summing medians or repeating header observations at line grain.
+
+The supplied exports were also independently checked at report level: exact-day frequencies reproduce the summary means, medians, standard deviations, percentiles and sign counts; supplier and monthly rollups match summary totals; supplier and pair keys, counts and amounts match their earlier-stage reports; exception date arithmetic matches the recorded dates. This review does not rerun the source SQL or the prepared row-level data. The absence of actual delivery timestamps rules out calculating actual lead time, on-time delivery, delivery delays or lead-time variability for safety-stock models from these planned dates.
+
+[Lead-time validation](reports/tables/11_lead_time_validation.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -1225,6 +1323,7 @@ The exported summary, rollups, rates, peer calculations, rank order, concentrati
 | Supplier quality | Which vendors have high rejection rates among received units? |
 | Supplier dependency | How concentrated are purchases, and which products depend on a small supplier base? |
 | Purchasing prices | How do observed purchase prices compare with the recorded supplier standard prices? |
+| Planned lead time | How do scheduled shipment and receipt intervals compare with supplier–product lead-time references? |
 | Stock availability | Which products have recorded stock below their product-level thresholds? |
 | Inventory value | How much inventory value is concentrated in individual products and locations? |
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
@@ -1270,6 +1369,9 @@ The exported summary, rollups, rates, peer calculations, rank order, concentrati
 | Chicago City Saddles meets the portfolio benchmarks but records a +3.14 pp gap for HL Road Seat/Saddle. | Investigate the particular product and purchase conditions rather than assigning a blanket supplier rating. |
 | 39 supplier–product pairs reach 81.25% of completed-order estimated rejected value. | Focus quality review at the pair grain; retain high-value pairs with no eligible comparison as separate review candidates. |
 | Completed-order monthly rejection rates remain relatively stable after August 2013 while rejected value rises. | Review purchase volume, price and product mix alongside quality rates. |
+| Every completed order and line has the same planned shipment and receipt intervals (9 and 14 days). | Do not rank supplier actual delivery performance or estimate actual lead-time variability from fixed scheduling fields. |
+| All 8,169 completed lines have a planned interval one to five days shorter than the recorded reference. | Review scheduling assumptions and master-data effective dates, beginning with high-value pairs; do not treat negative gaps as observed delays. |
+| Seven invalid due dates arise in two approved orders. | Retain source records, review dates with the data owner and exclude only the affected timing metrics. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -1291,6 +1393,7 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **Same-product comparison:** peer rates pool other recorded suppliers of the same product within the same scope. The 10-order and 1,000-received-unit thresholds apply to both groups. Comparisons are not matched by date, batch, inspection process or contract; a positive gap does not demonstrate causation or a statistically significant difference. No observed peer does not prove a sole-source contract.
 - **Rejection trends and Pareto:** monthly outcomes belong to order-date cohorts. Rolling rejection rates use sums over three consecutive full calendar months and remain undefined for zero received quantity. Concentration rankings retain all observed groups at each grain; groups with no rejected material have no positive-amount rank.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
+- **Planned interval statistics:** calendar days are used; shipment intervals are measured at order grain, receipt intervals and signed reference gaps at line grain, and reference lead times at distinct observed supplier–product grain. Invalid order-to-date intervals are excluded from applicable measures, not imputed. The ten-valid-observation rule is a reporting threshold. Fixed planned intervals and differences from current recorded references are not estimates of actual lead-time uncertainty.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
 - **Missing values:** the project retains optional and inapplicable values. Products without a subcategory are included as unclassified, not discarded. A missing inventory record and a missing on-order quantity are distinct from an explicitly recorded zero.
@@ -1368,6 +1471,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [09_plot_supplier_performance.py](scripts/09_plot_supplier_performance.py) | Visualize supplier activity, financial exposure, order status and performance against relative benchmarks | Stage 09 CSV reports | Five supplier PNG figures in `assets/figures/` |
 | [10_analyze_supplier_quality.py](scripts/10_analyze_supplier_quality.py) | Calculate line-price rejection estimates, order and line incidence, quality rollups, peer rates, three-month weighted rates and Pareto thresholds | Prepared purchase-order lines + stages 06–09 controls | [Quality summary](reports/tables/10_quality_summary.csv) · [Supplier–product quality](reports/tables/10_supplier_product_quality.csv) · [Quality validation](reports/tables/10_quality_validation.csv) |
 | [10_plot_supplier_quality.py](scripts/10_plot_supplier_quality.py) | Compare status outcomes, rejection rankings, product-level peer gaps, monthly rates and concentration | Stage 10 CSV reports | Six quality PNG figures in `assets/figures/` |
+| [11_analyze_lead_time.py](scripts/11_analyze_lead_time.py) | Calculate calendar-day intervals, track invalid dates, compare pair references, summarize percentiles and validate counts and rollups | Prepared purchase orders and lines + stages 04, 06, 07, 09 and 10 controls | [Summary](reports/tables/11_lead_time_summary.csv) · [Pair comparisons](reports/tables/11_supplier_product_lead_time.csv) · [Validation](reports/tables/11_lead_time_validation.csv) |
+| [11_plot_lead_time.py](scripts/11_plot_lead_time.py) | Visualize exact-day intervals, supplier medians and P90, reference alignment, monthly cohorts and scheduling exceptions | Stage 11 CSV reports | Five timing PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -1525,6 +1630,23 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [10_monthly_rejection_trends.png](assets/figures/10_monthly_rejection_trends.png) | Monthly order cohorts and weighted three-month quality rates |
 | [10_rejection_pareto.png](assets/figures/10_rejection_pareto.png) | Concentration curves across suppliers, products and pairs |
 
+### Stage 11 — Lead time and delivery interval output files
+
+| Report or figure | Contents |
+|:--|:--|
+| [11_lead_time_summary.csv](reports/tables/11_lead_time_summary.csv) | 25 scope/metric rows with coverage, interval statistics and signed counts |
+| [11_lead_time_distribution.csv](reports/tables/11_lead_time_distribution.csv) | 107 exact-day frequency rows with shares of valid observations |
+| [11_supplier_lead_time.csv](reports/tables/11_supplier_lead_time.csv) | 825 supplier-scope-metric rows at their native observation grain |
+| [11_supplier_product_lead_time.csv](reports/tables/11_supplier_product_lead_time.csv) | 866 observed pair-scope rows with reference, planned timing and valid comparison counts |
+| [11_monthly_lead_time.csv](reports/tables/11_monthly_lead_time.csv) | 336 month-scope-metric rows covering 42 months, with partial-month and coverage flags |
+| [11_lead_time_exceptions.csv](reports/tables/11_lead_time_exceptions.csv) | Seven invalid expected-receipt-date records with source keys and dates |
+| [11_lead_time_validation.csv](reports/tables/11_lead_time_validation.csv) | 451 timing validation controls |
+| [11_interval_distributions.png](assets/figures/11_interval_distributions.png) | Exact-day interval distributions, including rare large values |
+| [11_supplier_timing.png](assets/figures/11_supplier_timing.png) | Planned median and P90 intervals by major supplier |
+| [11_reference_lead_time.png](assets/figures/11_reference_lead_time.png) | Distinct pair alignment and line-weighted signed gaps |
+| [11_monthly_timing.png](assets/figures/11_monthly_timing.png) | Monthly order cohorts with boundary flags and gaps |
+| [11_scheduling_exceptions.png](assets/figures/11_scheduling_exceptions.png) | Counts of date and reference issues at the native grain |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -1611,6 +1733,10 @@ Run `scripts/09_analyze_supplier_performance.py` after stage 08. It reads `datas
 
 Run `scripts/10_analyze_supplier_quality.py` in PyCharm after stage 09. It reads `dataset/processed/purchase_order_lines.csv` together with the stage 06 procurement and status KPIs, stage 07 monthly reports, stage 08 product-spend report and stage 09 supplier-performance report. Review the 284 validation checks and seven quality reports in `reports/tables/`. Then run `scripts/10_plot_supplier_quality.py` to recreate the six quality charts in `assets/figures/`. Neither script needs a database connection.
 
+### 13. Analyze lead time and planned delivery intervals
+
+Run `scripts/11_analyze_lead_time.py` in PyCharm after stage 10. It reads the prepared purchase orders and lines, the stage 04 preparation profile, stage 06 KPI/status reports, stage 07 monthly report, stage 09 supplier performance and stage 10 supplier–product quality report. Review the 451 controls and seven timing CSVs in `reports/tables/`. Then run `scripts/11_plot_lead_time.py` to recreate the five timing figures in `assets/figures/`. Neither script needs a database connection.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -1621,7 +1747,7 @@ Run `scripts/10_analyze_supplier_quality.py` in PyCharm after stage 09. It reads
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Thirty-two figures across stages 03–10; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Thirty-seven figures across stages 03–11; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
