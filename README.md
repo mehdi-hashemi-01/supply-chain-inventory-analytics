@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_03_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_04_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first three stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests and 23 exported reports**. The database inspection and quality assessment establish the scope and consistency of the source data. The relationship assessment then tests how different joins affect the number of records and the recorded purchase amounts. Five figures illustrate the results.
+The first four stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets and 25 exported reports**. The initial inspection and quality assessment establish the scope and consistency of the source. The relationship assessment tests how different joins affect record counts and financial totals. The preparation stage uses those findings to build a repeatable, read-only extraction of purchasing, supplier, product and inventory data. All five prepared datasets passed the initial row-count and key checks.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -44,6 +44,9 @@ One of the most important findings is that joining order lines directly to both 
 | What happens when unclassified products are dropped? | An inner category join removes **6,892 lines (77.92%)** and $22.31M in ordered line value. | [Join coverage](reports/tables/03_line_join_coverage.csv) |
 | Are the declared foreign keys active? | All **19 declared foreign keys** from the selected tables are enabled and trusted: 11 within the project scope and eight to other tables. | [Foreign keys](reports/tables/03_foreign_keys.csv) |
 | How many suppliers and products have recorded purchase activity? | **86 of 104 vendors** and **265 of 504 products** appear in purchase orders or lines. | [Relationship cardinality](reports/tables/03_relationship_cardinality.csv) |
+| Did the prepared datasets preserve the intended grain? | **5 of 5 passed** the row-count and key checks; 13,969 rows across the five exports, with no missing or duplicate keys. | [Preparation summary](reports/tables/04_preparation_summary.csv) |
+| Did preparation preserve the financial control totals? | The order total of **$70.48M** and line value of **$63.79M** match the stage 03 baseline exactly. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
+| How many products have recorded zero stock? | **4 of 432** covered products (0.93%) have zero recorded quantity; 72 products have no inventory record. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
 
 ### Database coverage and initial checks
 
@@ -431,7 +434,75 @@ An estimated shipment date cannot establish whether a supplier met a receipt dea
 | Product master | One product | Retain all products and use left joins for optional category attributes |
 | Inventory summary | One product | Aggregate location rows by ProductID; preserve missing-stock coverage separately |
 
-These rules are based on the observed join tests. The next stage will build the prepared analytical datasets and check that their row counts, keys and applicable amounts reconcile with the source.
+These rules are based on the observed join tests and are implemented in stage 04. The resulting datasets preserve separate order, order-line, supplier, product and inventory grains.
+
+### Data preparation and integration
+
+The fourth stage turns the verified source tables into five analytical CSV datasets. T-SQL handles the joins, aggregation, date features and status labels. Python exports the result sets and checks the expected row count, missing keys and duplicate keys before writing the prepared files. If any of those checks fails, the existing prepared datasets are not overwritten. The source database remains unchanged.
+
+#### Prepared datasets and grain
+
+| Dataset | Key | Source rows | Prepared rows | Columns | Status |
+|:--|:--|--:|--:|--:|:--|
+| purchase_orders.csv | purchase_order_id | 4,012 | 4,012 | 24 | PASS |
+| purchase_order_lines.csv | purchase_order_id + purchase_order_detail_id | 8,845 | 8,845 | 35 | PASS |
+| suppliers.csv | vendor_id | 104 | 104 | 7 | PASS |
+| products.csv | product_id | 504 | 504 | 27 | PASS |
+| inventory_summary.csv | product_id | 504 | 504 | 17 | PASS |
+
+All five exports match their source row counts and contain no missing or duplicate primary keys. The total of 13,969 exported rows describes the combined sizes of these files, not a count of distinct business events. Inventory summary uses the product master as its expected row population, rather than the 1,069 location-level inventory records.
+
+The order export aggregates line quantities before joining them to header records; header totals are not copied into the order-line export. Category and subcategory display labels are filled with `Unclassified` when unavailable, while the identifiers remain null. The product-vendor join uses both product and vendor identifiers. Supplier reference prices and lead times describe the current master records, not necessarily the historical terms of each order.
+
+[Preparation summary](reports/tables/04_preparation_summary.csv)
+
+#### Financial control totals
+
+| Measure | Stage 03 source baseline | Stage 04 export profile | Difference |
+|:--|--:|--:|--:|
+| TotalDue, all order statuses | $70,479,332.6383 | $70,479,332.6383 | $0.0000 |
+| LineTotal, all order statuses | $63,791,994.8380 | $63,791,994.8380 | $0.0000 |
+
+Both control totals match exactly at the source's four-decimal precision. This is consistent with the join-impact findings and provides a useful check against fan-out or omitted purchase lines. It does not replace the per-key and quantity reconciliation planned for stage 05. These totals count all order statuses and are neither actual payments nor completed-order spend.
+
+#### Coverage and preparation decisions
+
+| Metric | Result | Treatment |
+|:--|--:|:--|
+| Completed orders | 3,689 | Preserve order status for later filters |
+| Orders without detail lines | 0 | All orders have at least one line |
+| Missing estimated shipment dates | 0 | Retain the source's estimated-shipment meaning |
+| Invalid shipment date sequences | 0 | Keep the estimated shipment interval separate from actual lead time |
+| Unclassified purchase lines | 6,892 | Retain every line and display Unclassified |
+| Invalid due date sequences | 7 | Flag the lines and leave planned due interval null |
+| Purchase lines missing a current product-vendor pair | 0 | Retain current reference attributes without treating them as historical |
+| Vendors without current product associations | 18 | Preserve in supplier master |
+| Products without a subcategory | 209 | Preserve in product master |
+| Products without current vendor associations | 239 | Preserve in product master |
+| Inventory location records represented | 1,069 | Aggregate stock quantities by product |
+
+All 16 profile results are provided in the CSV. The counts agree with the corresponding earlier quality and relationship reports where a baseline is available. The newly prepared fields preserve the distinction between estimated shipment dates, expected receipt dates and actual receipt outcomes.
+
+#### Inventory coverage: zero versus missing stock
+
+| Inventory observation | Products | Share of product master |
+|:--|--:|--:|
+| Recorded positive stock | 428 | 84.92% |
+| Recorded zero stock | 4 | 0.79% |
+| No inventory record | 72 | 14.29% |
+| **Total** | **504** | **100.00%** |
+
+![Inventory coverage showing positive stock, recorded zero stock and missing inventory records](assets/figures/04_inventory_coverage.png)
+
+The aggregation keeps all 504 master products, with 432 having at least one inventory location record. Given the earlier check found no negative location quantities, the 432 covered products consist of 428 with positive recorded stock and four with zero recorded stock. This is a more useful distinction than filling all missing quantities with zero. The four zero-stock products account for 0.93% of the 432 covered products; they do not establish a historical stockout rate or the number of products experiencing an operational shortage.
+
+For the other 72 products, stock quantity and estimated inventory value remain null, while the location count is zero and `has_inventory_record` is set to zero. The estimated inventory value uses recorded product stock multiplied by standard cost. This is a stock snapshot valuation, not a verified accounting balance. The location update timestamps describe the last updates of the individual source records, rather than a common historical snapshot date.
+
+[Preparation profile](reports/tables/04_preparation_profile.csv)
+
+#### Preparation outcome
+
+The five exports provide the inputs for the next reconciliation stage. All preliminary checks passed and the financial control totals match the earlier reports. Detailed source-to-export comparisons, including keys, per-order amounts, quantities and inventory by product, are still required before treating the prepared datasets as fully reconciled.
 
 ## Business questions
 
@@ -447,7 +518,7 @@ These rules are based on the observed join tests. The next stage will build the 
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
-### Business implications of the inspection, quality and relationship assessments
+### Business implications of the inspection, quality, relationship and preparation stages
 
 | Observation | Implication for the analysis |
 |:--|:--|
@@ -464,13 +535,15 @@ These rules are based on the observed join tests. The next stage will build the 
 | Joining both raw product-vendor and inventory tables by product alone adds 41,581 rows. | Correct the join keys and grain before measuring procurement spend. |
 | 77.92% of lines have no product subcategory. | Preserve the $22.31M of ordered line value associated with unclassified products. |
 | The source defines ShipDate as estimated shipment. | Do not report the difference between shipment and due dates as actual delivery punctuality. |
+| Four products have recorded zero stock, while 72 have no stock record. | Use distinct coverage and zero-stock flags; do not impute missing quantities as zero. |
+| Five prepared datasets passed initial grain checks and both financial control totals match. | Proceed to detailed reconciliation before publishing the purchasing and inventory KPIs. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
 ## Definitions and limitations
 
 - **Purchase spend:** ordered line value and header totals describe purchase commitments recorded in the source. They do not establish paid expenditure or cash flow. Tax and freight are kept separate from line amounts when required by the metric.
-- **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows. The ten join-impact tests show why row counts and amount reconciliation are both needed.
+- **Order grain:** header-level measures use `PurchaseOrderID`; detail-level measures use the order and order-line keys. Header totals must not be summed after being repeated across detail rows. The ten join-impact tests show why row counts and amount reconciliation are both needed. All five prepared datasets passed their initial row-count and key checks, but those checks alone do not prove row-level equality with the source.
 - **Master data:** product-vendor associations, reference prices and inventory quantities describe the available source records. Joining them to historical purchases does not establish their historical values or effective dates.
 - **Receipt and quality measures:** ordered, received, rejected and stocked quantities measure different outcomes. A received-unit rejection rate should use received units as its denominator and handle zero-receipt cases explicitly.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
@@ -535,6 +608,9 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [03_table_relationships.sql](sql/03_table_relationships.sql) | Inspect key metadata, profile relationship cardinality, compare joins and test fan-out | AdventureWorks2022 | Seven SQL result sets |
 | [03_export_table_relationships.py](scripts/03_export_table_relationships.py) | Export relationship checks and column definitions to CSV | SQL script + AdventureWorks2022 | [Join impact](reports/tables/03_join_impact.csv) · [Relationship cardinality](reports/tables/03_relationship_cardinality.csv) |
 | [03_plot_relationships.py](scripts/03_plot_relationships.py) | Visualize verified join behavior, missing classification and product fan-out with Matplotlib | Stage 03 CSV reports | Five PNG figures in `assets/figures/` |
+| [04_data_preparation.sql](sql/04_data_preparation.sql) | Build separate analytical grains with CTEs, grouped summaries, keyed joins and date features | AdventureWorks2022 | Five datasets and a source row-count result set |
+| [04_export_prepared_data.py](scripts/04_export_prepared_data.py) | Compare source and output counts, validate keys and export prepared CSVs | SQL script + AdventureWorks2022 | [Preparation summary](reports/tables/04_preparation_summary.csv) · [Preparation profile](reports/tables/04_preparation_profile.csv) |
+| [04_plot_preparation.py](scripts/04_plot_preparation.py) | Visualize recorded inventory coverage and distinguish zero from missing stock | Stage 04 profile | [Inventory coverage](assets/figures/04_inventory_coverage.png) |
 
 ### Stage 01 — Data understanding output files
 
@@ -583,6 +659,24 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [03_join_amount_impact.png](assets/figures/03_join_amount_impact.png) | Financial distortion at both order and order-line grain |
 | [03_classification_coverage.png](assets/figures/03_classification_coverage.png) | Unclassified share of purchase lines and ordered value |
 | [03_product_fanout.png](assets/figures/03_product_fanout.png) | Worked example of compounded joins and the five largest fan-outs |
+
+### Stage 04 — Preparation output files
+
+The prepared files are generated into `dataset/processed/` and are excluded from Git along with the local database backup. Run the exporter to create them locally.
+
+| Dataset | Contents |
+|:--|:--|
+| `purchase_orders.csv` | One row per purchase order; header totals, status, dates and grouped line quantities |
+| `purchase_order_lines.csv` | One row per purchase line; product, supplier, quantities, line value and current supplier reference attributes |
+| `suppliers.csv` | All vendor master records and counts of current product associations |
+| `products.csv` | All product master records, optional classification, costs, stock thresholds and current supplier counts |
+| `inventory_summary.csv` | Product-level aggregate of location quantities, stock coverage and estimated inventory value |
+
+| Report or figure | Contents |
+|:--|:--|
+| [04_preparation_summary.csv](reports/tables/04_preparation_summary.csv) | Row counts, column counts, missing and duplicate keys, and initial validation status for each dataset |
+| [04_preparation_profile.csv](reports/tables/04_preparation_profile.csv) | Sixteen preparation metrics, including baseline amounts, null coverage, date flags and recorded zero stock |
+| [04_inventory_coverage.png](assets/figures/04_inventory_coverage.png) | Inventory coverage split into positive stock, recorded zero and missing inventory records |
 
 ## Run locally
 
@@ -639,16 +733,23 @@ Use the same database connection settings in `scripts/03_export_table_relationsh
 
 After the reports have been generated, run `scripts/03_plot_relationships.py` in PyCharm. This script reads the CSV reports and saves five PNG figures to `assets/figures/`. It does not need a database connection. The plotting dependencies are already listed in `requirements.txt`.
 
+### 6. Build the prepared datasets
+
+Run `scripts/04_export_prepared_data.py` in PyCharm using the same SQL Server connection settings. The script executes `sql/04_data_preparation.sql`, validates each result's key and row count against its source, then exports the five datasets to `dataset/processed/` and two small reports to `reports/tables/`.
+
+Review the preparation summary before analyzing the exports. The five prepared CSV files remain local; they can be regenerated from the original database. Run `scripts/04_plot_preparation.py` to recreate the inventory coverage figure from the profile report.
+
 ## Repository structure
 
 | Folder | Contents |
 |:--|:--|
 | `dataset/` | Local database backup and data exports, downloaded separately |
+| `dataset/processed/` | Five generated analysis datasets (excluded from Git) |
 | `sql/` | Numbered T-SQL inspection and analysis queries |
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Five stage 03 analysis figures; subsequent charts and dashboard previews |
+| `assets/figures/` | Five stage 03 figures and one stage 04 inventory coverage figure; subsequent dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
