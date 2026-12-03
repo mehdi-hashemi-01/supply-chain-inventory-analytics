@@ -1,0 +1,13 @@
+﻿scope,group,rank,month,ordered_line_value,order_count,average_order_value,ordered_quantity
+All statuses,Highest,1,2014-07,6824989.4580,432,15798.5867,247657
+All statuses,Highest,2,2014-06,6700780.1360,378,17726.9316,232358
+All statuses,Highest,3,2014-05,5532406.4835,349,15852.1676,197091
+All statuses,Lowest,1,2011-05,0,0,,0
+All statuses,Lowest,2,2011-06,0,0,,0
+All statuses,Lowest,3,2011-07,0,0,,0
+Completed orders,Highest,1,2014-06,5626919.0250,372,15126.1264,205726
+Completed orders,Highest,2,2014-05,5476413.9045,344,15919.8079,194749
+Completed orders,Highest,3,2014-04,5002762.1910,333,15023.3099,187788
+Completed orders,Lowest,1,2011-05,0,0,,0
+Completed orders,Lowest,2,2011-06,0,0,,0
+Completed orders,Lowest,3,2011-07,0,0,,0
