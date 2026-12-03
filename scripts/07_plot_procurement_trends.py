@@ -152,8 +152,11 @@ save(fig, "07_yearly_procurement_comparison.png", "07_yearly_procurement.csv / 0
 
 # Leave growth undefined for partial months and an empty or zero baseline.
 fig, axes = plt.subplots(2, 1, figsize=(13, 7.8), sharex=True, facecolor="white")
+growth_cols = ["mom_ordered_line_value_pct", "yoy_ordered_line_value_pct"]
+use_symlog = complete[growth_cols].abs().max().max() > 500
+scale_note = "  |  Symmetric log scale outside ±100%" if use_symlog else ""
 heading(fig, "How quickly is purchasing changing?",
-        "Completed orders  |  Gaps represent unavailable or non-comparable growth rates")
+        "Completed orders  |  Gaps indicate unavailable growth rates" + scale_note)
 fig.subplots_adjust(left=0.12, right=0.95, top=0.79, bottom=0.19, hspace=0.38)
 for ax, field, title in [
     (axes[0], "mom_ordered_line_value_pct", "Month-over-month change"),
@@ -168,7 +171,13 @@ for ax, field, title in [
                 ha="center", va="center", fontsize=12, color=muted)
     ax.axhline(0, color=muted, linewidth=0.8)
     ax.set_title(title, fontsize=13, fontweight="bold", loc="left")
-    ax.yaxis.set_major_formatter(PercentFormatter(100))
+    if use_symlog and not valid.empty:
+        # Keep ordinary percentage changes visible alongside very large growth rates.
+        ax.set_yscale("symlog", linthresh=100)
+        ticks = [-100, 0, 100] + [n for n in [300, 1000, 3000, 10000, 30000]
+                                  if n <= max(100, values.max()) * 1.15]
+        ax.set_yticks(ticks)
+    ax.yaxis.set_major_formatter(PercentFormatter(100, decimals=0))
     style(ax)
 axes[1].set_xlim(all_months["month"].min() - pd.Timedelta(days=15),
                  all_months["month"].max() + pd.Timedelta(days=25))
@@ -220,6 +229,10 @@ for ax, group, color in [(axes[0], "Highest", teal), (axes[1], "Lowest", coral)]
     ax.set_title(f"{group} recorded values", loc="left", fontweight="bold", fontsize=13)
     ax.xaxis.set_major_formatter(FuncFormatter(usd))
     style(ax, horizontal=True)
+    if values.max() == 0:
+        ax.set_xticks([0])
+        ax.text(0.53, 0.5, "Tied at zero recorded value", transform=ax.transAxes,
+                ha="center", va="center", color=muted, fontsize=11)
     ax.invert_yaxis()
 save(fig, "07_peak_low_months.png", "07_peak_low_months.csv")
 

@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_06_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_07_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first six stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 34 exported reports and 11 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%.
+The first seven stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, 40 exported reports and 16 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -55,6 +55,11 @@ One of the most important findings is that joining order lines directly to both 
 | Which order status warrants a closer financial review? | **12 approved orders (0.30%)** represent $2.38M in total due (3.38%); their average subtotal is 11.71 times that of completed orders. | [Status KPIs](reports/tables/06_order_status_kpis.csv) |
 | Is the average order value representative? | The completed-order mean subtotal is **$15,402.56**, versus a median of **$2,366.85**; the distribution is strongly right-skewed. | [Order value distribution](reports/tables/06_order_value_distribution.csv) |
 | How much ordered quantity was recorded as accepted on completed orders? | **2,035,606 units (97.87% of ordered units)**; 19,783 units were not received and 24,445 received units were rejected. | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) |
+| What drove the growth between the full calendar years? | Completed-order value increased **449.25%** from 2012 to 2013, while order count increased 458.59% and mean order value fell 1.67%. | [Yearly procurement](reports/tables/07_yearly_procurement.csv) |
+| When did the purchasing activity change most sharply? | In August 2013, completed-order value rose from $69,961 in July to **$4.996M**, with 328 orders versus 11. | [Monthly procurement](reports/tables/07_monthly_procurement.csv) |
+| Does growth persist over matched calendar months? | May–August completed-order value increased from $5.99M in 2013 to **$15.07M in 2014 (+151.50%)**. | [Comparable years](reports/tables/07_comparable_years.csv) |
+| Does the late-record decline mean no new orders? | August 2014 records **48 orders worth $743,151.66**, but none are marked complete. | [Monthly procurement](reports/tables/07_monthly_procurement.csv) |
+| Do monthly and yearly amounts reconcile to the KPI baseline? | **22 of 22** temporal aggregation controls pass at source precision. | [Trend validation](reports/tables/07_trend_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -721,7 +726,116 @@ The all-status rejection rate is 3.12% versus 1.19% for completed orders. Reject
 
 The five exported stage 06 reports were reviewed against the reconciled baselines. All 85 applicable procurement control totals from stage 05 match at the recorded precision, and all 14 additive metrics reconcile across the four status groups to the all-status totals. The cost breakdown, ratio calculations, means and order-count fields in the distribution report also agree with the KPI tables. Percentiles are checked for consistency and ordering; their exact values cannot be independently recomputed from aggregate reports alone.
 
-The KPI dictionary documents 30 measures, their grain, units and calculation definitions. Rates with a zero denominator are left undefined rather than set to zero; the overall completion rate is reported only for the full order population. The next purchasing analysis can use this baseline to examine monthly and annual changes, with the partial boundary periods treated separately.
+The KPI dictionary documents 30 measures, their grain, units and calculation definitions. Rates with a zero denominator are left undefined rather than set to zero; the overall completion rate is reported only for the full order population. Stage 07 uses this baseline to examine monthly and annual changes, with the partial boundary periods treated separately.
+
+### Monthly and yearly procurement trends
+
+Stage 07 groups the reconciled order headers by `order_date`. It retains the full 42-month calendar sequence from April 2011 through September 2014, including months with no recorded orders. Each population has 42 monthly rows and four annual rows. The order-date cohorts use the recorded status at the time of the extract, not the date when an order was completed or paid.
+
+April 2011 and September 2014 are partial boundary months. The 40 remaining months are inside the observed date range; this does not certify complete operational history. Only 2012 and 2013 have full calendar-year windows. Monthly growth is calculated only when both the current and comparison months are complete and the denominator is nonzero. Annual growth between full years is available for 2013 versus 2012. A three-month trailing average uses three consecutive full calendar months, including zero-record months.
+
+#### Recorded annual totals
+
+| Year | Calendar coverage | All orders | All-status line value | Completed orders | Completed-order line value | Completed mean order value |
+|:--|:--|--:|--:|--:|--:|--:|
+| 2011 | Partial | 28 | $403,135.80 | 24 | $398,330.59 | $16,597.11 |
+| 2012 | Full | 252 | $3,926,893.05 | 227 | $3,547,702.18 | $15,628.64 |
+| 2013 | Full | 1,307 | $20,064,797.68 | 1,268 | $19,485,801.45 | $15,367.35 |
+| 2014 | Partial | 2,425 | $39,397,168.31 | 2,170 | $33,388,222.32 | $15,386.28 |
+
+Completed-order activity in 2014 accounts for 58.76% of the recorded completed-order line value across the entire dataset. Because the year ends in September, the 2014 annual total is not an ordinary full-year comparison.
+
+| Completed-order change, 2013 versus 2012 | Result |
+|:--|--:|
+| Ordered line value | +449.25% |
+| Order count | +458.59% |
+| Ordered units | +465.77% |
+| Average order subtotal | -1.67% |
+| Order count effect | +$16,269,418.36 |
+| Average order value effect | -$331,319.09 |
+| **Net change in ordered line value** | **+$15,938,099.27** |
+
+Purchasing growth between the two full years was driven primarily by order volume rather than a larger average order. The decomposition uses the previous period's average order value to measure the count effect, then the current order count to measure the average-value effect. The two effects add to the observed change; the interaction is assigned to the average-value effect. This is an arithmetic explanation, not a causal model or evidence of changes in unit prices.
+
+[Yearly procurement](reports/tables/07_yearly_procurement.csv)
+
+#### Matched calendar-month comparison
+
+May through August are the four full calendar months shared by every observed year. Comparing those months avoids treating partial years as if they were full years.
+
+| Year (May–August) | All orders | All-status line value | Completed orders | Completed-order line value | Completed-order YoY |
+|:--|--:|--:|--:|--:|--:|
+| 2011 | 0 | $0.00 | 0 | $0.00 | — |
+| 2012 | 84 | $1,377,202.38 | 75 | $1,255,789.37 | — |
+| 2013 | 420 | $6,282,721.38 | 400 | $5,993,895.16 | +377.30% |
+| 2014 | 1,207 | $19,801,327.74 | 970 | $15,074,594.58 | +151.50% |
+
+![Recorded annual totals and matched May–August comparison](assets/figures/07_yearly_procurement_comparison.png)
+
+The 2014 matched-period completed value grew by $9.08M compared with 2013. Order count rose 142.50% and average order value rose 3.71%. The count effect accounts for $8.54M (94.06% of the increase), while the average-value effect contributes $0.54M. The increase is therefore predominantly associated with more orders. Growth from the zero-record May–August period in 2011 is undefined, not infinite or zero percent.
+
+[Comparable years](reports/tables/07_comparable_years.csv)
+
+#### Monthly activity and the August 2013 change
+
+![Monthly recorded order value, count and three-month moving average](assets/figures/07_monthly_procurement_trends.png)
+
+August 2013 marks the clearest increase in recorded purchasing activity. In the completed population, second-half 2013 value reached $17.90M, or 91.86% of that year's value, compared with $1.59M in the first half. The change is concentrated in an increase in activity rather than a steady rise throughout the period.
+
+| Completed-order measure | July 2013 | August 2013 | MoM change |
+|:--|--:|--:|--:|
+| Order count | 11 | 328 | +2,881.82% |
+| Ordered line value | $69,961.15 | $4,995,848.51 | +7,040.89% |
+| Average order value | $6,360.10 | $15,231.25 | +139.48% |
+
+The $4,925,887.35 increase comprises a $2,016,153.24 count effect and a $2,909,734.11 average-value effect under the baseline convention above. Both components matter in this particular month. The exceptionally large percentage growth also reflects the small July baseline. August 2013 is a useful candidate for a product- and supplier-level investigation; the aggregate data do not establish the business cause.
+
+![Month-over-month and year-over-year growth in completed-order value](assets/figures/07_procurement_growth.png)
+
+The growth plot uses a symmetric log scale outside the ±100% range so ordinary changes remain visible beside very large percentages. No plotted value is clipped or capped. Undefined comparisons remain blank. The largest completed-order YoY increase is July 2014 (+5,576.38%), also against a small July 2013 base.
+
+[Monthly procurement](reports/tables/07_monthly_procurement.csv)
+
+#### Order status near the end of the dataset
+
+| Order month | All orders | Completed orders | All-status line value | Completed-order line value |
+|:--|--:|--:|--:|--:|
+| June 2014 | 378 | 372 | $6,700,780.14 | $5,626,919.03 |
+| July 2014 | 432 | 254 | $6,824,989.46 | $3,971,261.65 |
+| August 2014 | 48 | 0 | $743,151.66 | $0.00 |
+| September 2014 (partial) | 1 | 0 | $1,020.00 | $0.00 |
+
+The July 2014 order cohort contains 432 recorded orders, of which 254 (58.80%) are marked complete. August contains 48 recorded orders, but none are marked complete. This distinction prevents a zero completed-order value from being interpreted as no purchasing activity. The observed status mix and the sample's end date may affect interpretation; the available status fields do not establish when orders changed status or prove a decline in actual demand, a supply disruption, or delayed fulfillment.
+
+#### Peak and low months
+
+| Rank | Highest completed-order month | Line value | Orders |
+|--:|:--|--:|--:|
+| 1 | June 2014 | $5,626,919.03 | 372 |
+| 2 | May 2014 | $5,476,413.90 | 344 |
+| 3 | April 2014 | $5,002,762.19 | 333 |
+
+![Highest and lowest completed-order values in full calendar months](assets/figures/07_peak_low_months.png)
+
+These three months contribute 48.24% of the recorded 2014 completed-order subtotal. Across all statuses, July 2014 instead ranks first ($6.82M). Eleven full calendar months have no recorded orders across all statuses, and twelve full months have no completed orders. May, June and July 2011 are the first three of the tied zero-value months, not the only lowest months. Missing operational coverage cannot be ruled out from the order records.
+
+[Peak and low months](reports/tables/07_peak_low_months.csv)
+
+#### Calendar-month purchasing profile
+
+![Average recorded completed-order subtotal by calendar month in 2012 and 2013](assets/figures/07_procurement_seasonality.png)
+
+The calendar-month profile uses both full calendar years only, giving every month the same two-year coverage. August has the highest mean completed-order value ($2.71M), followed by December ($2.19M) and September ($1.81M). July has the lowest mean ($0.11M). However, August 2013 alone contributes 92.30% of the combined August value in 2012 and 2013. The sharp activity change and only two full years mean the pattern is descriptive rather than reliable evidence of recurring seasonality. It should not be used by itself for seasonal demand forecasting.
+
+[Monthly seasonality](reports/tables/07_monthly_seasonality.csv)
+
+#### Temporal aggregation validation
+
+All 22 checks (11 additive metrics in each scope) reconcile the monthly and annual totals to stage 06, with no discrepancies. The annual and matched-month rollups, growth rates, change decomposition, moving averages, seasonality profile and ranked periods were also recalculated from the monthly reports. Monetary totals preserve source precision. Non-additive measures such as distinct supplier counts are independently calculated in each scope and period rather than summed from monthly totals; exact distinct counts cannot be verified from aggregate reports alone.
+
+The temporal baseline is now ready for product and category purchasing analysis, where the composition of recorded purchasing activity can be examined.
+
+[Trend validation](reports/tables/07_trend_validation.csv)
 
 ## Business questions
 
@@ -761,6 +875,10 @@ The KPI dictionary documents 30 measures, their grain, units and calculation def
 | Approved orders have disproportionately high recorded amounts (12 orders, $2.38M total due). | Review large approved orders by product, vendor and date; do not infer payment status from order status. |
 | The mean completed-order subtotal is 6.51 times its median. | Show medians and percentiles alongside the mean; inspect unusually large orders in context. |
 | Completed orders record 99.05% receipt fulfillment but 97.87% acceptance relative to ordered units. | Separate receipt shortfall from quality rejection, and keep quantity-based rates distinct from line incidence. |
+| Completed-order value grew 449.25% from 2012 to 2013 while average value fell 1.67%. | Distinguish order-count growth from changes in mean order value before interpreting the drivers. |
+| August 2013 marks a sharp increase in both order count and value. | Examine changes in product and supplier composition around that month; avoid causal conclusions from aggregates. |
+| August 2014 has 48 orders and zero completed orders. | Separate order-date cohorts from the recorded status and do not infer actual demand or delivery delays from the completed-only series. |
+| August is the highest average calendar month across only two complete years. | Treat the profile as descriptive; account for the major 2013 activity change before fitting seasonal forecasts. |
 
 These observations guide the analysis. They do not yet identify a particular underperforming vendor, establish a stock shortage or quantify potential savings.
 
@@ -772,6 +890,8 @@ These observations guide the analysis. They do not yet identify a particular und
 - **Order population:** completed orders are the primary purchasing baseline, while all-status and per-status metrics retain visibility into rejected, pending and approved activity. Status counts and distinct supplier or product counts answer different questions; distinct counts across groups are not additive.
 - **Receipt and quality measures:** ordered, received, rejected and stocked quantities measure different outcomes. A received-unit rejection rate uses summed received units as its denominator. Rates are undefined for a zero denominator. Receipt fulfillment does not measure timely delivery, acceptance or order-level fill rate.
 - **Order value distribution:** the order mean, median and percentiles are calculated at order grain. Unusually large purchases are retained unless there is evidence of a source error.
+- **Time coverage:** the purchase-order observation window spans April 16, 2011 to September 22, 2014. The boundary months and years are partial. Complete calendar windows indicate dates within the observed range, not guaranteed completeness of operational activity. Zero-record months remain in the series.
+- **Time-based metrics:** purchase order date defines each cohort. Recorded status is not a history of status transitions. Growth requires comparable periods and a nonzero baseline; average order value requires orders. The arithmetic count/value decomposition uses the preceding average value and current order count. Two full calendar years are insufficient to establish recurring seasonality.
 - **Lead time:** the source defines `ShipDate` as an estimated shipment date and `DueDate` as an expected receipt date. These dates can support planned interval analysis. The recorded supplier `AverageLeadTime` is a master-data attribute. Actual per-order lead time and on-time delivery cannot be inferred without reliable receipt timestamps.
 - **Inventory:** `ProductInventory` represents recorded quantities by product and location. Aggregate by product before using product-level safety stock and reorder points. Historical stockouts and inventory turnover require additional evidence, such as historical balances and a suitable flow or cost measure.
 - **Valuation:** standard cost multiplied by recorded quantity can provide an estimated inventory valuation. It is not a verified accounting carrying value.
@@ -842,6 +962,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [05_plot_reconciliation.py](scripts/05_plot_reconciliation.py) | Compare recorded receipt outcomes by status using reconciled totals | Stage 05 control totals | [Status and rejection comparison](assets/figures/05_rejection_by_order_status.png) |
 | [06_analyze_procurement_kpis.py](scripts/06_analyze_procurement_kpis.py) | Calculate status-scoped metrics, exact monetary totals, distinct counts, weighted ratios and order-value percentiles | Prepared purchase orders and lines | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) · [Status KPIs](reports/tables/06_order_status_kpis.csv) · [KPI definitions](reports/tables/06_kpi_definitions.csv) |
 | [06_plot_procurement_kpis.py](scripts/06_plot_procurement_kpis.py) | Present purchase metrics, status mix, cost components and quantity-weighted receipt outcomes | Stage 06 CSV reports | Four procurement PNG figures in `assets/figures/` |
+| [07_analyze_procurement_trends.py](scripts/07_analyze_procurement_trends.py) | Aggregate calendar periods, handle zero and partial months, calculate MoM/YoY and moving averages, decompose changes and reconcile totals | Prepared purchase orders + stage 06 KPI baseline | [Monthly procurement](reports/tables/07_monthly_procurement.csv) · [Comparable years](reports/tables/07_comparable_years.csv) · [Trend validation](reports/tables/07_trend_validation.csv) |
+| [07_plot_procurement_trends.py](scripts/07_plot_procurement_trends.py) | Visualize purchase activity, comparable annual totals, growth, calendar-month profiles and peak/low months | Stage 07 CSV reports | Five temporal PNG figures in `assets/figures/` |
 
 ### Stage 01 — Data understanding output files
 
@@ -933,6 +1055,22 @@ The prepared files are generated into `dataset/processed/` and are excluded from
 | [06_procurement_cost_breakdown.png](assets/figures/06_procurement_cost_breakdown.png) | Financial components of recorded order totals |
 | [06_receipt_performance.png](assets/figures/06_receipt_performance.png) | Receipt fulfillment, accepted units and quality rejection by scope |
 
+### Stage 07 — Procurement trend output files
+
+| Report or figure | Contents |
+|:--|:--|
+| [07_monthly_procurement.csv](reports/tables/07_monthly_procurement.csv) | 84 month-scope rows, including growth rates, moving averages and additive change effects |
+| [07_yearly_procurement.csv](reports/tables/07_yearly_procurement.csv) | Eight year-scope rows, calendar coverage and full-year comparisons |
+| [07_comparable_years.csv](reports/tables/07_comparable_years.csv) | Eight year-scope rows for May–August, the common full months |
+| [07_monthly_seasonality.csv](reports/tables/07_monthly_seasonality.csv) | 24 calendar-month profiles using the two complete years |
+| [07_peak_low_months.csv](reports/tables/07_peak_low_months.csv) | Top and bottom three full calendar months for each scope |
+| [07_trend_validation.csv](reports/tables/07_trend_validation.csv) | 22 additive controls reconciling monthly and yearly totals to stage 06 |
+| [07_monthly_procurement_trends.png](assets/figures/07_monthly_procurement_trends.png) | Historical value, order count and three-month trailing average |
+| [07_yearly_procurement_comparison.png](assets/figures/07_yearly_procurement_comparison.png) | Recorded annual totals and matched calendar months |
+| [07_procurement_growth.png](assets/figures/07_procurement_growth.png) | MoM and YoY with undefined rates omitted and an explicit symmetric log scale |
+| [07_procurement_seasonality.png](assets/figures/07_procurement_seasonality.png) | Descriptive average monthly values across the two full years |
+| [07_peak_low_months.png](assets/figures/07_peak_low_months.png) | Highest and lowest full calendar months |
+
 ## Run locally
 
 ### 1. Restore the database
@@ -1004,6 +1142,10 @@ Review all failed checks or individual differences before proceeding to KPI calc
 
 Run `scripts/06_analyze_procurement_kpis.py` in PyCharm after the reconciliation stage. It reads `dataset/processed/purchase_orders.csv` and `dataset/processed/purchase_order_lines.csv`, checks that keys, statuses and control totals reconcile, and writes five CSV reports to `reports/tables/`. Then run `scripts/06_plot_procurement_kpis.py` to generate four PNG figures in `assets/figures/`. Neither script needs a database connection.
 
+### 9. Analyze procurement trends
+
+After stage 06, run `scripts/07_analyze_procurement_trends.py` in PyCharm. It reads `dataset/processed/purchase_orders.csv` and the stage 06 KPI baseline, generates six time-series reports and checks 22 additive controls. Run `scripts/07_plot_procurement_trends.py` next to reproduce the five PNG figures. Neither script connects to SQL Server.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -1014,7 +1156,7 @@ Run `scripts/06_analyze_procurement_kpis.py` in PyCharm after the reconciliation
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Eleven figures across stages 03–06; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Sixteen figures across stages 03–07; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
