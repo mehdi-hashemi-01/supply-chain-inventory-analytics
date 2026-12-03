@@ -1,0 +1,6 @@
+﻿ProductID,LocationID,Shelf,Bin,Quantity
+1,1,A,1,408
+1,6,B,5,324
+1,50,A,5,353
+2,1,A,2,427
+2,6,B,1,318

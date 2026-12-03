@@ -1,0 +1,7 @@
+﻿date_field,first_date,last_date,non_null_dates
+PurchaseOrderHeader.OrderDate,2011-04-16 00:00:00,2014-09-22 00:00:00,4012
+PurchaseOrderHeader.ShipDate,2011-04-25 00:00:00,2014-10-17 00:00:00,4012
+PurchaseOrderDetail.DueDate,2011-04-30 00:00:00,2014-10-22 00:00:00,8845
+TransactionHistory.TransactionDate,2013-07-31 00:00:00,2014-08-03 00:00:00,113443
+TransactionHistoryArchive.TransactionDate,2011-04-16 00:00:00,2013-07-30 00:00:00,89253
+WorkOrder.StartDate,2011-06-03 00:00:00,2014-06-02 00:00:00,72591

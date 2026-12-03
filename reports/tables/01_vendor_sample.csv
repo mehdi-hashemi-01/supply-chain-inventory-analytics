@@ -1,0 +1,6 @@
+﻿BusinessEntityID,Name,CreditRating,PreferredVendorStatus,ActiveFlag
+1492,Australia Bike Retailer,1,True,True
+1494,Allenson Cycles,2,True,True
+1496,Advanced Bicycles,1,True,True
+1498,"Trikes, Inc.",2,True,True
+1500,Morgan Bike Accessories,1,True,True

@@ -1,0 +1,13 @@
+﻿table_name,row_count
+Production.Location,14
+Production.Product,504
+Production.ProductCategory,4
+Production.ProductInventory,1069
+Production.ProductSubcategory,37
+Production.TransactionHistory,113443
+Production.TransactionHistoryArchive,89253
+Production.WorkOrder,72591
+Purchasing.ProductVendor,460
+Purchasing.PurchaseOrderDetail,8845
+Purchasing.PurchaseOrderHeader,4012
+Purchasing.Vendor,104
