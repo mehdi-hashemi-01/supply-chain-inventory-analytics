@@ -1,0 +1,17 @@
+﻿dataset,metric,value
+purchase_orders,completed_orders,3689
+purchase_orders,orders_without_lines,0
+purchase_orders,missing_estimated_ship_date,0
+purchase_orders,invalid_ship_dates,0
+purchase_orders,total_due_all_statuses,70479332.6383
+purchase_order_lines,unclassified_lines,6892
+purchase_order_lines,invalid_due_dates,7
+purchase_order_lines,missing_current_vendor_pair,0
+purchase_order_lines,line_value_all_statuses,63791994.8380
+suppliers,vendors_without_current_products,18
+products,unclassified_products,209
+products,products_without_current_vendors,239
+inventory_summary,products_with_inventory_record,432
+inventory_summary,products_without_inventory_record,72
+inventory_summary,inventory_location_records,1069
+inventory_summary,recorded_zero_stock_products,4

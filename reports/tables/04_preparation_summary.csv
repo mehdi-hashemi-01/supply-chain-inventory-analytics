@@ -1,0 +1,6 @@
+﻿dataset,key,source_rows,prepared_rows,column_count,row_difference,missing_key_rows,duplicate_key_rows,status
+purchase_orders.csv,purchase_order_id,4012,4012,24,0,0,0,PASS
+purchase_order_lines.csv,purchase_order_id + purchase_order_detail_id,8845,8845,35,0,0,0,PASS
+suppliers.csv,vendor_id,104,104,7,0,0,0,PASS
+products.csv,product_id,504,504,27,0,0,0,PASS
+inventory_summary.csv,product_id,504,504,17,0,0,0,PASS
