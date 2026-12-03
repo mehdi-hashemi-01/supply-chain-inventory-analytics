@@ -1,0 +1,31 @@
+﻿metric,grain,unit,definition
+order_count,Order,orders,Count of unique purchase order IDs in the scope
+line_count,Order line,lines,Count of purchase order detail rows
+suppliers_with_orders,Order,suppliers,Distinct vendor IDs with orders in the scope
+purchased_products,Order line,products,Distinct product IDs in purchase lines
+completed_order_count,Order,orders,Count of orders with status 4
+order_completion_rate_pct,Order,%,Completed orders / all recorded orders; only reported for all statuses
+share_of_all_orders_pct,Order,%,Scope order count / all-order count
+ordered_line_value,Order,USD,Sum of SubTotal; matches the sum of LineTotal; not actual paid spend
+tax_amount,Order,USD,Sum of TaxAmt
+freight,Order,USD,Sum of Freight
+total_due,Order,USD,Sum of TotalDue = subtotal + tax + freight; not actual payments
+share_of_all_total_due_pct,Order,%,Scope total due / all-status total due
+average_order_value,Order,USD/order,Sum of subtotal / order count; excludes tax and freight
+average_order_total_due,Order,USD/order,Sum of total due / order count; includes tax and freight
+average_lines_per_order,Order,lines/order,Line count / order count
+ordered_quantity,Order line,recorded units,Sum of OrderQty
+received_quantity,Order line,recorded units,Sum of ReceivedQty
+rejected_quantity,Order line,recorded units,Sum of RejectedQty
+stocked_quantity,Order line,recorded units,Sum of StockedQty = received minus rejected
+receipt_shortfall_quantity,Order line,recorded units,Sum of ordered quantity minus received quantity; net recorded shortfall
+receipt_fulfillment_rate_pct,Order line,%,Sum of received quantity / sum of ordered quantity
+rejected_unit_rate_pct,Order line,%,Sum of rejected quantity / sum of received quantity
+accepted_unit_rate_pct,Order line,%,Sum of stocked quantity / sum of received quantity
+accepted_vs_ordered_rate_pct,Order line,%,Sum of stocked quantity / sum of ordered quantity
+lines_with_rejection,Order line,lines,Count of lines with rejected quantity greater than zero
+rejection_line_rate_pct,Order line,%,Lines with a positive rejected quantity / all lines in scope
+lines_with_short_receipt,Order line,lines,Count of lines whose received quantity is below ordered quantity
+short_receipt_line_rate_pct,Order line,%,Lines with a receipt shortfall / all lines in scope
+freight_share_of_total_due_pct,Order,%,Sum of freight / sum of total due
+tax_share_of_total_due_pct,Order,%,Sum of tax / sum of total due
