@@ -1,0 +1,1513 @@
+product_id,transaction_type,activity,original_class,mean,std,active_months,cv,coverage_window_class,class_changed,start_month,end_month
+1,P,Purchase,X,10.5,2.7658633371878665,10,0.263415555922654,X,0,2013-08,2014-05
+1,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+1,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+2,P,Purchase,X,10.5,2.7658633371878665,10,0.263415555922654,X,0,2013-08,2014-05
+2,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+2,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+3,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+3,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+3,W,Work order,X,37321.0,6975.368735773041,10,0.1869019783974985,X,0,2013-08,2014-05
+4,P,Purchase,X,10.5,2.7658633371878665,10,0.263415555922654,X,0,2013-08,2014-05
+4,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+4,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+316,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+316,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+316,W,Work order,Y,9351.2,2157.4540922114656,10,0.23071414280642757,X,1,2013-08,2014-05
+317,P,Purchase,X,3025.0,1106.8536488623959,10,0.36590203268178373,X,0,2013-08,2014-05
+317,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+317,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+318,P,Purchase,X,3025.0,1106.8536488623959,10,0.36590203268178373,X,0,2013-08,2014-05
+318,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+318,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+319,P,Purchase,X,5005.0,1864.3296382346123,10,0.37249343421270975,X,0,2013-08,2014-05
+319,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+319,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+320,P,Purchase,X,25.2,7.6131465242697125,10,0.30210898905832195,X,0,2013-08,2014-05
+320,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+320,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+321,P,Purchase,X,25.2,7.6131465242697125,10,0.30210898905832195,X,0,2013-08,2014-05
+321,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+321,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+322,P,Purchase,X,492.0,160.5490579231158,10,0.3263192234209671,X,0,2013-08,2014-05
+322,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+322,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+323,P,Purchase,X,10.2,2.749545416973504,10,0.269563276173873,X,0,2013-08,2014-05
+323,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+323,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+324,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+324,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+324,W,Work order,Y,9351.2,2157.4540922114656,10,0.23071414280642757,X,1,2013-08,2014-05
+325,P,Purchase,X,4250.0,1274.7548783981963,10,0.2999423243289874,X,0,2013-08,2014-05
+325,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+325,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+326,P,Purchase,X,4250.0,1274.7548783981963,10,0.2999423243289874,X,0,2013-08,2014-05
+326,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+326,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+327,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+327,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+327,W,Work order,Y,4675.6,1078.7270461057328,10,0.23071414280642757,X,1,2013-08,2014-05
+328,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+328,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+328,W,Work order,X,2455.6,491.4002849002023,10,0.20011414110612571,X,0,2013-08,2014-05
+329,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+329,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+329,W,Work order,X,2637.2,382.9487694196183,10,0.145210363043993,X,0,2013-08,2014-05
+330,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+330,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+330,W,Work order,Y,2512.8,699.0234330836128,10,0.2781850656970761,X,1,2013-08,2014-05
+331,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+331,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+331,W,Work order,Y,9351.2,2157.4540922114656,10,0.23071414280642757,X,1,2013-08,2014-05
+332,P,Purchase,X,1870.0,504.0833264451424,10,0.26956327617387293,X,0,2013-08,2014-05
+332,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+332,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+341,P,Purchase,X,11.4,2.9393876913398134,10,0.257841025556124,X,0,2013-08,2014-05
+341,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+341,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+342,P,Purchase,X,11.4,2.9393876913398134,10,0.257841025556124,X,0,2013-08,2014-05
+342,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+342,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+343,P,Purchase,X,11.4,3.2310988842807022,10,0.2834297266912897,X,0,2013-08,2014-05
+343,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+343,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+344,P,Purchase,X,11.7,3.9000000000000004,10,0.33333333333333337,X,0,2013-08,2014-05
+344,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+344,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+345,P,Purchase,X,11.7,4.337049688440288,10,0.370688007558999,X,0,2013-08,2014-05
+345,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+345,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+346,P,Purchase,X,12.0,4.8373546489791295,10,0.40311288741492746,X,0,2013-08,2014-05
+346,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+346,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+347,P,Purchase,X,11.7,4.539823785126467,10,0.3880191269338861,X,0,2013-08,2014-05
+347,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+347,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+348,P,Purchase,X,12.0,5.366563145999495,10,0.4472135954999579,X,0,2013-08,2014-05
+348,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+348,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+349,P,Purchase,X,12.0,5.366563145999495,10,0.4472135954999579,X,0,2013-08,2014-05
+349,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+349,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+350,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+350,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+350,W,Work order,Y,4675.6,1078.7270461057328,10,0.23071414280642757,X,1,2013-08,2014-05
+351,P,Purchase,X,3190.0,1174.4786077234442,10,0.3681751121390107,X,0,2013-08,2014-05
+351,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+351,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+352,P,Purchase,X,3190.0,1174.4786077234442,10,0.3681751121390107,X,0,2013-08,2014-05
+352,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+352,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+355,P,Purchase,X,1650.0,491.9349550499537,10,0.29814239699997197,X,0,2013-08,2014-05
+355,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+355,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+356,P,Purchase,X,414.0,121.3424904969401,10,0.29309780313270556,X,0,2013-08,2014-05
+356,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+356,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+357,P,Purchase,X,414.0,121.3424904969401,10,0.29309780313270556,X,0,2013-08,2014-05
+357,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+357,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+358,P,Purchase,X,204.0,61.18823416311342,10,0.2999423243289874,X,0,2013-08,2014-05
+358,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+358,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+359,P,Purchase,X,4.8,1.98997487421324,10,0.414578098794425,X,0,2013-08,2014-05
+359,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+359,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+360,P,Purchase,X,4.8,1.98997487421324,10,0.414578098794425,X,0,2013-08,2014-05
+360,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+360,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+361,P,Purchase,X,5.1,1.374772708486752,10,0.269563276173873,X,0,2013-08,2014-05
+361,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+361,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+362,P,Purchase,X,5.1,1.374772708486752,10,0.269563276173873,X,0,2013-08,2014-05
+362,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+362,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+363,P,Purchase,X,5.1,1.374772708486752,10,0.269563276173873,X,0,2013-08,2014-05
+363,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+363,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+364,P,Purchase,X,5.1,2.3430749027719964,9,0.45942645152392086,X,0,2013-08,2014-05
+364,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+364,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+365,P,Purchase,X,5.4,2.615339366124404,9,0.4843221048378526,X,0,2013-08,2014-05
+365,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+365,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+366,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+366,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+366,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+367,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+367,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+367,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+368,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+368,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+368,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+369,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+369,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+369,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+370,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+370,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+370,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+371,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+371,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+371,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+372,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+372,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+372,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+373,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+373,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+373,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+374,P,Purchase,X,5.1,1.9209372712298547,10,0.3766543669078147,X,0,2013-08,2014-05
+374,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+374,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+375,P,Purchase,Y,5.4,3.97994974842648,9,0.7370277311900888,Y,0,2013-08,2014-05
+375,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+375,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+376,P,Purchase,Y,5.4,3.97994974842648,9,0.7370277311900888,Y,0,2013-08,2014-05
+376,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+376,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+377,P,Purchase,X,5.7,2.1,10,0.3684210526315789,X,0,2013-08,2014-05
+377,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+377,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+378,P,Purchase,X,5.7,2.1,10,0.3684210526315789,X,0,2013-08,2014-05
+378,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+378,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+379,P,Purchase,Y,5.7,3.4073450074801643,9,0.597779825873713,Y,0,2013-08,2014-05
+379,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+379,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+380,P,Purchase,Y,5.7,3.132091952673165,9,0.5494898162584501,Y,0,2013-08,2014-05
+380,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+380,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+381,P,Purchase,Y,5.7,3.132091952673165,9,0.5494898162584501,Y,0,2013-08,2014-05
+381,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+381,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+382,P,Purchase,Y,4.2,2.4000000000000004,8,0.5714285714285715,Y,0,2013-08,2014-05
+382,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+382,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+383,P,Purchase,Y,4.2,2.4000000000000004,8,0.5714285714285715,Y,0,2013-08,2014-05
+383,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+383,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+384,P,Purchase,Y,4.2,2.4000000000000004,8,0.5714285714285715,Y,0,2013-08,2014-05
+384,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+384,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+385,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+385,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+385,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+386,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+386,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+386,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+387,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+387,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+387,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+388,P,Purchase,X,4.2,1.4696938456699067,10,0.34992710611188255,X,0,2013-08,2014-05
+388,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+388,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+389,P,Purchase,Y,3.9,2.6999999999999997,8,0.6923076923076923,Y,0,2013-08,2014-05
+389,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+389,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+390,P,Purchase,Y,3.9,2.6999999999999997,8,0.6923076923076923,Y,0,2013-08,2014-05
+390,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+390,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+391,P,Purchase,Y,3.9,3.014962686336267,7,0.7730673554708377,Y,0,2013-08,2014-05
+391,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+391,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+392,P,Purchase,Y,3.9,3.014962686336267,7,0.7730673554708377,Y,0,2013-08,2014-05
+392,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+392,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+393,P,Purchase,Y,3.9,3.014962686336267,7,0.7730673554708377,Y,0,2013-08,2014-05
+393,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+393,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+394,P,Purchase,Y,3.6,3.2310988842807027,6,0.8975274678557508,Y,0,2013-08,2014-05
+394,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+394,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+395,P,Purchase,Y,3.6,3.2310988842807027,6,0.8975274678557508,Y,0,2013-08,2014-05
+395,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+395,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+396,P,Purchase,Y,3.6,3.2310988842807027,6,0.8975274678557508,Y,0,2013-08,2014-05
+396,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+396,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+397,P,Purchase,Y,3.6,3.2310988842807027,6,0.8975274678557508,Y,0,2013-08,2014-05
+397,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+397,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+398,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+398,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+398,W,Work order,X,3802.8,731.9979234943224,10,0.19248919835235154,X,0,2013-08,2014-05
+399,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+399,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+399,W,Work order,Y,4675.6,1078.7270461057328,10,0.23071414280642757,X,1,2013-08,2014-05
+400,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+400,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+400,W,Work order,X,1698.3,270.5313475366579,10,0.1592953821684378,X,0,2013-08,2014-05
+401,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+401,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+401,W,Work order,X,5613.2,1068.722302565077,10,0.1903944813235012,X,0,2013-08,2014-05
+402,P,Purchase,X,10.5,3.0740852297878796,10,0.29277002188455997,X,0,2013-08,2014-05
+402,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+402,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+403,P,Purchase,X,9.0,2.6832815729997477,10,0.29814239699997197,X,0,2013-08,2014-05
+403,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+403,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+404,P,Purchase,X,9.0,2.6832815729997477,10,0.29814239699997197,X,0,2013-08,2014-05
+404,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+404,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+405,P,Purchase,X,8.7,2.8301943396169813,10,0.3253096942088485,X,0,2013-08,2014-05
+405,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+405,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+406,P,Purchase,X,8.7,2.4919871588754225,10,0.2864353056178647,X,0,2013-08,2014-05
+406,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+406,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+407,P,Purchase,X,8.7,2.4919871588754225,10,0.2864353056178647,X,0,2013-08,2014-05
+407,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+407,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+408,P,Purchase,X,9.3,2.8301943396169813,10,0.3043219720018259,X,0,2013-08,2014-05
+408,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+408,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+409,P,Purchase,X,9.3,3.1320919526731648,10,0.3367840809325983,X,0,2013-08,2014-05
+409,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+409,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+410,P,Purchase,Y,4.5,2.4186773244895647,9,0.5374838498865699,Y,0,2013-08,2014-05
+410,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+410,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+411,P,Purchase,Y,4.5,2.4186773244895647,9,0.5374838498865699,Y,0,2013-08,2014-05
+411,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+411,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+412,P,Purchase,X,4.5,1.5,10,0.3333333333333333,X,0,2013-08,2014-05
+412,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+412,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+413,P,Purchase,X,4.5,1.5,10,0.3333333333333333,X,0,2013-08,2014-05
+413,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+413,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+414,P,Purchase,X,4.5,1.5,10,0.3333333333333333,X,0,2013-08,2014-05
+414,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+414,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+415,P,Purchase,X,4.5,1.5,10,0.3333333333333333,X,0,2013-08,2014-05
+415,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+415,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+416,P,Purchase,X,4.5,1.5,10,0.3333333333333333,X,0,2013-08,2014-05
+416,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+416,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+417,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+417,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+417,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+418,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+418,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+418,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+419,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+419,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+419,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+420,P,Purchase,Y,4.5,3.0740852297878796,8,0.6831300510639733,Y,0,2013-08,2014-05
+420,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+420,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+421,P,Purchase,Y,4.5,3.0740852297878796,8,0.6831300510639733,Y,0,2013-08,2014-05
+421,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+421,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+422,P,Purchase,X,6.6,2.244994432064365,10,0.3401506715249038,X,0,2013-08,2014-05
+422,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+422,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+423,P,Purchase,X,6.6,2.244994432064365,10,0.3401506715249038,X,0,2013-08,2014-05
+423,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+423,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+424,P,Purchase,X,6.6,2.615339366124404,10,0.39626354032187944,X,0,2013-08,2014-05
+424,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+424,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+425,P,Purchase,X,6.6,3.2310988842807022,9,0.4895604370122276,X,0,2013-08,2014-05
+425,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+425,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+426,P,Purchase,X,6.9,3.5623026261113755,9,0.516275742914692,Y,1,2013-08,2014-05
+426,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+426,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+427,P,Purchase,X,6.9,3.3000000000000003,9,0.4782608695652174,X,0,2013-08,2014-05
+427,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+427,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+428,P,Purchase,X,6.9,3.5623026261113755,9,0.516275742914692,Y,1,2013-08,2014-05
+428,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+428,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+429,P,Purchase,X,6.9,3.014962686336267,10,0.4369511139617778,X,0,2013-08,2014-05
+429,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+429,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+430,P,Purchase,X,6.9,3.014962686336267,10,0.4369511139617778,X,0,2013-08,2014-05
+430,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+430,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+431,P,Purchase,X,6.9,3.014962686336267,10,0.4369511139617778,X,0,2013-08,2014-05
+431,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+431,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+432,P,Purchase,X,6.9,3.014962686336267,10,0.4369511139617778,X,0,2013-08,2014-05
+432,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+432,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+433,P,Purchase,Y,6.6,3.4985711369071804,9,0.5300865358950273,Y,0,2013-08,2014-05
+433,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+433,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+434,P,Purchase,Y,6.6,3.4985711369071804,9,0.5300865358950273,Y,0,2013-08,2014-05
+434,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+434,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+435,P,Purchase,Y,6.6,3.4985711369071804,9,0.5300865358950273,Y,0,2013-08,2014-05
+435,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+435,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+436,P,Purchase,Y,6.3,3.132091952673165,9,0.49715745280526435,X,1,2013-08,2014-05
+436,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+436,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+437,P,Purchase,Y,6.3,3.4073450074801643,9,0.5408484138857403,Y,0,2013-08,2014-05
+437,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+437,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+438,P,Purchase,Y,4.5,3.0740852297878796,8,0.6831300510639733,Y,0,2013-08,2014-05
+438,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+438,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+439,P,Purchase,Y,4.5,3.0740852297878796,8,0.6831300510639733,Y,0,2013-08,2014-05
+439,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+439,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+440,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+440,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+440,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+441,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+441,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+441,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+442,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+442,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+442,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+443,P,Purchase,X,4.5,2.4186773244895647,9,0.5374838498865699,Y,1,2013-08,2014-05
+443,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+443,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+444,P,Purchase,Y,4.5,2.4186773244895647,9,0.5374838498865699,Y,0,2013-08,2014-05
+444,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+444,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+445,P,Purchase,Y,4.2,2.4,9,0.5714285714285714,Y,0,2013-08,2014-05
+445,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+445,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+446,P,Purchase,Y,4.2,2.4,9,0.5714285714285714,Y,0,2013-08,2014-05
+446,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+446,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+447,P,Purchase,Y,4.2,2.4,9,0.5714285714285714,Y,0,2013-08,2014-05
+447,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+447,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+448,P,Purchase,Y,4.2,2.4,9,0.5714285714285714,Y,0,2013-08,2014-05
+448,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+448,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+449,P,Purchase,Y,4.2,2.4,9,0.5714285714285714,Y,0,2013-08,2014-05
+449,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+449,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+450,P,Purchase,Y,4.2,2.4,9,0.5714285714285714,Y,0,2013-08,2014-05
+450,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+450,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+451,P,Purchase,X,4.2,1.469693845669907,10,0.3499271061118826,X,0,2013-08,2014-05
+451,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+451,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+452,P,Purchase,X,4.2,1.4696938456699067,10,0.34992710611188255,X,0,2013-08,2014-05
+452,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+452,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+453,P,Purchase,X,4.2,1.4696938456699067,10,0.34992710611188255,X,0,2013-08,2014-05
+453,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+453,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+454,P,Purchase,X,4.2,1.4696938456699067,10,0.34992710611188255,X,0,2013-08,2014-05
+454,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+454,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+455,P,Purchase,X,4.2,1.4696938456699067,10,0.34992710611188255,X,0,2013-08,2014-05
+455,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+455,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+456,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+456,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+456,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+457,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+457,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+457,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+458,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+458,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+458,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+459,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+459,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+459,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+460,P,Purchase,X,4.2,1.98997487421324,9,0.47380354147934284,X,0,2013-08,2014-05
+460,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+460,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+461,P,Purchase,Y,2.4,2.244994432064365,6,0.9354143466934854,Y,0,2013-08,2014-05
+461,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+461,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+462,P,Purchase,X,10.5,3.0740852297878796,10,0.29277002188455997,X,0,2013-08,2014-05
+462,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+462,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+463,P,Purchase,X,3.3,1.6155494421403513,9,0.48956043701222773,X,0,2013-08,2014-05
+463,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+463,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+464,P,Purchase,X,3.3,1.6155494421403513,9,0.48956043701222773,X,0,2013-08,2014-05
+464,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+464,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+465,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+465,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+465,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+466,P,Purchase,Y,3.0,1.8973665961010275,8,0.6324555320336759,Y,0,2013-08,2014-05
+466,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+466,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+467,P,Purchase,Y,3.0,1.8973665961010275,8,0.6324555320336759,Y,0,2013-08,2014-05
+467,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+467,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+468,P,Purchase,Y,3.0,1.8973665961010275,8,0.6324555320336759,Y,0,2013-08,2014-05
+468,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+468,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+469,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+469,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+469,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+470,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+470,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+470,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+471,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+471,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+471,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+472,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+472,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+472,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+473,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+473,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+473,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+474,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+474,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+474,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+475,P,Purchase,X,3.0,1.3416407864998738,9,0.4472135954999579,X,0,2013-08,2014-05
+475,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+475,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+476,P,Purchase,Y,550.0,347.85054261852173,8,0.6324555320336759,Y,0,2013-08,2014-05
+476,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+476,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+477,P,Purchase,Y,550.0,347.85054261852173,8,0.6324555320336759,Y,0,2013-08,2014-05
+477,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+477,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+478,P,Purchase,X,550.0,245.96747752497686,9,0.4472135954999579,X,0,2013-08,2014-05
+478,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+478,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+479,P,Purchase,X,550.0,245.96747752497686,9,0.4472135954999579,X,0,2013-08,2014-05
+479,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+479,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+480,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+480,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+480,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+481,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+481,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+481,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+482,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+482,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+482,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+483,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+483,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+483,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+484,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+484,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+484,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+485,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+485,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+485,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+486,P,Purchase,X,605.0,296.1840643923977,9,0.4895604370122276,X,0,2013-08,2014-05
+486,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+486,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+487,P,Purchase,Y,550.0,426.02816808281585,7,0.7745966692414834,Y,0,2013-08,2014-05
+487,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+487,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+488,P,Purchase,Y,550.0,426.02816808281585,7,0.7745966692414834,Y,0,2013-08,2014-05
+488,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+488,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+489,P,Purchase,Y,550.0,426.02816808281585,7,0.7745966692414834,Y,0,2013-08,2014-05
+489,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+489,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+490,P,Purchase,X,20.4,6.681317235396026,10,0.3275155507547072,X,0,2013-08,2014-05
+490,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+490,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+491,P,Purchase,X,20.7,6.634003316248795,10,0.32048325199269545,X,0,2013-08,2014-05
+491,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+491,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+492,P,Purchase,X,246.0,73.23933369440222,10,0.29772086867643177,X,0,2013-08,2014-05
+492,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+492,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+493,P,Purchase,X,246.0,73.23933369440222,10,0.29772086867643177,X,0,2013-08,2014-05
+493,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+493,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+494,P,Purchase,X,252.0,103.22790320451152,10,0.40963453652583937,X,0,2013-08,2014-05
+494,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+494,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+495,P,Purchase,X,252.0,103.22790320451152,10,0.40963453652583937,X,0,2013-08,2014-05
+495,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+495,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+496,P,Purchase,X,252.0,84.0,10,0.3333333333333333,X,0,2013-08,2014-05
+496,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+496,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+497,P,Purchase,X,10.2,2.749545416973504,10,0.269563276173873,X,0,2013-08,2014-05
+497,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+497,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+504,P,Purchase,X,10.2,2.749545416973504,10,0.269563276173873,X,0,2013-08,2014-05
+504,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+504,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+505,P,Purchase,X,10.2,3.8418745424597094,9,0.3766543669078147,X,0,2013-08,2014-05
+505,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+505,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+506,P,Purchase,X,204.0,54.99090833947008,10,0.26956327617387293,X,0,2013-08,2014-05
+506,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+506,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+507,P,Purchase,X,3850.0,1100.0,10,0.2857142857142857,X,0,2013-08,2014-05
+507,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+507,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+508,P,Purchase,X,3850.0,1100.0,10,0.2857142857142857,X,0,2013-08,2014-05
+508,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+508,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+509,P,Purchase,X,1485.0,495.0,10,0.3333333333333333,X,0,2013-08,2014-05
+509,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+509,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+510,P,Purchase,X,3465.0,1073.5571712768724,10,0.3098289094594148,X,0,2013-08,2014-05
+510,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+510,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+511,P,Purchase,X,3465.0,1073.5571712768724,10,0.3098289094594148,X,0,2013-08,2014-05
+511,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+511,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+512,P,Purchase,X,3410.0,1121.7842929904127,10,0.32896900087695385,X,0,2013-08,2014-05
+512,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+512,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+513,P,Purchase,X,3740.0,913.7286249209882,10,0.24431246655641395,X,0,2013-08,2014-05
+513,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+513,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+514,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+514,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+514,W,Work order,X,479.8,100.78769766196666,10,0.2100618959190635,X,0,2013-08,2014-05
+515,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+515,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+515,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+516,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+516,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+516,W,Work order,X,644.3,113.33759305720234,10,0.17590810656092248,X,0,2013-08,2014-05
+517,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+517,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+517,W,Work order,X,369.3,47.80387013621386,10,0.12944454410022707,X,0,2013-08,2014-05
+518,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+518,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+518,W,Work order,X,692.7,106.19985875696823,10,0.15331291866171246,X,0,2013-08,2014-05
+519,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+519,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+519,W,Work order,X,231.8,41.616823521263605,10,0.17953763382771185,X,0,2013-08,2014-05
+520,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+520,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+520,W,Work order,Y,479.3,161.14468653976775,10,0.33620840087579335,X,1,2013-08,2014-05
+521,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+521,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+521,W,Work order,Y,225.6,60.003666554636474,10,0.26597369926700565,X,1,2013-08,2014-05
+522,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+522,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+522,W,Work order,Y,532.7,117.54067381123865,10,0.2206507862046905,X,1,2013-08,2014-05
+523,P,Purchase,X,3795.0,997.609643096938,10,0.2628747412640153,X,0,2013-08,2014-05
+523,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+523,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+524,P,Purchase,X,3795.0,997.609643096938,10,0.2628747412640153,X,0,2013-08,2014-05
+524,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+524,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+525,P,Purchase,X,1925.0,614.9186938124421,10,0.31943828249996997,X,0,2013-08,2014-05
+525,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+525,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+526,P,Purchase,X,1925.0,614.9186938124421,10,0.31943828249996997,X,0,2013-08,2014-05
+526,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+526,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+527,P,Purchase,X,1925.0,563.5822921277779,10,0.29277002188455997,X,0,2013-08,2014-05
+527,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+527,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+528,P,Purchase,X,10.2,3.8418745424597094,9,0.3766543669078147,X,0,2013-08,2014-05
+528,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+528,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+529,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+529,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+529,W,Work order,X,3802.8,731.9979234943224,10,0.19248919835235154,X,0,2013-08,2014-05
+530,P,Purchase,X,1925.0,507.0749451511088,10,0.2634155559226539,X,0,2013-08,2014-05
+530,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+530,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+531,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+531,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+531,W,Work order,Y,4675.6,1078.7270461057328,10,0.23071414280642757,X,1,2013-08,2014-05
+532,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+532,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+532,W,Work order,Y,18702.4,4314.908184422931,10,0.23071414280642757,X,1,2013-08,2014-05
+533,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+533,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+533,W,Work order,Y,4675.6,1078.7270461057328,10,0.23071414280642757,X,1,2013-08,2014-05
+534,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+534,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+534,W,Work order,Y,4675.6,1078.7270461057328,10,0.23071414280642757,X,1,2013-08,2014-05
+535,P,Purchase,X,1595.0,518.8689622631132,10,0.3253096942088484,X,0,2013-08,2014-05
+535,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+535,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+679,P,Purchase,X,3135.0,985.4060076942905,10,0.31432408538892836,X,0,2013-08,2014-05
+679,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+679,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+680,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+680,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+680,W,Work order,Y,35.0,7.937253933193772,10,0.22677868380553634,X,1,2013-08,2014-05
+706,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+706,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+706,W,Work order,Y,34.9,11.0131739294356,10,0.31556372290646423,X,1,2013-08,2014-05
+707,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+707,S,Sales,Y,317.3,96.58680034041919,10,0.3044021441551188,X,1,2013-08,2014-05
+707,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+708,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+708,S,Sales,Y,323.7,113.34641591157613,10,0.35015883815747956,X,1,2013-08,2014-05
+708,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+709,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+709,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+709,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+710,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+710,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+710,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+711,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+711,S,Sales,Y,324.8,108.17652240666641,10,0.3330557955870271,X,1,2013-08,2014-05
+711,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+712,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+712,S,Sales,Y,367.7,132.08334490010466,10,0.35921497117243584,X,1,2013-08,2014-05
+712,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+713,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+713,S,Sales,X,36.9,8.443340571124677,10,0.22881681764565523,X,0,2013-08,2014-05
+713,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+714,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+714,S,Sales,Y,128.8,66.78143454583767,10,0.518489398647808,Y,0,2013-08,2014-05
+714,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+715,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+715,S,Sales,Y,219.0,125.28766898621747,10,0.5720898127224542,Y,0,2013-08,2014-05
+715,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+716,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+716,S,Sales,Y,89.6,38.76648036641965,10,0.4326616112323622,X,1,2013-08,2014-05
+716,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+717,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+717,S,Sales,Z,8.5,9.254728521139883,5,1.088791590722339,Z,0,2013-08,2014-05
+717,W,Work order,Z,12.7,11.832582135780845,7,0.9316993807701454,Y,1,2013-08,2014-05
+718,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+718,S,Sales,Z,8.7,9.53991614218909,5,1.096542085309091,Z,0,2013-08,2014-05
+718,W,Work order,Z,13.1,12.501599897613104,7,0.9543206028712293,Y,1,2013-08,2014-05
+719,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+719,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+719,W,Work order,Z,3.0,8.049844718999243,2,2.6832815729997477,Z,0,2013-08,2014-05
+720,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+720,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+720,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+721,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+721,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+721,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+722,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+722,S,Sales,Y,17.3,13.0080744155313,8,0.7519118159266648,Y,0,2013-08,2014-05
+722,W,Work order,X,95.8,18.356470248934027,10,0.19161242431037606,X,0,2013-08,2014-05
+723,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+723,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+723,W,Work order,Z,2.7,8.1,1,2.9999999999999996,Z,0,2013-08,2014-05
+724,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+724,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+724,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+725,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+725,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+725,W,Work order,Z,0.8,1.2489995996796797,3,1.5612494995995996,Z,0,2013-08,2014-05
+726,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+726,S,Sales,Z,0.2,0.4000000000000001,2,2.0000000000000004,Z,0,2013-08,2014-05
+726,W,Work order,Z,0.4,0.48989794855663565,4,1.2247448713915892,Z,0,2013-08,2014-05
+727,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+727,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+727,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+728,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+728,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+728,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+729,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+729,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+729,W,Work order,Z,0.8,1.5362291495737217,3,1.920286436967152,Z,0,2013-08,2014-05
+730,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+730,S,Sales,Z,0.1,0.30000000000000004,1,3.0000000000000004,Z,0,2013-08,2014-05
+730,W,Work order,Z,0.6,1.0198039027185568,3,1.6996731711975948,Z,0,2013-08,2014-05
+731,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+731,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+731,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+732,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+732,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+732,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+733,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+733,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+733,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+734,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+734,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+734,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+735,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+735,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+735,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+736,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+736,S,Sales,Z,1.9,2.7367864366808017,5,1.4404139140425272,Z,0,2013-08,2014-05
+736,W,Work order,X,61.1,12.676355943251199,10,0.20746900070787558,X,0,2013-08,2014-05
+737,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+737,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+737,W,Work order,X,125.5,16.445364088398893,10,0.1310387576764852,X,0,2013-08,2014-05
+738,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+738,S,Sales,Y,32.7,24.87991157540557,8,0.7608535649971121,Y,0,2013-08,2014-05
+738,W,Work order,X,153.1,32.19456475866696,10,0.2102845510037032,X,0,2013-08,2014-05
+739,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+739,S,Sales,Z,5.1,7.327346040688948,5,1.4367345177821467,Z,0,2013-08,2014-05
+739,W,Work order,Y,102.8,26.471871864301548,10,0.25750848117024855,X,1,2013-08,2014-05
+740,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+740,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+740,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+741,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+741,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+741,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+742,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+742,S,Sales,Y,18.6,13.29059818066892,8,0.7145482892832753,Y,0,2013-08,2014-05
+742,W,Work order,X,114.9,22.884274076317126,10,0.199166876208156,X,0,2013-08,2014-05
+743,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+743,S,Sales,Y,33.3,25.452111896658003,8,0.7643276845843245,Y,0,2013-08,2014-05
+743,W,Work order,Y,156.6,36.5217743271052,10,0.23321694972608684,X,1,2013-08,2014-05
+744,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+744,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+744,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+745,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+745,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+745,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+746,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+746,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+746,W,Work order,X,97.7,13.77715500384604,10,0.1410148925675132,X,0,2013-08,2014-05
+747,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+747,S,Sales,Y,19.1,14.117011015083895,8,0.7391105243499421,Y,0,2013-08,2014-05
+747,W,Work order,Y,156.9,40.16080178482496,10,0.2559643198522942,X,1,2013-08,2014-05
+748,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+748,S,Sales,Y,33.5,25.41357904743053,8,0.7586142999232994,Y,0,2013-08,2014-05
+748,W,Work order,Y,147.3,33.3977544155292,10,0.22673288808913236,X,1,2013-08,2014-05
+749,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+749,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+749,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+750,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+750,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+750,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+751,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+751,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+751,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+752,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+752,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+752,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+753,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+753,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+753,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+754,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+754,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+754,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+755,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+755,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+755,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+756,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+756,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+756,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+757,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+757,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+757,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+758,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+758,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+758,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+759,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+759,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+759,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+760,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+760,S,Sales,Z,0.8,1.5362291495737217,3,1.920286436967152,Z,0,2013-08,2014-05
+760,W,Work order,Z,0.8,1.5362291495737217,3,1.920286436967152,Z,0,2013-08,2014-05
+761,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+761,S,Sales,Z,0.5,0.806225774829855,3,1.61245154965971,Z,0,2013-08,2014-05
+761,W,Work order,Z,0.5,0.806225774829855,3,1.61245154965971,Z,0,2013-08,2014-05
+762,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+762,S,Sales,Z,0.8,1.2489995996796797,3,1.5612494995995996,Z,0,2013-08,2014-05
+762,W,Work order,Z,0.8,1.2489995996796797,3,1.5612494995995996,Z,0,2013-08,2014-05
+763,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+763,S,Sales,Z,0.2,0.4000000000000001,2,2.0000000000000004,Z,0,2013-08,2014-05
+763,W,Work order,Z,0.2,0.4000000000000001,2,2.0000000000000004,Z,0,2013-08,2014-05
+764,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+764,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+764,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+765,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+765,S,Sales,Z,0.4,0.48989794855663565,4,1.2247448713915892,Z,0,2013-08,2014-05
+765,W,Work order,Z,0.4,0.48989794855663565,4,1.2247448713915892,Z,0,2013-08,2014-05
+766,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+766,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+766,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+767,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+767,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+767,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+768,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+768,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+768,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+769,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+769,S,Sales,Z,0.1,0.30000000000000004,1,3.0000000000000004,Z,0,2013-08,2014-05
+769,W,Work order,Z,0.1,0.30000000000000004,1,3.0000000000000004,Z,0,2013-08,2014-05
+770,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+770,S,Sales,Z,0.4,0.9165151389911681,2,2.29128784747792,Z,0,2013-08,2014-05
+770,W,Work order,Z,0.4,0.9165151389911681,2,2.29128784747792,Z,0,2013-08,2014-05
+771,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+771,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+771,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+772,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+772,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+772,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+773,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+773,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+773,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+774,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+774,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+774,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+775,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+775,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+775,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+776,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+776,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+776,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+777,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+777,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+777,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+778,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+778,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+778,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+779,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+779,S,Sales,Y,98.0,42.5440947723653,10,0.43412341604454385,X,1,2013-08,2014-05
+779,W,Work order,X,107.6,21.10544953323667,10,0.1961473004947646,X,0,2013-08,2014-05
+780,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+780,S,Sales,Y,87.0,36.22982197030507,10,0.41643473529086283,X,1,2013-08,2014-05
+780,W,Work order,X,93.7,20.07510896608036,10,0.21424876164440085,X,0,2013-08,2014-05
+781,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+781,S,Sales,Y,86.7,29.158360722098216,10,0.33631327245788023,X,1,2013-08,2014-05
+781,W,Work order,X,93.4,16.33523798418621,10,0.1748954816294027,X,0,2013-08,2014-05
+782,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+782,S,Sales,Y,121.2,53.24434242245837,10,0.4393097559608776,X,1,2013-08,2014-05
+782,W,Work order,Y,135.3,32.75072518281084,10,0.2420600530880328,X,1,2013-08,2014-05
+783,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+783,S,Sales,Y,108.3,42.20912223678668,10,0.38974258759729163,X,1,2013-08,2014-05
+783,W,Work order,X,116.6,23.337523433303716,10,0.2001502867350233,X,0,2013-08,2014-05
+784,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+784,S,Sales,Y,89.0,31.400636936215164,10,0.3528161453507322,X,1,2013-08,2014-05
+784,W,Work order,X,97.7,13.77715500384604,10,0.1410148925675132,X,0,2013-08,2014-05
+785,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+785,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+785,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+786,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+786,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+786,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+787,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+787,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+787,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+788,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+788,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+788,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+789,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+789,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+789,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+790,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+790,S,Sales,Z,0.3,0.9000000000000001,1,3.0000000000000004,Z,0,2013-08,2014-05
+790,W,Work order,Z,0.3,0.9000000000000001,1,3.0000000000000004,Z,0,2013-08,2014-05
+791,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+791,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+791,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+792,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+792,S,Sales,Y,33.0,18.34666182170479,10,0.5559594491425693,Y,0,2013-08,2014-05
+792,W,Work order,Y,34.9,11.0131739294356,10,0.31556372290646423,X,1,2013-08,2014-05
+793,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+793,S,Sales,Y,53.9,27.07194119378956,10,0.502262359810567,Y,0,2013-08,2014-05
+793,W,Work order,X,60.4,9.748846085563152,10,0.16140473651594622,X,0,2013-08,2014-05
+794,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+794,S,Sales,Y,51.1,26.220030511042506,10,0.5131121430732388,Y,0,2013-08,2014-05
+794,W,Work order,X,56.2,11.548160026601641,10,0.20548327449469111,X,0,2013-08,2014-05
+795,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+795,S,Sales,Y,40.4,20.601941656067275,10,0.5099490508927543,Y,0,2013-08,2014-05
+795,W,Work order,Y,45.0,12.891857895586655,10,0.28648573101303676,X,1,2013-08,2014-05
+796,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+796,S,Sales,Y,32.9,14.916098685648336,10,0.45337685974615005,X,1,2013-08,2014-05
+796,W,Work order,Y,35.0,7.937253933193772,10,0.22677868380553634,X,1,2013-08,2014-05
+797,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+797,S,Sales,Y,67.4,28.20354587636101,10,0.4184502355543176,X,1,2013-08,2014-05
+797,W,Work order,X,75.4,13.085870242364471,10,0.1735526557342768,X,0,2013-08,2014-05
+798,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+798,S,Sales,Y,57.2,28.18439284426755,10,0.492734140634048,X,1,2013-08,2014-05
+798,W,Work order,X,63.2,12.221292893961751,10,0.19337488756268592,X,0,2013-08,2014-05
+799,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+799,S,Sales,Y,51.5,22.707928130941404,10,0.4409306433192506,X,1,2013-08,2014-05
+799,W,Work order,Y,55.6,14.974645237867907,10,0.26932815176021413,X,1,2013-08,2014-05
+800,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+800,S,Sales,Y,41.2,17.1743995528228,10,0.41685435807822324,X,1,2013-08,2014-05
+800,W,Work order,Y,43.1,13.003461077728499,10,0.3017044333579698,X,1,2013-08,2014-05
+801,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+801,S,Sales,Y,70.1,32.10124608173334,10,0.45793503682929165,X,1,2013-08,2014-05
+801,W,Work order,X,76.9,11.166467659918244,10,0.1452076418714986,X,0,2013-08,2014-05
+802,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+802,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+802,W,Work order,Y,1609.9,442.62161040780643,10,0.2749373317645856,X,1,2013-08,2014-05
+803,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+803,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+803,W,Work order,X,1083.1,185.98357454356017,10,0.17171413031443097,X,0,2013-08,2014-05
+804,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+804,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+804,W,Work order,Y,1982.6,470.3037741715454,10,0.2372156633569784,X,1,2013-08,2014-05
+805,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+805,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+805,W,Work order,Y,1169.5,260.2572765553348,10,0.22253721808921315,X,1,2013-08,2014-05
+806,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+806,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+806,W,Work order,X,1953.3,313.25773733461074,10,0.16037359204147378,X,0,2013-08,2014-05
+807,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+807,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+807,W,Work order,Y,532.7,117.54067381123865,10,0.2206507862046905,X,1,2013-08,2014-05
+808,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+808,S,Sales,Z,25.1,21.035446275275458,8,0.8380655886563927,Y,1,2013-08,2014-05
+808,W,Work order,Y,512.5,115.06280893494649,10,0.2245127979218468,X,1,2013-08,2014-05
+809,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+809,S,Sales,Y,43.2,26.240426825796867,8,0.6074172876341867,Y,0,2013-08,2014-05
+809,W,Work order,Y,54.6,23.627103080995774,10,0.43273082565926324,X,1,2013-08,2014-05
+810,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+810,S,Sales,Z,12.4,13.146862743635836,5,1.0602308664222448,Z,0,2013-08,2014-05
+810,W,Work order,X,660.7,119.95503324162767,10,0.1815574893925044,X,0,2013-08,2014-05
+811,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+811,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+811,W,Work order,X,372.6,46.22812996434097,10,0.12406905519146798,X,0,2013-08,2014-05
+812,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+812,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+812,W,Work order,X,692.7,106.19985875696823,10,0.15331291866171246,X,0,2013-08,2014-05
+813,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+813,S,Sales,Z,16.4,18.974720024284945,5,1.156995123432009,Z,0,2013-08,2014-05
+813,W,Work order,X,253.3,51.10782718918894,10,0.2017679715325264,X,0,2013-08,2014-05
+814,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+814,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+814,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+815,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+815,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+815,W,Work order,X,479.8,100.78769766196666,10,0.2100618959190635,X,0,2013-08,2014-05
+816,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+816,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+816,W,Work order,X,644.3,113.33759305720234,10,0.17590810656092248,X,0,2013-08,2014-05
+817,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+817,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+817,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+818,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+818,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+818,W,Work order,X,369.3,47.80387013621386,10,0.12944454410022707,X,0,2013-08,2014-05
+819,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+819,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+819,W,Work order,X,692.7,106.19985875696823,10,0.15331291866171246,X,0,2013-08,2014-05
+820,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+820,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+820,W,Work order,X,231.8,41.616823521263605,10,0.17953763382771185,X,0,2013-08,2014-05
+821,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+821,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+821,W,Work order,Y,1237.6,333.670855784559,10,0.2696112280095015,X,1,2013-08,2014-05
+822,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+822,S,Sales,Z,25.6,21.671179017303142,9,0.8465304303634039,Y,1,2013-08,2014-05
+822,W,Work order,X,105.2,20.252407264322926,10,0.19251337703729016,X,0,2013-08,2014-05
+823,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+823,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+823,W,Work order,X,479.8,100.78769766196666,10,0.2100618959190635,X,0,2013-08,2014-05
+824,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+824,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+824,W,Work order,X,644.7,113.58261310605599,10,0.1761790183124802,X,0,2013-08,2014-05
+825,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+825,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+825,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+826,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+826,S,Sales,Z,0.1,0.30000000000000004,1,3.0000000000000004,Z,0,2013-08,2014-05
+826,W,Work order,X,369.4,47.85018286276449,10,0.129534875102232,X,0,2013-08,2014-05
+827,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+827,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+827,W,Work order,X,692.7,106.19985875696823,10,0.15331291866171246,X,0,2013-08,2014-05
+828,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+828,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+828,W,Work order,X,231.8,41.616823521263605,10,0.17953763382771185,X,0,2013-08,2014-05
+829,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+829,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+829,W,Work order,Y,1237.6,333.670855784559,10,0.2696112280095015,X,1,2013-08,2014-05
+830,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+830,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+830,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+831,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+831,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+831,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+832,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+832,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+832,W,Work order,Z,0.1,0.30000000000000004,1,3.0000000000000004,Z,0,2013-08,2014-05
+833,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+833,S,Sales,Z,0.8,1.32664991614216,3,1.6583123951777001,Z,0,2013-08,2014-05
+833,W,Work order,X,186.7,25.698443532634425,10,0.1376456536295363,X,0,2013-08,2014-05
+834,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+834,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+834,W,Work order,X,134.6,25.53898979991182,10,0.18973989450157372,X,0,2013-08,2014-05
+835,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+835,S,Sales,Y,36.2,25.50215677153601,10,0.7044794688269616,Y,0,2013-08,2014-05
+835,W,Work order,Y,132.3,35.97790988926399,10,0.2719418736905819,X,1,2013-08,2014-05
+836,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+836,S,Sales,Y,25.2,18.497567407634982,9,0.7340304526839279,Y,0,2013-08,2014-05
+836,W,Work order,X,240.8,34.99942856676377,10,0.14534646414769006,X,0,2013-08,2014-05
+837,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+837,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+837,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+838,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+838,S,Sales,Z,8.9,9.863569333664158,5,1.1082662172656357,Z,0,2013-08,2014-05
+838,W,Work order,Y,73.4,18.900793634130814,10,0.25750400046499744,X,1,2013-08,2014-05
+839,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+839,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+839,W,Work order,Y,58.4,14.981321704042003,10,0.2565294812335959,X,1,2013-08,2014-05
+840,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+840,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+840,W,Work order,Y,45.0,12.891857895586655,10,0.28648573101303676,X,1,2013-08,2014-05
+841,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+841,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+841,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+842,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+842,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+842,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+843,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+843,S,Sales,Z,0.1,0.30000000000000004,1,3.0000000000000004,Z,0,2013-08,2014-05
+843,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+844,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+844,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+844,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+845,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+845,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+845,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+846,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+846,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+846,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+847,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+847,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+847,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+848,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+848,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+848,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+849,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+849,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+849,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+850,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+850,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+850,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+851,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+851,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+851,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+852,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+852,S,Sales,Z,0.6,1.2806248474865698,2,2.1343747458109497,Z,0,2013-08,2014-05
+852,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+853,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+853,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+853,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+854,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+854,S,Sales,Z,0.5,1.2041594578792296,2,2.4083189157584592,Z,0,2013-08,2014-05
+854,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+855,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+855,S,Sales,Z,0.2,0.6000000000000001,1,3.0000000000000004,Z,0,2013-08,2014-05
+855,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+856,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+856,S,Sales,Z,0.6,1.2806248474865698,2,2.1343747458109497,Z,0,2013-08,2014-05
+856,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+857,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+857,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+857,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+858,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+858,S,Sales,Y,110.3,45.76472440646835,10,0.4149113726787702,X,1,2013-08,2014-05
+858,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+859,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+859,S,Sales,Y,159.1,82.76164570620863,10,0.5201863337913805,Y,0,2013-08,2014-05
+859,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+860,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+860,S,Sales,Y,70.9,36.31101761173873,10,0.5121441130005462,Y,0,2013-08,2014-05
+860,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+861,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+861,S,Sales,Z,0.5,0.9219544457292888,3,1.8439088914585775,Z,0,2013-08,2014-05
+861,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+862,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+862,S,Sales,Z,0.5,0.806225774829855,3,1.61245154965971,Z,0,2013-08,2014-05
+862,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+863,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+863,S,Sales,Z,1.3,2.193171219946131,3,1.687054784573947,Z,0,2013-08,2014-05
+863,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+864,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+864,S,Sales,Y,292.7,186.70835546380886,10,0.6378830046594085,Y,0,2013-08,2014-05
+864,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+865,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+865,S,Sales,Y,146.2,91.70583405650919,10,0.6272628868434281,Y,0,2013-08,2014-05
+865,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+866,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+866,S,Sales,X,17.5,5.408326913195984,10,0.3090472521826277,X,0,2013-08,2014-05
+866,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+867,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+867,S,Sales,Y,229.3,135.96326709813943,10,0.5929492677633642,Y,0,2013-08,2014-05
+867,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+868,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+868,S,Sales,Y,83.3,39.38286429400482,10,0.47278348492202665,X,1,2013-08,2014-05
+868,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+869,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+869,S,Sales,Y,225.4,133.52542828989542,10,0.5923932044804588,Y,0,2013-08,2014-05
+869,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+870,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+870,S,Sales,X,535.5,131.7446393596339,10,0.2460217354988495,X,0,2013-08,2014-05
+870,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+871,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+871,S,Sales,X,175.1,22.264096658072614,10,0.1271507519021851,X,0,2013-08,2014-05
+871,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+872,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+872,S,Sales,X,151.9,28.22924015980593,10,0.185840949044147,X,0,2013-08,2014-05
+872,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+873,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+873,S,Sales,X,311.0,51.62557505732987,10,0.16599863362485487,X,0,2013-08,2014-05
+873,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+874,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+874,S,Sales,Y,107.5,63.53935788155244,10,0.5910637942469994,Y,0,2013-08,2014-05
+874,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+875,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+875,S,Sales,Y,171.4,98.29364170687745,10,0.5734751558160878,Y,0,2013-08,2014-05
+875,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+876,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+876,S,Sales,Y,213.1,130.755841169716,10,0.6135891185814923,Y,0,2013-08,2014-05
+876,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+877,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+877,S,Sales,Y,234.7,112.01968576995742,10,0.4772888187897632,X,1,2013-08,2014-05
+877,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+878,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+878,S,Sales,X,181.3,21.26522983651952,10,0.11729304929133766,X,0,2013-08,2014-05
+878,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+879,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+879,S,Sales,X,21.3,5.020956084253277,10,0.23572563775836983,X,0,2013-08,2014-05
+879,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+880,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+880,S,Sales,Y,191.1,92.9187279293039,10,0.4862309153809728,X,1,2013-08,2014-05
+880,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+881,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+881,S,Sales,Y,127.9,65.39334828558634,10,0.5112849748677587,Y,0,2013-08,2014-05
+881,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+882,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+882,S,Sales,X,34.2,6.867313885355759,10,0.20079865161858942,X,0,2013-08,2014-05
+882,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+883,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+883,S,Sales,Y,195.3,114.22088250403252,10,0.5848483487149642,Y,0,2013-08,2014-05
+883,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+884,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+884,S,Sales,Y,262.7,150.65991504046454,10,0.5735055768574974,Y,0,2013-08,2014-05
+884,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+885,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+885,S,Sales,Y,24.0,19.172897537930986,8,0.7988707307471244,Y,0,2013-08,2014-05
+885,W,Work order,Y,121.6,34.954827992710825,10,0.2874574670453193,X,1,2013-08,2014-05
+886,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+886,S,Sales,Z,20.5,17.31040149736568,8,0.8444098291397893,Y,1,2013-08,2014-05
+886,W,Work order,Y,95.6,32.50292294548292,10,0.3399887337393611,X,1,2013-08,2014-05
+887,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+887,S,Sales,Z,3.9,5.5578772926361015,4,1.4250967417015645,Z,0,2013-08,2014-05
+887,W,Work order,Y,89.6,25.23568901377571,10,0.2816483148858896,X,1,2013-08,2014-05
+888,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+888,S,Sales,Z,3.5,5.389805191284746,5,1.5399443403670703,Z,0,2013-08,2014-05
+888,W,Work order,Y,61.5,18.720309826495928,10,0.3043952817316411,X,1,2013-08,2014-05
+889,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+889,S,Sales,Z,33.7,27.723816476091454,8,0.8226651773320905,Y,1,2013-08,2014-05
+889,W,Work order,Y,77.8,30.782462539569508,10,0.39566147223097053,X,1,2013-08,2014-05
+890,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+890,S,Sales,Z,6.6,7.255342858886822,5,1.0992943725586095,Z,0,2013-08,2014-05
+890,W,Work order,Y,136.6,33.434114314573975,10,0.24475925559717407,X,1,2013-08,2014-05
+891,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+891,S,Sales,Z,7.4,7.964923100695951,5,1.0763409595535067,Z,0,2013-08,2014-05
+891,W,Work order,Y,93.2,25.709142342754262,10,0.27584916676774957,X,1,2013-08,2014-05
+892,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+892,S,Sales,Y,33.7,26.080835876175442,8,0.7739120438034255,Y,0,2013-08,2014-05
+892,W,Work order,Y,159.3,47.01499760714659,10,0.2951349504528976,X,1,2013-08,2014-05
+893,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+893,S,Sales,Y,22.6,16.95405556201819,8,0.7501794496468226,Y,0,2013-08,2014-05
+893,W,Work order,Y,191.3,52.27437230613104,10,0.27325861111411937,X,1,2013-08,2014-05
+894,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+894,S,Sales,Z,22.7,24.286004199950227,5,1.0698680264295255,Z,0,2013-08,2014-05
+894,W,Work order,X,3684.8,678.9468020397474,10,0.18425607958091275,X,0,2013-08,2014-05
+895,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+895,S,Sales,Y,17.3,13.138112497615477,8,0.7594284680702588,Y,0,2013-08,2014-05
+895,W,Work order,Y,93.9,34.697118035940676,10,0.3695113741846717,X,1,2013-08,2014-05
+896,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+896,S,Sales,Y,13.6,10.697663296253065,8,0.7865928894303724,Y,0,2013-08,2014-05
+896,W,Work order,Y,74.1,23.16225377634914,10,0.3125810226227954,X,1,2013-08,2014-05
+897,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+897,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+897,W,Work order,Y,41.0,13.431306712304652,10,0.3275928466415769,X,1,2013-08,2014-05
+898,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+898,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+898,W,Work order,Y,26.7,13.9,10,0.5205992509363296,Y,0,2013-08,2014-05
+899,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+899,S,Sales,Y,15.3,9.869650449737316,8,0.6450751927932886,Y,0,2013-08,2014-05
+899,W,Work order,Y,91.0,32.59447805994138,10,0.3581810775817734,X,1,2013-08,2014-05
+900,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+900,S,Sales,Y,14.7,9.879777325425913,8,0.672093695607205,Y,0,2013-08,2014-05
+900,W,Work order,Y,76.4,26.077576574520876,10,0.3413295363157182,X,1,2013-08,2014-05
+901,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+901,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+901,W,Work order,Y,38.7,14.839474384222644,10,0.38344895049670913,X,1,2013-08,2014-05
+902,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+902,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+902,W,Work order,Y,24.8,14.140721339450826,10,0.5701903765907591,Y,0,2013-08,2014-05
+903,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+903,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+903,W,Work order,Y,25.5,14.23551895787435,10,0.5582556454068373,Y,0,2013-08,2014-05
+904,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+904,S,Sales,Y,57.3,39.0360090173163,8,0.6812567018728849,Y,0,2013-08,2014-05
+904,W,Work order,Y,119.4,29.516774891576485,10,0.2472091699462017,X,1,2013-08,2014-05
+905,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+905,S,Sales,Y,40.3,23.465080438813757,8,0.5822600605164704,Y,0,2013-08,2014-05
+905,W,Work order,Y,82.6,22.163934668736054,10,0.2683285068854244,X,1,2013-08,2014-05
+906,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+906,S,Sales,Z,6.2,8.411896337925237,5,1.3567574738589092,Z,0,2013-08,2014-05
+906,W,Work order,Y,44.3,10.780074211247342,10,0.24334253298526734,X,1,2013-08,2014-05
+907,P,Purchase,X,1870.0,560.8921464952064,10,0.2999423243289874,X,0,2013-08,2014-05
+907,S,Sales,Z,12.1,14.334922392534953,5,1.1847043299615663,Z,0,2013-08,2014-05
+907,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+908,P,Purchase,X,2200.0,695.7010852370435,10,0.31622776601683794,X,0,2013-08,2014-05
+908,S,Sales,Z,21.2,23.99916665219857,5,1.1320361628395552,Z,0,2013-08,2014-05
+908,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+909,P,Purchase,X,2200.0,695.7010852370435,10,0.31622776601683794,X,0,2013-08,2014-05
+909,S,Sales,Y,32.6,21.932624102008404,8,0.6727798804297056,Y,0,2013-08,2014-05
+909,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+910,P,Purchase,X,2640.0,729.657453878188,10,0.27638539919628335,X,0,2013-08,2014-05
+910,S,Sales,Y,32.3,26.04630492027612,8,0.8063871492345549,Y,0,2013-08,2014-05
+910,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+911,P,Purchase,X,2585.0,653.0888147870854,10,0.25264557631995566,X,0,2013-08,2014-05
+911,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+911,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+912,P,Purchase,X,2585.0,653.0888147870854,10,0.25264557631995566,X,0,2013-08,2014-05
+912,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+912,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+913,P,Purchase,X,2255.0,624.6799180380301,10,0.27701991930733044,X,0,2013-08,2014-05
+913,S,Sales,Z,1.8,3.8418745424597094,2,2.1343747458109497,Z,0,2013-08,2014-05
+913,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+914,P,Purchase,X,1485.0,552.7431591616489,10,0.37221761559707,X,0,2013-08,2014-05
+914,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+914,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+915,P,Purchase,X,1485.0,495.0,10,0.3333333333333333,X,0,2013-08,2014-05
+915,S,Sales,Z,3.6,4.737087712930805,5,1.3158576980363346,Z,0,2013-08,2014-05
+915,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+916,P,Purchase,X,1485.0,429.563732174866,10,0.2892685065150613,X,0,2013-08,2014-05
+916,S,Sales,Y,26.1,21.149231664530983,8,0.8103153894456315,Y,0,2013-08,2014-05
+916,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+917,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+917,S,Sales,Y,40.4,25.931448089144578,8,0.6418675269590243,Y,0,2013-08,2014-05
+917,W,Work order,Y,86.4,26.302851556437755,10,0.3044311522735851,X,1,2013-08,2014-05
+918,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+918,S,Sales,Z,23.6,26.661582848735744,5,1.1297280868108366,Z,0,2013-08,2014-05
+918,W,Work order,Y,61.0,32.4530430006186,10,0.5320170983707967,Y,0,2013-08,2014-05
+919,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+919,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+919,W,Work order,Y,40.0,18.42823919966311,10,0.46070597999157775,X,1,2013-08,2014-05
+920,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+920,S,Sales,Y,25.3,16.019051157918188,8,0.6331640773880707,Y,0,2013-08,2014-05
+920,W,Work order,Y,73.9,25.165253823476526,10,0.34053117487789614,X,1,2013-08,2014-05
+921,P,Purchase,X,1925.0,614.9186938124421,10,0.31943828249996997,X,0,2013-08,2014-05
+921,S,Sales,X,262.7,14.05026690137949,10,0.053484076518384056,X,0,2013-08,2014-05
+921,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+922,P,Purchase,X,1430.0,560.8921464952064,10,0.3922322702763681,X,0,2013-08,2014-05
+922,S,Sales,X,199.3,18.116567003712376,10,0.0909009884782357,X,0,2013-08,2014-05
+922,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+923,P,Purchase,X,1485.0,697.8717647247237,10,0.46994731631294523,X,0,2013-08,2014-05
+923,S,Sales,X,128.9,13.575345299475812,10,0.10531687586870296,X,0,2013-08,2014-05
+923,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+924,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+924,S,Sales,Y,25.1,16.244691440590678,8,0.6471988621749274,Y,0,2013-08,2014-05
+924,W,Work order,Y,63.4,27.24775220086971,10,0.4297752713070932,X,1,2013-08,2014-05
+925,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+925,S,Sales,Y,40.3,25.85749407811979,8,0.6416251632287789,Y,0,2013-08,2014-05
+925,W,Work order,Y,75.0,20.547505931377657,10,0.2739667457517021,X,1,2013-08,2014-05
+926,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+926,S,Sales,Z,25.1,28.23278236376996,5,1.124812046365337,Z,0,2013-08,2014-05
+926,W,Work order,Y,65.7,30.3547360390434,10,0.4620203354496712,X,1,2013-08,2014-05
+927,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+927,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+927,W,Work order,Y,22.9,5.48543526076099,10,0.23953865767515242,X,1,2013-08,2014-05
+928,P,Purchase,X,3355.0,997.609643096938,10,0.2973501171674927,X,0,2013-08,2014-05
+928,S,Sales,X,72.2,7.846018098373212,10,0.1086706107807924,X,0,2013-08,2014-05
+928,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+929,P,Purchase,X,3355.0,997.609643096938,10,0.2973501171674927,X,0,2013-08,2014-05
+929,S,Sales,X,98.9,6.9346953790343235,10,0.0701182545908425,X,0,2013-08,2014-05
+929,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+930,P,Purchase,X,3355.0,997.609643096938,10,0.2973501171674927,X,0,2013-08,2014-05
+930,S,Sales,X,120.0,17.4928556845359,10,0.1457737973711325,X,0,2013-08,2014-05
+930,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+931,P,Purchase,X,3245.0,966.811770718582,10,0.29793891239401604,X,0,2013-08,2014-05
+931,S,Sales,X,88.7,10.363879582472965,10,0.11684193441344944,X,0,2013-08,2014-05
+931,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+932,P,Purchase,X,3245.0,966.811770718582,10,0.29793891239401604,X,0,2013-08,2014-05
+932,S,Sales,X,80.4,15.389606882568508,10,0.19141302092746898,X,0,2013-08,2014-05
+932,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+933,P,Purchase,X,2805.0,756.1249896677136,10,0.26956327617387293,X,0,2013-08,2014-05
+933,S,Sales,X,69.5,7.088723439378913,10,0.10199602071048795,X,0,2013-08,2014-05
+933,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+934,P,Purchase,X,2805.0,756.1249896677136,10,0.26956327617387293,X,0,2013-08,2014-05
+934,S,Sales,X,80.5,11.447707194019246,10,0.14220754278284778,X,0,2013-08,2014-05
+934,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+935,P,Purchase,X,3850.0,1072.147377928986,10,0.27847983842311325,X,0,2013-08,2014-05
+935,S,Sales,Z,25.8,27.834510953131545,5,1.078857013687269,Z,0,2013-08,2014-05
+935,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+936,P,Purchase,X,3850.0,1072.147377928986,10,0.27847983842311325,X,0,2013-08,2014-05
+936,S,Sales,Z,21.1,22.137976420621644,5,1.0491931952901252,Z,0,2013-08,2014-05
+936,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+937,P,Purchase,X,1925.0,563.5822921277779,10,0.29277002188455997,X,0,2013-08,2014-05
+937,S,Sales,Y,51.5,35.78058132562969,8,0.6947685694297027,Y,0,2013-08,2014-05
+937,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+938,P,Purchase,X,3355.0,1056.51549917642,10,0.3149077493819434,X,0,2013-08,2014-05
+938,S,Sales,Y,57.1,41.205460803150835,8,0.7216367916488763,Y,0,2013-08,2014-05
+938,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+939,P,Purchase,X,3355.0,1056.51549917642,10,0.3149077493819434,X,0,2013-08,2014-05
+939,S,Sales,Y,43.5,34.3693177121688,8,0.7900992577510069,Y,0,2013-08,2014-05
+939,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+940,P,Purchase,X,1650.0,491.9349550499537,10,0.29814239699997197,X,0,2013-08,2014-05
+940,S,Sales,Z,45.0,38.61605883567095,8,0.8581346407926878,Y,1,2013-08,2014-05
+940,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+941,P,Purchase,X,1870.0,504.0833264451424,10,0.26956327617387293,X,0,2013-08,2014-05
+941,S,Sales,Z,4.7,6.588626564011654,5,1.4018354391514156,Z,0,2013-08,2014-05
+941,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+942,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+942,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+942,W,Work order,X,37.1,4.2296571965113205,10,0.11400693252052077,X,0,2013-08,2014-05
+943,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+943,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+943,W,Work order,X,24.0,4.494441010848846,10,0.18726837545203526,X,0,2013-08,2014-05
+944,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+944,S,Sales,Y,27.0,18.777646284878198,8,0.6954683809214147,Y,0,2013-08,2014-05
+944,W,Work order,Y,69.1,29.646078998747885,10,0.42903153399056276,X,1,2013-08,2014-05
+945,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+945,S,Sales,Y,51.7,33.600744039381034,8,0.64991767967855,Y,0,2013-08,2014-05
+945,W,Work order,X,3722.1,687.2970900564035,10,0.1846530426523746,X,0,2013-08,2014-05
+946,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+946,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+946,W,Work order,Y,482.0,165.53911924376064,10,0.3434421561073872,X,1,2013-08,2014-05
+947,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+947,S,Sales,Z,11.6,13.177253128023304,5,1.1359700972433884,Z,0,2013-08,2014-05
+947,W,Work order,Y,774.4,186.75823944340448,10,0.2411650819258839,X,1,2013-08,2014-05
+948,P,Purchase,X,1870.0,560.8921464952064,10,0.2999423243289874,X,0,2013-08,2014-05
+948,S,Sales,Y,49.6,35.2,8,0.7096774193548387,Y,0,2013-08,2014-05
+948,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+949,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+949,S,Sales,Z,29.9,24.59857719462652,8,0.8226948894523921,Y,1,2013-08,2014-05
+949,W,Work order,Y,1205.0,277.0628087636448,10,0.22992764212750605,X,1,2013-08,2014-05
+950,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+950,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+950,W,Work order,X,1956.0,315.39530751106616,10,0.16124504473980888,X,0,2013-08,2014-05
+951,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+951,S,Sales,Y,38.0,23.358082113050294,8,0.6146863713960604,Y,0,2013-08,2014-05
+951,W,Work order,Y,581.5,135.97297525611478,10,0.2338314277835164,X,1,2013-08,2014-05
+952,P,Purchase,X,210.0,67.08203932499369,10,0.3194382824999699,X,0,2013-08,2014-05
+952,S,Sales,Y,48.7,33.84981536138713,8,0.6950680772358753,Y,0,2013-08,2014-05
+952,W,Work order,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+953,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+953,S,Sales,Y,59.1,34.194882658082044,10,0.5785936151959736,Y,0,2013-08,2014-05
+953,W,Work order,Y,70.2,23.459752769370777,10,0.3341845123841991,X,1,2013-08,2014-05
+954,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+954,S,Sales,Y,74.7,38.00013157871957,10,0.5087032339855364,Y,0,2013-08,2014-05
+954,W,Work order,Y,84.4,21.560148422494684,10,0.25545199552718817,X,1,2013-08,2014-05
+955,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+955,S,Sales,Y,50.0,24.44994887520217,10,0.4889989775040434,X,1,2013-08,2014-05
+955,W,Work order,Y,56.1,15.776247969653621,10,0.2812165413485494,X,1,2013-08,2014-05
+956,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+956,S,Sales,Y,31.3,14.946906034360422,10,0.4775369340051253,X,1,2013-08,2014-05
+956,W,Work order,Y,35.4,13.085870242364471,10,0.36965735147922235,X,1,2013-08,2014-05
+957,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+957,S,Sales,Y,80.7,38.79961340013583,10,0.48078827013799047,X,1,2013-08,2014-05
+957,W,Work order,Y,90.8,20.1037309970065,10,0.22140672904192182,X,1,2013-08,2014-05
+958,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+958,S,Sales,Y,48.2,29.136918162358903,10,0.6045003768124253,Y,0,2013-08,2014-05
+958,W,Work order,Y,57.4,18.0288657435791,10,0.3140917376930157,X,1,2013-08,2014-05
+959,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+959,S,Sales,Y,34.9,18.549663069716388,10,0.5315089704789796,Y,0,2013-08,2014-05
+959,W,Work order,Y,41.0,13.431306712304652,10,0.3275928466415769,X,1,2013-08,2014-05
+960,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+960,S,Sales,Y,22.4,12.109500402576483,10,0.540602696543593,Y,0,2013-08,2014-05
+960,W,Work order,Y,26.2,13.196969349058898,10,0.5037011201930878,Y,0,2013-08,2014-05
+961,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+961,S,Sales,Y,61.3,35.53885197920721,10,0.5797528870996282,Y,0,2013-08,2014-05
+961,W,Work order,Y,70.3,24.26128603351438,10,0.3451107543885403,X,1,2013-08,2014-05
+962,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+962,S,Sales,Y,48.9,27.442485310190108,10,0.5611960186132946,Y,0,2013-08,2014-05
+962,W,Work order,Y,58.0,20.493901531919196,10,0.3533431298606758,X,1,2013-08,2014-05
+963,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+963,S,Sales,Y,33.1,17.386489007272285,10,0.5252715712166853,Y,0,2013-08,2014-05
+963,W,Work order,Y,38.7,14.839474384222644,10,0.38344895049670913,X,1,2013-08,2014-05
+964,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+964,S,Sales,Y,20.2,12.702755606560334,10,0.6288492874534819,Y,0,2013-08,2014-05
+964,W,Work order,Y,23.8,12.671227249165726,10,0.5324045062674675,Y,0,2013-08,2014-05
+965,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+965,S,Sales,Y,60.2,38.30352464199607,10,0.6362711734550842,Y,0,2013-08,2014-05
+965,W,Work order,Y,68.9,24.08090529859706,10,0.3495051567285495,X,1,2013-08,2014-05
+966,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+966,S,Sales,Y,75.0,36.13585477057378,10,0.48181139694098374,X,1,2013-08,2014-05
+966,W,Work order,Y,84.0,18.57417562100671,10,0.22112113834531796,X,1,2013-08,2014-05
+967,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+967,S,Sales,Y,49.9,24.708095839218366,10,0.49515222122682095,X,1,2013-08,2014-05
+967,W,Work order,X,55.0,10.862780491200215,10,0.19750509984000392,X,0,2013-08,2014-05
+968,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+968,S,Sales,Y,30.5,15.114562514343575,10,0.49555942669978936,X,1,2013-08,2014-05
+968,W,Work order,Y,35.0,14.247806848775006,10,0.4070801956792859,X,1,2013-08,2014-05
+969,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+969,S,Sales,Y,81.5,44.66822136597785,10,0.5480763357788693,Y,0,2013-08,2014-05
+969,W,Work order,X,92.0,19.01578291840754,10,0.20669329259138633,X,0,2013-08,2014-05
+970,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+970,S,Sales,Y,38.9,19.608416560242695,10,0.5040724051476272,Y,0,2013-08,2014-05
+970,W,Work order,Y,44.6,13.35065541462291,10,0.2993420496552222,X,1,2013-08,2014-05
+971,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+971,S,Sales,Y,25.6,12.191800523302536,10,0.4762422079415053,X,1,2013-08,2014-05
+971,W,Work order,Y,28.8,10.998181667894016,10,0.3818813079129867,X,1,2013-08,2014-05
+972,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+972,S,Sales,Y,72.3,38.943677278860044,10,0.5386400730132787,Y,0,2013-08,2014-05
+972,W,Work order,Y,82.0,19.934894030317793,10,0.24310846378436332,X,1,2013-08,2014-05
+973,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+973,S,Sales,Y,109.7,60.79481885818889,10,0.5541916030828522,Y,0,2013-08,2014-05
+973,W,Work order,X,120.5,13.887044321957067,10,0.11524518109507939,X,0,2013-08,2014-05
+974,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+974,S,Sales,Y,72.5,35.27392804891454,10,0.48653693860571784,X,1,2013-08,2014-05
+974,W,Work order,X,79.0,13.557285864065861,10,0.17161121346918812,X,0,2013-08,2014-05
+975,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+975,S,Sales,Y,42.4,15.33101431738944,10,0.36158052635352456,X,1,2013-08,2014-05
+975,W,Work order,Y,45.0,15.485477067239485,10,0.34412171260532187,X,1,2013-08,2014-05
+976,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+976,S,Sales,Y,119.8,65.52068375711596,10,0.5469172266871115,Y,0,2013-08,2014-05
+976,W,Work order,X,134.0,21.45227260688247,10,0.1600915866185259,X,0,2013-08,2014-05
+977,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+977,S,Sales,Y,68.6,27.166891614610606,10,0.39601882820132084,X,1,2013-08,2014-05
+977,W,Work order,X,73.7,13.89280389266328,10,0.1885048018000445,X,0,2013-08,2014-05
+978,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+978,S,Sales,Y,20.9,13.852436608770315,10,0.6627960099890103,Y,0,2013-08,2014-05
+978,W,Work order,Y,24.5,12.674778104566565,10,0.5173378818190435,Y,0,2013-08,2014-05
+979,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+979,S,Sales,Y,59.6,36.36811790566017,10,0.610203320564768,Y,0,2013-08,2014-05
+979,W,Work order,Y,70.5,23.286262044390035,10,0.33030158928212816,X,1,2013-08,2014-05
+980,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+980,S,Sales,Y,33.8,11.71153277756588,10,0.34649505259070656,X,1,2013-08,2014-05
+980,W,Work order,X,37.1,4.2296571965113205,10,0.11400693252052077,X,0,2013-08,2014-05
+981,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+981,S,Sales,Y,45.4,24.266025632558787,10,0.5344939566642904,Y,0,2013-08,2014-05
+981,W,Work order,Y,50.6,10.8,10,0.21343873517786563,X,1,2013-08,2014-05
+982,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+982,S,Sales,Y,31.2,11.356055653262711,10,0.36397614273277923,X,1,2013-08,2014-05
+982,W,Work order,Y,33.7,8.820997676000147,10,0.26175067287834264,X,1,2013-08,2014-05
+983,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+983,S,Sales,Y,32.1,13.277424449041312,10,0.4136269298766764,X,1,2013-08,2014-05
+983,W,Work order,Y,34.3,7.294518489934754,10,0.2126681775491182,X,1,2013-08,2014-05
+984,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+984,S,Sales,Y,29.8,18.36736235827017,10,0.6163544415526903,Y,0,2013-08,2014-05
+984,W,Work order,Y,35.5,13.778606605894517,10,0.3881297635463244,X,1,2013-08,2014-05
+985,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+985,S,Sales,Y,32.6,20.66010648568879,10,0.633745597720515,Y,0,2013-08,2014-05
+985,W,Work order,Y,36.9,11.545128842936315,10,0.3128761204047782,X,1,2013-08,2014-05
+986,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+986,S,Sales,Y,25.8,16.17899873292535,10,0.6270929741443935,Y,0,2013-08,2014-05
+986,W,Work order,Y,31.2,12.647529403009901,10,0.4053695321477533,X,1,2013-08,2014-05
+987,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+987,S,Sales,Y,32.5,19.815398053029366,10,0.6097045554778266,Y,0,2013-08,2014-05
+987,W,Work order,Y,37.8,14.844527611210806,10,0.3927123706669526,X,1,2013-08,2014-05
+988,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+988,S,Sales,Y,36.4,20.333224043422135,10,0.5586050561379707,Y,0,2013-08,2014-05
+988,W,Work order,Y,42.1,12.644761761298628,10,0.30035063566029996,X,1,2013-08,2014-05
+989,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+989,S,Sales,Y,21.8,11.070682002478438,10,0.5078294496549742,Y,0,2013-08,2014-05
+989,W,Work order,X,24.0,4.494441010848846,10,0.18726837545203526,X,0,2013-08,2014-05
+990,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+990,S,Sales,Y,26.1,14.024621207005913,10,0.5373418086975446,Y,0,2013-08,2014-05
+990,W,Work order,Y,31.3,11.95867885679685,10,0.38206641715005907,X,1,2013-08,2014-05
+991,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+991,S,Sales,Y,22.5,11.074746046749786,10,0.49221093541110156,X,1,2013-08,2014-05
+991,W,Work order,Y,27.0,7.6681158050723255,10,0.2840042890767528,X,1,2013-08,2014-05
+992,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+992,S,Sales,Y,32.0,19.219781476385208,10,0.6006181711370377,Y,0,2013-08,2014-05
+992,W,Work order,Y,35.4,10.423051376636305,10,0.29443647956599733,X,1,2013-08,2014-05
+993,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+993,S,Sales,Y,21.2,10.768472500777444,10,0.5079468160744077,Y,0,2013-08,2014-05
+993,W,Work order,Y,22.9,5.48543526076099,10,0.23953865767515242,X,1,2013-08,2014-05
+994,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+994,S,Sales,Z,25.1,27.486178344760845,5,1.0950668663251333,Z,0,2013-08,2014-05
+994,W,Work order,X,1673.9,333.8087626171608,10,0.1994197757435694,X,0,2013-08,2014-05
+995,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+995,S,Sales,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+995,W,Work order,X,1248.4,216.19861239147673,10,0.17318056103130144,X,0,2013-08,2014-05
+996,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+996,S,Sales,Y,36.0,23.82015952927268,8,0.6616710980353522,Y,0,2013-08,2014-05
+996,W,Work order,X,809.8,158.40946941392107,10,0.19561554632492106,X,0,2013-08,2014-05
+997,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+997,S,Sales,Y,54.7,16.547205202087753,10,0.30250832179319476,X,1,2013-08,2014-05
+997,W,Work order,Y,56.5,13.177632564311391,10,0.2332324347665733,X,1,2013-08,2014-05
+998,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+998,S,Sales,Y,117.0,55.05270202269821,10,0.47053591472391637,X,1,2013-08,2014-05
+998,W,Work order,X,125.4,16.650525517232182,10,0.13277931034475424,X,0,2013-08,2014-05
+999,P,Purchase,No activity,0.0,0.0,0,,No activity,0,2013-08,2014-05
+999,S,Sales,Y,101.9,45.26024745844857,10,0.44416337054414684,X,1,2013-08,2014-05
+999,W,Work order,X,110.5,16.62077013859466,10,0.1504142093990467,X,0,2013-08,2014-05

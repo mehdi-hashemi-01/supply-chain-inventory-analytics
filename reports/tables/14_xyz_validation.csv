@@ -1,0 +1,128 @@
+﻿check,expected,actual,difference,status
+Stage 13 failed or missing checks,0.0,0.0,0.0,PASS
+Product master count,504.0,504.0,0.0,PASS
+Duplicate product IDs,0.0,0.0,0.0,PASS
+Missing product IDs,0.0,0.0,0.0,PASS
+Unknown inventory groups,0.0,0.0,0.0,PASS
+Unknown purchase groups,0.0,0.0,0.0,PASS
+Duplicate transaction IDs across both tables,0.0,0.0,0.0,PASS
+Missing transaction IDs,0.0,0.0,0.0,PASS
+Unknown transaction products,0.0,0.0,0.0,PASS
+Unknown transaction types,0.0,0.0,0.0,PASS
+Unknown source tables,0.0,0.0,0.0,PASS
+Invalid transaction dates,0.0,0.0,0.0,PASS
+Invalid or non-positive quantities,0.0,0.0,0.0,PASS
+Archive source rows from stage 01,89253.0,89253.0,0.0,PASS
+Current source rows from stage 01,113443.0,113443.0,0.0,PASS
+Archive first date from stage 01,1.0,1.0,0.0,PASS
+Archive last date from stage 01,1.0,1.0,0.0,PASS
+Current first date from stage 01,1.0,1.0,0.0,PASS
+Current last date from stage 01,1.0,1.0,0.0,PASS
+Duplicate SQL control groups,0.0,0.0,0.0,PASS
+SQL control groups matched,6.0,6.0,0.0,PASS
+Archive/P row_count,922.0,922.0,0.0,PASS
+Archive/P total_quantity,227076.0,227076.0,0.0,PASS
+Archive/P first_date matches SQL,1.0,1.0,0.0,PASS
+Archive/P last_date matches SQL,1.0,1.0,0.0,PASS
+Archive/S row_count,46742.0,46742.0,0.0,PASS
+Archive/S total_quantity,136551.0,136551.0,0.0,PASS
+Archive/S first_date matches SQL,1.0,1.0,0.0,PASS
+Archive/S last_date matches SQL,1.0,1.0,0.0,PASS
+Archive/W row_count,41589.0,41589.0,0.0,PASS
+Archive/W total_quantity,2694181.0,2694181.0,0.0,PASS
+Archive/W first_date matches SQL,1.0,1.0,0.0,PASS
+Archive/W last_date matches SQL,1.0,1.0,0.0,PASS
+Current/P row_count,7866.0,7866.0,0.0,PASS
+Current/P total_quantity,2025306.0,2025306.0,0.0,PASS
+Current/P first_date matches SQL,1.0,1.0,0.0,PASS
+Current/P last_date matches SQL,1.0,1.0,0.0,PASS
+Current/S row_count,74575.0,74575.0,0.0,PASS
+Current/S total_quantity,138363.0,138363.0,0.0,PASS
+Current/S first_date matches SQL,1.0,1.0,0.0,PASS
+Current/S last_date matches SQL,1.0,1.0,0.0,PASS
+Current/W row_count,31002.0,31002.0,0.0,PASS
+Current/W total_quantity,1813540.0,1813540.0,0.0,PASS
+Current/W first_date matches SQL,1.0,1.0,0.0,PASS
+Current/W last_date matches SQL,1.0,1.0,0.0,PASS
+Archive/current date gap in days,1.0,1.0,0.0,PASS
+A ABC count,86.0,86.0,0.0,PASS
+A ABC value,16145122.0277,16145122.0277,0.0,PASS
+B ABC count,47.0,47.0,0.0,PASS
+B ABC value,2986177.1082,2986177.1082,0.0,PASS
+C ABC count,95.0,95.0,0.0,PASS
+C ABC value,961380.0353,961380.0353,0.0,PASS
+Zero standard cost ABC count,200.0,200.0,0.0,PASS
+Zero standard cost ABC value,0.0,0.0,0.0,PASS
+Zero stock ABC count,4.0,4.0,0.0,PASS
+Zero stock ABC value,0.0,0.0,0.0,PASS
+No inventory record ABC count,72.0,72.0,0.0,PASS
+No inventory record ABC value,0.0,0.0,0.0,PASS
+Monthly grid rows,58968.0,58968.0,0.0,PASS
+Monthly duplicate keys,0.0,0.0,0.0,PASS
+Product-window-stream rows,3024.0,3024.0,0.0,PASS
+Duplicate product-window-stream keys,0.0,0.0,0.0,PASS
+All calendar transaction rows,202696.0,202696.0,0.0,PASS
+XYZ class rule mismatches,0.0,0.0,0.0,PASS
+Missing or invalid XYZ class,0.0,0.0,0.0,PASS
+Zero mean with defined CV,0.0,0.0,0.0,PASS
+Positive mean with undefined CV,0.0,0.0,0.0,PASS
+Incorrect activity-month totals,0.0,0.0,0.0,PASS
+No activity classification mismatches,0.0,0.0,0.0,PASS
+Review and transition population,1512.0,1512.0,0.0,PASS
+Transition population,1512.0,1512.0,0.0,PASS
+S/Recent 12 months product count,504.0,504.0,0.0,PASS
+S/Recent 12 months transaction count,70723.0,70723.0,0.0,PASS
+S/Recent 12 months quantity,123483.0,123483.0,0.0,PASS
+S/Recent 12 months summary population,504.0,504.0,0.0,PASS
+S/Recent 12 months product quantity mismatches,0.0,0.0,0.0,PASS
+S/Recent 12 months estimated inventory value,20092679.1712,20092679.1712,0.0,PASS
+S/All interior months product count,504.0,504.0,0.0,PASS
+S/All interior months transaction count,121317.0,121317.0,0.0,PASS
+S/All interior months quantity,274914.0,274914.0,0.0,PASS
+S/All interior months summary population,504.0,504.0,0.0,PASS
+S/All interior months product quantity mismatches,0.0,0.0,0.0,PASS
+S/All interior months estimated inventory value,20092679.1712,20092679.1712,0.0,PASS
+S matrix product count,504.0,504.0,0.0,PASS
+S matrix value,20092679.1712,20092679.171200003,3.725290298461914e-09,PASS
+S matrix below-safety flags,69.0,69.0,0.0,PASS
+S matrix below-reorder flags,7.0,7.0,0.0,PASS
+S calendar quantity,274914.0,274914.0,0.0,PASS
+S monthly row count,121317.0,121317.0,0.0,PASS
+P/Recent 12 months product count,504.0,504.0,0.0,PASS
+P/Recent 12 months transaction count,7762.0,7762.0,0.0,PASS
+P/Recent 12 months quantity,1997862.0,1997862.0,0.0,PASS
+P/Recent 12 months summary population,504.0,504.0,0.0,PASS
+P/Recent 12 months product quantity mismatches,0.0,0.0,0.0,PASS
+P/Recent 12 months estimated inventory value,20092679.1712,20092679.1712,0.0,PASS
+P/All interior months product count,504.0,504.0,0.0,PASS
+P/All interior months transaction count,8669.0,8669.0,0.0,PASS
+P/All interior months quantity,2221610.0,2221610.0,0.0,PASS
+P/All interior months summary population,504.0,504.0,0.0,PASS
+P/All interior months product quantity mismatches,0.0,0.0,0.0,PASS
+P/All interior months estimated inventory value,20092679.1712,20092679.1712,0.0,PASS
+P matrix product count,504.0,504.0,0.0,PASS
+P matrix value,20092679.1712,20092679.1712,0.0,PASS
+P matrix below-safety flags,69.0,69.0,0.0,PASS
+P matrix below-reorder flags,7.0,7.0,0.0,PASS
+P calendar quantity,2252382.0,2252382.0,0.0,PASS
+P monthly row count,8669.0,8669.0,0.0,PASS
+W/Recent 12 months product count,504.0,504.0,0.0,PASS
+W/Recent 12 months transaction count,30910.0,30910.0,0.0,PASS
+W/Recent 12 months quantity,1812572.0,1812572.0,0.0,PASS
+W/Recent 12 months summary population,504.0,504.0,0.0,PASS
+W/Recent 12 months product quantity mismatches,0.0,0.0,0.0,PASS
+W/Recent 12 months estimated inventory value,20092679.1712,20092679.1712,0.0,PASS
+W/All interior months product count,504.0,504.0,0.0,PASS
+W/All interior months transaction count,72591.0,72591.0,0.0,PASS
+W/All interior months quantity,4507721.0,4507721.0,0.0,PASS
+W/All interior months summary population,504.0,504.0,0.0,PASS
+W/All interior months product quantity mismatches,0.0,0.0,0.0,PASS
+W/All interior months estimated inventory value,20092679.1712,20092679.1712,0.0,PASS
+W matrix product count,504.0,504.0,0.0,PASS
+W matrix value,20092679.1712,20092679.171199996,-3.725290298461914e-09,PASS
+W matrix below-safety flags,69.0,69.0,0.0,PASS
+W matrix below-reorder flags,7.0,7.0,0.0,PASS
+W calendar quantity,4507721.0,4507721.0,0.0,PASS
+W monthly row count,72591.0,72591.0,0.0,PASS
+Purchase-value matrix population,504.0,504.0,0.0,PASS
+Purchase-value matrix value,56820056.5345,56820056.5345,0.0,PASS

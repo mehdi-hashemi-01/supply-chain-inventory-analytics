@@ -1,0 +1,1513 @@
+﻿product_id,transaction_type,full_class,recent_class,activity,class_changed
+1,P,Z,X,Purchase,1
+1,S,No activity,No activity,Sales,0
+1,W,No activity,No activity,Work order,0
+2,P,Z,X,Purchase,1
+2,S,No activity,No activity,Sales,0
+2,W,No activity,No activity,Work order,0
+3,P,No activity,No activity,Purchase,0
+3,S,No activity,No activity,Sales,0
+3,W,Y,X,Work order,1
+4,P,Z,X,Purchase,1
+4,S,No activity,No activity,Sales,0
+4,W,No activity,No activity,Work order,0
+316,P,No activity,No activity,Purchase,0
+316,S,No activity,No activity,Sales,0
+316,W,Y,Y,Work order,0
+317,P,Z,X,Purchase,1
+317,S,No activity,No activity,Sales,0
+317,W,No activity,No activity,Work order,0
+318,P,Z,X,Purchase,1
+318,S,No activity,No activity,Sales,0
+318,W,No activity,No activity,Work order,0
+319,P,Z,X,Purchase,1
+319,S,No activity,No activity,Sales,0
+319,W,No activity,No activity,Work order,0
+320,P,Z,X,Purchase,1
+320,S,No activity,No activity,Sales,0
+320,W,No activity,No activity,Work order,0
+321,P,Z,X,Purchase,1
+321,S,No activity,No activity,Sales,0
+321,W,No activity,No activity,Work order,0
+322,P,Z,X,Purchase,1
+322,S,No activity,No activity,Sales,0
+322,W,No activity,No activity,Work order,0
+323,P,Z,X,Purchase,1
+323,S,No activity,No activity,Sales,0
+323,W,No activity,No activity,Work order,0
+324,P,No activity,No activity,Purchase,0
+324,S,No activity,No activity,Sales,0
+324,W,Y,Y,Work order,0
+325,P,Z,X,Purchase,1
+325,S,No activity,No activity,Sales,0
+325,W,No activity,No activity,Work order,0
+326,P,Z,X,Purchase,1
+326,S,No activity,No activity,Sales,0
+326,W,No activity,No activity,Work order,0
+327,P,No activity,No activity,Purchase,0
+327,S,No activity,No activity,Sales,0
+327,W,Y,Y,Work order,0
+328,P,No activity,No activity,Purchase,0
+328,S,No activity,No activity,Sales,0
+328,W,Y,X,Work order,1
+329,P,No activity,No activity,Purchase,0
+329,S,No activity,No activity,Sales,0
+329,W,Y,X,Work order,1
+330,P,No activity,No activity,Purchase,0
+330,S,No activity,No activity,Sales,0
+330,W,Z,Y,Work order,1
+331,P,No activity,No activity,Purchase,0
+331,S,No activity,No activity,Sales,0
+331,W,Y,Y,Work order,0
+332,P,Z,X,Purchase,1
+332,S,No activity,No activity,Sales,0
+332,W,No activity,No activity,Work order,0
+341,P,Z,X,Purchase,1
+341,S,No activity,No activity,Sales,0
+341,W,No activity,No activity,Work order,0
+342,P,Z,X,Purchase,1
+342,S,No activity,No activity,Sales,0
+342,W,No activity,No activity,Work order,0
+343,P,Z,X,Purchase,1
+343,S,No activity,No activity,Sales,0
+343,W,No activity,No activity,Work order,0
+344,P,Z,X,Purchase,1
+344,S,No activity,No activity,Sales,0
+344,W,No activity,No activity,Work order,0
+345,P,Z,X,Purchase,1
+345,S,No activity,No activity,Sales,0
+345,W,No activity,No activity,Work order,0
+346,P,Z,X,Purchase,1
+346,S,No activity,No activity,Sales,0
+346,W,No activity,No activity,Work order,0
+347,P,Z,X,Purchase,1
+347,S,No activity,No activity,Sales,0
+347,W,No activity,No activity,Work order,0
+348,P,Z,X,Purchase,1
+348,S,No activity,No activity,Sales,0
+348,W,No activity,No activity,Work order,0
+349,P,Z,X,Purchase,1
+349,S,No activity,No activity,Sales,0
+349,W,No activity,No activity,Work order,0
+350,P,No activity,No activity,Purchase,0
+350,S,No activity,No activity,Sales,0
+350,W,Y,Y,Work order,0
+351,P,Z,X,Purchase,1
+351,S,No activity,No activity,Sales,0
+351,W,No activity,No activity,Work order,0
+352,P,Z,X,Purchase,1
+352,S,No activity,No activity,Sales,0
+352,W,No activity,No activity,Work order,0
+355,P,Z,X,Purchase,1
+355,S,No activity,No activity,Sales,0
+355,W,No activity,No activity,Work order,0
+356,P,Z,X,Purchase,1
+356,S,No activity,No activity,Sales,0
+356,W,No activity,No activity,Work order,0
+357,P,Z,X,Purchase,1
+357,S,No activity,No activity,Sales,0
+357,W,No activity,No activity,Work order,0
+358,P,Z,X,Purchase,1
+358,S,No activity,No activity,Sales,0
+358,W,No activity,No activity,Work order,0
+359,P,Z,X,Purchase,1
+359,S,No activity,No activity,Sales,0
+359,W,No activity,No activity,Work order,0
+360,P,Z,X,Purchase,1
+360,S,No activity,No activity,Sales,0
+360,W,No activity,No activity,Work order,0
+361,P,Z,X,Purchase,1
+361,S,No activity,No activity,Sales,0
+361,W,No activity,No activity,Work order,0
+362,P,Z,X,Purchase,1
+362,S,No activity,No activity,Sales,0
+362,W,No activity,No activity,Work order,0
+363,P,Z,X,Purchase,1
+363,S,No activity,No activity,Sales,0
+363,W,No activity,No activity,Work order,0
+364,P,Z,X,Purchase,1
+364,S,No activity,No activity,Sales,0
+364,W,No activity,No activity,Work order,0
+365,P,Z,X,Purchase,1
+365,S,No activity,No activity,Sales,0
+365,W,No activity,No activity,Work order,0
+366,P,Z,X,Purchase,1
+366,S,No activity,No activity,Sales,0
+366,W,No activity,No activity,Work order,0
+367,P,Z,X,Purchase,1
+367,S,No activity,No activity,Sales,0
+367,W,No activity,No activity,Work order,0
+368,P,Z,X,Purchase,1
+368,S,No activity,No activity,Sales,0
+368,W,No activity,No activity,Work order,0
+369,P,Z,X,Purchase,1
+369,S,No activity,No activity,Sales,0
+369,W,No activity,No activity,Work order,0
+370,P,Z,X,Purchase,1
+370,S,No activity,No activity,Sales,0
+370,W,No activity,No activity,Work order,0
+371,P,Z,X,Purchase,1
+371,S,No activity,No activity,Sales,0
+371,W,No activity,No activity,Work order,0
+372,P,Z,X,Purchase,1
+372,S,No activity,No activity,Sales,0
+372,W,No activity,No activity,Work order,0
+373,P,Z,X,Purchase,1
+373,S,No activity,No activity,Sales,0
+373,W,No activity,No activity,Work order,0
+374,P,Z,X,Purchase,1
+374,S,No activity,No activity,Sales,0
+374,W,No activity,No activity,Work order,0
+375,P,Z,Y,Purchase,1
+375,S,No activity,No activity,Sales,0
+375,W,No activity,No activity,Work order,0
+376,P,Z,Y,Purchase,1
+376,S,No activity,No activity,Sales,0
+376,W,No activity,No activity,Work order,0
+377,P,Z,X,Purchase,1
+377,S,No activity,No activity,Sales,0
+377,W,No activity,No activity,Work order,0
+378,P,Z,X,Purchase,1
+378,S,No activity,No activity,Sales,0
+378,W,No activity,No activity,Work order,0
+379,P,Z,Y,Purchase,1
+379,S,No activity,No activity,Sales,0
+379,W,No activity,No activity,Work order,0
+380,P,Z,Y,Purchase,1
+380,S,No activity,No activity,Sales,0
+380,W,No activity,No activity,Work order,0
+381,P,Z,Y,Purchase,1
+381,S,No activity,No activity,Sales,0
+381,W,No activity,No activity,Work order,0
+382,P,Z,Y,Purchase,1
+382,S,No activity,No activity,Sales,0
+382,W,No activity,No activity,Work order,0
+383,P,Z,Y,Purchase,1
+383,S,No activity,No activity,Sales,0
+383,W,No activity,No activity,Work order,0
+384,P,Z,Y,Purchase,1
+384,S,No activity,No activity,Sales,0
+384,W,No activity,No activity,Work order,0
+385,P,Z,X,Purchase,1
+385,S,No activity,No activity,Sales,0
+385,W,No activity,No activity,Work order,0
+386,P,Z,X,Purchase,1
+386,S,No activity,No activity,Sales,0
+386,W,No activity,No activity,Work order,0
+387,P,Z,X,Purchase,1
+387,S,No activity,No activity,Sales,0
+387,W,No activity,No activity,Work order,0
+388,P,Z,X,Purchase,1
+388,S,No activity,No activity,Sales,0
+388,W,No activity,No activity,Work order,0
+389,P,Z,Y,Purchase,1
+389,S,No activity,No activity,Sales,0
+389,W,No activity,No activity,Work order,0
+390,P,Z,Y,Purchase,1
+390,S,No activity,No activity,Sales,0
+390,W,No activity,No activity,Work order,0
+391,P,Z,Y,Purchase,1
+391,S,No activity,No activity,Sales,0
+391,W,No activity,No activity,Work order,0
+392,P,Z,Y,Purchase,1
+392,S,No activity,No activity,Sales,0
+392,W,No activity,No activity,Work order,0
+393,P,Z,Y,Purchase,1
+393,S,No activity,No activity,Sales,0
+393,W,No activity,No activity,Work order,0
+394,P,Z,Y,Purchase,1
+394,S,No activity,No activity,Sales,0
+394,W,No activity,No activity,Work order,0
+395,P,Z,Y,Purchase,1
+395,S,No activity,No activity,Sales,0
+395,W,No activity,No activity,Work order,0
+396,P,Z,Y,Purchase,1
+396,S,No activity,No activity,Sales,0
+396,W,No activity,No activity,Work order,0
+397,P,Z,Y,Purchase,1
+397,S,No activity,No activity,Sales,0
+397,W,No activity,No activity,Work order,0
+398,P,No activity,No activity,Purchase,0
+398,S,No activity,No activity,Sales,0
+398,W,Y,X,Work order,1
+399,P,No activity,No activity,Purchase,0
+399,S,No activity,No activity,Sales,0
+399,W,Y,Y,Work order,0
+400,P,No activity,No activity,Purchase,0
+400,S,No activity,No activity,Sales,0
+400,W,Y,X,Work order,1
+401,P,No activity,No activity,Purchase,0
+401,S,No activity,No activity,Sales,0
+401,W,Y,X,Work order,1
+402,P,Z,X,Purchase,1
+402,S,No activity,No activity,Sales,0
+402,W,No activity,No activity,Work order,0
+403,P,Z,X,Purchase,1
+403,S,No activity,No activity,Sales,0
+403,W,No activity,No activity,Work order,0
+404,P,Z,X,Purchase,1
+404,S,No activity,No activity,Sales,0
+404,W,No activity,No activity,Work order,0
+405,P,Z,X,Purchase,1
+405,S,No activity,No activity,Sales,0
+405,W,No activity,No activity,Work order,0
+406,P,Z,X,Purchase,1
+406,S,No activity,No activity,Sales,0
+406,W,No activity,No activity,Work order,0
+407,P,Z,X,Purchase,1
+407,S,No activity,No activity,Sales,0
+407,W,No activity,No activity,Work order,0
+408,P,Z,X,Purchase,1
+408,S,No activity,No activity,Sales,0
+408,W,No activity,No activity,Work order,0
+409,P,Z,X,Purchase,1
+409,S,No activity,No activity,Sales,0
+409,W,No activity,No activity,Work order,0
+410,P,Z,Y,Purchase,1
+410,S,No activity,No activity,Sales,0
+410,W,No activity,No activity,Work order,0
+411,P,Z,Y,Purchase,1
+411,S,No activity,No activity,Sales,0
+411,W,No activity,No activity,Work order,0
+412,P,Z,X,Purchase,1
+412,S,No activity,No activity,Sales,0
+412,W,No activity,No activity,Work order,0
+413,P,Z,X,Purchase,1
+413,S,No activity,No activity,Sales,0
+413,W,No activity,No activity,Work order,0
+414,P,Z,X,Purchase,1
+414,S,No activity,No activity,Sales,0
+414,W,No activity,No activity,Work order,0
+415,P,Z,X,Purchase,1
+415,S,No activity,No activity,Sales,0
+415,W,No activity,No activity,Work order,0
+416,P,Z,X,Purchase,1
+416,S,No activity,No activity,Sales,0
+416,W,No activity,No activity,Work order,0
+417,P,Z,X,Purchase,1
+417,S,No activity,No activity,Sales,0
+417,W,No activity,No activity,Work order,0
+418,P,Z,X,Purchase,1
+418,S,No activity,No activity,Sales,0
+418,W,No activity,No activity,Work order,0
+419,P,Z,X,Purchase,1
+419,S,No activity,No activity,Sales,0
+419,W,No activity,No activity,Work order,0
+420,P,Z,Y,Purchase,1
+420,S,No activity,No activity,Sales,0
+420,W,No activity,No activity,Work order,0
+421,P,Z,Y,Purchase,1
+421,S,No activity,No activity,Sales,0
+421,W,No activity,No activity,Work order,0
+422,P,Z,X,Purchase,1
+422,S,No activity,No activity,Sales,0
+422,W,No activity,No activity,Work order,0
+423,P,Z,X,Purchase,1
+423,S,No activity,No activity,Sales,0
+423,W,No activity,No activity,Work order,0
+424,P,Z,X,Purchase,1
+424,S,No activity,No activity,Sales,0
+424,W,No activity,No activity,Work order,0
+425,P,Z,X,Purchase,1
+425,S,No activity,No activity,Sales,0
+425,W,No activity,No activity,Work order,0
+426,P,Z,X,Purchase,1
+426,S,No activity,No activity,Sales,0
+426,W,No activity,No activity,Work order,0
+427,P,Z,X,Purchase,1
+427,S,No activity,No activity,Sales,0
+427,W,No activity,No activity,Work order,0
+428,P,Z,X,Purchase,1
+428,S,No activity,No activity,Sales,0
+428,W,No activity,No activity,Work order,0
+429,P,Z,X,Purchase,1
+429,S,No activity,No activity,Sales,0
+429,W,No activity,No activity,Work order,0
+430,P,Z,X,Purchase,1
+430,S,No activity,No activity,Sales,0
+430,W,No activity,No activity,Work order,0
+431,P,Z,X,Purchase,1
+431,S,No activity,No activity,Sales,0
+431,W,No activity,No activity,Work order,0
+432,P,Z,X,Purchase,1
+432,S,No activity,No activity,Sales,0
+432,W,No activity,No activity,Work order,0
+433,P,Z,Y,Purchase,1
+433,S,No activity,No activity,Sales,0
+433,W,No activity,No activity,Work order,0
+434,P,Z,Y,Purchase,1
+434,S,No activity,No activity,Sales,0
+434,W,No activity,No activity,Work order,0
+435,P,Z,Y,Purchase,1
+435,S,No activity,No activity,Sales,0
+435,W,No activity,No activity,Work order,0
+436,P,Z,Y,Purchase,1
+436,S,No activity,No activity,Sales,0
+436,W,No activity,No activity,Work order,0
+437,P,Z,Y,Purchase,1
+437,S,No activity,No activity,Sales,0
+437,W,No activity,No activity,Work order,0
+438,P,Z,Y,Purchase,1
+438,S,No activity,No activity,Sales,0
+438,W,No activity,No activity,Work order,0
+439,P,Z,Y,Purchase,1
+439,S,No activity,No activity,Sales,0
+439,W,No activity,No activity,Work order,0
+440,P,Z,X,Purchase,1
+440,S,No activity,No activity,Sales,0
+440,W,No activity,No activity,Work order,0
+441,P,Z,X,Purchase,1
+441,S,No activity,No activity,Sales,0
+441,W,No activity,No activity,Work order,0
+442,P,Z,X,Purchase,1
+442,S,No activity,No activity,Sales,0
+442,W,No activity,No activity,Work order,0
+443,P,Z,X,Purchase,1
+443,S,No activity,No activity,Sales,0
+443,W,No activity,No activity,Work order,0
+444,P,Z,Y,Purchase,1
+444,S,No activity,No activity,Sales,0
+444,W,No activity,No activity,Work order,0
+445,P,Z,Y,Purchase,1
+445,S,No activity,No activity,Sales,0
+445,W,No activity,No activity,Work order,0
+446,P,Z,Y,Purchase,1
+446,S,No activity,No activity,Sales,0
+446,W,No activity,No activity,Work order,0
+447,P,Z,Y,Purchase,1
+447,S,No activity,No activity,Sales,0
+447,W,No activity,No activity,Work order,0
+448,P,Z,Y,Purchase,1
+448,S,No activity,No activity,Sales,0
+448,W,No activity,No activity,Work order,0
+449,P,Z,Y,Purchase,1
+449,S,No activity,No activity,Sales,0
+449,W,No activity,No activity,Work order,0
+450,P,Z,Y,Purchase,1
+450,S,No activity,No activity,Sales,0
+450,W,No activity,No activity,Work order,0
+451,P,Z,X,Purchase,1
+451,S,No activity,No activity,Sales,0
+451,W,No activity,No activity,Work order,0
+452,P,Z,X,Purchase,1
+452,S,No activity,No activity,Sales,0
+452,W,No activity,No activity,Work order,0
+453,P,Z,X,Purchase,1
+453,S,No activity,No activity,Sales,0
+453,W,No activity,No activity,Work order,0
+454,P,Z,X,Purchase,1
+454,S,No activity,No activity,Sales,0
+454,W,No activity,No activity,Work order,0
+455,P,Z,X,Purchase,1
+455,S,No activity,No activity,Sales,0
+455,W,No activity,No activity,Work order,0
+456,P,Z,X,Purchase,1
+456,S,No activity,No activity,Sales,0
+456,W,No activity,No activity,Work order,0
+457,P,Z,X,Purchase,1
+457,S,No activity,No activity,Sales,0
+457,W,No activity,No activity,Work order,0
+458,P,Z,X,Purchase,1
+458,S,No activity,No activity,Sales,0
+458,W,No activity,No activity,Work order,0
+459,P,Z,X,Purchase,1
+459,S,No activity,No activity,Sales,0
+459,W,No activity,No activity,Work order,0
+460,P,Z,X,Purchase,1
+460,S,No activity,No activity,Sales,0
+460,W,No activity,No activity,Work order,0
+461,P,Z,Y,Purchase,1
+461,S,No activity,No activity,Sales,0
+461,W,No activity,No activity,Work order,0
+462,P,Z,X,Purchase,1
+462,S,No activity,No activity,Sales,0
+462,W,No activity,No activity,Work order,0
+463,P,Z,X,Purchase,1
+463,S,No activity,No activity,Sales,0
+463,W,No activity,No activity,Work order,0
+464,P,Z,X,Purchase,1
+464,S,No activity,No activity,Sales,0
+464,W,No activity,No activity,Work order,0
+465,P,Z,X,Purchase,1
+465,S,No activity,No activity,Sales,0
+465,W,No activity,No activity,Work order,0
+466,P,Z,Y,Purchase,1
+466,S,No activity,No activity,Sales,0
+466,W,No activity,No activity,Work order,0
+467,P,Z,Y,Purchase,1
+467,S,No activity,No activity,Sales,0
+467,W,No activity,No activity,Work order,0
+468,P,Z,Y,Purchase,1
+468,S,No activity,No activity,Sales,0
+468,W,No activity,No activity,Work order,0
+469,P,Z,X,Purchase,1
+469,S,No activity,No activity,Sales,0
+469,W,No activity,No activity,Work order,0
+470,P,Z,X,Purchase,1
+470,S,No activity,No activity,Sales,0
+470,W,No activity,No activity,Work order,0
+471,P,Z,X,Purchase,1
+471,S,No activity,No activity,Sales,0
+471,W,No activity,No activity,Work order,0
+472,P,Z,X,Purchase,1
+472,S,No activity,No activity,Sales,0
+472,W,No activity,No activity,Work order,0
+473,P,Z,X,Purchase,1
+473,S,No activity,No activity,Sales,0
+473,W,No activity,No activity,Work order,0
+474,P,Z,X,Purchase,1
+474,S,No activity,No activity,Sales,0
+474,W,No activity,No activity,Work order,0
+475,P,Z,X,Purchase,1
+475,S,No activity,No activity,Sales,0
+475,W,No activity,No activity,Work order,0
+476,P,Z,Y,Purchase,1
+476,S,No activity,No activity,Sales,0
+476,W,No activity,No activity,Work order,0
+477,P,Z,Y,Purchase,1
+477,S,No activity,No activity,Sales,0
+477,W,No activity,No activity,Work order,0
+478,P,Z,X,Purchase,1
+478,S,No activity,No activity,Sales,0
+478,W,No activity,No activity,Work order,0
+479,P,Z,X,Purchase,1
+479,S,No activity,No activity,Sales,0
+479,W,No activity,No activity,Work order,0
+480,P,Z,X,Purchase,1
+480,S,No activity,No activity,Sales,0
+480,W,No activity,No activity,Work order,0
+481,P,Z,X,Purchase,1
+481,S,No activity,No activity,Sales,0
+481,W,No activity,No activity,Work order,0
+482,P,Z,X,Purchase,1
+482,S,No activity,No activity,Sales,0
+482,W,No activity,No activity,Work order,0
+483,P,Z,X,Purchase,1
+483,S,No activity,No activity,Sales,0
+483,W,No activity,No activity,Work order,0
+484,P,Z,X,Purchase,1
+484,S,No activity,No activity,Sales,0
+484,W,No activity,No activity,Work order,0
+485,P,Z,X,Purchase,1
+485,S,No activity,No activity,Sales,0
+485,W,No activity,No activity,Work order,0
+486,P,Z,X,Purchase,1
+486,S,No activity,No activity,Sales,0
+486,W,No activity,No activity,Work order,0
+487,P,Z,Y,Purchase,1
+487,S,No activity,No activity,Sales,0
+487,W,No activity,No activity,Work order,0
+488,P,Z,Y,Purchase,1
+488,S,No activity,No activity,Sales,0
+488,W,No activity,No activity,Work order,0
+489,P,Z,Y,Purchase,1
+489,S,No activity,No activity,Sales,0
+489,W,No activity,No activity,Work order,0
+490,P,Z,X,Purchase,1
+490,S,No activity,No activity,Sales,0
+490,W,No activity,No activity,Work order,0
+491,P,Z,X,Purchase,1
+491,S,No activity,No activity,Sales,0
+491,W,No activity,No activity,Work order,0
+492,P,Z,X,Purchase,1
+492,S,No activity,No activity,Sales,0
+492,W,No activity,No activity,Work order,0
+493,P,Z,X,Purchase,1
+493,S,No activity,No activity,Sales,0
+493,W,No activity,No activity,Work order,0
+494,P,Z,X,Purchase,1
+494,S,No activity,No activity,Sales,0
+494,W,No activity,No activity,Work order,0
+495,P,Z,X,Purchase,1
+495,S,No activity,No activity,Sales,0
+495,W,No activity,No activity,Work order,0
+496,P,Z,X,Purchase,1
+496,S,No activity,No activity,Sales,0
+496,W,No activity,No activity,Work order,0
+497,P,Z,X,Purchase,1
+497,S,No activity,No activity,Sales,0
+497,W,No activity,No activity,Work order,0
+504,P,Z,X,Purchase,1
+504,S,No activity,No activity,Sales,0
+504,W,No activity,No activity,Work order,0
+505,P,Z,X,Purchase,1
+505,S,No activity,No activity,Sales,0
+505,W,No activity,No activity,Work order,0
+506,P,Z,X,Purchase,1
+506,S,No activity,No activity,Sales,0
+506,W,No activity,No activity,Work order,0
+507,P,Z,X,Purchase,1
+507,S,No activity,No activity,Sales,0
+507,W,No activity,No activity,Work order,0
+508,P,Z,X,Purchase,1
+508,S,No activity,No activity,Sales,0
+508,W,No activity,No activity,Work order,0
+509,P,Z,X,Purchase,1
+509,S,No activity,No activity,Sales,0
+509,W,No activity,No activity,Work order,0
+510,P,Z,X,Purchase,1
+510,S,No activity,No activity,Sales,0
+510,W,No activity,No activity,Work order,0
+511,P,Z,X,Purchase,1
+511,S,No activity,No activity,Sales,0
+511,W,No activity,No activity,Work order,0
+512,P,Z,X,Purchase,1
+512,S,No activity,No activity,Sales,0
+512,W,No activity,No activity,Work order,0
+513,P,Z,X,Purchase,1
+513,S,No activity,No activity,Sales,0
+513,W,No activity,No activity,Work order,0
+514,P,No activity,No activity,Purchase,0
+514,S,No activity,No activity,Sales,0
+514,W,Z,X,Work order,1
+515,P,No activity,No activity,Purchase,0
+515,S,No activity,No activity,Sales,0
+515,W,Z,No activity,Work order,1
+516,P,No activity,No activity,Purchase,0
+516,S,No activity,No activity,Sales,0
+516,W,X,X,Work order,0
+517,P,No activity,No activity,Purchase,0
+517,S,No activity,No activity,Sales,0
+517,W,Y,X,Work order,1
+518,P,No activity,No activity,Purchase,0
+518,S,No activity,No activity,Sales,0
+518,W,Y,X,Work order,1
+519,P,No activity,No activity,Purchase,0
+519,S,No activity,No activity,Sales,0
+519,W,Y,X,Work order,1
+520,P,No activity,No activity,Purchase,0
+520,S,No activity,No activity,Sales,0
+520,W,Z,Y,Work order,1
+521,P,No activity,No activity,Purchase,0
+521,S,No activity,No activity,Sales,0
+521,W,Z,Y,Work order,1
+522,P,No activity,No activity,Purchase,0
+522,S,No activity,No activity,Sales,0
+522,W,Z,Y,Work order,1
+523,P,Z,X,Purchase,1
+523,S,No activity,No activity,Sales,0
+523,W,No activity,No activity,Work order,0
+524,P,Z,X,Purchase,1
+524,S,No activity,No activity,Sales,0
+524,W,No activity,No activity,Work order,0
+525,P,Z,X,Purchase,1
+525,S,No activity,No activity,Sales,0
+525,W,No activity,No activity,Work order,0
+526,P,Z,X,Purchase,1
+526,S,No activity,No activity,Sales,0
+526,W,No activity,No activity,Work order,0
+527,P,Z,X,Purchase,1
+527,S,No activity,No activity,Sales,0
+527,W,No activity,No activity,Work order,0
+528,P,Z,X,Purchase,1
+528,S,No activity,No activity,Sales,0
+528,W,No activity,No activity,Work order,0
+529,P,No activity,No activity,Purchase,0
+529,S,No activity,No activity,Sales,0
+529,W,Y,X,Work order,1
+530,P,Z,X,Purchase,1
+530,S,No activity,No activity,Sales,0
+530,W,No activity,No activity,Work order,0
+531,P,No activity,No activity,Purchase,0
+531,S,No activity,No activity,Sales,0
+531,W,Y,Y,Work order,0
+532,P,No activity,No activity,Purchase,0
+532,S,No activity,No activity,Sales,0
+532,W,Y,Y,Work order,0
+533,P,No activity,No activity,Purchase,0
+533,S,No activity,No activity,Sales,0
+533,W,Y,Y,Work order,0
+534,P,No activity,No activity,Purchase,0
+534,S,No activity,No activity,Sales,0
+534,W,Y,Y,Work order,0
+535,P,Z,X,Purchase,1
+535,S,No activity,No activity,Sales,0
+535,W,No activity,No activity,Work order,0
+679,P,Z,X,Purchase,1
+679,S,No activity,No activity,Sales,0
+679,W,No activity,No activity,Work order,0
+680,P,No activity,No activity,Purchase,0
+680,S,No activity,No activity,Sales,0
+680,W,Y,Y,Work order,0
+706,P,No activity,No activity,Purchase,0
+706,S,No activity,No activity,Sales,0
+706,W,Y,Y,Work order,0
+707,P,No activity,No activity,Purchase,0
+707,S,Y,Y,Sales,0
+707,W,No activity,No activity,Work order,0
+708,P,No activity,No activity,Purchase,0
+708,S,Y,Y,Sales,0
+708,W,No activity,No activity,Work order,0
+709,P,No activity,No activity,Purchase,0
+709,S,Z,No activity,Sales,1
+709,W,No activity,No activity,Work order,0
+710,P,No activity,No activity,Purchase,0
+710,S,Z,No activity,Sales,1
+710,W,No activity,No activity,Work order,0
+711,P,No activity,No activity,Purchase,0
+711,S,Y,Y,Sales,0
+711,W,No activity,No activity,Work order,0
+712,P,No activity,No activity,Purchase,0
+712,S,Y,Y,Sales,0
+712,W,No activity,No activity,Work order,0
+713,P,No activity,No activity,Purchase,0
+713,S,Z,X,Sales,1
+713,W,No activity,No activity,Work order,0
+714,P,No activity,No activity,Purchase,0
+714,S,Y,Y,Sales,0
+714,W,No activity,No activity,Work order,0
+715,P,No activity,No activity,Purchase,0
+715,S,Y,Y,Sales,0
+715,W,No activity,No activity,Work order,0
+716,P,No activity,No activity,Purchase,0
+716,S,Y,Y,Sales,0
+716,W,No activity,No activity,Work order,0
+717,P,No activity,No activity,Purchase,0
+717,S,Z,Z,Sales,0
+717,W,Y,Z,Work order,1
+718,P,No activity,No activity,Purchase,0
+718,S,Z,Z,Sales,0
+718,W,Y,Z,Work order,1
+719,P,No activity,No activity,Purchase,0
+719,S,Z,No activity,Sales,1
+719,W,Y,Z,Work order,1
+720,P,No activity,No activity,Purchase,0
+720,S,No activity,No activity,Sales,0
+720,W,Z,No activity,Work order,1
+721,P,No activity,No activity,Purchase,0
+721,S,No activity,No activity,Sales,0
+721,W,Z,No activity,Work order,1
+722,P,No activity,No activity,Purchase,0
+722,S,Y,Y,Sales,0
+722,W,Y,X,Work order,1
+723,P,No activity,No activity,Purchase,0
+723,S,Z,No activity,Sales,1
+723,W,Z,Z,Work order,0
+724,P,No activity,No activity,Purchase,0
+724,S,No activity,No activity,Sales,0
+724,W,Z,No activity,Work order,1
+725,P,No activity,No activity,Purchase,0
+725,S,Z,No activity,Sales,1
+725,W,Z,Z,Work order,0
+726,P,No activity,No activity,Purchase,0
+726,S,Z,Z,Sales,0
+726,W,Z,Z,Work order,0
+727,P,No activity,No activity,Purchase,0
+727,S,Z,No activity,Sales,1
+727,W,Z,No activity,Work order,1
+728,P,No activity,No activity,Purchase,0
+728,S,No activity,No activity,Sales,0
+728,W,Z,No activity,Work order,1
+729,P,No activity,No activity,Purchase,0
+729,S,Z,No activity,Sales,1
+729,W,Z,Z,Work order,0
+730,P,No activity,No activity,Purchase,0
+730,S,Z,Z,Sales,0
+730,W,Z,Z,Work order,0
+731,P,No activity,No activity,Purchase,0
+731,S,No activity,No activity,Sales,0
+731,W,Z,No activity,Work order,1
+732,P,No activity,No activity,Purchase,0
+732,S,Z,No activity,Sales,1
+732,W,Z,No activity,Work order,1
+733,P,No activity,No activity,Purchase,0
+733,S,Z,No activity,Sales,1
+733,W,Z,No activity,Work order,1
+734,P,No activity,No activity,Purchase,0
+734,S,No activity,No activity,Sales,0
+734,W,Z,No activity,Work order,1
+735,P,No activity,No activity,Purchase,0
+735,S,No activity,No activity,Sales,0
+735,W,Z,No activity,Work order,1
+736,P,No activity,No activity,Purchase,0
+736,S,Z,Z,Sales,0
+736,W,Y,X,Work order,1
+737,P,No activity,No activity,Purchase,0
+737,S,No activity,No activity,Sales,0
+737,W,Y,X,Work order,1
+738,P,No activity,No activity,Purchase,0
+738,S,Y,Y,Sales,0
+738,W,Y,X,Work order,1
+739,P,No activity,No activity,Purchase,0
+739,S,Z,Z,Sales,0
+739,W,Y,Y,Work order,0
+740,P,No activity,No activity,Purchase,0
+740,S,No activity,No activity,Sales,0
+740,W,Z,No activity,Work order,1
+741,P,No activity,No activity,Purchase,0
+741,S,Z,No activity,Sales,1
+741,W,Z,No activity,Work order,1
+742,P,No activity,No activity,Purchase,0
+742,S,Y,Y,Sales,0
+742,W,Y,X,Work order,1
+743,P,No activity,No activity,Purchase,0
+743,S,Y,Y,Sales,0
+743,W,Y,Y,Work order,0
+744,P,No activity,No activity,Purchase,0
+744,S,Z,No activity,Sales,1
+744,W,Z,No activity,Work order,1
+745,P,No activity,No activity,Purchase,0
+745,S,Z,No activity,Sales,1
+745,W,Z,No activity,Work order,1
+746,P,No activity,No activity,Purchase,0
+746,S,No activity,No activity,Sales,0
+746,W,Y,X,Work order,1
+747,P,No activity,No activity,Purchase,0
+747,S,Y,Y,Sales,0
+747,W,Y,Y,Work order,0
+748,P,No activity,No activity,Purchase,0
+748,S,Y,Y,Sales,0
+748,W,Y,Y,Work order,0
+749,P,No activity,No activity,Purchase,0
+749,S,Z,No activity,Sales,1
+749,W,Z,No activity,Work order,1
+750,P,No activity,No activity,Purchase,0
+750,S,Z,No activity,Sales,1
+750,W,Z,No activity,Work order,1
+751,P,No activity,No activity,Purchase,0
+751,S,Z,No activity,Sales,1
+751,W,Z,No activity,Work order,1
+752,P,No activity,No activity,Purchase,0
+752,S,Z,No activity,Sales,1
+752,W,Z,No activity,Work order,1
+753,P,No activity,No activity,Purchase,0
+753,S,Z,No activity,Sales,1
+753,W,Z,No activity,Work order,1
+754,P,No activity,No activity,Purchase,0
+754,S,Z,No activity,Sales,1
+754,W,Z,No activity,Work order,1
+755,P,No activity,No activity,Purchase,0
+755,S,Z,No activity,Sales,1
+755,W,Z,No activity,Work order,1
+756,P,No activity,No activity,Purchase,0
+756,S,Z,No activity,Sales,1
+756,W,Z,No activity,Work order,1
+757,P,No activity,No activity,Purchase,0
+757,S,Z,No activity,Sales,1
+757,W,Z,No activity,Work order,1
+758,P,No activity,No activity,Purchase,0
+758,S,Z,No activity,Sales,1
+758,W,Z,No activity,Work order,1
+759,P,No activity,No activity,Purchase,0
+759,S,Z,No activity,Sales,1
+759,W,Z,No activity,Work order,1
+760,P,No activity,No activity,Purchase,0
+760,S,Z,Z,Sales,0
+760,W,Z,Z,Work order,0
+761,P,No activity,No activity,Purchase,0
+761,S,Z,Z,Sales,0
+761,W,Z,Z,Work order,0
+762,P,No activity,No activity,Purchase,0
+762,S,Z,Z,Sales,0
+762,W,Z,Z,Work order,0
+763,P,No activity,No activity,Purchase,0
+763,S,Z,Z,Sales,0
+763,W,Z,Z,Work order,0
+764,P,No activity,No activity,Purchase,0
+764,S,Z,No activity,Sales,1
+764,W,Z,No activity,Work order,1
+765,P,No activity,No activity,Purchase,0
+765,S,Z,Z,Sales,0
+765,W,Z,Z,Work order,0
+766,P,No activity,No activity,Purchase,0
+766,S,Z,No activity,Sales,1
+766,W,Z,No activity,Work order,1
+767,P,No activity,No activity,Purchase,0
+767,S,Z,No activity,Sales,1
+767,W,Z,No activity,Work order,1
+768,P,No activity,No activity,Purchase,0
+768,S,Z,No activity,Sales,1
+768,W,Z,No activity,Work order,1
+769,P,No activity,No activity,Purchase,0
+769,S,Z,Z,Sales,0
+769,W,Z,Z,Work order,0
+770,P,No activity,No activity,Purchase,0
+770,S,Z,Z,Sales,0
+770,W,Z,Z,Work order,0
+771,P,No activity,No activity,Purchase,0
+771,S,Z,No activity,Sales,1
+771,W,Z,No activity,Work order,1
+772,P,No activity,No activity,Purchase,0
+772,S,Z,No activity,Sales,1
+772,W,Z,No activity,Work order,1
+773,P,No activity,No activity,Purchase,0
+773,S,Z,No activity,Sales,1
+773,W,Z,No activity,Work order,1
+774,P,No activity,No activity,Purchase,0
+774,S,Z,No activity,Sales,1
+774,W,Z,No activity,Work order,1
+775,P,No activity,No activity,Purchase,0
+775,S,Z,No activity,Sales,1
+775,W,Z,No activity,Work order,1
+776,P,No activity,No activity,Purchase,0
+776,S,Z,No activity,Sales,1
+776,W,Z,No activity,Work order,1
+777,P,No activity,No activity,Purchase,0
+777,S,Z,No activity,Sales,1
+777,W,Z,No activity,Work order,1
+778,P,No activity,No activity,Purchase,0
+778,S,Z,No activity,Sales,1
+778,W,Z,No activity,Work order,1
+779,P,No activity,No activity,Purchase,0
+779,S,Y,Y,Sales,0
+779,W,Y,X,Work order,1
+780,P,No activity,No activity,Purchase,0
+780,S,Y,Y,Sales,0
+780,W,Y,X,Work order,1
+781,P,No activity,No activity,Purchase,0
+781,S,Y,Y,Sales,0
+781,W,Y,X,Work order,1
+782,P,No activity,No activity,Purchase,0
+782,S,Y,Y,Sales,0
+782,W,Y,Y,Work order,0
+783,P,No activity,No activity,Purchase,0
+783,S,Y,Y,Sales,0
+783,W,Y,X,Work order,1
+784,P,No activity,No activity,Purchase,0
+784,S,Y,Y,Sales,0
+784,W,Y,X,Work order,1
+785,P,No activity,No activity,Purchase,0
+785,S,Z,No activity,Sales,1
+785,W,Z,No activity,Work order,1
+786,P,No activity,No activity,Purchase,0
+786,S,Z,No activity,Sales,1
+786,W,Z,No activity,Work order,1
+787,P,No activity,No activity,Purchase,0
+787,S,Z,No activity,Sales,1
+787,W,Z,No activity,Work order,1
+788,P,No activity,No activity,Purchase,0
+788,S,Z,No activity,Sales,1
+788,W,Z,No activity,Work order,1
+789,P,No activity,No activity,Purchase,0
+789,S,Z,No activity,Sales,1
+789,W,Z,No activity,Work order,1
+790,P,No activity,No activity,Purchase,0
+790,S,Z,Z,Sales,0
+790,W,Z,Z,Work order,0
+791,P,No activity,No activity,Purchase,0
+791,S,Z,No activity,Sales,1
+791,W,Z,No activity,Work order,1
+792,P,No activity,No activity,Purchase,0
+792,S,Y,Y,Sales,0
+792,W,Y,Y,Work order,0
+793,P,No activity,No activity,Purchase,0
+793,S,Y,Y,Sales,0
+793,W,Y,X,Work order,1
+794,P,No activity,No activity,Purchase,0
+794,S,Y,Y,Sales,0
+794,W,Y,X,Work order,1
+795,P,No activity,No activity,Purchase,0
+795,S,Y,Y,Sales,0
+795,W,Y,Y,Work order,0
+796,P,No activity,No activity,Purchase,0
+796,S,Y,Y,Sales,0
+796,W,Y,Y,Work order,0
+797,P,No activity,No activity,Purchase,0
+797,S,Y,Y,Sales,0
+797,W,Y,X,Work order,1
+798,P,No activity,No activity,Purchase,0
+798,S,Y,Y,Sales,0
+798,W,Y,X,Work order,1
+799,P,No activity,No activity,Purchase,0
+799,S,Y,Y,Sales,0
+799,W,Y,Y,Work order,0
+800,P,No activity,No activity,Purchase,0
+800,S,Y,Y,Sales,0
+800,W,Y,Y,Work order,0
+801,P,No activity,No activity,Purchase,0
+801,S,Y,Y,Sales,0
+801,W,Y,X,Work order,1
+802,P,No activity,No activity,Purchase,0
+802,S,Z,No activity,Sales,1
+802,W,Y,Y,Work order,0
+803,P,No activity,No activity,Purchase,0
+803,S,No activity,No activity,Sales,0
+803,W,Y,X,Work order,1
+804,P,No activity,No activity,Purchase,0
+804,S,Z,No activity,Sales,1
+804,W,Y,Y,Work order,0
+805,P,No activity,No activity,Purchase,0
+805,S,Z,No activity,Sales,1
+805,W,Z,Y,Work order,1
+806,P,No activity,No activity,Purchase,0
+806,S,Z,No activity,Sales,1
+806,W,Y,X,Work order,1
+807,P,No activity,No activity,Purchase,0
+807,S,Z,No activity,Sales,1
+807,W,Y,Y,Work order,0
+808,P,No activity,No activity,Purchase,0
+808,S,Z,Z,Sales,0
+808,W,Z,Y,Work order,1
+809,P,No activity,No activity,Purchase,0
+809,S,Y,Y,Sales,0
+809,W,Z,Y,Work order,1
+810,P,No activity,No activity,Purchase,0
+810,S,Z,Z,Sales,0
+810,W,X,X,Work order,0
+811,P,No activity,No activity,Purchase,0
+811,S,Z,No activity,Sales,1
+811,W,Y,X,Work order,1
+812,P,No activity,No activity,Purchase,0
+812,S,No activity,No activity,Sales,0
+812,W,Y,X,Work order,1
+813,P,No activity,No activity,Purchase,0
+813,S,Z,Z,Sales,0
+813,W,Y,X,Work order,1
+814,P,No activity,No activity,Purchase,0
+814,S,Z,No activity,Sales,1
+814,W,Z,No activity,Work order,1
+815,P,No activity,No activity,Purchase,0
+815,S,Z,No activity,Sales,1
+815,W,Z,X,Work order,1
+816,P,No activity,No activity,Purchase,0
+816,S,Z,No activity,Sales,1
+816,W,Y,X,Work order,1
+817,P,No activity,No activity,Purchase,0
+817,S,Z,No activity,Sales,1
+817,W,Z,No activity,Work order,1
+818,P,No activity,No activity,Purchase,0
+818,S,No activity,No activity,Sales,0
+818,W,Y,X,Work order,1
+819,P,No activity,No activity,Purchase,0
+819,S,Z,No activity,Sales,1
+819,W,Y,X,Work order,1
+820,P,No activity,No activity,Purchase,0
+820,S,Z,No activity,Sales,1
+820,W,Y,X,Work order,1
+821,P,No activity,No activity,Purchase,0
+821,S,No activity,No activity,Sales,0
+821,W,Z,Y,Work order,1
+822,P,No activity,No activity,Purchase,0
+822,S,Z,Z,Sales,0
+822,W,Y,X,Work order,1
+823,P,No activity,No activity,Purchase,0
+823,S,Z,No activity,Sales,1
+823,W,Z,X,Work order,1
+824,P,No activity,No activity,Purchase,0
+824,S,Z,No activity,Sales,1
+824,W,Y,X,Work order,1
+825,P,No activity,No activity,Purchase,0
+825,S,Z,No activity,Sales,1
+825,W,Z,No activity,Work order,1
+826,P,No activity,No activity,Purchase,0
+826,S,Z,Z,Sales,0
+826,W,Y,X,Work order,1
+827,P,No activity,No activity,Purchase,0
+827,S,Z,No activity,Sales,1
+827,W,Y,X,Work order,1
+828,P,No activity,No activity,Purchase,0
+828,S,Z,No activity,Sales,1
+828,W,Y,X,Work order,1
+829,P,No activity,No activity,Purchase,0
+829,S,No activity,No activity,Sales,0
+829,W,Z,Y,Work order,1
+830,P,No activity,No activity,Purchase,0
+830,S,Z,No activity,Sales,1
+830,W,Z,No activity,Work order,1
+831,P,No activity,No activity,Purchase,0
+831,S,Z,No activity,Sales,1
+831,W,Z,No activity,Work order,1
+832,P,No activity,No activity,Purchase,0
+832,S,Z,No activity,Sales,1
+832,W,Z,Z,Work order,0
+833,P,No activity,No activity,Purchase,0
+833,S,Z,Z,Sales,0
+833,W,Z,X,Work order,1
+834,P,No activity,No activity,Purchase,0
+834,S,No activity,No activity,Sales,0
+834,W,Z,X,Work order,1
+835,P,No activity,No activity,Purchase,0
+835,S,Z,Y,Sales,1
+835,W,Y,Y,Work order,0
+836,P,No activity,No activity,Purchase,0
+836,S,Z,Y,Sales,1
+836,W,Y,X,Work order,1
+837,P,No activity,No activity,Purchase,0
+837,S,No activity,No activity,Sales,0
+837,W,No activity,No activity,Work order,0
+838,P,No activity,No activity,Purchase,0
+838,S,Z,Z,Sales,0
+838,W,Y,Y,Work order,0
+839,P,No activity,No activity,Purchase,0
+839,S,Z,No activity,Sales,1
+839,W,Y,Y,Work order,0
+840,P,No activity,No activity,Purchase,0
+840,S,No activity,No activity,Sales,0
+840,W,Y,Y,Work order,0
+841,P,No activity,No activity,Purchase,0
+841,S,Z,No activity,Sales,1
+841,W,No activity,No activity,Work order,0
+842,P,No activity,No activity,Purchase,0
+842,S,No activity,No activity,Sales,0
+842,W,No activity,No activity,Work order,0
+843,P,No activity,No activity,Purchase,0
+843,S,Z,Z,Sales,0
+843,W,No activity,No activity,Work order,0
+844,P,No activity,No activity,Purchase,0
+844,S,Z,No activity,Sales,1
+844,W,No activity,No activity,Work order,0
+845,P,No activity,No activity,Purchase,0
+845,S,No activity,No activity,Sales,0
+845,W,No activity,No activity,Work order,0
+846,P,No activity,No activity,Purchase,0
+846,S,No activity,No activity,Sales,0
+846,W,No activity,No activity,Work order,0
+847,P,No activity,No activity,Purchase,0
+847,S,No activity,No activity,Sales,0
+847,W,No activity,No activity,Work order,0
+848,P,No activity,No activity,Purchase,0
+848,S,No activity,No activity,Sales,0
+848,W,No activity,No activity,Work order,0
+849,P,No activity,No activity,Purchase,0
+849,S,Z,No activity,Sales,1
+849,W,No activity,No activity,Work order,0
+850,P,No activity,No activity,Purchase,0
+850,S,Z,No activity,Sales,1
+850,W,No activity,No activity,Work order,0
+851,P,No activity,No activity,Purchase,0
+851,S,No activity,No activity,Sales,0
+851,W,No activity,No activity,Work order,0
+852,P,No activity,No activity,Purchase,0
+852,S,Z,Z,Sales,0
+852,W,No activity,No activity,Work order,0
+853,P,No activity,No activity,Purchase,0
+853,S,Z,No activity,Sales,1
+853,W,No activity,No activity,Work order,0
+854,P,No activity,No activity,Purchase,0
+854,S,Z,Z,Sales,0
+854,W,No activity,No activity,Work order,0
+855,P,No activity,No activity,Purchase,0
+855,S,Z,Z,Sales,0
+855,W,No activity,No activity,Work order,0
+856,P,No activity,No activity,Purchase,0
+856,S,Z,Z,Sales,0
+856,W,No activity,No activity,Work order,0
+857,P,No activity,No activity,Purchase,0
+857,S,Z,No activity,Sales,1
+857,W,No activity,No activity,Work order,0
+858,P,No activity,No activity,Purchase,0
+858,S,Z,Y,Sales,1
+858,W,No activity,No activity,Work order,0
+859,P,No activity,No activity,Purchase,0
+859,S,Z,Y,Sales,1
+859,W,No activity,No activity,Work order,0
+860,P,No activity,No activity,Purchase,0
+860,S,Z,Y,Sales,1
+860,W,No activity,No activity,Work order,0
+861,P,No activity,No activity,Purchase,0
+861,S,Z,Z,Sales,0
+861,W,No activity,No activity,Work order,0
+862,P,No activity,No activity,Purchase,0
+862,S,Z,Z,Sales,0
+862,W,No activity,No activity,Work order,0
+863,P,No activity,No activity,Purchase,0
+863,S,Z,Z,Sales,0
+863,W,No activity,No activity,Work order,0
+864,P,No activity,No activity,Purchase,0
+864,S,Z,Y,Sales,1
+864,W,No activity,No activity,Work order,0
+865,P,No activity,No activity,Purchase,0
+865,S,Z,Y,Sales,1
+865,W,No activity,No activity,Work order,0
+866,P,No activity,No activity,Purchase,0
+866,S,Z,X,Sales,1
+866,W,No activity,No activity,Work order,0
+867,P,No activity,No activity,Purchase,0
+867,S,Z,Y,Sales,1
+867,W,No activity,No activity,Work order,0
+868,P,No activity,No activity,Purchase,0
+868,S,Z,Y,Sales,1
+868,W,No activity,No activity,Work order,0
+869,P,No activity,No activity,Purchase,0
+869,S,Z,Y,Sales,1
+869,W,No activity,No activity,Work order,0
+870,P,No activity,No activity,Purchase,0
+870,S,Z,X,Sales,1
+870,W,No activity,No activity,Work order,0
+871,P,No activity,No activity,Purchase,0
+871,S,Z,X,Sales,1
+871,W,No activity,No activity,Work order,0
+872,P,No activity,No activity,Purchase,0
+872,S,Z,X,Sales,1
+872,W,No activity,No activity,Work order,0
+873,P,No activity,No activity,Purchase,0
+873,S,Z,X,Sales,1
+873,W,No activity,No activity,Work order,0
+874,P,No activity,No activity,Purchase,0
+874,S,Z,Y,Sales,1
+874,W,No activity,No activity,Work order,0
+875,P,No activity,No activity,Purchase,0
+875,S,Z,Y,Sales,1
+875,W,No activity,No activity,Work order,0
+876,P,No activity,No activity,Purchase,0
+876,S,Z,Y,Sales,1
+876,W,No activity,No activity,Work order,0
+877,P,No activity,No activity,Purchase,0
+877,S,Z,Y,Sales,1
+877,W,No activity,No activity,Work order,0
+878,P,No activity,No activity,Purchase,0
+878,S,Z,X,Sales,1
+878,W,No activity,No activity,Work order,0
+879,P,No activity,No activity,Purchase,0
+879,S,Z,X,Sales,1
+879,W,No activity,No activity,Work order,0
+880,P,No activity,No activity,Purchase,0
+880,S,Z,Y,Sales,1
+880,W,No activity,No activity,Work order,0
+881,P,No activity,No activity,Purchase,0
+881,S,Z,Y,Sales,1
+881,W,No activity,No activity,Work order,0
+882,P,No activity,No activity,Purchase,0
+882,S,Z,X,Sales,1
+882,W,No activity,No activity,Work order,0
+883,P,No activity,No activity,Purchase,0
+883,S,Z,Y,Sales,1
+883,W,No activity,No activity,Work order,0
+884,P,No activity,No activity,Purchase,0
+884,S,Z,Y,Sales,1
+884,W,No activity,No activity,Work order,0
+885,P,No activity,No activity,Purchase,0
+885,S,Z,Y,Sales,1
+885,W,Z,Y,Work order,1
+886,P,No activity,No activity,Purchase,0
+886,S,Z,Z,Sales,0
+886,W,Z,Y,Work order,1
+887,P,No activity,No activity,Purchase,0
+887,S,Z,Z,Sales,0
+887,W,Z,Y,Work order,1
+888,P,No activity,No activity,Purchase,0
+888,S,Z,Z,Sales,0
+888,W,Z,Y,Work order,1
+889,P,No activity,No activity,Purchase,0
+889,S,Z,Z,Sales,0
+889,W,Z,Y,Work order,1
+890,P,No activity,No activity,Purchase,0
+890,S,Z,Z,Sales,0
+890,W,Z,Y,Work order,1
+891,P,No activity,No activity,Purchase,0
+891,S,Z,Z,Sales,0
+891,W,Z,Y,Work order,1
+892,P,No activity,No activity,Purchase,0
+892,S,Z,Y,Sales,1
+892,W,Z,Y,Work order,1
+893,P,No activity,No activity,Purchase,0
+893,S,Z,Y,Sales,1
+893,W,Z,Y,Work order,1
+894,P,No activity,No activity,Purchase,0
+894,S,Z,Z,Sales,0
+894,W,Y,X,Work order,1
+895,P,No activity,No activity,Purchase,0
+895,S,Z,Y,Sales,1
+895,W,Z,Y,Work order,1
+896,P,No activity,No activity,Purchase,0
+896,S,Z,Y,Sales,1
+896,W,Z,Y,Work order,1
+897,P,No activity,No activity,Purchase,0
+897,S,Z,No activity,Sales,1
+897,W,Z,Y,Work order,1
+898,P,No activity,No activity,Purchase,0
+898,S,Z,No activity,Sales,1
+898,W,Z,Y,Work order,1
+899,P,No activity,No activity,Purchase,0
+899,S,Z,Y,Sales,1
+899,W,Z,Y,Work order,1
+900,P,No activity,No activity,Purchase,0
+900,S,Z,Y,Sales,1
+900,W,Z,Y,Work order,1
+901,P,No activity,No activity,Purchase,0
+901,S,No activity,No activity,Sales,0
+901,W,Z,Y,Work order,1
+902,P,No activity,No activity,Purchase,0
+902,S,Z,No activity,Sales,1
+902,W,Z,Y,Work order,1
+903,P,No activity,No activity,Purchase,0
+903,S,Z,No activity,Sales,1
+903,W,Z,Y,Work order,1
+904,P,No activity,No activity,Purchase,0
+904,S,Z,Y,Sales,1
+904,W,Z,Y,Work order,1
+905,P,No activity,No activity,Purchase,0
+905,S,Z,Y,Sales,1
+905,W,Z,Y,Work order,1
+906,P,No activity,No activity,Purchase,0
+906,S,Z,Z,Sales,0
+906,W,Z,Y,Work order,1
+907,P,Z,X,Purchase,1
+907,S,Z,Z,Sales,0
+907,W,No activity,No activity,Work order,0
+908,P,Z,X,Purchase,1
+908,S,Z,Z,Sales,0
+908,W,No activity,No activity,Work order,0
+909,P,Z,X,Purchase,1
+909,S,Z,Y,Sales,1
+909,W,No activity,No activity,Work order,0
+910,P,Z,X,Purchase,1
+910,S,Z,Y,Sales,1
+910,W,No activity,No activity,Work order,0
+911,P,Z,X,Purchase,1
+911,S,Z,No activity,Sales,1
+911,W,No activity,No activity,Work order,0
+912,P,Z,X,Purchase,1
+912,S,No activity,No activity,Sales,0
+912,W,No activity,No activity,Work order,0
+913,P,Z,X,Purchase,1
+913,S,Z,Z,Sales,0
+913,W,No activity,No activity,Work order,0
+914,P,Z,X,Purchase,1
+914,S,Z,No activity,Sales,1
+914,W,No activity,No activity,Work order,0
+915,P,Z,X,Purchase,1
+915,S,Z,Z,Sales,0
+915,W,No activity,No activity,Work order,0
+916,P,Z,X,Purchase,1
+916,S,Z,Y,Sales,1
+916,W,No activity,No activity,Work order,0
+917,P,No activity,No activity,Purchase,0
+917,S,Z,Y,Sales,1
+917,W,Z,Y,Work order,1
+918,P,No activity,No activity,Purchase,0
+918,S,Z,Z,Sales,0
+918,W,Z,Y,Work order,1
+919,P,No activity,No activity,Purchase,0
+919,S,Z,No activity,Sales,1
+919,W,Z,Y,Work order,1
+920,P,No activity,No activity,Purchase,0
+920,S,Z,Y,Sales,1
+920,W,Z,Y,Work order,1
+921,P,Z,X,Purchase,1
+921,S,Z,X,Sales,1
+921,W,No activity,No activity,Work order,0
+922,P,Z,X,Purchase,1
+922,S,Z,X,Sales,1
+922,W,No activity,No activity,Work order,0
+923,P,Z,X,Purchase,1
+923,S,Z,X,Sales,1
+923,W,No activity,No activity,Work order,0
+924,P,No activity,No activity,Purchase,0
+924,S,Z,Y,Sales,1
+924,W,Z,Y,Work order,1
+925,P,No activity,No activity,Purchase,0
+925,S,Z,Y,Sales,1
+925,W,Z,Y,Work order,1
+926,P,No activity,No activity,Purchase,0
+926,S,Z,Z,Sales,0
+926,W,Z,Y,Work order,1
+927,P,No activity,No activity,Purchase,0
+927,S,Z,No activity,Sales,1
+927,W,Z,Y,Work order,1
+928,P,Z,X,Purchase,1
+928,S,Z,X,Sales,1
+928,W,No activity,No activity,Work order,0
+929,P,Z,X,Purchase,1
+929,S,Z,X,Sales,1
+929,W,No activity,No activity,Work order,0
+930,P,Z,X,Purchase,1
+930,S,Z,X,Sales,1
+930,W,No activity,No activity,Work order,0
+931,P,Z,X,Purchase,1
+931,S,Z,X,Sales,1
+931,W,No activity,No activity,Work order,0
+932,P,Z,X,Purchase,1
+932,S,Z,X,Sales,1
+932,W,No activity,No activity,Work order,0
+933,P,Z,X,Purchase,1
+933,S,Z,X,Sales,1
+933,W,No activity,No activity,Work order,0
+934,P,Z,X,Purchase,1
+934,S,Z,X,Sales,1
+934,W,No activity,No activity,Work order,0
+935,P,Z,X,Purchase,1
+935,S,Z,Z,Sales,0
+935,W,No activity,No activity,Work order,0
+936,P,Z,X,Purchase,1
+936,S,Z,Z,Sales,0
+936,W,No activity,No activity,Work order,0
+937,P,Z,X,Purchase,1
+937,S,Z,Y,Sales,1
+937,W,No activity,No activity,Work order,0
+938,P,Z,X,Purchase,1
+938,S,Z,Y,Sales,1
+938,W,No activity,No activity,Work order,0
+939,P,Z,X,Purchase,1
+939,S,Z,Y,Sales,1
+939,W,No activity,No activity,Work order,0
+940,P,Z,X,Purchase,1
+940,S,Z,Z,Sales,0
+940,W,No activity,No activity,Work order,0
+941,P,Z,X,Purchase,1
+941,S,Z,Z,Sales,0
+941,W,No activity,No activity,Work order,0
+942,P,No activity,No activity,Purchase,0
+942,S,Z,No activity,Sales,1
+942,W,Z,X,Work order,1
+943,P,No activity,No activity,Purchase,0
+943,S,Z,No activity,Sales,1
+943,W,Z,X,Work order,1
+944,P,No activity,No activity,Purchase,0
+944,S,Z,Y,Sales,1
+944,W,Z,Y,Work order,1
+945,P,No activity,No activity,Purchase,0
+945,S,Z,Y,Sales,1
+945,W,Y,X,Work order,1
+946,P,No activity,No activity,Purchase,0
+946,S,Z,No activity,Sales,1
+946,W,Z,Y,Work order,1
+947,P,No activity,No activity,Purchase,0
+947,S,Z,Z,Sales,0
+947,W,Z,Y,Work order,1
+948,P,Z,X,Purchase,1
+948,S,Z,Y,Sales,1
+948,W,No activity,No activity,Work order,0
+949,P,No activity,No activity,Purchase,0
+949,S,Z,Z,Sales,0
+949,W,Z,Y,Work order,1
+950,P,No activity,No activity,Purchase,0
+950,S,Z,No activity,Sales,1
+950,W,Y,X,Work order,1
+951,P,No activity,No activity,Purchase,0
+951,S,Z,Y,Sales,1
+951,W,Y,Y,Work order,0
+952,P,Z,X,Purchase,1
+952,S,Z,Y,Sales,1
+952,W,No activity,No activity,Work order,0
+953,P,No activity,No activity,Purchase,0
+953,S,Z,Y,Sales,1
+953,W,Z,Y,Work order,1
+954,P,No activity,No activity,Purchase,0
+954,S,Z,Y,Sales,1
+954,W,Z,Y,Work order,1
+955,P,No activity,No activity,Purchase,0
+955,S,Z,Y,Sales,1
+955,W,Z,Y,Work order,1
+956,P,No activity,No activity,Purchase,0
+956,S,Z,Y,Sales,1
+956,W,Z,Y,Work order,1
+957,P,No activity,No activity,Purchase,0
+957,S,Z,Y,Sales,1
+957,W,Z,Y,Work order,1
+958,P,No activity,No activity,Purchase,0
+958,S,Z,Y,Sales,1
+958,W,Z,Y,Work order,1
+959,P,No activity,No activity,Purchase,0
+959,S,Z,Y,Sales,1
+959,W,Z,Y,Work order,1
+960,P,No activity,No activity,Purchase,0
+960,S,Z,Y,Sales,1
+960,W,Z,Y,Work order,1
+961,P,No activity,No activity,Purchase,0
+961,S,Z,Y,Sales,1
+961,W,Z,Y,Work order,1
+962,P,No activity,No activity,Purchase,0
+962,S,Z,Y,Sales,1
+962,W,Z,Y,Work order,1
+963,P,No activity,No activity,Purchase,0
+963,S,Z,Y,Sales,1
+963,W,Z,Y,Work order,1
+964,P,No activity,No activity,Purchase,0
+964,S,Z,Y,Sales,1
+964,W,Z,Y,Work order,1
+965,P,No activity,No activity,Purchase,0
+965,S,Z,Y,Sales,1
+965,W,Z,Y,Work order,1
+966,P,No activity,No activity,Purchase,0
+966,S,Z,Y,Sales,1
+966,W,Z,Y,Work order,1
+967,P,No activity,No activity,Purchase,0
+967,S,Z,Y,Sales,1
+967,W,Z,X,Work order,1
+968,P,No activity,No activity,Purchase,0
+968,S,Z,Y,Sales,1
+968,W,Z,Y,Work order,1
+969,P,No activity,No activity,Purchase,0
+969,S,Z,Y,Sales,1
+969,W,Z,X,Work order,1
+970,P,No activity,No activity,Purchase,0
+970,S,Z,Y,Sales,1
+970,W,Z,Y,Work order,1
+971,P,No activity,No activity,Purchase,0
+971,S,Z,Y,Sales,1
+971,W,Z,Y,Work order,1
+972,P,No activity,No activity,Purchase,0
+972,S,Z,Y,Sales,1
+972,W,Z,Y,Work order,1
+973,P,No activity,No activity,Purchase,0
+973,S,Z,Y,Sales,1
+973,W,Z,X,Work order,1
+974,P,No activity,No activity,Purchase,0
+974,S,Z,Y,Sales,1
+974,W,Z,X,Work order,1
+975,P,No activity,No activity,Purchase,0
+975,S,Z,Y,Sales,1
+975,W,Z,Y,Work order,1
+976,P,No activity,No activity,Purchase,0
+976,S,Z,Y,Sales,1
+976,W,Z,X,Work order,1
+977,P,No activity,No activity,Purchase,0
+977,S,Z,Y,Sales,1
+977,W,Z,X,Work order,1
+978,P,No activity,No activity,Purchase,0
+978,S,Z,Y,Sales,1
+978,W,Z,Y,Work order,1
+979,P,No activity,No activity,Purchase,0
+979,S,Z,Y,Sales,1
+979,W,Z,Y,Work order,1
+980,P,No activity,No activity,Purchase,0
+980,S,Z,Y,Sales,1
+980,W,Z,X,Work order,1
+981,P,No activity,No activity,Purchase,0
+981,S,Z,Y,Sales,1
+981,W,Z,Y,Work order,1
+982,P,No activity,No activity,Purchase,0
+982,S,Z,Y,Sales,1
+982,W,Z,Y,Work order,1
+983,P,No activity,No activity,Purchase,0
+983,S,Z,Y,Sales,1
+983,W,Z,Y,Work order,1
+984,P,No activity,No activity,Purchase,0
+984,S,Z,Y,Sales,1
+984,W,Z,Y,Work order,1
+985,P,No activity,No activity,Purchase,0
+985,S,Z,Y,Sales,1
+985,W,Z,Y,Work order,1
+986,P,No activity,No activity,Purchase,0
+986,S,Z,Y,Sales,1
+986,W,Z,Y,Work order,1
+987,P,No activity,No activity,Purchase,0
+987,S,Z,Y,Sales,1
+987,W,Z,Y,Work order,1
+988,P,No activity,No activity,Purchase,0
+988,S,Z,Y,Sales,1
+988,W,Z,Y,Work order,1
+989,P,No activity,No activity,Purchase,0
+989,S,Z,Y,Sales,1
+989,W,Z,X,Work order,1
+990,P,No activity,No activity,Purchase,0
+990,S,Z,Y,Sales,1
+990,W,Z,Y,Work order,1
+991,P,No activity,No activity,Purchase,0
+991,S,Z,Y,Sales,1
+991,W,Z,Y,Work order,1
+992,P,No activity,No activity,Purchase,0
+992,S,Z,Y,Sales,1
+992,W,Z,Y,Work order,1
+993,P,No activity,No activity,Purchase,0
+993,S,Z,Y,Sales,1
+993,W,Z,Y,Work order,1
+994,P,No activity,No activity,Purchase,0
+994,S,Z,Z,Sales,0
+994,W,Y,X,Work order,1
+995,P,No activity,No activity,Purchase,0
+995,S,No activity,No activity,Sales,0
+995,W,Y,X,Work order,1
+996,P,No activity,No activity,Purchase,0
+996,S,Z,Y,Sales,1
+996,W,X,X,Work order,0
+997,P,No activity,No activity,Purchase,0
+997,S,Z,Y,Sales,1
+997,W,Z,Y,Work order,1
+998,P,No activity,No activity,Purchase,0
+998,S,Z,Y,Sales,1
+998,W,Z,X,Work order,1
+999,P,No activity,No activity,Purchase,0
+999,S,Z,Y,Sales,1
+999,W,Z,X,Work order,1

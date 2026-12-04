@@ -1,0 +1,7 @@
+activity,window,X,Y,Z,No activity,products,changed_products
+Sales,Original 12 months,19,117,50,318,504,44
+Sales,Coverage check 10 months,57,85,44,318,504,44
+Purchase,Original 12 months,167,44,0,293,504,10
+Purchase,Coverage check 10 months,159,52,0,293,504,10
+Work order,Original 12 months,66,106,17,315,504,101
+Work order,Coverage check 10 months,165,9,15,315,504,101

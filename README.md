@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_13_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_14_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first thirteen stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 82 exported reports and 48 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass. Inventory analysis identifies 432 covered products (85.71%), 69 below at least one recorded threshold and 72 missing inventory records, all manufactured salable frames. The $20.09M estimated valuation is concentrated in bikes and components (94.56%), but 200 positive-stock products have zero recorded standard cost. All 95 stage 12 validation controls pass. Inventory ABC classification assigns 86 of 228 eligible products to class A, representing 80.35% of the estimated inventory value. Nine historical purchase class A products have positive stock but zero standard cost. All 32 stage 13 report-level validation controls pass.
+The first fourteen stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 94 exported reports (including three supplementary stage 14 checks) and 55 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass. Inventory analysis identifies 432 covered products (85.71%), 69 below at least one recorded threshold and 72 missing inventory records, all manufactured salable frames. The $20.09M estimated valuation is concentrated in bikes and components (94.56%), but 200 positive-stock products have zero recorded standard cost. All 95 stage 12 validation controls pass. Inventory ABC classification assigns 86 of 228 eligible products to class A, representing 80.35% of the estimated inventory value. Nine historical purchase class A products have positive stock but zero standard cost. All 32 stage 13 report-level validation controls pass. Stage 14 reconciles 202,696 recorded transactions and classifies sales, purchasing and work-order activity separately. All 127 reported validation checks and 59 additional report-level checks pass. The coverage sensitivity analysis shows that the final two months materially affect the work-order classification.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -1508,6 +1508,98 @@ All 32 report-level validation checks passed using the exported stage 08 and 12 
 
 [Product ABC](reports/tables/13_product_abc.csv) · [Class summary](reports/tables/13_abc_summary.csv) · [Category breakdown](reports/tables/13_abc_by_category.csv) · [Purchase comparison](reports/tables/13_abc_purchase_comparison.csv) · [Purchase classes](reports/tables/13_purchase_abc_summary.csv) · [Stock review](reports/tables/13_abc_stock_review.csv) · [Validation](reports/tables/13_abc_validation.csv)
 
+### XYZ inventory classification and ABC–XYZ matrix (stage 14)
+
+**Completed — 127/127 script controls and 59/59 additional report-level checks passed.**
+
+Stage 13 established the financial inventory groups. Stage 14 adds a separate activity-variability dimension using the current and archived transaction tables. The reconciled source population is 202,696 transactions (113,443 current and 89,253 archived). The export retains the source label and native transaction key; a second SQL query provides source/type row counts, quantities and date ranges for reconciliation.
+
+Sales (`S`) is the primary observed-demand proxy. Purchases (`P`) and work orders (`W`) are analyzed separately as procurement and production activity. None of these streams is a direct measurement of unconstrained customer demand or actual component consumption. They are never netted or added together as demand.
+
+| Setting | Definition |
+|:--|:--|
+| Primary observation window | August 2013–July 2014, the latest 12 interior calendar months |
+| Sensitivity window | May 2011–July 2014, all 39 interior calendar months |
+| Monthly grid | All 504 product IDs × three transaction types × 39 months |
+| CV | Population standard deviation of monthly recorded quantity divided by its mean |
+| X / Y / Z | CV ≤ 0.50 / 0.50 < CV ≤ 1.00 / CV > 1.00 |
+| No activity | No positive recorded quantity within the selected window; CV and ADI undefined |
+| ADI | Number of observed months divided by months with positive activity |
+
+Both boundary months are excluded conservatively. An interior month with no recorded transaction is represented by zero recorded activity; this does not certify complete operational coverage or product availability throughout the window. The first observed transaction date and intermittent-activity flag are retained to support lifecycle and sparse-history review. The CV thresholds are configurable analytical choices rather than contractual targets. Window changes measure sensitivity, not predictive accuracy.
+
+The main matrix crosses inventory ABC with sales XYZ; purchase and work-order matrices are available independently in the same report. A separate historical purchase ABC–purchase XYZ comparison keeps the high-spend zero-standard-cost products visible. All six inventory groups remain in the population, including unvalued stock, zero stock and missing inventory records. Existing stock alerts are retained without converting missing quantities to zero.
+
+#### Source reconciliation and XYZ results
+
+| Transaction stream | Archive rows | Current rows | Total rows | Last recorded date |
+|:--|--:|--:|--:|:--|
+| Sales | 46,742 | 74,575 | 121,317 | 2014-06-30 |
+| Purchase | 922 | 7,866 | 8,788 | 2014-08-03 |
+| Work order | 41,589 | 31,002 | 72,591 | 2014-06-02 |
+| Total | 89,253 | 113,443 | 202,696 | |
+
+Source/type counts, quantities and date ranges agree with the exported SQL controls. The monthly grid contains 58,968 rows; the two-window product report contains 3,024 rows. Recalculation from the monthly grid confirms the means, population standard deviations, CV, ADI and classes (allowing eight-decimal CSV rounding).
+
+| Stream (August 2013–July 2014) | X | Y | Z | No activity | Positive activity |
+|:--|--:|--:|--:|--:|--:|
+| Sales | 19 | 117 | 50 | 318 | 186 |
+| Purchase | 167 | 44 | 0 | 293 | 211 |
+| Work order | 66 | 106 | 17 | 315 | 189 |
+
+Among products with activity, 79.15% of purchased items are X, compared with 10.22% for sales and 34.92% for work orders. The difference describes recorded activity, not the predictability of unconstrained demand.
+
+![XYZ population by transaction stream](assets/figures/14_xyz_population.png)
+
+![Variability and zero months](assets/figures/14_cv_intermittency.png)
+
+#### Financial importance and recorded sales
+
+| Inventory group | X | Y | Z | No activity |
+|:--|--:|--:|--:|--:|
+| A | 0 | 38 | 5 | 43 |
+| B | 0 | 27 | 8 | 12 |
+| C | 18 | 31 | 20 | 26 |
+| Zero standard cost | 0 | 0 | 0 | 200 |
+| Zero stock | 1 | 2 | 0 | 1 |
+| No inventory record | 0 | 19 | 17 | 36 |
+
+The 43 class A products without recorded sales in the recent window account for $7.65M of estimated inventory value (38.08% of the total). Of those, 36 have sales in the longer 39-month window and 15 have work-order activity in the recent window. Seven have no sales in either window. These are lifecycle and stock-use review candidates, not proven obsolete or excess inventory.
+
+Three of the four products with recorded zero stock have recent sales activity: Short-Sleeve Classic Jersey, M (363 units; X), Half-Finger Gloves, M (1,615; Y) and Hitch Rack - 4-Bike (2,151; Y). Each has activity in 11 of the 12 months. A further 36 products with no inventory record have recent sales activity. Missing records must not be interpreted as zero stock; historical sales and the inventory snapshot also do not establish contemporaneous shortages.
+
+![Inventory ABC and sales XYZ](assets/figures/14_abc_xyz_matrix.png)
+
+#### Purchase ABC and purchase XYZ
+
+All 28 purchase class A items and all 18 class B items fall in X in the recent window. Class C contains 121 X and 44 Y items. The 28 AX products represent $45.62M in historical completed-order line value; 11 are below the recorded safety threshold and one is below the reorder threshold. Among 200 positive-stock zero-standard-cost items, 182 have purchase activity (138 X and 44 Y). Financial valuation gaps therefore remain relevant even when recorded replenishment activity is relatively regular.
+
+![Purchase ABC and purchase XYZ](assets/figures/14_purchase_abc_xyz_matrix.png)
+
+#### Window sensitivity and coverage limitation
+
+Compared with all 39 interior months, 186 sales classifications (36.90%), 211 purchase classifications (41.87%) and 191 work-order classifications (37.90%) change in the recent 12 months. All 211 purchase-active products are Z over the longer window, consistent with the earlier change in purchasing activity. This is a sensitivity comparison, not a forecast test.
+
+![Window sensitivity](assets/figures/14_xyz_window_sensitivity.png)
+
+![Historical transaction calendar](assets/figures/14_transaction_activity_calendar.png)
+
+The final recorded sales date is June 30, 2014, and the final work-order date is June 2, whereas purchase transactions continue through August 3. June contains 2,130 sales rows and 205 work-order rows, compared with 8,626 and 3,421 in May. July has no sales or work-order rows but 904 purchase rows. Calendar interior months are therefore not necessarily fully observed for each stream.
+
+As a supplementary sensitivity test, retain the original start month and remove June and July 2014. This yields a ten-month window (August 2013–May 2014). The original classifications remain unchanged in the primary reports.
+
+| Stream | X (10 months) | Y | Z | No activity | Changed vs. 12 months |
+|:--|--:|--:|--:|--:|--:|
+| Sales | 57 | 85 | 44 | 318 | 44 |
+| Purchase | 159 | 52 | 0 | 293 | 10 |
+| Work order | 165 | 9 | 15 | 315 | 101 |
+
+The work-order change affects 53.44% of the 189 active products. Removing the tail months does not prove that the shorter window is operationally complete. For subsequent inventory-planning scenarios, establish stream-specific observation dates, compare alternative windows, and distinguish sales proxies from purchasing and production quantities. Do not use purchase or work-order quantities as actual consumption, or infer realized delivery lead times from planned dates.
+
+![Coverage sensitivity](assets/figures/14_xyz_coverage_sensitivity.png)
+
+The supplementary script `14_check_window_coverage.py` reproduces the ten-month test and saves two CSVs and one additional figure. `14_verify_xyz_reports.py` independently checks 59 report-level comparisons using the monthly grid, stage 13 classification and the original stage 14 exports. All pass. The raw transactions and local SQL Server were not re-extracted during this review; source-level checks are based on the submitted SQL control report.
+
 ## Business questions
 
 | Area | Question |
@@ -1679,6 +1771,13 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [12_plot_inventory.py](scripts/12_plot_inventory.py) | Visualize stock coverage, thresholds, location distribution, safety-stock gaps and zero-cost valuation coverage | Stage 12 CSV reports | Six inventory PNG figures in `assets/figures/` |
 | [13_analyze_abc_inventory.py](scripts/13_analyze_abc_inventory.py) | Classify positive inventory values, preserve exceptions, compare historical purchasing ABC and reconcile totals | Stage 08 and 12 CSV reports | Seven stage 13 CSV reports |
 | [13_plot_abc_inventory.py](scripts/13_plot_abc_inventory.py) | Visualize class populations, concentration, value, cross-classification and threshold flags | Stage 13 reports | Five PNG figures |
+
+| [14_transaction_history.sql](sql/14_transaction_history.sql) | Combine source tables using UNION ALL while retaining native keys | AdventureWorks2022 | Historical transaction export |
+| [14_export_transaction_history.py](scripts/14_export_transaction_history.py) | Extract transactions and independent SQL control totals | Stage 14 SQL + AdventureWorks2022 | Two local CSV files |
+| [14_analyze_xyz_inventory.py](scripts/14_analyze_xyz_inventory.py) | Build zero-inclusive monthly grids, calculate CV and ADI, classify each stream and compare ABC–XYZ groups and windows | Transaction extracts + stage 13 reports | Nine stage 14 reports |
+| [14_plot_xyz_inventory.py](scripts/14_plot_xyz_inventory.py) | Compare variability classes, activity coverage and cross-classification matrices | Stage 14 reports | Six PNG figures |
+| [14_check_window_coverage.py](scripts/14_check_window_coverage.py) | Test sensitivity to the final two months | Stage 14 reports | Two CSV reports and one PNG |
+| [14_verify_xyz_reports.py](scripts/14_verify_xyz_reports.py) | Independently reconcile reported metrics | Stage 13 and 14 reports | One CSV report |
 
 ### Stage 01 — Data understanding output files
 
@@ -1887,6 +1986,30 @@ The additional local extracts, `inventory_locations.csv` (1,069 product-location
 | [13_abc_stock_review.csv](reports/tables/13_abc_stock_review.csv) | Products requiring threshold, coverage or cost review |
 | [13_abc_validation.csv](reports/tables/13_abc_validation.csv) | Report-level reconciliation checks |
 
+### Stage 14 — XYZ inventory output files
+
+| File | Contents |
+|:--|:--|
+| `14_transaction_source.csv` | SQL and CSV source/type totals and date ranges |
+| `14_activity_calendar.csv` | Monthly transaction coverage and boundary flags |
+| `14_monthly_product_activity.csv` | Zero-inclusive product/type/month grid |
+| `14_product_xyz.csv` | Product metrics and classes for each stream and window |
+| `14_xyz_summary.csv` | Class counts, values and threshold alerts |
+| `14_abc_xyz_matrix.csv` | Inventory and procurement ABC–XYZ cross-classifications |
+| `14_xyz_window_comparison.csv` | Classification changes between windows |
+| `14_xyz_review.csv` | Product-level activity, financial and stock review fields |
+| `14_xyz_validation.csv` | Source, coverage and rollup checks |
+| `14_xyz_population.png` | Recent XYZ populations by stream |
+| `14_cv_intermittency.png` | CV versus zero-month share |
+| `14_abc_xyz_matrix.png` | Inventory ABC and sales XYZ |
+| `14_purchase_abc_xyz_matrix.png` | Historical purchase ABC and purchase XYZ |
+| `14_xyz_window_sensitivity.png` | Share of products changing XYZ class |
+| `14_transaction_activity_calendar.png` | Recorded transaction coverage over time |
+| `14_coverage_window_comparison.csv` | Product-level ten-month sensitivity results |
+| `14_coverage_window_summary.csv` | Class counts and changes in the supplementary window |
+| `14_independent_review.csv` | 59 additional report-level checks |
+| `14_xyz_coverage_sensitivity.png` | Comparison of ten- and twelve-month classes |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -1985,17 +2108,21 @@ After stage 11, run `scripts/12_export_inventory_locations.py` in PyCharm with t
 
 Run `scripts/13_analyze_abc_inventory.py` in PyCharm using `08_product_spend.csv`, `12_product_stock.csv` and `12_inventory_summary.csv` from `reports/tables/`. Review the seven CSV reports and confirm that all validation checks pass. Run `scripts/13_plot_abc_inventory.py` to generate five PNG figures. No database connection is required.
 
+### 16. Classify historical product activity by XYZ
+
+Run `scripts/14_export_transaction_history.py` using the local SQL Server connection (adjust SERVER if necessary). This performs read-only queries and saves `transaction_history.csv` and `transaction_history_controls.csv` under `dataset/processed/`. Next, run `scripts/14_analyze_xyz_inventory.py`, which requires the three existing stage 13 reports: product ABC, ABC summary and ABC validation. Check the stage 14 validation report before running `scripts/14_plot_xyz_inventory.py`. The analysis and plotting steps do not connect to SQL Server. Keep the two raw extracts local and do not commit them to Git. Run `14_check_window_coverage.py` and `14_verify_xyz_reports.py` for the supplementary sensitivity and report-level checks.
+
 ## Repository structure
 
 | Folder | Contents |
 |:--|:--|
 | `dataset/` | Local database backup and data exports, downloaded separately |
-| `dataset/processed/` | Five stage 04 analysis datasets and two stage 12 location extracts (excluded from Git) |
+| `dataset/processed/` | Five stage 04 analysis datasets, two stage 12 location extracts and two stage 14 transaction extracts (excluded from Git) |
 | `sql/` | Numbered T-SQL inspection and analysis queries |
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Forty-eight figures across stages 03–13; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Fifty-five figures across stages 03–14; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.

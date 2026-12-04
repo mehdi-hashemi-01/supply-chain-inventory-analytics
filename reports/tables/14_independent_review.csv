@@ -1,0 +1,60 @@
+check,status
+Unique grid keys,PASS
+39 months per pair,PASS
+504 products match stage 13,PASS
+Nonnegative monthly quantity and counts,PASS
+Unique product metrics,PASS
+Source SQL row_count,PASS
+Source SQL total_quantity,PASS
+Source SQL first_date,PASS
+Source SQL last_date,PASS
+S calendar source quantity,PASS
+S calendar grid quantity,PASS
+S calendar source transaction_count,PASS
+S calendar grid transaction_count,PASS
+P calendar source quantity,PASS
+P calendar grid quantity,PASS
+P calendar source transaction_count,PASS
+P calendar grid transaction_count,PASS
+W calendar source quantity,PASS
+W calendar grid quantity,PASS
+W calendar source transaction_count,PASS
+W calendar grid transaction_count,PASS
+Recent 12 months keys,PASS
+Recent 12 months total_quantity all 1512 pairs,PASS
+Recent 12 months mean_monthly_quantity all 1512 pairs,PASS
+Recent 12 months std_monthly_quantity all 1512 pairs,PASS
+Recent 12 months active_months all 1512 pairs,PASS
+Recent 12 months transaction_count all 1512 pairs,PASS
+Recent 12 months zero_months all 1512 pairs,PASS
+Recent 12 months zero_month_share_pct all 1512 pairs,PASS
+Recent 12 months cv all 1512 pairs,PASS
+Recent 12 months adi all 1512 pairs,PASS
+Recent 12 months xyz_class all 1512 pairs,PASS
+Recent 12 months inventory_class from stage 13,PASS
+Recent 12 months purchase_class from stage 13,PASS
+Recent 12 months S class counts,PASS
+Recent 12 months P class counts,PASS
+Recent 12 months W class counts,PASS
+All interior months keys,PASS
+All interior months total_quantity all 1512 pairs,PASS
+All interior months mean_monthly_quantity all 1512 pairs,PASS
+All interior months std_monthly_quantity all 1512 pairs,PASS
+All interior months active_months all 1512 pairs,PASS
+All interior months transaction_count all 1512 pairs,PASS
+All interior months zero_months all 1512 pairs,PASS
+All interior months zero_month_share_pct all 1512 pairs,PASS
+All interior months cv all 1512 pairs,PASS
+All interior months adi all 1512 pairs,PASS
+All interior months xyz_class all 1512 pairs,PASS
+All interior months inventory_class from stage 13,PASS
+All interior months purchase_class from stage 13,PASS
+All interior months S class counts,PASS
+All interior months P class counts,PASS
+All interior months W class counts,PASS
+Inventory value matrix counts,PASS
+Historical purchase value matrix counts,PASS
+Window labels,PASS
+Change flags,PASS
+Review keys,PASS
+Review classes,PASS

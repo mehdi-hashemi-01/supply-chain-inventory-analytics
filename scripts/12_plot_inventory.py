@@ -233,4 +233,48 @@ ax.set_title("Top 10 recorded safety-stock gaps", loc="left", fontsize=13, fontw
 note(fig, "Gap = max(safety stock − recorded stock, 0). Missing stock is excluded; quantities may mix units. Gaps are not order recommendations.")
 save(fig, "12_stock_review.png", "12_inventory_location_coverage.csv / 12_product_stock.csv")
 
+# 6. Distinguish recorded stock from its contribution to estimated value.
+covered = products.has_inventory_record.eq(1)
+positive_stock = covered & products.stock_quantity.gt(0)
+zero_cost = positive_stock & products.standard_cost.eq(0)
+positive_cost = positive_stock & products.standard_cost.gt(0)
+zero_stock = covered & products.stock_quantity.eq(0)
+fig, axes = plt.subplots(1, 2, figsize=(16, 7), facecolor="white")
+heading(fig, "Does recorded stock always contribute to estimated value?",
+        "Current recorded standard cost | Zero cost is not proof of zero economic value")
+fig.subplots_adjust(left=0.25, right=0.95, top=0.73, bottom=0.22, wspace=0.66)
+ax = axes[0]
+labels = ["Positive stock, positive cost", "Positive stock, zero cost",
+          "Recorded zero stock", "No inventory record"]
+counts = [positive_cost.sum(), zero_cost.sum(), zero_stock.sum(), (~covered).sum()]
+bars = ax.barh(labels, counts, color=[teal, gold, coral, light], height=0.58)
+ax.bar_label(bars, labels=[f"{n:,}" for n in counts], padding=5, fontsize=11)
+ax.set_xlim(0, max(1, max(counts)) * 1.22)
+ax.invert_yaxis()
+ax.set_title("Product valuation coverage", loc="left", fontsize=13, fontweight="bold")
+ax.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
+style(ax, True)
+
+ax = axes[1]
+qty = [products.loc[zero_cost, "stock_quantity"].sum(),
+       products.loc[positive_cost, "stock_quantity"].sum()]
+total = sum(qty)
+shares = [100 * n / total if total else 0 for n in qty]
+bars = ax.barh(["Zero standard cost", "Positive standard cost"], shares,
+               color=[gold, teal], height=0.48)
+ax.bar_label(bars, labels=[f"{v:.1f}%" if total else "N/A" for v in shares],
+             padding=5, fontsize=11)
+ax.set_xlim(0, 115)
+ax.set_xticks([0, 25, 50, 75, 100])
+ax.xaxis.set_major_formatter(PercentFormatter(100))
+ax.invert_yaxis()
+ax.set_title("Share of recorded quantity", loc="left", fontsize=13, fontweight="bold")
+style(ax, True)
+fig.text(0.055, 0.125, "Estimated value: " + usd(summary.estimated_inventory_value)
+         + "  |  Positive stock with zero standard cost: " + f"{zero_cost.sum():,} products",
+         fontsize=12, color=navy, fontweight="bold")
+note(fig, "Quantity shares pool recorded quantities across products and may mix units; they are not physical-volume shares.")
+save(fig, "12_inventory_valuation_coverage.png", "12_product_stock.csv / 12_inventory_summary.csv")
+
+
 print("Inventory charts completed.")

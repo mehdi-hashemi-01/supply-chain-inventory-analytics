@@ -1,0 +1,51 @@
+﻿transaction_type,activity,abc_group,xyz_class,product_count,estimated_inventory_value,historical_purchase_value,covered_products,below_safety_products,below_reorder_products,intermittent_products,first_seen_in_window,abc_basis
+P,Purchase,A,No activity,86,16145122.02770000,0.00000000,86,1.00000000,0.00000000,0,0,Inventory value
+P,Purchase,B,No activity,47,2986177.10820000,0.00000000,47,0.00000000,0.00000000,0,0,Inventory value
+P,Purchase,C,No activity,66,611442.52130000,0.00000000,66,0.00000000,0.00000000,0,0,Inventory value
+P,Purchase,C,X,29,349937.51400000,36200620.89000000,29,9.00000000,1.00000000,0,0,Inventory value
+P,Purchase,No inventory record,No activity,72,,0.00000000,0,,,0,0,Inventory value
+P,Purchase,Zero standard cost,No activity,18,0.00000000,0.00000000,18,0.00000000,0.00000000,0,0,Inventory value
+P,Purchase,Zero standard cost,X,138,0.00000000,20105471.45950000,138,41.00000000,2.00000000,42,0,Inventory value
+P,Purchase,Zero standard cost,Y,44,0.00000000,513964.18500000,44,14.00000000,0.00000000,44,0,Inventory value
+P,Purchase,Zero stock,No activity,4,0.00000000,0.00000000,4,4.00000000,4.00000000,0,0,Inventory value
+S,Sales,A,No activity,43,7652143.41600000,0.00000000,43,0.00000000,0.00000000,0,0,Inventory value
+S,Sales,A,Y,38,7615633.96790000,0.00000000,38,1.00000000,0.00000000,38,0,Inventory value
+S,Sales,A,Z,5,877344.64380000,0.00000000,5,0.00000000,0.00000000,5,0,Inventory value
+S,Sales,B,No activity,12,888616.61970000,0.00000000,12,0.00000000,0.00000000,0,0,Inventory value
+S,Sales,B,Y,27,1626100.94900000,0.00000000,27,0.00000000,0.00000000,27,0,Inventory value
+S,Sales,B,Z,8,471459.53950000,0.00000000,8,0.00000000,0.00000000,8,0,Inventory value
+S,Sales,C,No activity,26,339373.28910000,2311559.25000000,26,0.00000000,0.00000000,0,0,Inventory value
+S,Sales,C,X,18,67112.11460000,11707530.45000000,18,3.00000000,0.00000000,18,0,Inventory value
+S,Sales,C,Y,31,271351.67080000,10574150.79000000,31,4.00000000,1.00000000,31,0,Inventory value
+S,Sales,C,Z,20,283542.96080000,11607380.40000000,20,2.00000000,0.00000000,20,0,Inventory value
+S,Sales,No inventory record,No activity,36,,0.00000000,0,,,0,0,Inventory value
+S,Sales,No inventory record,Y,19,,0.00000000,0,,,19,0,Inventory value
+S,Sales,No inventory record,Z,17,,0.00000000,0,,,17,0,Inventory value
+S,Sales,Zero standard cost,No activity,200,0.00000000,20619435.64450000,200,55.00000000,2.00000000,0,0,Inventory value
+S,Sales,Zero stock,No activity,1,0.00000000,0.00000000,1,1.00000000,1.00000000,0,0,Inventory value
+S,Sales,Zero stock,X,1,0.00000000,0.00000000,1,1.00000000,1.00000000,1,0,Inventory value
+S,Sales,Zero stock,Y,2,0.00000000,0.00000000,2,2.00000000,2.00000000,2,0,Inventory value
+W,Work order,A,No activity,28,6085969.38860000,0.00000000,28,0.00000000,0.00000000,0,0,Inventory value
+W,Work order,A,X,27,4234760.69050000,0.00000000,27,0.00000000,0.00000000,27,0,Inventory value
+W,Work order,A,Y,27,5234357.77360000,0.00000000,27,1.00000000,0.00000000,27,0,Inventory value
+W,Work order,A,Z,4,590034.17500000,0.00000000,4,0.00000000,0.00000000,4,0,Inventory value
+W,Work order,B,No activity,5,376410.99680000,0.00000000,5,0.00000000,0.00000000,0,0,Inventory value
+W,Work order,B,X,13,769390.04750000,0.00000000,13,0.00000000,0.00000000,13,0,Inventory value
+W,Work order,B,Y,25,1571714.02070000,0.00000000,25,0.00000000,0.00000000,25,0,Inventory value
+W,Work order,B,Z,4,268662.04320000,0.00000000,4,0.00000000,0.00000000,4,0,Inventory value
+W,Work order,C,No activity,79,532938.56400000,36200620.89000000,79,9.00000000,1.00000000,0,0,Inventory value
+W,Work order,C,X,10,284610.01190000,0.00000000,10,0.00000000,0.00000000,10,0,Inventory value
+W,Work order,C,Y,6,143831.45940000,0.00000000,6,0.00000000,0.00000000,6,0,Inventory value
+W,Work order,No inventory record,No activity,17,,0.00000000,0,,,0,0,Inventory value
+W,Work order,No inventory record,X,9,,0.00000000,0,,,9,0,Inventory value
+W,Work order,No inventory record,Y,37,,0.00000000,0,,,37,0,Inventory value
+W,Work order,No inventory record,Z,9,,0.00000000,0,,,9,0,Inventory value
+W,Work order,Zero standard cost,No activity,182,0.00000000,20619435.64450000,182,55.00000000,2.00000000,0,0,Inventory value
+W,Work order,Zero standard cost,X,7,0.00000000,0.00000000,7,0.00000000,0.00000000,7,0,Inventory value
+W,Work order,Zero standard cost,Y,11,0.00000000,0.00000000,11,0.00000000,0.00000000,11,0,Inventory value
+W,Work order,Zero stock,No activity,4,0.00000000,0.00000000,4,4.00000000,4.00000000,0,0,Inventory value
+P,Purchase,A,X,28,274235.98640000,45622979.32500000,28,11.00000000,1.00000000,0,0,Historical purchase value
+P,Purchase,B,X,18,67730.65340000,8371342.24500000,18,5.00000000,0.00000000,0,0,Historical purchase value
+P,Purchase,C,X,121,7970.87420000,2311770.77950000,121,34.00000000,2.00000000,42,0,Historical purchase value
+P,Purchase,C,Y,44,0.00000000,513964.18500000,44,14.00000000,0.00000000,44,0,Historical purchase value
+P,Purchase,No positive purchase value,No activity,293,19742741.65720000,0.00000000,221,5.00000000,4.00000000,0,0,Historical purchase value
