@@ -8,7 +8,7 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_12_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Step_13_Completed-25665B)
 
 [Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
@@ -20,7 +20,7 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first twelve stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 75 exported reports and 43 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass. Inventory analysis identifies 432 covered products (85.71%), 69 below at least one recorded threshold and 72 missing inventory records, all manufactured salable frames. The $20.09M estimated valuation is concentrated in bikes and components (94.56%), but 200 positive-stock products have zero recorded standard cost. All 95 stage 12 validation controls pass.
+The first thirteen stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 82 exported reports and 48 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**. The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass. Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass. Inventory analysis identifies 432 covered products (85.71%), 69 below at least one recorded threshold and 72 missing inventory records, all manufactured salable frames. The $20.09M estimated valuation is concentrated in bikes and components (94.56%), but 200 positive-stock products have zero recorded standard cost. All 95 stage 12 validation controls pass. Inventory ABC classification assigns 86 of 228 eligible products to class A, representing 80.35% of the estimated inventory value. Nine historical purchase class A products have positive stock but zero standard cost. All 32 stage 13 report-level validation controls pass.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -1465,6 +1465,49 @@ All **95 of 95** stage 12 validation controls pass. Product-location quantities 
 
 [Inventory validation](reports/tables/12_inventory_validation.csv)
 
+### ABC inventory classification (stage 13)
+
+The inventory ABC analysis ranks products by recorded stock multiplied by standard cost. The A and B cumulative boundaries are 80% and 95%; products crossing a boundary remain in the earlier class, and equal-value products stay together. This is snapshot-value ABC, not annual consumption-value ABC. Products with missing inventory, zero stock or positive stock with zero standard cost are preserved outside the ABC classes.
+
+| Inventory group | Products | Estimated value | Share of estimated value | Below safety stock | Below reorder point |
+|:--|--:|--:|--:|--:|--:|
+| A | 86 | $16,145,122.03 | 80.35% | 1 | 0 |
+| B | 47 | $2,986,177.11 | 14.86% | 0 | 0 |
+| C | 95 | $961,380.04 | 4.78% | 9 | 1 |
+| Zero standard cost | 200 | $0 | 0% | 55 | 2 |
+| Zero stock | 4 | $0 | 0% | 4 | 4 |
+| No inventory record | 72 | Unknown | — | — | — |
+
+Class A contains 37.72% of eligible products, or 17.06% of the full product master. All 86 are marked as manufactured products. The largest estimated inventory value belongs to HL Mountain Frame - Black, 38 ($616,360.19). The inventory value totals $20,092,679.1712 across recorded stock.
+
+![ABC inventory value concentration](assets/figures/13_inventory_abc_pareto.png)
+
+![Inventory classification populations](assets/figures/13_inventory_abc_population.png)
+
+![Estimated inventory value by class](assets/figures/13_inventory_abc_value.png)
+
+Historical purchase ABC uses completed-order line value across the entire observed purchase history, without annualizing it. Its 28 class A products account for $45.62M of $56.82M historical value. Nineteen are inventory class C and nine have positive inventory but zero standard cost; none are inventory class A or B. Those nine zero-cost products account for $14.07M of historical purchase value. The two classifications answer different business questions, and no observed purchase value does not imply no demand.
+
+![Inventory and historical purchase ABC comparison](assets/figures/13_inventory_purchase_abc_matrix.png)
+
+The difference is consistent with the supply types: all 133 inventory class A and B products are marked as manufactured and have no positive completed-order purchase value in the observed history. Together they account for 95.22% of estimated stock value. Class A consists of 62 bikes, 17 components and seven unclassified products. The nine zero-standard-cost purchase class A items represent 24.76% of all completed-order line value. They are a priority for reviewing cost master data, rather than automatically treating them as low-value stock.
+
+| Purchase ABC group | Products | Historical purchase value share | Below safety stock |
+|:--|--:|--:|--:|
+| A | 28 | 80.29% | 11 (39.29%) |
+| B | 18 | 14.73% | 5 (27.78%) |
+| C | 165 | 4.97% | 48 (29.09%) |
+
+Eleven purchase class A products are below safety stock: seven inventory class C products and four positive-stock products with zero standard cost. HL Mountain Seat/Saddle is also below its reorder point (355 recorded units against 375), and has $1.51M of historical completed-order line value. Conversely, Touring-1000 Yellow, 54 is the only inventory class A product below safety stock, with 75 units against 100 and an estimated stock value of $111,145.34. Its stock equals its recorded reorder point, so it is not below that threshold under the strict comparison rule.
+
+Of 69 products below safety stock, 55 have zero standard cost. The review report retains 286 products with at least one threshold, coverage or valuation issue; the reason field uses a precedence rule, while the separate flags retain overlaps. Low financial value does not establish low operational importance, and the reported gaps are not order recommendations.
+
+![Stock thresholds by ABC class](assets/figures/13_abc_threshold_review.png)
+
+All 32 report-level validation checks passed using the exported stage 08 and 12 CSVs. The seven reports from the local run match the previous exported results. A separate set of 89 report-level comparisons reproduced both ABC assignments, ranks and cumulative shares, checked product-level inputs against stages 08 and 12, reconciled group summaries and verified the review population. A floating-point difference of approximately $0.00000000745 in the historical purchase total is within the configured tolerance. No fresh SQL Server extraction was performed.
+
+[Product ABC](reports/tables/13_product_abc.csv) · [Class summary](reports/tables/13_abc_summary.csv) · [Category breakdown](reports/tables/13_abc_by_category.csv) · [Purchase comparison](reports/tables/13_abc_purchase_comparison.csv) · [Purchase classes](reports/tables/13_purchase_abc_summary.csv) · [Stock review](reports/tables/13_abc_stock_review.csv) · [Validation](reports/tables/13_abc_validation.csv)
+
 ## Business questions
 
 | Area | Question |
@@ -1634,6 +1677,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [12_export_inventory_locations.py](scripts/12_export_inventory_locations.py) | Export and validate the two location datasets at their native grain | Stage 12 SQL + AdventureWorks2022 | Local inventory_locations.csv and locations.csv |
 | [12_analyze_inventory.py](scripts/12_analyze_inventory.py) | Preserve missing-stock coverage, assess distinct threshold states, aggregate segments and locations, reconcile exact decimal values | Prepared products and inventory summary + location extracts + earlier controls | [Inventory summary](reports/tables/12_inventory_summary.csv) · [Stock review](reports/tables/12_stock_review.csv) · [Validation](reports/tables/12_inventory_validation.csv) |
 | [12_plot_inventory.py](scripts/12_plot_inventory.py) | Visualize stock coverage, thresholds, location distribution, safety-stock gaps and zero-cost valuation coverage | Stage 12 CSV reports | Six inventory PNG figures in `assets/figures/` |
+| [13_analyze_abc_inventory.py](scripts/13_analyze_abc_inventory.py) | Classify positive inventory values, preserve exceptions, compare historical purchasing ABC and reconcile totals | Stage 08 and 12 CSV reports | Seven stage 13 CSV reports |
+| [13_plot_abc_inventory.py](scripts/13_plot_abc_inventory.py) | Visualize class populations, concentration, value, cross-classification and threshold flags | Stage 13 reports | Five PNG figures |
 
 ### Stage 01 — Data understanding output files
 
@@ -1830,6 +1875,18 @@ The additional local extracts, `inventory_locations.csv` (1,069 product-location
 | [12_stock_review.png](assets/figures/12_stock_review.png) | Product-location distribution and largest safety-stock gaps |
 | [12_inventory_valuation_coverage.png](assets/figures/12_inventory_valuation_coverage.png) | Zero-cost positive stock, positive valuation, zero stock and missing inventory |
 
+### Stage 13 — ABC inventory output files
+
+| Report | Contents |
+|:--|:--|
+| [13_product_abc.csv](reports/tables/13_product_abc.csv) | Product-level classes, ranks and review flags |
+| [13_abc_summary.csv](reports/tables/13_abc_summary.csv) | Inventory class totals |
+| [13_abc_by_category.csv](reports/tables/13_abc_by_category.csv) | Category and inventory class totals |
+| [13_abc_purchase_comparison.csv](reports/tables/13_abc_purchase_comparison.csv) | Cross-classification counts and values |
+| [13_purchase_abc_summary.csv](reports/tables/13_purchase_abc_summary.csv) | Historical purchase ABC totals |
+| [13_abc_stock_review.csv](reports/tables/13_abc_stock_review.csv) | Products requiring threshold, coverage or cost review |
+| [13_abc_validation.csv](reports/tables/13_abc_validation.csv) | Report-level reconciliation checks |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -1924,6 +1981,10 @@ Run `scripts/11_analyze_lead_time.py` in PyCharm after stage 10. It reads the pr
 
 After stage 11, run `scripts/12_export_inventory_locations.py` in PyCharm with the same SQL Server connection used in the preparation stage. It exports the two additional read-only location datasets without replacing the five stage 04 datasets. Run `scripts/12_analyze_inventory.py` to validate the product and location aggregates and generate nine CSV reports. Check that all 95 validation controls pass, then run `scripts/12_plot_inventory.py` to reproduce the six figures. The analysis and plotting scripts do not connect to SQL Server.
 
+### 15. Classify inventory by ABC
+
+Run `scripts/13_analyze_abc_inventory.py` in PyCharm using `08_product_spend.csv`, `12_product_stock.csv` and `12_inventory_summary.csv` from `reports/tables/`. Review the seven CSV reports and confirm that all validation checks pass. Run `scripts/13_plot_abc_inventory.py` to generate five PNG figures. No database connection is required.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -1934,7 +1995,7 @@ After stage 11, run `scripts/12_export_inventory_locations.py` in PyCharm with t
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Forty-three figures across stages 03–12; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Forty-eight figures across stages 03–13; subsequent analysis charts and dashboard previews |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
