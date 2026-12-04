@@ -1,0 +1,13 @@
+﻿inventory_class,purchase_class,product_count,covered_products,recorded_quantity,estimated_inventory_value,historical_purchase_value,below_safety_products,below_reorder_products,product_share_pct,inventory_value_share_pct,below_safety_pct_covered
+A,No positive purchase value,86,86,29334.0000,16145122.0277,0.0000,1.0000,0.0000,17.0635,80.3533,1.1628
+B,No positive purchase value,47,47,15484.0000,2986177.1082,0.0000,0.0000,0.0000,9.3254,14.8620,0.0000
+C,A,19,19,11366.0000,274235.9864,31552913.7000,7.0000,1.0000,3.7698,1.3649,36.8421
+C,B,6,6,4329.0000,67730.6534,4218071.5500,2.0000,0.0000,1.1905,0.3371,33.3333
+C,C,4,4,2125.0000,7970.8742,429635.6400,0.0000,0.0000,0.7937,0.0397,0.0000
+C,No positive purchase value,66,66,22528.0000,611442.5213,0.0000,0.0000,0.0000,13.0952,3.0431,0.0000
+No inventory record,No positive purchase value,72,0,,,0.0000,,,14.2857,,
+Zero standard cost,A,9,9,7716.0000,0.0000,14070065.6250,4.0000,0.0000,1.7857,0.0000,44.4444
+Zero standard cost,B,12,12,8409.0000,0.0000,4153270.6950,3.0000,0.0000,2.3810,0.0000,25.0000
+Zero standard cost,C,161,161,212867.0000,0.0000,2396099.3245,48.0000,2.0000,31.9444,0.0000,29.8137
+Zero standard cost,No positive purchase value,18,18,21816.0000,0.0000,0.0000,0.0000,0.0000,3.5714,0.0000,0.0000
+Zero stock,No positive purchase value,4,4,0.0000,0.0000,0.0000,4.0000,4.0000,0.7937,0.0000,100.0000

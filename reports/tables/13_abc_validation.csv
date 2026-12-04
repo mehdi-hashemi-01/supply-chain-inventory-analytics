@@ -1,0 +1,33 @@
+﻿check,expected,actual,difference,status
+Product master count,504.0,504.0,0.0,PASS
+Unique products,504.0,504.0,0.0,PASS
+Covered products,432.0,432.0,0.0,PASS
+Missing inventory,72.0,72.0,0.0,PASS
+Zero stock,4.0,4.0,0.0,PASS
+Positive stock population,428.0,428.0,0.0,PASS
+ABC eligibility,228.0,228.0,0.0,PASS
+Unassigned inventory class,0.0,0.0,0.0,PASS
+Recorded quantity,335974.0,335974.0,0.0,PASS
+Inventory value,20092679.1712,20092679.1712,0.0,PASS
+Below safety stock,69.0,69.0,0.0,PASS
+Below reorder point,7.0,7.0,0.0,PASS
+Historical purchase value,56820056.53450001,56820056.5345,-7.450580596923828e-09,PASS
+Purchased products,211.0,211.0,0.0,PASS
+Class product count,504.0,504.0,0.0,PASS
+Class inventory value,20092679.1712,20092679.1712,0.0,PASS
+Class historical purchase value,56820056.5345,56820056.5345,0.0,PASS
+Category product count,504.0,504.0,0.0,PASS
+Category inventory value,20092679.1712,20092679.1712,0.0,PASS
+Category historical purchase value,56820056.5345,56820056.5345,0.0,PASS
+Comparison product count,504.0,504.0,0.0,PASS
+Comparison inventory value,20092679.1712,20092679.1712,0.0,PASS
+Comparison historical purchase value,56820056.5345,56820056.5345,0.0,PASS
+Purchase class product count,504.0,504.0,0.0,PASS
+Purchase class inventory value,20092679.1712,20092679.1712,0.0,PASS
+Purchase class historical purchase value,56820056.5345,56820056.5345,0.0,PASS
+inventory A reaches threshold,1.0,1.0,0.0,PASS
+inventory A+B reaches threshold,1.0,1.0,0.0,PASS
+inventory equal values share class,0.0,0.0,0.0,PASS
+purchase A reaches threshold,1.0,1.0,0.0,PASS
+purchase A+B reaches threshold,1.0,1.0,0.0,PASS
+purchase equal values share class,0.0,0.0,0.0,PASS

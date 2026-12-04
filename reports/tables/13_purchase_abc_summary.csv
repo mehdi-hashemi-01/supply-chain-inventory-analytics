@@ -1,0 +1,5 @@
+﻿purchase_class,product_count,covered_products,recorded_quantity,estimated_inventory_value,historical_purchase_value,below_safety_products,below_reorder_products,product_share_pct,inventory_value_share_pct,below_safety_pct_covered
+A,28,28,19082.0000,274235.9864,45622979.3250,11.0000,1.0000,5.5556,1.3649,39.2857
+B,18,18,12738.0000,67730.6534,8371342.2450,5.0000,0.0000,3.5714,0.3371,27.7778
+C,165,165,214992.0000,7970.8742,2825734.9645,48.0000,2.0000,32.7381,0.0397,29.0909
+No positive purchase value,293,221,89162.0000,19742741.6572,0.0000,5.0000,4.0000,58.1349,98.2584,2.2624

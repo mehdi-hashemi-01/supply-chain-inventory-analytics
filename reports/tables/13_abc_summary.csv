@@ -1,0 +1,7 @@
+﻿inventory_class,product_count,covered_products,recorded_quantity,estimated_inventory_value,historical_purchase_value,below_safety_products,below_reorder_products,product_share_pct,inventory_value_share_pct,below_safety_pct_covered
+A,86,86,29334.0000,16145122.0277,0.0000,1.0000,0.0000,17.0635,80.3533,1.1628
+B,47,47,15484.0000,2986177.1082,0.0000,0.0000,0.0000,9.3254,14.8620,0.0000
+C,95,95,40348.0000,961380.0353,36200620.8900,9.0000,1.0000,18.8492,4.7847,9.4737
+No inventory record,72,0,,,0.0000,,,14.2857,,
+Zero standard cost,200,200,250808.0000,0.0000,20619435.6445,55.0000,2.0000,39.6825,0.0000,27.5000
+Zero stock,4,4,0.0000,0.0000,0.0000,4.0000,4.0000,0.7937,0.0000,100.0000
