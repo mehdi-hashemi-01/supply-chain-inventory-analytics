@@ -1,0 +1,73 @@
+﻿check,status
+11_lead_time_validation.csv: all prior checks passed,PASS
+12_inventory_validation.csv: all prior checks passed,PASS
+13_abc_validation.csv: all prior checks passed,PASS
+14_xyz_validation.csv: all prior checks passed,PASS
+14_independent_review.csv: all prior checks passed,PASS
+504 unique products in sales master,PASS
+Coverage sensitivity sales keys,PASS
+Inventory coverage flags are binary,PASS
+Known quantities nonnegative; missing stock remains missing,PASS
+Stock thresholds valid,PASS
+Supply types recognized,PASS
+Stage 12 product keys match stage 14,PASS
+Stage 12 vs 14: stock_quantity,PASS
+Stage 12 vs 14: has_inventory_record,PASS
+Stage 12 vs 14: safety_stock_level,PASS
+Stage 12 vs 14: reorder_point,PASS
+Stage 12 vs 14: standard_cost,PASS
+Stage 12 vs 14: estimated_inventory_value,PASS
+Stage 12 vs 14: below_safety_stock,PASS
+Stage 12 vs 14: below_reorder_point,PASS
+Required raw transaction columns,PASS
+Valid integral transaction_id,PASS
+Valid integral product_id,PASS
+Valid integral quantity,PASS
+Valid transaction dates,PASS
+Known source tables,PASS
+Known transaction types,PASS
+Unique transaction IDs,PASS
+All raw products in master,PASS
+Unique source control keys,PASS
+Source/type groups match stage 14,PASS
+Raw vs stage 14 and SQL: row_count,PASS
+Raw vs stage 14 and SQL: total_quantity,PASS
+Raw vs stage 14 and SQL: first_date,PASS
+Raw vs stage 14 and SQL: last_date,PASS
+Unique monthly grid keys,PASS
+Monthly grid covers every product/type/month,PASS
+No unexpected raw monthly keys,PASS
+Monthly quantities reconcile,PASS
+Monthly transaction counts reconcile,PASS
+Stage 11 completed planned receipt median is 14 days,PASS
+Completed supplier/product keys unique,PASS
+Completed reference products known,PASS
+Valid positive integer reference lead times,PASS
+Coverage check 10 months: daily total matches sales source,PASS
+Coverage check 10 months: daily activity grid shape,PASS
+Coverage check 10 months: daily-to-monthly sales XYZ reconciles,PASS
+Recent 12 months: daily total matches sales source,PASS
+Recent 12 months: daily activity grid shape,PASS
+Recent 12 months: daily-to-monthly sales XYZ reconciles,PASS
+Profile keys and full product coverage,PASS
+Daily positive/zero days reconcile,PASS
+Mean daily sales reconciles to total,PASS
+Nonnegative daily standard deviations,PASS
+No-sales CV/ADI/coverage undefined,PASS
+Missing stock coverage undefined,PASS
+Scenario keys unique,PASS
+Expected scenario row count,PASS
+Only eligible sales products modeled,PASS
+Nonnegative whole-unit scenario thresholds,PASS
+Reorder point includes safety stock,PASS
+Safety stock formula,PASS
+Whole-unit rounding formulas,PASS
+Higher nominal service level cannot lower normal ROP,PASS
+Higher nominal service level cannot lower empirical quantile,PASS
+Longer fixed lead time cannot lower normal ROP,PASS
+Missing stock never classified below scenario threshold,PASS
+Strict below-ROP flag,PASS
+Review retains all products,PASS
+Ineligible ROP undefined,PASS
+Window comparison population,PASS
+Window-matched model differences only,PASS

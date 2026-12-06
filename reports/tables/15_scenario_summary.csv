@@ -1,0 +1,37 @@
+﻿window,lead_scenario,nominal_cycle_service_level,scenario_products,covered_products,missing_stock_products,below_calculated_safety_products,below_calculated_reorder_products,below_calculated_reorder_pct,calculated_rop_above_recorded_products,median_days_of_sales_coverage,median_historical_rolling_share_at_or_below_rop
+Coverage check 10 months,Short hypothetical 7d,0.90000000,102,102,0,7,9,8.82352941,36,82.80414618,0.85906040
+Coverage check 10 months,Short hypothetical 7d,0.95000000,102,102,0,8,11,10.78431373,40,82.80414618,0.90604027
+Coverage check 10 months,Short hypothetical 7d,0.99000000,102,102,0,10,14,13.72549020,54,82.80414618,0.96979866
+Coverage check 10 months,Baseline 14d,0.90000000,102,102,0,9,15,14.70588235,54,82.80414618,0.90378007
+Coverage check 10 months,Baseline 14d,0.95000000,102,102,0,10,18,17.64705882,57,82.80414618,1.00000000
+Coverage check 10 months,Baseline 14d,0.99000000,102,102,0,16,29,28.43137255,64,82.80414618,1.00000000
+Coverage check 10 months,Long hypothetical 21d,0.90000000,102,102,0,10,26,25.49019608,62,82.80414618,1.00000000
+Coverage check 10 months,Long hypothetical 21d,0.95000000,102,102,0,12,31,30.39215686,64,82.80414618,1.00000000
+Coverage check 10 months,Long hypothetical 21d,0.99000000,102,102,0,21,39,38.23529412,76,82.80414618,1.00000000
+Coverage check 10 months,Reference minimum,0.90000000,10,10,0,0,0,0.00000000,0,174.63688475,0.92132867
+Coverage check 10 months,Reference minimum,0.95000000,10,10,0,0,0,0.00000000,0,174.63688475,0.95804196
+Coverage check 10 months,Reference minimum,0.99000000,10,10,0,0,0,0.00000000,0,174.63688475,0.99125874
+Coverage check 10 months,Reference median rounded up,0.90000000,10,10,0,0,0,0.00000000,0,174.63688475,0.92132867
+Coverage check 10 months,Reference median rounded up,0.95000000,10,10,0,0,0,0.00000000,0,174.63688475,0.95804196
+Coverage check 10 months,Reference median rounded up,0.99000000,10,10,0,0,0,0.00000000,0,174.63688475,0.99125874
+Coverage check 10 months,Reference maximum,0.90000000,10,10,0,0,0,0.00000000,0,174.63688475,0.92132867
+Coverage check 10 months,Reference maximum,0.95000000,10,10,0,0,0,0.00000000,0,174.63688475,0.95804196
+Coverage check 10 months,Reference maximum,0.99000000,10,10,0,0,0,0.00000000,0,174.63688475,0.99125874
+Recent 12 months,Short hypothetical 7d,0.90000000,102,102,0,6,9,8.82352941,33,99.41945183,0.86768802
+Recent 12 months,Short hypothetical 7d,0.95000000,102,102,0,7,9,8.82352941,37,99.41945183,0.89693593
+Recent 12 months,Short hypothetical 7d,0.99000000,102,102,0,10,13,12.74509804,44,99.41945183,0.94150418
+Recent 12 months,Baseline 14d,0.90000000,102,102,0,8,14,13.72549020,47,99.41945183,0.86221591
+Recent 12 months,Baseline 14d,0.95000000,102,102,0,10,16,15.68627451,54,99.41945183,0.93181818
+Recent 12 months,Baseline 14d,0.99000000,102,102,0,14,24,23.52941176,61,99.41945183,1.00000000
+Recent 12 months,Long hypothetical 21d,0.90000000,102,102,0,9,21,20.58823529,56,99.41945183,0.93913043
+Recent 12 months,Long hypothetical 21d,0.95000000,102,102,0,11,26,25.49019608,62,99.41945183,1.00000000
+Recent 12 months,Long hypothetical 21d,0.99000000,102,102,0,18,35,34.31372549,71,99.41945183,1.00000000
+Recent 12 months,Reference minimum,0.90000000,10,10,0,0,0,0.00000000,0,196.64734433,0.78242075
+Recent 12 months,Reference minimum,0.95000000,10,10,0,0,0,0.00000000,0,196.64734433,0.88328530
+Recent 12 months,Reference minimum,0.99000000,10,10,0,0,0,0.00000000,0,196.64734433,0.96109510
+Recent 12 months,Reference median rounded up,0.90000000,10,10,0,0,0,0.00000000,0,196.64734433,0.78242075
+Recent 12 months,Reference median rounded up,0.95000000,10,10,0,0,0,0.00000000,0,196.64734433,0.88328530
+Recent 12 months,Reference median rounded up,0.99000000,10,10,0,0,0,0.00000000,0,196.64734433,0.96109510
+Recent 12 months,Reference maximum,0.90000000,10,10,0,0,0,0.00000000,0,196.64734433,0.78242075
+Recent 12 months,Reference maximum,0.95000000,10,10,0,0,0,0.00000000,0,196.64734433,0.88328530
+Recent 12 months,Reference maximum,0.99000000,10,10,0,0,0,0.00000000,0,196.64734433,0.96109510

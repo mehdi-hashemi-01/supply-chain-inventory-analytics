@@ -1,0 +1,505 @@
+﻿product_id,product_name,supply_type,reference_pairs,reference_min_days,reference_median_days,reference_max_days,reference_median_rounded_days,baseline_lead_days,baseline_basis,reference_scenario_available,reference_basis
+1,Adjustable Race,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+2,Bearing Ball,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+3,BB Ball Bearing,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+4,Headset Ball Bearings,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+316,Blade,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+317,LL Crankarm,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+318,ML Crankarm,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+319,HL Crankarm,Purchased,3,17.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+320,Chainring Bolts,Purchased,3,17.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+321,Chainring Nut,Purchased,3,17.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+322,Chainring,Purchased,3,17.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+323,Crown Race,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+324,Chain Stays,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+325,Decal 1,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+326,Decal 2,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+327,Down Tube,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+328,Mountain End Caps,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+329,Road End Caps,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+330,Touring End Caps,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+331,Fork End,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+332,Freewheel,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+341,Flat Washer 1,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+342,Flat Washer 6,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+343,Flat Washer 2,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+344,Flat Washer 9,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+345,Flat Washer 4,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+346,Flat Washer 3,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+347,Flat Washer 8,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+348,Flat Washer 5,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+349,Flat Washer 7,Purchased,3,15.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+350,Fork Crown,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+351,Front Derailleur Cage,Purchased,2,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+352,Front Derailleur Linkage,Purchased,2,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+355,Guide Pulley,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+356,LL Grip Tape,Purchased,2,16.00000000,17.00000000,18.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+357,ML Grip Tape,Purchased,2,16.00000000,17.00000000,18.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+358,HL Grip Tape,Purchased,1,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+359,Thin-Jam Hex Nut 9,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+360,Thin-Jam Hex Nut 10,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+361,Thin-Jam Hex Nut 1,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+362,Thin-Jam Hex Nut 2,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+363,Thin-Jam Hex Nut 15,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+364,Thin-Jam Hex Nut 16,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+365,Thin-Jam Hex Nut 5,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+366,Thin-Jam Hex Nut 6,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+367,Thin-Jam Hex Nut 3,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+368,Thin-Jam Hex Nut 4,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+369,Thin-Jam Hex Nut 13,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+370,Thin-Jam Hex Nut 14,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+371,Thin-Jam Hex Nut 7,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+372,Thin-Jam Hex Nut 8,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+373,Thin-Jam Hex Nut 12,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+374,Thin-Jam Hex Nut 11,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+375,Hex Nut 5,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+376,Hex Nut 6,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+377,Hex Nut 16,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+378,Hex Nut 17,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+379,Hex Nut 7,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+380,Hex Nut 8,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+381,Hex Nut 9,Purchased,3,15.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+382,Hex Nut 22,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+383,Hex Nut 23,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+384,Hex Nut 12,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+385,Hex Nut 13,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+386,Hex Nut 1,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+387,Hex Nut 10,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+388,Hex Nut 11,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+389,Hex Nut 2,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+390,Hex Nut 20,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+391,Hex Nut 21,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+392,Hex Nut 3,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+393,Hex Nut 14,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+394,Hex Nut 15,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+395,Hex Nut 4,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+396,Hex Nut 18,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+397,Hex Nut 19,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+398,Handlebar Tube,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+399,Head Tube,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+400,LL Hub,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+401,HL Hub,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+402,Keyed Washer,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+403,External Lock Washer 3,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+404,External Lock Washer 4,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+405,External Lock Washer 9,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+406,External Lock Washer 5,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+407,External Lock Washer 7,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+408,External Lock Washer 6,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+409,External Lock Washer 1,Purchased,3,15.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+410,External Lock Washer 8,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+411,External Lock Washer 2,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+412,Internal Lock Washer 3,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+413,Internal Lock Washer 4,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+414,Internal Lock Washer 9,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+415,Internal Lock Washer 5,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+416,Internal Lock Washer 7,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+417,Internal Lock Washer 6,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+418,Internal Lock Washer 10,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+419,Internal Lock Washer 1,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+420,Internal Lock Washer 8,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+421,Internal Lock Washer 2,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+422,Thin-Jam Lock Nut 9,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+423,Thin-Jam Lock Nut 10,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+424,Thin-Jam Lock Nut 1,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+425,Thin-Jam Lock Nut 2,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+426,Thin-Jam Lock Nut 15,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+427,Thin-Jam Lock Nut 16,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+428,Thin-Jam Lock Nut 5,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+429,Thin-Jam Lock Nut 6,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+430,Thin-Jam Lock Nut 3,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+431,Thin-Jam Lock Nut 4,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+432,Thin-Jam Lock Nut 13,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+433,Thin-Jam Lock Nut 14,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+434,Thin-Jam Lock Nut 7,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+435,Thin-Jam Lock Nut 8,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+436,Thin-Jam Lock Nut 12,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+437,Thin-Jam Lock Nut 11,Purchased,3,16.00000000,17.00000000,19.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+438,Lock Nut 5,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+439,Lock Nut 6,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+440,Lock Nut 16,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+441,Lock Nut 17,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+442,Lock Nut 7,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+443,Lock Nut 8,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+444,Lock Nut 9,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+445,Lock Nut 22,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+446,Lock Nut 23,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+447,Lock Nut 12,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+448,Lock Nut 13,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+449,Lock Nut 1,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+450,Lock Nut 10,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+451,Lock Nut 11,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+452,Lock Nut 2,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+453,Lock Nut 20,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+454,Lock Nut 21,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+455,Lock Nut 3,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+456,Lock Nut 14,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+457,Lock Nut 15,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+458,Lock Nut 4,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+459,Lock Nut 19,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+460,Lock Nut 18,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+461,Lock Ring,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+462,Lower Head Race,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+463,Lock Washer 4,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+464,Lock Washer 5,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+465,Lock Washer 10,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+466,Lock Washer 6,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+467,Lock Washer 13,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+468,Lock Washer 8,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+469,Lock Washer 1,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+470,Lock Washer 7,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+471,Lock Washer 12,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+472,Lock Washer 2,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+473,Lock Washer 9,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+474,Lock Washer 3,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+475,Lock Washer 11,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+476,Metal Angle,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+477,Metal Bar 1,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+478,Metal Bar 2,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+479,Metal Plate 2,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+480,Metal Plate 1,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+481,Metal Plate 3,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+482,Metal Sheet 2,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+483,Metal Sheet 3,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+484,Metal Sheet 7,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+485,Metal Sheet 4,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+486,Metal Sheet 5,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+487,Metal Sheet 6,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+488,Metal Sheet 1,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+489,Metal Tread Plate,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+490,LL Nipple,Purchased,2,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+491,HL Nipple,Purchased,2,15.00000000,15.50000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+492,Paint - Black,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+493,Paint - Red,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+494,Paint - Silver,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+495,Paint - Blue,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+496,Paint - Yellow,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+497,Pinch Bolt,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+504,Cup-Shaped Race,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+505,Cone-Shaped Race,Purchased,1,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+506,Reflector,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+507,LL Mountain Rim,Purchased,2,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+508,ML Mountain Rim,Purchased,2,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+509,HL Mountain Rim,Purchased,1,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+510,LL Road Rim,Purchased,2,15.00000000,16.50000000,18.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+511,ML Road Rim,Purchased,2,15.00000000,16.50000000,18.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+512,HL Road Rim,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+513,Touring Rim,Purchased,2,17.00000000,18.00000000,19.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+514,LL Mountain Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+515,ML Mountain Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+516,HL Mountain Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+517,LL Road Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+518,ML Road Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+519,HL Road Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+520,LL Touring Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+521,ML Touring Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+522,HL Touring Seat Assembly,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+523,LL Spindle/Axle,Purchased,2,16.00000000,16.50000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+524,HL Spindle/Axle,Purchased,2,17.00000000,17.50000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+525,LL Shell,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+526,HL Shell,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+527,Spokes,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+528,Seat Lug,Purchased,1,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+529,Stem,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+530,Seat Post,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+531,Steerer,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+532,Seat Stays,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+533,Seat Tube,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+534,Top Tube,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+535,Tension Pulley,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+679,Rear Derailleur Cage,Purchased,2,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+680,"HL Road Frame - Black, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+706,"HL Road Frame - Red, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+707,"Sport-100 Helmet, Red",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+708,"Sport-100 Helmet, Black",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+709,"Mountain Bike Socks, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+710,"Mountain Bike Socks, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+711,"Sport-100 Helmet, Blue",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+712,AWC Logo Cap,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+713,"Long-Sleeve Logo Jersey, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+714,"Long-Sleeve Logo Jersey, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+715,"Long-Sleeve Logo Jersey, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+716,"Long-Sleeve Logo Jersey, XL",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+717,"HL Road Frame - Red, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+718,"HL Road Frame - Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+719,"HL Road Frame - Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+720,"HL Road Frame - Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+721,"HL Road Frame - Red, 56",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+722,"LL Road Frame - Black, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+723,"LL Road Frame - Black, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+724,"LL Road Frame - Black, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+725,"LL Road Frame - Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+726,"LL Road Frame - Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+727,"LL Road Frame - Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+728,"LL Road Frame - Red, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+729,"LL Road Frame - Red, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+730,"LL Road Frame - Red, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+731,"ML Road Frame - Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+732,"ML Road Frame - Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+733,"ML Road Frame - Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+734,"ML Road Frame - Red, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+735,"ML Road Frame - Red, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+736,"LL Road Frame - Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+737,"LL Road Frame - Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+738,"LL Road Frame - Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+739,"HL Mountain Frame - Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+740,"HL Mountain Frame - Silver, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+741,"HL Mountain Frame - Silver, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+742,"HL Mountain Frame - Silver, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+743,"HL Mountain Frame - Black, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+744,"HL Mountain Frame - Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+745,"HL Mountain Frame - Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+746,"HL Mountain Frame - Black, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+747,"HL Mountain Frame - Black, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+748,"HL Mountain Frame - Silver, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+749,"Road-150 Red, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+750,"Road-150 Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+751,"Road-150 Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+752,"Road-150 Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+753,"Road-150 Red, 56",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+754,"Road-450 Red, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+755,"Road-450 Red, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+756,"Road-450 Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+757,"Road-450 Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+758,"Road-450 Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+759,"Road-650 Red, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+760,"Road-650 Red, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+761,"Road-650 Red, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+762,"Road-650 Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+763,"Road-650 Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+764,"Road-650 Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+765,"Road-650 Black, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+766,"Road-650 Black, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+767,"Road-650 Black, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+768,"Road-650 Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+769,"Road-650 Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+770,"Road-650 Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+771,"Mountain-100 Silver, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+772,"Mountain-100 Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+773,"Mountain-100 Silver, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+774,"Mountain-100 Silver, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+775,"Mountain-100 Black, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+776,"Mountain-100 Black, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+777,"Mountain-100 Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+778,"Mountain-100 Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+779,"Mountain-200 Silver, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+780,"Mountain-200 Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+781,"Mountain-200 Silver, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+782,"Mountain-200 Black, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+783,"Mountain-200 Black, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+784,"Mountain-200 Black, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+785,"Mountain-300 Black, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+786,"Mountain-300 Black, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+787,"Mountain-300 Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+788,"Mountain-300 Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+789,"Road-250 Red, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+790,"Road-250 Red, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+791,"Road-250 Red, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+792,"Road-250 Red, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+793,"Road-250 Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+794,"Road-250 Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+795,"Road-250 Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+796,"Road-250 Black, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+797,"Road-550-W Yellow, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+798,"Road-550-W Yellow, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+799,"Road-550-W Yellow, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+800,"Road-550-W Yellow, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+801,"Road-550-W Yellow, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+802,LL Fork,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+803,ML Fork,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+804,HL Fork,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+805,LL Headset,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+806,ML Headset,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+807,HL Headset,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+808,LL Mountain Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+809,ML Mountain Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+810,HL Mountain Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+811,LL Road Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+812,ML Road Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+813,HL Road Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+814,"ML Mountain Frame - Black, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+815,LL Mountain Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+816,ML Mountain Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+817,HL Mountain Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+818,LL Road Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+819,ML Road Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+820,HL Road Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+821,Touring Front Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+822,"ML Road Frame-W - Yellow, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+823,LL Mountain Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+824,ML Mountain Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+825,HL Mountain Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+826,LL Road Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+827,ML Road Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+828,HL Road Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+829,Touring Rear Wheel,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+830,"ML Mountain Frame - Black, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+831,"ML Mountain Frame - Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+832,"ML Mountain Frame - Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+833,"ML Road Frame-W - Yellow, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+834,"ML Road Frame-W - Yellow, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+835,"ML Road Frame-W - Yellow, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+836,"ML Road Frame-W - Yellow, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+837,"HL Road Frame - Black, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+838,"HL Road Frame - Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+839,"HL Road Frame - Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+840,"HL Road Frame - Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+841,"Men's Sports Shorts, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+842,"Touring-Panniers, Large",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+843,Cable Lock,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+844,Minipump,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+845,Mountain Pump,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+846,Taillights - Battery-Powered,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+847,Headlights - Dual-Beam,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+848,Headlights - Weatherproof,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+849,"Men's Sports Shorts, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+850,"Men's Sports Shorts, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+851,"Men's Sports Shorts, XL",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+852,"Women's Tights, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+853,"Women's Tights, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+854,"Women's Tights, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+855,"Men's Bib-Shorts, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+856,"Men's Bib-Shorts, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+857,"Men's Bib-Shorts, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+858,"Half-Finger Gloves, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+859,"Half-Finger Gloves, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+860,"Half-Finger Gloves, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+861,"Full-Finger Gloves, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+862,"Full-Finger Gloves, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+863,"Full-Finger Gloves, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+864,"Classic Vest, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+865,"Classic Vest, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+866,"Classic Vest, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+867,"Women's Mountain Shorts, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+868,"Women's Mountain Shorts, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+869,"Women's Mountain Shorts, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+870,Water Bottle - 30 oz.,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+871,Mountain Bottle Cage,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+872,Road Bottle Cage,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+873,Patch Kit/8 Patches,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+874,"Racing Socks, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+875,"Racing Socks, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+876,Hitch Rack - 4-Bike,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+877,Bike Wash - Dissolver,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+878,Fender Set - Mountain,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+879,All-Purpose Bike Stand,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+880,Hydration Pack - 70 oz.,Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+881,"Short-Sleeve Classic Jersey, S",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+882,"Short-Sleeve Classic Jersey, M",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+883,"Short-Sleeve Classic Jersey, L",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+884,"Short-Sleeve Classic Jersey, XL",Purchased,0,,,,,14,Portfolio planned receipt interval; not actual lead time,0,No applicable supplier reference scenario
+885,"HL Touring Frame - Yellow, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+886,"LL Touring Frame - Yellow, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+887,"HL Touring Frame - Yellow, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+888,"HL Touring Frame - Yellow, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+889,"HL Touring Frame - Yellow, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+890,"HL Touring Frame - Blue, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+891,"HL Touring Frame - Blue, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+892,"HL Touring Frame - Blue, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+893,"HL Touring Frame - Blue, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+894,Rear Derailleur,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+895,"LL Touring Frame - Blue, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+896,"LL Touring Frame - Blue, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+897,"LL Touring Frame - Blue, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+898,"LL Touring Frame - Blue, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+899,"LL Touring Frame - Yellow, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+900,"LL Touring Frame - Yellow, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+901,"LL Touring Frame - Yellow, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+902,"LL Touring Frame - Yellow, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+903,"LL Touring Frame - Blue, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+904,"ML Mountain Frame-W - Silver, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+905,"ML Mountain Frame-W - Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+906,"ML Mountain Frame-W - Silver, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+907,Rear Brakes,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+908,LL Mountain Seat/Saddle,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+909,ML Mountain Seat/Saddle,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+910,HL Mountain Seat/Saddle,Purchased,2,17.00000000,17.50000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+911,LL Road Seat/Saddle,Purchased,2,17.00000000,17.50000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+912,ML Road Seat/Saddle,Purchased,2,17.00000000,17.50000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+913,HL Road Seat/Saddle,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+914,LL Touring Seat/Saddle,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+915,ML Touring Seat/Saddle,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+916,HL Touring Seat/Saddle,Purchased,2,15.00000000,16.00000000,17.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+917,"LL Mountain Frame - Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+918,"LL Mountain Frame - Silver, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+919,"LL Mountain Frame - Silver, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+920,"LL Mountain Frame - Silver, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+921,Mountain Tire Tube,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+922,Road Tire Tube,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+923,Touring Tire Tube,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+924,"LL Mountain Frame - Black, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+925,"LL Mountain Frame - Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+926,"LL Mountain Frame - Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+927,"LL Mountain Frame - Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+928,LL Mountain Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+929,ML Mountain Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+930,HL Mountain Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+931,LL Road Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+932,ML Road Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+933,HL Road Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+934,Touring Tire,Purchased,2,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+935,LL Mountain Pedal,Purchased,2,15.00000000,16.50000000,18.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+936,ML Mountain Pedal,Purchased,2,15.00000000,16.50000000,18.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+937,HL Mountain Pedal,Purchased,1,18.00000000,18.00000000,18.00000000,18.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+938,LL Road Pedal,Purchased,2,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+939,ML Road Pedal,Purchased,2,16.00000000,16.00000000,16.00000000,16.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+940,HL Road Pedal,Purchased,1,15.00000000,15.00000000,15.00000000,15.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+941,Touring Pedal,Purchased,1,17.00000000,17.00000000,17.00000000,17.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+942,"ML Mountain Frame-W - Silver, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+943,"LL Mountain Frame - Black, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+944,"LL Mountain Frame - Silver, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+945,Front Derailleur,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+946,LL Touring Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+947,HL Touring Handlebars,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+948,Front Brakes,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+949,LL Crankset,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+950,ML Crankset,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+951,HL Crankset,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+952,Chain,Purchased,1,19.00000000,19.00000000,19.00000000,19.00000000,14,Portfolio planned receipt interval; not actual lead time,1,Unweighted references across observed completed-order supplier-product pairs
+953,"Touring-2000 Blue, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+954,"Touring-1000 Yellow, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+955,"Touring-1000 Yellow, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+956,"Touring-1000 Yellow, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+957,"Touring-1000 Yellow, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+958,"Touring-3000 Blue, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+959,"Touring-3000 Blue, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+960,"Touring-3000 Blue, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+961,"Touring-3000 Yellow, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+962,"Touring-3000 Yellow, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+963,"Touring-3000 Yellow, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+964,"Touring-3000 Yellow, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+965,"Touring-3000 Yellow, 62",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+966,"Touring-1000 Blue, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+967,"Touring-1000 Blue, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+968,"Touring-1000 Blue, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+969,"Touring-1000 Blue, 60",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+970,"Touring-2000 Blue, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+971,"Touring-2000 Blue, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+972,"Touring-2000 Blue, 54",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+973,"Road-350-W Yellow, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+974,"Road-350-W Yellow, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+975,"Road-350-W Yellow, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+976,"Road-350-W Yellow, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+977,"Road-750 Black, 58",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+978,"Touring-3000 Blue, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+979,"Touring-3000 Blue, 50",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+980,"Mountain-400-W Silver, 38",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+981,"Mountain-400-W Silver, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+982,"Mountain-400-W Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+983,"Mountain-400-W Silver, 46",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+984,"Mountain-500 Silver, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+985,"Mountain-500 Silver, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+986,"Mountain-500 Silver, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+987,"Mountain-500 Silver, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+988,"Mountain-500 Silver, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+989,"Mountain-500 Black, 40",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+990,"Mountain-500 Black, 42",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+991,"Mountain-500 Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+992,"Mountain-500 Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+993,"Mountain-500 Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+994,LL Bottom Bracket,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+995,ML Bottom Bracket,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+996,HL Bottom Bracket,Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+997,"Road-750 Black, 44",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+998,"Road-750 Black, 48",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario
+999,"Road-750 Black, 52",Manufactured,0,,,,,14,Hypothetical manufactured replenishment interval,0,No applicable supplier reference scenario

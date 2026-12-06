@@ -1,0 +1,505 @@
+﻿product_id,sales_history_status_10m,mean_daily_sales_10m,std_daily_sales_10m,window_sales_xyz_10m,days_of_recorded_sales_coverage_10m,scenario_eligible_10m,calculated_reorder_point_10m,calculated_safety_stock_10m,sales_history_status_12m,mean_daily_sales_12m,std_daily_sales_12m,window_sales_xyz_12m,days_of_recorded_sales_coverage_12m,scenario_eligible_12m,calculated_reorder_point_12m,calculated_safety_stock_12m,both_scenario_eligible,xyz_class_changed,daily_mean_change_12m_minus_10m,rop_change_12m_minus_10m,safety_change_12m_minus_10m
+1,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+2,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+3,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+4,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+316,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+317,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+318,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+319,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+320,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+321,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+322,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+323,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+324,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+325,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+326,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+327,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+328,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+329,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+330,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+331,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+332,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+341,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+342,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+343,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+344,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+345,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+346,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+347,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+348,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+349,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+350,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+351,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+352,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+355,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+356,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+357,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+358,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+359,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+360,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+361,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+362,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+363,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+364,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+365,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+366,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+367,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+368,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+369,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+370,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+371,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+372,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+373,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+374,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+375,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+376,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+377,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+378,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+379,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+380,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+381,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+382,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+383,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+384,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+385,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+386,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+387,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+388,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+389,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+390,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+391,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+392,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+393,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+394,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+395,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+396,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+397,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+398,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+399,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+400,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+401,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+402,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+403,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+404,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+405,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+406,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+407,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+408,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+409,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+410,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+411,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+412,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+413,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+414,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+415,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+416,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+417,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+418,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+419,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+420,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+421,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+422,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+423,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+424,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+425,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+426,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+427,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+428,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+429,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+430,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+431,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+432,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+433,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+434,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+435,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+436,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+437,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+438,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+439,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+440,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+441,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+442,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+443,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+444,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+445,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+446,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+447,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+448,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+449,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+450,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+451,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+452,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+453,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+454,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+455,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+456,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+457,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+458,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+459,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+460,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+461,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+462,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+463,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+464,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+465,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+466,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+467,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+468,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+469,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+470,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+471,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+472,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+473,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+474,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+475,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+476,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+477,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+478,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+479,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+480,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+481,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+482,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+483,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+484,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+485,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+486,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+487,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+488,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+489,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+490,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+491,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+492,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+493,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+494,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+495,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+496,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+497,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+504,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+505,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+506,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+507,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+508,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+509,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+510,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+511,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+512,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+513,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+514,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+515,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+516,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+517,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+518,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+519,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+520,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+521,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+522,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+523,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+524,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+525,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+526,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+527,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+528,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+529,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+530,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+531,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+532,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+533,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+534,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+535,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+679,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+680,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+706,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+707,Scenario eligible,10.43750000,24.96687361,X,27.59281437,1,300.00000000,154.00000000,Scenario eligible,8.90410959,23.05357927,Y,32.34461538,1,267.00000000,142.00000000,1,1,-1.53339041,-33.00000000,-12.00000000
+708,Scenario eligible,10.64802632,28.20620376,X,30.42817424,1,323.00000000,174.00000000,Scenario eligible,9.11780822,25.97859679,Y,35.53485577,1,288.00000000,160.00000000,1,1,-1.53021810,-35.00000000,-14.00000000
+709,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+710,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+711,Scenario eligible,10.68421053,28.24969051,X,20.21674877,1,324.00000000,174.00000000,Scenario eligible,9.15616438,26.01886032,Y,23.59066427,1,289.00000000,161.00000000,1,1,-1.52804614,-35.00000000,-13.00000000
+712,Scenario eligible,12.09539474,35.41976819,X,23.81071526,1,388.00000000,218.00000000,Scenario eligible,10.32876712,32.57373292,Y,27.88328912,1,346.00000000,201.00000000,1,1,-1.76662761,-42.00000000,-17.00000000
+713,Scenario eligible,1.21381579,1.17134366,X,118.63414634,1,25.00000000,8.00000000,Scenario eligible,1.07945205,1.15236016,X,133.40101523,1,23.00000000,8.00000000,1,0,-0.13436373,-2.00000000,0.00000000
+714,Scenario eligible,4.23684211,17.88256165,Y,42.48447205,1,170.00000000,111.00000000,Scenario eligible,3.59452055,16.38492366,Y,50.07621951,1,152.00000000,101.00000000,1,0,-0.64232156,-18.00000000,-10.00000000
+715,Scenario eligible,7.20394737,35.08951688,Y,29.98356164,1,317.00000000,216.00000000,Scenario eligible,6.05205479,32.12791263,Y,35.69035763,1,283.00000000,198.00000000,1,0,-1.15189257,-34.00000000,-18.00000000
+716,Scenario eligible,2.94736842,10.42882485,X,85.50000000,1,106.00000000,65.00000000,Scenario eligible,2.51232877,9.57095986,Y,100.30534351,1,95.00000000,59.00000000,1,1,-0.43503965,-11.00000000,-6.00000000
+717,Sparse history,0.27960526,2.00757902,Z,,0,,,Sparse history,0.23287671,1.83512568,Z,,0,,,0,0,-0.04672855,,
+718,Sparse history,0.28618421,2.08227322,Z,,0,,,Sparse history,0.23835616,1.90332299,Z,,0,,,0,0,-0.04782805,,
+719,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+720,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+721,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+722,Sparse history,0.56907895,3.40788045,Y,,0,,,Sparse history,0.47397260,3.11734113,Y,,0,,,0,0,-0.09510634,,
+723,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+724,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+725,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+726,Sparse history,0.00657895,0.08084346,Z,,0,,,Sparse history,0.00547945,0.07382024,Z,,0,,,0,0,-0.00109950,,
+727,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+728,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+729,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+730,Sparse history,0.00328947,0.05725952,Z,,0,,,Sparse history,0.00273973,0.05227064,Z,,0,,,0,0,-0.00054975,,
+731,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+732,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+733,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+734,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+735,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+736,Sparse history,0.06250000,0.60102024,Z,,0,,,Sparse history,0.05205479,0.54899899,Z,,0,,,0,0,-0.01044521,,
+737,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+738,Sparse history,1.07565789,6.59576715,Y,,0,,,Sparse history,0.89589041,6.03279708,Y,,0,,,0,0,-0.17976748,,
+739,Sparse history,0.16776316,1.42861278,Z,,0,,,Sparse history,0.13972603,1.30528323,Z,,0,,,0,0,-0.02803713,,
+740,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+741,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+742,Sparse history,0.61184211,3.81401388,Y,,0,,,Sparse history,0.50958904,3.48822538,Y,,0,,,0,0,-0.10225306,,
+743,Sparse history,1.09539474,6.73029129,Y,,0,,,Sparse history,0.91232877,6.15578457,Y,,0,,,0,0,-0.18306597,,
+744,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+745,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+746,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+747,Sparse history,0.62828947,3.94826607,Y,1327.41361257,0,,,Sparse history,0.52328767,3.61088615,Y,1593.76963351,0,,,0,0,-0.10500180,,
+748,Sparse history,1.10197368,6.71502606,Y,669.70746269,0,,,Sparse history,0.91780822,6.14204781,Y,804.08955224,0,,,0,0,-0.18416547,,
+749,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+750,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+751,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+752,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+753,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+754,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+755,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+756,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+757,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+758,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+759,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+760,Sparse history,0.02631579,0.31303624,Z,7030.00000000,0,,,Sparse history,0.02191781,0.28585204,Z,8440.62500000,0,,,0,0,-0.00439798,,
+761,Sparse history,0.01644737,0.17127390,Z,8998.40000000,0,,,Sparse history,0.01369863,0.15642852,Z,10804.00000000,0,,,0,0,-0.00274874,,
+762,Sparse history,0.02631579,0.26772355,Z,5206.00000000,0,,,Sparse history,0.02191781,0.24452726,Z,6250.62500000,0,,,0,0,-0.00439798,,
+763,Sparse history,0.00657895,0.08084346,Z,33896.00000000,0,,,Sparse history,0.00547945,0.07382024,Z,40697.50000000,0,,,0,0,-0.00109950,,
+764,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+765,Sparse history,0.01315789,0.11395071,Z,10184.00000000,0,,,Sparse history,0.01095890,0.10410959,Z,12227.50000000,0,,,0,0,-0.00219899,,
+766,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+767,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+768,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+769,Sparse history,0.00328947,0.05725952,Z,40432.00000000,0,,,Sparse history,0.00273973,0.05227064,Z,48545.00000000,0,,,0,0,-0.00054975,,
+770,Sparse history,0.01315789,0.18089115,Z,17252.00000000,0,,,Sparse history,0.01095890,0.16515799,Z,20713.75000000,0,,,0,0,-0.00219899,,
+771,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+772,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+773,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+774,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+775,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+776,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+777,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+778,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+779,Scenario eligible,3.22368421,11.82114373,X,42.49795918,1,118.00000000,73.00000000,Scenario eligible,2.68493151,10.85505590,Y,51.02551020,1,105.00000000,67.00000000,1,1,-0.53875270,-13.00000000,-6.00000000
+780,Scenario eligible,2.86184211,10.13724850,X,77.92183908,1,103.00000000,63.00000000,Scenario eligible,2.38356164,9.31287242,Y,93.55747126,1,91.00000000,58.00000000,1,1,-0.47828046,-12.00000000,-5.00000000
+781,Scenario eligible,2.85197368,9.75865655,X,49.08881200,1,100.00000000,61.00000000,Scenario eligible,2.37534247,8.96928978,Y,58.93886967,1,89.00000000,56.00000000,1,1,-0.47663122,-11.00000000,-5.00000000
+782,Scenario eligible,3.98684211,16.54419394,X,47.15511551,1,158.00000000,102.00000000,Scenario eligible,3.32054795,15.17166572,Y,56.61716172,1,140.00000000,94.00000000,1,1,-0.66629416,-18.00000000,-8.00000000
+783,Scenario eligible,3.56250000,13.66285934,X,41.54385965,1,134.00000000,85.00000000,Scenario eligible,2.96712329,12.53964731,Y,49.87996307,1,119.00000000,78.00000000,1,1,-0.59537671,-15.00000000,-7.00000000
+784,Scenario eligible,2.92763158,10.09142547,X,46.79550562,1,104.00000000,63.00000000,Scenario eligible,2.43835616,9.27418911,Y,56.18539326,1,92.00000000,58.00000000,1,1,-0.48927541,-12.00000000,-5.00000000
+785,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+786,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+787,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+788,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+789,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+790,Sparse history,0.00986842,0.17177857,Z,18746.66666667,0,,,Sparse history,0.00821918,0.15681192,Z,22508.33333333,0,,,0,0,-0.00164924,,
+791,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+792,Scenario eligible,1.08552632,4.71760990,Y,209.11515152,1,45.00000000,30.00000000,Scenario eligible,0.90410959,4.32439523,Y,251.07575758,1,40.00000000,27.00000000,1,0,-0.18141673,-5.00000000,-3.00000000
+793,Scenario eligible,1.77302632,8.30530482,Y,75.57699443,1,76.00000000,52.00000000,Scenario eligible,1.47671233,7.60840416,Y,90.74211503,1,68.00000000,47.00000000,1,0,-0.29631399,-8.00000000,-5.00000000
+794,Scenario eligible,1.68092105,7.59372346,Y,98.16046967,1,71.00000000,47.00000000,Scenario eligible,1.40000000,6.95850716,Y,117.85714286,1,63.00000000,43.00000000,1,0,-0.28092105,-8.00000000,-4.00000000
+795,Scenario eligible,1.32894737,5.75403327,Y,141.46534653,1,55.00000000,36.00000000,Scenario eligible,1.10684932,5.27460519,Y,169.85148515,1,48.00000000,33.00000000,1,0,-0.22209805,-7.00000000,-3.00000000
+796,Scenario eligible,1.08223684,4.39607483,X,136.75379939,1,43.00000000,28.00000000,Scenario eligible,0.90136986,4.03221592,Y,164.19452888,1,38.00000000,25.00000000,1,1,-0.18086698,-5.00000000,-3.00000000
+797,Scenario eligible,2.21710526,9.79823948,X,66.75370920,1,92.00000000,61.00000000,Scenario eligible,1.84657534,8.98025356,Y,80.14836795,1,82.00000000,56.00000000,1,1,-0.37052992,-10.00000000,-5.00000000
+798,Scenario eligible,1.88157895,7.61182789,X,70.68531469,1,74.00000000,47.00000000,Scenario eligible,1.56712329,6.98209167,Y,84.86888112,1,65.00000000,43.00000000,1,1,-0.31445566,-9.00000000,-4.00000000
+799,Scenario eligible,1.69407895,5.96385752,X,133.99611650,1,61.00000000,37.00000000,Scenario eligible,1.41095890,5.47931507,Y,160.88349515,1,54.00000000,34.00000000,1,1,-0.28312004,-7.00000000,-3.00000000
+800,Scenario eligible,1.35526316,4.77370525,X,95.18446602,1,49.00000000,30.00000000,Scenario eligible,1.12876712,4.38582647,Y,114.28398058,1,43.00000000,27.00000000,1,1,-0.22649603,-6.00000000,-3.00000000
+801,Scenario eligible,2.30592105,10.19328813,X,58.11126961,1,96.00000000,63.00000000,Scenario eligible,1.92054795,9.34230265,Y,69.77175464,1,85.00000000,58.00000000,1,1,-0.38537311,-11.00000000,-5.00000000
+802,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+803,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+804,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+805,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+806,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+807,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+808,Sparse history,0.82565789,5.11954455,Y,1040.38247012,0,,,Sparse history,0.68767123,4.68234648,Z,1249.14342629,0,,,0,1,-0.13798666,,
+809,Sparse history,1.42105263,8.46511908,Y,598.14814815,0,,,Sparse history,1.18356164,7.74361449,Y,718.17129630,0,,,0,0,-0.23749099,,
+810,Sparse history,0.40789474,2.90723975,Z,2059.35483871,0,,,Sparse history,0.33972603,2.65756814,Z,2472.58064516,0,,,0,0,-0.06816871,,
+811,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+812,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+813,Sparse history,0.53947368,3.94014690,Z,1503.31707317,0,,,Sparse history,0.44931507,3.60148840,Z,1804.96951220,0,,,0,0,-0.09015862,,
+814,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+815,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+816,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+817,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+818,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+819,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+820,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+821,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+822,Sparse history,0.84210526,5.12938550,Y,945.25000000,0,,,Sparse history,0.70136986,4.69171503,Z,1134.92187500,0,,,0,1,-0.14073540,,
+823,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+824,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+825,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+826,Sparse history,0.00328947,0.05725952,Z,242896.00000000,0,,,Sparse history,0.00273973,0.05227064,Z,291635.00000000,0,,,0,0,-0.00054975,,
+827,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+828,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+829,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+830,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+831,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+832,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+833,Sparse history,0.02631579,0.27974068,Z,,0,,,Sparse history,0.02191781,0.25548588,Z,,0,,,0,0,-0.00439798,,
+834,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+835,Sparse history,1.19078947,7.22589782,Y,,0,,,Sparse history,0.99178082,6.60945262,Y,,0,,,0,0,-0.19900865,,
+836,Sparse history,0.82894737,4.97464137,Y,,0,,,Sparse history,0.69041096,4.55048287,Y,,0,,,0,0,-0.13853641,,
+837,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+838,Sparse history,0.29276316,2.22496605,Z,,0,,,Sparse history,0.24383562,2.03348586,Z,,0,,,0,0,-0.04892754,,
+839,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+840,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+841,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+842,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+843,Sparse history,0.00328947,0.05725952,Z,76608.00000000,0,,,Sparse history,0.00273973,0.05227064,Z,91980.00000000,0,,,0,0,-0.00054975,,
+844,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+845,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+846,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+847,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+848,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+849,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+850,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+851,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+852,Sparse history,0.01973684,0.25573410,Z,16416.00000000,0,,,Sparse history,0.01643836,0.23350439,Z,19710.00000000,0,,,0,0,-0.00329849,,
+853,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+854,Sparse history,0.01644737,0.23590366,Z,2188.80000000,0,,,Sparse history,0.01369863,0.21537802,Z,2628.00000000,0,,,0,0,-0.00274874,,
+855,Sparse history,0.00657895,0.11451905,Z,10944.00000000,0,,,Sparse history,0.00547945,0.10454128,Z,13140.00000000,0,,,0,0,-0.00109950,,
+856,Sparse history,0.01973684,0.25573410,Z,5472.00000000,0,,,Sparse history,0.01643836,0.23350439,Z,6570.00000000,0,,,0,0,-0.00329849,,
+857,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+858,Scenario eligible,3.62828947,13.27752810,X,89.29827743,1,133.00000000,82.00000000,Scenario eligible,3.09041096,12.18038131,Y,104.84042553,1,119.00000000,75.00000000,1,1,-0.53787851,-14.00000000,-7.00000000
+859,Scenario eligible,5.23355263,23.21753660,Y,0.00000000,1,217.00000000,143.00000000,Scenario eligible,4.42465753,21.26706748,Y,0.00000000,1,193.00000000,131.00000000,1,0,-0.80889510,-24.00000000,-12.00000000
+860,Scenario eligible,2.33223684,7.71563776,Y,15.43582511,1,81.00000000,48.00000000,Scenario eligible,1.98630137,7.08943484,Y,18.12413793,1,72.00000000,44.00000000,1,0,-0.34593547,-9.00000000,-4.00000000
+861,Sparse history,0.01644737,0.18950909,Z,4377.60000000,0,,,Sparse history,0.01369863,0.17305876,Z,5256.00000000,0,,,0,0,-0.00274874,,
+862,Sparse history,0.01644737,0.17127390,Z,6566.40000000,0,,,Sparse history,0.01369863,0.15642852,Z,7884.00000000,0,,,0,0,-0.00274874,,
+863,Sparse history,0.04276316,0.46042057,Z,3367.38461538,0,,,Sparse history,0.03561644,0.42049217,Z,4043.07692308,0,,,0,0,-0.00714672,,
+864,Scenario eligible,9.62828947,54.16832309,Y,18.69490946,1,469.00000000,334.00000000,Scenario eligible,8.04383562,49.56184178,Y,22.37738420,1,418.00000000,306.00000000,1,0,-1.58445386,-51.00000000,-28.00000000
+865,Scenario eligible,4.80921053,25.54890397,Y,44.91381669,1,225.00000000,158.00000000,Scenario eligible,4.04383562,23.38019878,Y,53.41463415,1,201.00000000,144.00000000,1,0,-0.76537491,-24.00000000,-14.00000000
+866,Scenario eligible,0.57565789,0.77003902,X,437.76000000,1,13.00000000,5.00000000,Scenario eligible,0.50136986,0.74254157,X,502.62295082,1,12.00000000,5.00000000,1,0,-0.07428803,-1.00000000,0.00000000
+867,Scenario eligible,7.54276316,39.13881520,Y,28.63672045,1,347.00000000,241.00000000,Scenario eligible,6.32328767,35.82330504,Y,34.15944541,1,309.00000000,221.00000000,1,0,-1.21947549,-38.00000000,-20.00000000
+868,Scenario eligible,2.74013158,10.36067819,X,91.96638655,1,103.00000000,64.00000000,Scenario eligible,2.33698630,9.50263852,Y,107.83118406,1,92.00000000,59.00000000,1,1,-0.40314528,-11.00000000,-5.00000000
+869,Scenario eligible,7.41447368,37.47875610,Y,38.84294587,1,335.00000000,231.00000000,Scenario eligible,6.24109589,34.30550831,Y,46.14574188,1,299.00000000,212.00000000,1,0,-1.17337779,-36.00000000,-19.00000000
+870,Scenario eligible,17.61513158,33.63738377,X,14.30588235,1,454.00000000,208.00000000,Scenario eligible,15.11232877,31.22768330,X,16.67512690,1,404.00000000,193.00000000,1,0,-2.50280281,-50.00000000,-15.00000000
+871,Scenario eligible,5.75986842,2.46252865,X,50.00114220,1,96.00000000,16.00000000,Scenario eligible,5.01643836,2.88876016,X,57.41125068,1,89.00000000,18.00000000,1,0,-0.74343006,-7.00000000,2.00000000
+872,Scenario eligible,4.99671053,2.44209029,X,64.84265964,1,85.00000000,16.00000000,Scenario eligible,4.18904110,2.87070998,X,77.34466972,1,77.00000000,18.00000000,1,0,-0.80766943,-8.00000000,2.00000000
+873,Scenario eligible,10.23026316,9.17051224,X,17.59485531,1,200.00000000,57.00000000,Scenario eligible,9.00000000,8.91696859,X,20.00000000,1,181.00000000,55.00000000,1,0,-1.23026316,-19.00000000,-2.00000000
+874,Scenario eligible,3.53618421,16.90176746,Y,71.26325581,1,154.00000000,105.00000000,Scenario eligible,2.99178082,15.47485591,Y,84.23076923,1,138.00000000,96.00000000,1,0,-0.54440339,-16.00000000,-9.00000000
+875,Scenario eligible,5.63815789,28.92118358,Y,51.08051342,1,257.00000000,178.00000000,Scenario eligible,4.71780822,26.47427980,Y,61.04529617,1,229.00000000,163.00000000,1,0,-0.92034968,-28.00000000,-15.00000000
+876,Scenario eligible,7.00986842,36.71552135,Y,0.00000000,1,325.00000000,226.00000000,Scenario eligible,5.89315068,33.60140379,Y,0.00000000,1,290.00000000,207.00000000,1,0,-1.11671774,-35.00000000,-19.00000000
+877,Scenario eligible,7.72039474,30.92208127,X,4.66297401,1,299.00000000,191.00000000,Scenario eligible,6.54520548,28.34622074,Y,5.50020929,1,267.00000000,175.00000000,1,1,-1.17518926,-32.00000000,-16.00000000
+878,Scenario eligible,5.96381579,2.67210368,X,18.10921125,1,100.00000000,17.00000000,Scenario eligible,5.24931507,3.04860729,X,20.57411273,1,93.00000000,19.00000000,1,0,-0.71450072,-7.00000000,2.00000000
+879,Scenario eligible,0.70065789,0.79835330,X,205.52112676,1,15.00000000,5.00000000,Scenario eligible,0.61369863,0.78081711,X,234.64285714,1,14.00000000,5.00000000,1,0,-0.08695926,-1.00000000,0.00000000
+880,Scenario eligible,6.28618421,25.81513874,X,17.18053375,1,247.00000000,159.00000000,Scenario eligible,5.30684932,23.66279276,Y,20.35105834,1,220.00000000,146.00000000,1,1,-0.97933490,-27.00000000,-13.00000000
+881,Scenario eligible,4.20723684,18.04015478,Y,77.01016419,1,170.00000000,112.00000000,Scenario eligible,3.52876712,16.53431036,Y,91.81677019,1,152.00000000,102.00000000,1,0,-0.67846972,-18.00000000,-10.00000000
+882,Scenario eligible,1.12500000,1.03436034,X,0.00000000,1,23.00000000,7.00000000,Scenario eligible,0.99452055,1.03631201,X,0.00000000,1,21.00000000,7.00000000,1,0,-0.13047945,-2.00000000,0.00000000
+883,Scenario eligible,6.42434211,31.82147259,Y,5.60368664,1,286.00000000,196.00000000,Scenario eligible,5.37260274,29.13611542,Y,6.70066293,1,255.00000000,180.00000000,1,0,-1.05173937,-31.00000000,-16.00000000
+884,Scenario eligible,8.64144737,43.75386892,Y,8.33193757,1,391.00000000,270.00000000,Scenario eligible,7.24931507,40.05216846,Y,9.93197279,1,348.00000000,247.00000000,1,0,-1.39213230,-43.00000000,-23.00000000
+885,Sparse history,0.78947368,5.04927246,Y,,0,,,Sparse history,0.65753425,4.61747478,Y,,0,,,0,0,-0.13193944,,
+886,Sparse history,0.67434211,4.17257646,Y,,0,,,Sparse history,0.56164384,3.81628199,Z,,0,,,0,1,-0.11269827,,
+887,Sparse history,0.12828947,1.18376728,Z,,0,,,Sparse history,0.10684932,1.08139037,Z,,0,,,0,0,-0.02144016,,
+888,Sparse history,0.11513158,1.15986954,Z,,0,,,Sparse history,0.09589041,1.05939222,Z,,0,,,0,0,-0.01924117,,
+889,Sparse history,1.10855263,7.15188091,Y,,0,,,Sparse history,0.92328767,6.54004567,Z,,0,,,0,1,-0.18526496,,
+890,Sparse history,0.21710526,1.63400446,Z,,0,,,Sparse history,0.18082192,1.49342463,Z,,0,,,0,0,-0.03628335,,
+891,Sparse history,0.24342105,1.86023736,Z,,0,,,Sparse history,0.20273973,1.70011866,Z,,0,,,0,0,-0.04068133,,
+892,Sparse history,1.10855263,6.94845159,Y,,0,,,Sparse history,0.92328767,6.35477429,Y,,0,,,0,0,-0.18526496,,
+893,Sparse history,0.74342105,4.68128512,Y,,0,,,Sparse history,0.61917808,4.28123198,Y,,0,,,0,0,-0.12424297,,
+894,Sparse history,0.74671053,5.41728979,Z,1134.30837004,0,,,Sparse history,0.62191781,4.95177418,Z,1361.91629956,0,,,0,0,-0.12479272,,
+895,Sparse history,0.56907895,3.43000947,Y,,0,,,Sparse history,0.47397260,3.13748994,Y,,0,,,0,0,-0.09510634,,
+896,Sparse history,0.44736842,2.74650370,Y,,0,,,Sparse history,0.37260274,2.51206733,Y,,0,,,0,0,-0.07476568,,
+897,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+898,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+899,Sparse history,0.50328947,2.98570978,Y,,0,,,Sparse history,0.41917808,2.73128288,Y,,0,,,0,0,-0.08411139,,
+900,Sparse history,0.48355263,2.86190827,Y,,0,,,Sparse history,0.40273973,2.61806017,Y,,0,,,0,0,-0.08081291,,
+901,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+902,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+903,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+904,Sparse history,1.88486842,11.22833739,Y,,0,,,Sparse history,1.56986301,10.27131509,Y,,0,,,0,0,-0.31500541,,
+905,Sparse history,1.32565789,7.79101200,Y,,0,,,Sparse history,1.10410959,7.12742030,Y,,0,,,0,0,-0.22154831,,
+906,Sparse history,0.20394737,1.64172092,Z,,0,,,Sparse history,0.16986301,1.50019952,Z,,0,,,0,0,-0.03408435,,
+907,Sparse history,0.39802632,3.35549374,Z,1816.46280992,0,,,Sparse history,0.33150685,3.06589175,Z,2180.95041322,0,,,0,0,-0.06651947,,
+908,Sparse history,0.69736842,5.18923414,Z,1160.07547170,0,,,Sparse history,0.58082192,4.74294451,Z,1392.85377358,0,,,0,0,-0.11654650,,
+909,Sparse history,1.07236842,6.59156356,Y,393.52147239,0,,,Sparse history,0.89315068,6.02888774,Y,472.48466258,0,,,0,0,-0.17921774,,
+910,Sparse history,1.06250000,6.63270716,Y,334.11764706,0,,,Sparse history,0.88493151,6.06611228,Y,401.16099071,0,,,0,0,-0.17756849,,
+911,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+912,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+913,Sparse history,0.05921053,0.59861191,Z,7887.11111111,0,,,Sparse history,0.04931507,0.54675213,Z,9469.72222222,0,,,0,0,-0.00989546,,
+914,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+915,Sparse history,0.11842105,1.07259039,Z,3394.66666667,0,,,Sparse history,0.09863014,0.97986484,Z,4075.83333333,0,,,0,0,-0.01979092,,
+916,Sparse history,0.85855263,5.57865934,Y,1151.93869732,0,,,Sparse history,0.71506849,5.10126686,Y,1383.08429119,0,,,0,0,-0.14348414,,
+917,Sparse history,1.32894737,7.94328276,Y,,0,,,Sparse history,1.10684932,7.26614082,Y,,0,,,0,0,-0.22209805,,
+918,Sparse history,0.77631579,5.64485953,Z,,0,,,Sparse history,0.64657534,5.15975157,Z,,0,,,0,0,-0.12974045,,
+919,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+920,Sparse history,0.83223684,4.98960897,Y,,0,,,Sparse history,0.69315068,4.56419444,Y,,0,,,0,0,-0.13908616,,
+921,Scenario eligible,8.64144737,3.15494483,X,61.21659688,1,141.00000000,20.00000000,Scenario eligible,7.69589041,3.83396638,X,68.73798505,1,132.00000000,24.00000000,1,0,-0.94555696,-9.00000000,4.00000000
+922,Scenario eligible,6.55592105,2.47955412,X,77.02960361,1,108.00000000,16.00000000,Scenario eligible,5.87671233,3.01114462,X,85.93240093,1,101.00000000,19.00000000,1,0,-0.67920872,-7.00000000,3.00000000
+923,Scenario eligible,4.24013158,2.08808524,X,118.39255237,1,73.00000000,13.00000000,Scenario eligible,3.77808219,2.30248505,X,132.87164612,1,68.00000000,15.00000000,1,0,-0.46204939,-5.00000000,2.00000000
+924,Sparse history,0.82565789,5.06398528,Y,,0,,,Sparse history,0.68767123,4.63175298,Y,,0,,,0,0,-0.13798666,,
+925,Sparse history,1.32565789,7.78298580,Y,,0,,,Sparse history,1.10410959,7.12011310,Y,,0,,,0,0,-0.22154831,,
+926,Sparse history,0.82565789,5.91712498,Z,,0,,,Sparse history,0.68767123,5.40887007,Z,,0,,,0,0,-0.13798666,,
+927,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+928,Scenario eligible,2.37500000,1.51010848,X,256.42105263,1,43.00000000,10.00000000,Scenario eligible,2.14520548,1.58010240,X,283.88888889,1,40.00000000,10.00000000,1,0,-0.22979452,-3.00000000,0.00000000
+929,Scenario eligible,3.25328947,1.95634655,X,205.63801820,1,58.00000000,13.00000000,Scenario eligible,2.92054795,2.04249102,X,229.06660413,1,54.00000000,13.00000000,1,0,-0.33274153,-4.00000000,0.00000000
+930,Scenario eligible,3.94736842,2.19535836,X,126.41333333,1,69.00000000,14.00000000,Scenario eligible,3.45753425,2.37255528,X,144.32250396,1,64.00000000,15.00000000,1,0,-0.48983417,-5.00000000,1.00000000
+931,Scenario eligible,2.91776316,1.72914650,X,167.25140924,1,52.00000000,11.00000000,Scenario eligible,2.58904110,1.83747606,X,188.48677249,1,48.00000000,12.00000000,1,0,-0.32872206,-4.00000000,1.00000000
+932,Scenario eligible,2.64473684,1.70682799,X,217.03482587,1,48.00000000,11.00000000,Scenario eligible,2.29589041,1.77967508,X,250.01193317,1,44.00000000,11.00000000,1,0,-0.34884643,-4.00000000,0.00000000
+933,Scenario eligible,2.28618421,1.53479595,X,230.51510791,1,42.00000000,10.00000000,Scenario eligible,2.04383562,1.57488737,X,257.84852547,1,39.00000000,10.00000000,1,0,-0.24234859,-3.00000000,0.00000000
+934,Scenario eligible,2.64802632,1.72952193,X,182.02236025,1,48.00000000,11.00000000,Scenario eligible,2.35342466,1.77918576,X,204.80791618,1,44.00000000,11.00000000,1,0,-0.29460166,-4.00000000,0.00000000
+935,Sparse history,0.84868421,6.25264141,Z,603.28682171,0,,,Sparse history,0.70684932,5.71506849,Z,724.34108527,0,,,0,0,-0.14183490,,
+936,Sparse history,0.69407895,5.08951106,Z,730.46445498,0,,,Sparse history,0.57808219,4.65200639,Z,877.03791469,0,,,0,0,-0.11599676,,
+937,Sparse history,1.69407895,10.34734732,Y,296.91650485,0,,,Sparse history,1.41095890,9.46433191,Y,356.49514563,0,,,0,0,-0.28312004,,
+938,Sparse history,1.87828947,11.22943980,Y,265.13485114,0,,,Sparse history,1.56438356,10.27215107,Y,318.33625219,0,,,0,0,-0.31390591,,
+939,Sparse history,1.43092105,8.68160285,Y,345.23218391,0,,,Sparse history,1.19178082,7.94097667,Y,414.50574713,0,,,0,0,-0.23914023,,
+940,Sparse history,1.48026316,9.21274174,Y,612.05333333,0,,,Sparse history,1.23287671,8.42585803,Z,734.86666667,0,,,0,1,-0.24738645,,
+941,Sparse history,0.15460526,1.45969260,Z,5724.25531915,0,,,Sparse history,0.12876712,1.33339401,Z,6872.87234043,0,,,0,0,-0.02583814,,
+942,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+943,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+944,Sparse history,0.88815789,5.58905102,Y,767.88148148,0,,,Sparse history,0.73972603,5.11143600,Y,921.96296296,0,,,0,0,-0.14843187,,
+945,Sparse history,1.70065789,10.24883817,Y,501.57059961,0,,,Sparse history,1.41643836,9.37479883,Y,602.21470019,0,,,0,0,-0.28421954,,
+946,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+947,Sparse history,0.38157895,3.07672547,Z,2075.58620690,0,,,Sparse history,0.31780822,2.81149024,Z,2492.06896552,0,,,0,0,-0.06377073,,
+948,Sparse history,1.63157895,10.22618170,Y,470.09677419,0,,,Sparse history,1.35890411,9.35245680,Y,564.42540323,0,,,0,0,-0.27267484,,
+949,Sparse history,0.98355263,6.52346921,Y,899.79933110,0,,,Sparse history,0.81917808,5.96475166,Z,1080.35117057,0,,,0,1,-0.16437455,,
+950,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+951,Sparse history,1.25000000,7.56659035,Y,738.40000000,0,,,Sparse history,1.04109589,6.92115747,Y,886.56578947,0,,,0,0,-0.20890411,,
+952,Sparse history,1.60197368,9.96421868,Y,367.67145791,0,,,Sparse history,1.33424658,9.11317305,Y,441.44763860,0,,,0,0,-0.26772711,,
+953,Scenario eligible,1.94407895,10.22993050,Y,84.87309645,1,91.00000000,63.00000000,Scenario eligible,1.61917808,9.36417916,Y,101.90355330,1,81.00000000,58.00000000,1,0,-0.32490087,-10.00000000,-5.00000000
+954,Scenario eligible,2.45723684,11.55385617,Y,60.23025435,1,106.00000000,72.00000000,Scenario eligible,2.04657534,10.58406766,Y,72.31593039,1,94.00000000,66.00000000,1,0,-0.41066150,-12.00000000,-6.00000000
+955,Scenario eligible,1.64473684,7.19823434,X,83.29600000,1,68.00000000,45.00000000,Scenario eligible,1.36986301,6.59785530,Y,100.01000000,1,60.00000000,41.00000000,1,1,-0.27487383,-8.00000000,-4.00000000
+956,Scenario eligible,1.02960526,3.80128681,X,72.84345048,1,38.00000000,24.00000000,Scenario eligible,0.85753425,3.49033569,Y,87.46006390,1,34.00000000,22.00000000,1,1,-0.17207102,-4.00000000,-2.00000000
+957,Scenario eligible,2.65460526,13.23207993,X,56.88228005,1,119.00000000,82.00000000,Scenario eligible,2.21095890,12.11641660,Y,68.29615861,1,106.00000000,75.00000000,1,1,-0.44364636,-13.00000000,-7.00000000
+958,Scenario eligible,1.58552632,8.55088798,Y,102.80497925,1,75.00000000,53.00000000,Scenario eligible,1.32054795,7.82610592,Y,123.43360996,1,67.00000000,49.00000000,1,0,-0.26497837,-8.00000000,-4.00000000
+959,Scenario eligible,1.14802632,5.96490250,Y,177.69627507,1,53.00000000,37.00000000,Scenario eligible,0.95616438,5.46051797,Y,213.35243553,1,47.00000000,34.00000000,1,0,-0.19186193,-6.00000000,-3.00000000
+960,Scenario eligible,0.73684211,3.60233265,Y,215.78571429,1,33.00000000,23.00000000,Scenario eligible,0.61369863,3.29903743,Y,259.08482143,1,29.00000000,21.00000000,1,0,-0.12314348,-4.00000000,-2.00000000
+961,Scenario eligible,2.01644737,11.19017981,Y,83.31484502,1,98.00000000,69.00000000,Scenario eligible,1.67945205,10.24006313,Y,100.03262643,1,87.00000000,64.00000000,1,0,-0.33699531,-11.00000000,-5.00000000
+962,Scenario eligible,1.60855263,8.60431688,Y,108.17177914,1,76.00000000,53.00000000,Scenario eligible,1.33972603,7.87537761,Y,129.87730061,1,68.00000000,49.00000000,1,0,-0.26882660,-8.00000000,-4.00000000
+963,Scenario eligible,1.08881579,5.81643598,Y,148.78549849,1,52.00000000,36.00000000,Scenario eligible,0.90684932,5.32372124,Y,178.64048338,1,46.00000000,33.00000000,1,0,-0.18196647,-6.00000000,-3.00000000
+964,Scenario eligible,0.66447368,3.70533768,Y,296.47524752,1,33.00000000,23.00000000,Scenario eligible,0.55342466,3.39064314,Y,355.96534653,1,29.00000000,21.00000000,1,0,-0.11104903,-4.00000000,-2.00000000
+965,Scenario eligible,1.98026316,11.21997185,Y,82.31229236,1,97.00000000,70.00000000,Scenario eligible,1.64931507,10.26619834,Y,98.82890365,1,87.00000000,64.00000000,1,0,-0.33094809,-10.00000000,-6.00000000
+966,Scenario eligible,2.46710526,11.49852265,X,74.98666667,1,106.00000000,71.00000000,Scenario eligible,2.05479452,10.53408091,Y,90.03333333,1,94.00000000,65.00000000,1,1,-0.41231074,-12.00000000,-6.00000000
+967,Scenario eligible,1.64144737,6.95755878,X,90.16432866,1,66.00000000,43.00000000,Scenario eligible,1.36712329,6.37907656,Y,108.25651303,1,59.00000000,40.00000000,1,1,-0.27432408,-7.00000000,-3.00000000
+968,Scenario eligible,1.00328947,3.62420441,X,132.56393443,1,37.00000000,23.00000000,Scenario eligible,0.83561644,3.32863746,Y,159.16393443,1,33.00000000,21.00000000,1,1,-0.16767304,-4.00000000,-2.00000000
+969,Scenario eligible,2.68092105,13.22154956,Y,48.11779141,1,119.00000000,82.00000000,Scenario eligible,2.23287671,12.10764566,Y,57.77300613,1,106.00000000,75.00000000,1,0,-0.44804434,-13.00000000,-7.00000000
+970,Scenario eligible,1.27960526,6.01621536,Y,103.93830334,1,55.00000000,38.00000000,Scenario eligible,1.06575342,5.51123931,Y,124.79434447,1,49.00000000,34.00000000,1,0,-0.21385184,-6.00000000,-4.00000000
+971,Scenario eligible,0.84210526,3.42418885,X,269.56250000,1,33.00000000,22.00000000,Scenario eligible,0.70136986,3.14073951,Y,323.65234375,1,30.00000000,20.00000000,1,1,-0.14073540,-3.00000000,-2.00000000
+972,Scenario eligible,2.37828947,12.56083836,Y,54.24066390,1,111.00000000,78.00000000,Scenario eligible,1.98082192,11.49757160,Y,65.12448133,1,99.00000000,71.00000000,1,0,-0.39746756,-12.00000000,-7.00000000
+973,Scenario eligible,3.60855263,16.68796621,Y,51.26709207,1,154.00000000,103.00000000,Scenario eligible,3.00547945,15.28917506,Y,61.55423883,1,137.00000000,95.00000000,1,0,-0.60307318,-17.00000000,-8.00000000
+974,Scenario eligible,2.38486842,9.83514950,X,62.05793103,1,94.00000000,61.00000000,Scenario eligible,1.98630137,9.01975480,Y,74.51034483,1,84.00000000,56.00000000,1,1,-0.39856705,-10.00000000,-5.00000000
+975,Scenario eligible,1.39473684,4.77818218,X,95.35849057,1,49.00000000,30.00000000,Scenario eligible,1.16164384,4.39160563,Y,114.49292453,1,44.00000000,28.00000000,1,1,-0.23309301,-5.00000000,-2.00000000
+976,Scenario eligible,3.94078947,18.92861714,Y,57.60267112,1,172.00000000,117.00000000,Scenario eligible,3.28219178,17.33710363,Y,69.16110184,1,153.00000000,107.00000000,1,0,-0.65859769,-19.00000000,-10.00000000
+977,Scenario eligible,2.25657895,7.67514504,X,67.80174927,1,79.00000000,48.00000000,Scenario eligible,1.87945205,7.05491102,Y,81.40670554,1,70.00000000,44.00000000,1,1,-0.37712689,-9.00000000,-4.00000000
+978,Scenario eligible,0.68750000,3.67571712,Y,237.09090909,1,33.00000000,23.00000000,Scenario eligible,0.57260274,3.36432779,Y,284.66507177,1,29.00000000,21.00000000,1,0,-0.11489726,-4.00000000,-2.00000000
+979,Scenario eligible,1.96052632,11.01845436,Y,83.65100671,1,96.00000000,68.00000000,Scenario eligible,1.63287671,10.08223794,Y,100.43624161,1,85.00000000,63.00000000,1,0,-0.32764960,-11.00000000,-5.00000000
+980,Scenario eligible,1.11184211,3.74438060,X,134.91124260,1,39.00000000,24.00000000,Scenario eligible,0.92602740,3.44228450,Y,161.98224852,1,35.00000000,22.00000000,1,1,-0.18581471,-4.00000000,-2.00000000
+981,Scenario eligible,1.49342105,6.72778675,Y,102.44933921,1,63.00000000,42.00000000,Scenario eligible,1.24383562,6.16514698,Y,123.00660793,1,56.00000000,38.00000000,1,0,-0.24958544,-7.00000000,-4.00000000
+982,Scenario eligible,1.02631579,3.73980609,X,150.05128205,1,38.00000000,24.00000000,Scenario eligible,0.85479452,3.43443645,Y,180.16025641,1,34.00000000,22.00000000,1,1,-0.17152127,-4.00000000,-2.00000000
+983,Scenario eligible,1.05592105,3.97692743,X,155.31464174,1,40.00000000,25.00000000,Scenario eligible,0.87945205,3.65074430,Y,186.47975078,1,35.00000000,23.00000000,1,1,-0.17646900,-5.00000000,-2.00000000
+984,Scenario eligible,0.98026316,5.36799776,Y,157.10067114,1,47.00000000,34.00000000,Scenario eligible,0.81643836,4.91257859,Y,188.62416107,1,42.00000000,31.00000000,1,0,-0.16382480,-5.00000000,-3.00000000
+985,Scenario eligible,1.07236842,5.71425039,Y,152.93251534,1,51.00000000,36.00000000,Scenario eligible,0.89315068,5.23026830,Y,183.61963190,1,45.00000000,33.00000000,1,0,-0.17921774,-6.00000000,-3.00000000
+986,Scenario eligible,0.84868421,4.53895401,Y,180.27906977,1,40.00000000,28.00000000,Scenario eligible,0.70684932,4.15442754,Y,216.45348837,1,36.00000000,26.00000000,1,0,-0.14183490,-4.00000000,-2.00000000
+987,Scenario eligible,1.06907895,5.81613832,Y,144.98461538,1,51.00000000,36.00000000,Scenario eligible,0.89041096,5.32289355,Y,174.07692308,1,46.00000000,33.00000000,1,0,-0.17866799,-5.00000000,-3.00000000
+988,Scenario eligible,1.19736842,6.28912959,Y,162.02197802,1,56.00000000,39.00000000,Scenario eligible,0.99726027,5.75694869,Y,194.53296703,1,50.00000000,36.00000000,1,0,-0.20010815,-6.00000000,-3.00000000
+989,Scenario eligible,0.71710526,3.35099703,Y,209.17431193,1,31.00000000,21.00000000,Scenario eligible,0.59726027,3.06987004,Y,251.14678899,1,28.00000000,19.00000000,1,0,-0.11984499,-3.00000000,-2.00000000
+990,Scenario eligible,0.85855263,4.39456818,Y,178.20689655,1,40.00000000,28.00000000,Scenario eligible,0.71506849,4.02334527,Y,213.96551724,1,35.00000000,25.00000000,1,0,-0.14348414,-5.00000000,-3.00000000
+991,Scenario eligible,0.74013158,3.38167974,X,208.07111111,1,32.00000000,21.00000000,Scenario eligible,0.61643836,3.09851992,Y,249.82222222,1,28.00000000,20.00000000,1,1,-0.12369322,-4.00000000,-1.00000000
+992,Scenario eligible,1.05263158,5.31419335,Y,155.80000000,1,48.00000000,33.00000000,Scenario eligible,0.87671233,4.86571794,Y,187.06250000,1,43.00000000,30.00000000,1,0,-0.17591925,-5.00000000,-3.00000000
+993,Scenario eligible,0.69736842,3.37471144,Y,219.39622642,1,31.00000000,21.00000000,Scenario eligible,0.58082192,3.09080198,Y,263.41981132,1,28.00000000,20.00000000,1,0,-0.11654650,-3.00000000,-1.00000000
+994,Sparse history,0.82565789,6.16861748,Z,985.88047809,0,,,Sparse history,0.68767123,5.63803000,Z,1183.70517928,0,,,0,0,-0.13798666,,
+995,No recorded sales,0.00000000,0.00000000,No activity,,0,,,No recorded sales,0.00000000,0.00000000,No activity,,0,,,0,0,0.00000000,,
+996,Sparse history,1.18421053,7.44799607,Y,819.11111111,0,,,Sparse history,0.98630137,6.81153967,Y,983.47222222,0,,,0,0,-0.19790916,,
+997,Scenario eligible,1.79934211,4.59646599,X,85.03107861,1,54.00000000,29.00000000,Scenario eligible,1.49863014,4.24820649,Y,102.09323583,1,48.00000000,27.00000000,1,1,-0.30071197,-6.00000000,-2.00000000
+998,Scenario eligible,3.84868421,16.32332037,X,40.27350427,1,155.00000000,101.00000000,Scenario eligible,3.20547945,14.96604275,Y,48.35470085,1,137.00000000,93.00000000,1,1,-0.64320476,-18.00000000,-8.00000000
+999,Scenario eligible,3.35197368,12.84642829,X,57.87634936,1,126.00000000,80.00000000,Scenario eligible,2.79178082,11.79042743,Y,69.48969578,1,112.00000000,73.00000000,1,1,-0.56019286,-14.00000000,-7.00000000

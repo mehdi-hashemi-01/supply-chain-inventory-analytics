@@ -1,0 +1,7 @@
+﻿window,transaction_type,start_date,end_date,calendar_days,transaction_rows,active_products,days_with_any_record,zero_record_calendar_days,source_first_date,source_last_date,last_date_before_window_end
+Coverage check 10 months,S,2013-08-01,2014-05-31,304,68593,186,304,0,2011-05-31,2014-06-30,0
+Coverage check 10 months,P,2013-08-01,2014-05-31,304,6007,211,192,112,2011-04-16,2014-08-03,0
+Coverage check 10 months,W,2013-08-01,2014-05-31,304,30705,189,304,0,2011-06-03,2014-06-02,0
+Recent 12 months,S,2013-08-01,2014-07-31,365,70723,186,334,31,2011-05-31,2014-06-30,1
+Recent 12 months,P,2013-08-01,2014-07-31,365,7762,211,244,121,2011-04-16,2014-08-03,0
+Recent 12 months,W,2013-08-01,2014-07-31,365,30910,189,306,59,2011-06-03,2014-06-02,1
