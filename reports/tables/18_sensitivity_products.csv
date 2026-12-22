@@ -1,0 +1,1597 @@
+﻿product_id,recency_band,boundary_uncertain,movement,review_flag,priority,reason,scenario
+514,No history,False,No history,True,P2,No sales in 37 months,Narrow
+515,No history,False,No history,True,P1,No sales in 37 months,Narrow
+516,No history,False,No history,True,P1,No sales in 37 months,Narrow
+517,No history,False,No history,True,P2,No sales in 37 months,Narrow
+518,No history,False,No history,True,P1,No sales in 37 months,Narrow
+519,No history,False,No history,True,P1,No sales in 37 months,Narrow
+520,No history,False,No history,True,P1,No sales in 37 months,Narrow
+521,No history,False,No history,True,P1,No sales in 37 months,Narrow
+522,No history,False,No history,True,P1,No sales in 37 months,Narrow
+707,Fast,False,Fast,False,Monitor,Within screen,Narrow
+708,Fast,False,Fast,False,Monitor,Within screen,Narrow
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Narrow
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Narrow
+711,Fast,False,Fast,False,Monitor,Within screen,Narrow
+712,Fast,False,Fast,False,Monitor,Within screen,Narrow
+713,Fast,False,Fast,False,Monitor,Within screen,Narrow
+714,Fast,False,Fast,False,Monitor,Within screen,Narrow
+715,Fast,False,Fast,False,Monitor,Within screen,Narrow
+716,Fast,False,Fast,False,Monitor,Within screen,Narrow
+747,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Narrow
+748,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+759,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+760,Moderate,False,Slow,True,P2,Annual ratio below 0.5x,Narrow
+761,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+762,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+763,Moderate,False,Slow,True,P2,Annual ratio below 0.5x,Narrow
+764,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+765,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+766,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+767,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+768,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+769,Slow,False,Slow,True,P3,Sales gap over 120 days,Narrow
+770,Slow,False,Slow,True,P2,Sales gap over 120 days,Narrow
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+779,Fast,False,Fast,False,Monitor,Within screen,Narrow
+780,Fast,False,Fast,False,Monitor,Within screen,Narrow
+781,Fast,False,Fast,False,Monitor,Within screen,Narrow
+782,Fast,False,Fast,False,Monitor,Within screen,Narrow
+783,Fast,False,Fast,False,Monitor,Within screen,Narrow
+784,Fast,False,Fast,False,Monitor,Within screen,Narrow
+785,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+786,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+787,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+788,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+789,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+790,Slow,False,Slow,True,P2,Sales gap over 120 days,Narrow
+791,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+792,Fast,False,Fast,False,Monitor,Within screen,Narrow
+793,Fast,False,Fast,False,Monitor,Within screen,Narrow
+794,Fast,False,Fast,False,Monitor,Within screen,Narrow
+795,Fast,False,Fast,False,Monitor,Within screen,Narrow
+796,Fast,False,Fast,False,Monitor,Within screen,Narrow
+797,Fast,False,Fast,False,Monitor,Within screen,Narrow
+798,Fast,False,Fast,False,Monitor,Within screen,Narrow
+799,Fast,False,Fast,False,Monitor,Within screen,Narrow
+800,Fast,False,Fast,False,Monitor,Within screen,Narrow
+801,Fast,False,Fast,False,Monitor,Within screen,Narrow
+802,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+803,No history,False,No history,True,P2,No sales in 37 months,Narrow
+804,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Narrow
+806,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+807,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+808,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+809,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+810,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+811,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+812,No history,False,No history,True,P3,No sales in 37 months,Narrow
+813,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+814,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+815,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+816,Very slow,False,Very slow,True,P2,Sales before primary window only,Narrow
+817,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+818,No history,False,No history,True,P3,No sales in 37 months,Narrow
+819,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+820,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+821,No history,False,No history,True,P2,No sales in 37 months,Narrow
+822,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Narrow
+823,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+824,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+825,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+826,Very slow,False,Very slow,True,P3,Sales gap over 120 days,Narrow
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Narrow
+828,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+829,No history,False,No history,True,P2,No sales in 37 months,Narrow
+841,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+842,No history,False,No history,True,P3,No sales in 37 months,Narrow
+843,Very slow,False,Very slow,True,P3,Sales gap over 120 days,Narrow
+844,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+845,No history,False,No history,True,P3,No sales in 37 months,Narrow
+846,No history,False,No history,True,P3,No sales in 37 months,Narrow
+847,No history,False,No history,True,P3,No sales in 37 months,Narrow
+848,No history,False,No history,True,P3,No sales in 37 months,Narrow
+849,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+850,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+851,No history,False,No history,True,P3,No sales in 37 months,Narrow
+852,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+854,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+855,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+856,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+857,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+858,Fast,False,Fast,False,Monitor,Within screen,Narrow
+860,Fast,False,Fast,False,Monitor,Within screen,Narrow
+861,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+862,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+863,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+864,Fast,False,Fast,False,Monitor,Within screen,Narrow
+865,Fast,False,Fast,False,Monitor,Within screen,Narrow
+866,Fast,False,Fast,False,Monitor,Within screen,Narrow
+867,Fast,False,Fast,False,Monitor,Within screen,Narrow
+868,Fast,False,Fast,False,Monitor,Within screen,Narrow
+869,Fast,False,Fast,False,Monitor,Within screen,Narrow
+870,Fast,False,Fast,False,Monitor,Within screen,Narrow
+871,Fast,False,Fast,False,Monitor,Within screen,Narrow
+872,Fast,False,Fast,False,Monitor,Within screen,Narrow
+873,Fast,False,Fast,False,Monitor,Within screen,Narrow
+874,Fast,False,Fast,False,Monitor,Within screen,Narrow
+875,Fast,False,Fast,False,Monitor,Within screen,Narrow
+877,Fast,False,Fast,False,Monitor,Within screen,Narrow
+878,Fast,False,Fast,False,Monitor,Within screen,Narrow
+879,Fast,False,Fast,False,Monitor,Within screen,Narrow
+880,Fast,False,Fast,False,Monitor,Within screen,Narrow
+881,Fast,False,Fast,False,Monitor,Within screen,Narrow
+883,Fast,False,Fast,False,Monitor,Within screen,Narrow
+884,Fast,False,Fast,False,Monitor,Within screen,Narrow
+894,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+907,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+908,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+909,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+910,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+911,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+912,No history,False,No history,True,P3,No sales in 37 months,Narrow
+913,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+914,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+915,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+916,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+921,Fast,False,Fast,False,Monitor,Within screen,Narrow
+922,Fast,False,Fast,False,Monitor,Within screen,Narrow
+923,Fast,False,Fast,False,Monitor,Within screen,Narrow
+928,Fast,False,Fast,False,Monitor,Within screen,Narrow
+929,Fast,False,Fast,False,Monitor,Within screen,Narrow
+930,Fast,False,Fast,False,Monitor,Within screen,Narrow
+931,Fast,False,Fast,False,Monitor,Within screen,Narrow
+932,Fast,False,Fast,False,Monitor,Within screen,Narrow
+933,Fast,False,Fast,False,Monitor,Within screen,Narrow
+934,Fast,False,Fast,False,Monitor,Within screen,Narrow
+935,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+936,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+937,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+938,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+939,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+940,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+941,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+942,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+943,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+944,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Narrow
+945,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+946,Very slow,False,Very slow,True,P3,Sales before primary window only,Narrow
+947,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+948,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+949,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+950,Very slow,False,Very slow,True,P1,Sales before primary window only,Narrow
+951,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Narrow
+952,Fast,False,Moderate,False,Monitor,Sparse sales history,Narrow
+953,Fast,False,Fast,False,Monitor,Within screen,Narrow
+954,Fast,False,Fast,False,Monitor,Within screen,Narrow
+955,Fast,False,Fast,False,Monitor,Within screen,Narrow
+956,Fast,False,Fast,False,Monitor,Within screen,Narrow
+957,Fast,False,Fast,False,Monitor,Within screen,Narrow
+958,Fast,False,Fast,False,Monitor,Within screen,Narrow
+959,Fast,False,Fast,False,Monitor,Within screen,Narrow
+960,Fast,False,Fast,False,Monitor,Within screen,Narrow
+961,Fast,False,Fast,False,Monitor,Within screen,Narrow
+962,Fast,False,Fast,False,Monitor,Within screen,Narrow
+963,Fast,False,Fast,False,Monitor,Within screen,Narrow
+964,Fast,False,Fast,False,Monitor,Within screen,Narrow
+965,Fast,False,Fast,False,Monitor,Within screen,Narrow
+966,Fast,False,Fast,False,Monitor,Within screen,Narrow
+967,Fast,False,Fast,False,Monitor,Within screen,Narrow
+968,Fast,False,Fast,False,Monitor,Within screen,Narrow
+969,Fast,False,Fast,False,Monitor,Within screen,Narrow
+970,Fast,False,Fast,False,Monitor,Within screen,Narrow
+971,Fast,False,Fast,False,Monitor,Within screen,Narrow
+972,Fast,False,Fast,False,Monitor,Within screen,Narrow
+973,Fast,False,Fast,False,Monitor,Within screen,Narrow
+974,Fast,False,Fast,False,Monitor,Within screen,Narrow
+975,Fast,False,Fast,False,Monitor,Within screen,Narrow
+976,Fast,False,Fast,False,Monitor,Within screen,Narrow
+977,Fast,False,Fast,False,Monitor,Within screen,Narrow
+978,Fast,False,Fast,False,Monitor,Within screen,Narrow
+979,Fast,False,Fast,False,Monitor,Within screen,Narrow
+980,Fast,False,Fast,False,Monitor,Within screen,Narrow
+981,Fast,False,Fast,False,Monitor,Within screen,Narrow
+982,Fast,False,Fast,False,Monitor,Within screen,Narrow
+983,Fast,False,Fast,False,Monitor,Within screen,Narrow
+984,Fast,False,Fast,False,Monitor,Within screen,Narrow
+985,Fast,False,Fast,False,Monitor,Within screen,Narrow
+986,Fast,False,Fast,False,Monitor,Within screen,Narrow
+987,Fast,False,Fast,False,Monitor,Within screen,Narrow
+988,Fast,False,Fast,False,Monitor,Within screen,Narrow
+989,Fast,False,Fast,False,Monitor,Within screen,Narrow
+990,Fast,False,Fast,False,Monitor,Within screen,Narrow
+991,Fast,False,Fast,False,Monitor,Within screen,Narrow
+992,Fast,False,Fast,False,Monitor,Within screen,Narrow
+993,Fast,False,Fast,False,Monitor,Within screen,Narrow
+994,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+995,No history,False,No history,True,P3,No sales in 37 months,Narrow
+996,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Narrow
+997,Fast,False,Fast,False,Monitor,Within screen,Narrow
+998,Fast,False,Fast,False,Monitor,Within screen,Narrow
+999,Fast,False,Fast,False,Monitor,Within screen,Narrow
+514,No history,False,No history,True,P2,No sales in 37 months,Base
+515,No history,False,No history,True,P1,No sales in 37 months,Base
+516,No history,False,No history,True,P1,No sales in 37 months,Base
+517,No history,False,No history,True,P2,No sales in 37 months,Base
+518,No history,False,No history,True,P1,No sales in 37 months,Base
+519,No history,False,No history,True,P1,No sales in 37 months,Base
+520,No history,False,No history,True,P1,No sales in 37 months,Base
+521,No history,False,No history,True,P1,No sales in 37 months,Base
+522,No history,False,No history,True,P1,No sales in 37 months,Base
+707,Fast,False,Fast,False,Monitor,Within screen,Base
+708,Fast,False,Fast,False,Monitor,Within screen,Base
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+711,Fast,False,Fast,False,Monitor,Within screen,Base
+712,Fast,False,Fast,False,Monitor,Within screen,Base
+713,Fast,False,Fast,False,Monitor,Within screen,Base
+714,Fast,False,Fast,False,Monitor,Within screen,Base
+715,Fast,False,Fast,False,Monitor,Within screen,Base
+716,Fast,False,Fast,False,Monitor,Within screen,Base
+747,Fast,False,Slow,True,P2,Annual ratio below 1x,Base
+748,Fast,False,Slow,True,P2,Annual ratio below 1x,Base
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+759,Very slow,True,Very slow,True,P2,Sales before primary window only,Base
+760,Moderate,False,Slow,True,P2,Annual ratio below 1x,Base
+761,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+762,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+763,Moderate,False,Slow,True,P2,Annual ratio below 1x,Base
+764,Very slow,True,Very slow,True,P2,Sales before primary window only,Base
+765,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+766,Very slow,True,Very slow,True,P2,Sales before primary window only,Base
+767,Very slow,True,Very slow,True,P1,Sales before primary window only,Base
+768,Very slow,True,Very slow,True,P2,Sales before primary window only,Base
+769,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Base
+770,Slow,False,Slow,True,P2,Sales gap over 90 days,Base
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+779,Fast,False,Fast,False,Monitor,Within screen,Base
+780,Fast,False,Fast,False,Monitor,Within screen,Base
+781,Fast,False,Fast,False,Monitor,Within screen,Base
+782,Fast,False,Fast,False,Monitor,Within screen,Base
+783,Fast,False,Fast,False,Monitor,Within screen,Base
+784,Fast,False,Fast,False,Monitor,Within screen,Base
+785,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+786,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+787,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+788,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Base
+789,Very slow,True,Very slow,True,P1,Sales before primary window only,Base
+790,Very slow,False,Very slow,True,P2,Sales gap over 90 days,Base
+791,Very slow,True,Very slow,True,P1,Sales before primary window only,Base
+792,Fast,False,Fast,False,Monitor,Within screen,Base
+793,Fast,False,Fast,False,Monitor,Within screen,Base
+794,Fast,False,Fast,False,Monitor,Within screen,Base
+795,Fast,False,Fast,False,Monitor,Within screen,Base
+796,Fast,False,Fast,False,Monitor,Within screen,Base
+797,Fast,False,Fast,False,Monitor,Within screen,Base
+798,Fast,False,Fast,False,Monitor,Within screen,Base
+799,Fast,False,Fast,False,Monitor,Within screen,Base
+800,Fast,False,Fast,False,Monitor,Within screen,Base
+801,Fast,False,Fast,False,Monitor,Within screen,Base
+802,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Base
+803,No history,False,No history,True,P2,No sales in 37 months,Base
+804,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+806,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+807,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+808,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+809,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+810,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+811,Very slow,False,Very slow,True,P3,Sales before primary window only,Base
+812,No history,False,No history,True,P3,No sales in 37 months,Base
+813,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+814,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+815,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+816,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Base
+817,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+818,No history,False,No history,True,P3,No sales in 37 months,Base
+819,Very slow,False,Very slow,True,P1,Sales before primary window only,Base
+820,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+821,No history,False,No history,True,P2,No sales in 37 months,Base
+822,Fast,False,Slow,True,P2,Annual ratio below 1x,Base
+823,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+824,Very slow,False,Very slow,True,P1,Sales before primary window only,Base
+825,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+826,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Base
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Base
+828,Very slow,True,Very slow,True,P1,Sales before primary window only,Base
+829,No history,False,No history,True,P2,No sales in 37 months,Base
+841,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+842,No history,False,No history,True,P3,No sales in 37 months,Base
+843,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Base
+844,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+845,No history,False,No history,True,P3,No sales in 37 months,Base
+846,No history,False,No history,True,P3,No sales in 37 months,Base
+847,No history,False,No history,True,P3,No sales in 37 months,Base
+848,No history,False,No history,True,P3,No sales in 37 months,Base
+849,Very slow,False,Very slow,True,P3,Sales before primary window only,Base
+850,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+851,No history,False,No history,True,P3,No sales in 37 months,Base
+852,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+854,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+855,Slow,False,Slow,True,P3,Sales gap over 90 days,Base
+856,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+857,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Base
+858,Fast,False,Fast,False,Monitor,Within screen,Base
+860,Fast,False,Fast,False,Monitor,Within screen,Base
+861,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+862,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+863,Moderate,False,Slow,True,P3,Annual ratio below 1x,Base
+864,Fast,False,Fast,False,Monitor,Within screen,Base
+865,Fast,False,Fast,False,Monitor,Within screen,Base
+866,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+867,Fast,False,Fast,False,Monitor,Within screen,Base
+868,Fast,False,Fast,False,Monitor,Within screen,Base
+869,Fast,False,Fast,False,Monitor,Within screen,Base
+870,Fast,False,Fast,False,Monitor,Within screen,Base
+871,Fast,False,Fast,False,Monitor,Within screen,Base
+872,Fast,False,Fast,False,Monitor,Within screen,Base
+873,Fast,False,Fast,False,Monitor,Within screen,Base
+874,Fast,False,Fast,False,Monitor,Within screen,Base
+875,Fast,False,Fast,False,Monitor,Within screen,Base
+877,Fast,False,Fast,False,Monitor,Within screen,Base
+878,Fast,False,Fast,False,Monitor,Within screen,Base
+879,Fast,False,Fast,False,Monitor,Within screen,Base
+880,Fast,False,Fast,False,Monitor,Within screen,Base
+881,Fast,False,Fast,False,Monitor,Within screen,Base
+883,Fast,False,Fast,False,Monitor,Within screen,Base
+884,Fast,False,Fast,False,Monitor,Within screen,Base
+894,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+907,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+908,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+909,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+910,Fast,False,Moderate,False,Monitor,Sparse sales history,Base
+911,Very slow,False,Very slow,True,P3,Sales before primary window only,Base
+912,No history,False,No history,True,P3,No sales in 37 months,Base
+913,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+914,Very slow,False,Very slow,True,P3,Sales before primary window only,Base
+915,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+916,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+921,Fast,False,Fast,False,Monitor,Within screen,Base
+922,Fast,False,Fast,False,Monitor,Within screen,Base
+923,Fast,False,Fast,False,Monitor,Within screen,Base
+928,Fast,False,Fast,False,Monitor,Within screen,Base
+929,Fast,False,Fast,False,Monitor,Within screen,Base
+930,Fast,False,Fast,False,Monitor,Within screen,Base
+931,Fast,False,Fast,False,Monitor,Within screen,Base
+932,Fast,False,Fast,False,Monitor,Within screen,Base
+933,Fast,False,Fast,False,Monitor,Within screen,Base
+934,Fast,False,Fast,False,Monitor,Within screen,Base
+935,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+936,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+937,Fast,False,Moderate,False,Monitor,Sparse sales history,Base
+938,Fast,False,Moderate,False,Monitor,Sparse sales history,Base
+939,Fast,False,Moderate,False,Monitor,Sparse sales history,Base
+940,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+941,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+942,Very slow,False,Very slow,True,P1,Sales before primary window only,Base
+943,Very slow,False,Very slow,True,P1,Sales before primary window only,Base
+944,Fast,False,Slow,True,P2,Annual ratio below 1x,Base
+945,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+946,Very slow,False,Very slow,True,P3,Sales before primary window only,Base
+947,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+948,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+949,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+950,Very slow,False,Very slow,True,P1,Sales before primary window only,Base
+951,Fast,False,Slow,True,P2,Annual ratio below 1x,Base
+952,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+953,Fast,False,Fast,False,Monitor,Within screen,Base
+954,Fast,False,Fast,False,Monitor,Within screen,Base
+955,Fast,False,Fast,False,Monitor,Within screen,Base
+956,Fast,False,Fast,False,Monitor,Within screen,Base
+957,Fast,False,Fast,False,Monitor,Within screen,Base
+958,Fast,False,Fast,False,Monitor,Within screen,Base
+959,Fast,False,Fast,False,Monitor,Within screen,Base
+960,Fast,False,Fast,False,Monitor,Within screen,Base
+961,Fast,False,Fast,False,Monitor,Within screen,Base
+962,Fast,False,Fast,False,Monitor,Within screen,Base
+963,Fast,False,Fast,False,Monitor,Within screen,Base
+964,Fast,False,Fast,False,Monitor,Within screen,Base
+965,Fast,False,Fast,False,Monitor,Within screen,Base
+966,Fast,False,Fast,False,Monitor,Within screen,Base
+967,Fast,False,Fast,False,Monitor,Within screen,Base
+968,Fast,False,Fast,False,Monitor,Within screen,Base
+969,Fast,False,Fast,False,Monitor,Within screen,Base
+970,Fast,False,Fast,False,Monitor,Within screen,Base
+971,Fast,False,Fast,False,Monitor,Within screen,Base
+972,Fast,False,Fast,False,Monitor,Within screen,Base
+973,Fast,False,Fast,False,Monitor,Within screen,Base
+974,Fast,False,Fast,False,Monitor,Within screen,Base
+975,Fast,False,Fast,False,Monitor,Within screen,Base
+976,Fast,False,Fast,False,Monitor,Within screen,Base
+977,Fast,False,Fast,False,Monitor,Within screen,Base
+978,Fast,False,Fast,False,Monitor,Within screen,Base
+979,Fast,False,Fast,False,Monitor,Within screen,Base
+980,Fast,False,Fast,False,Monitor,Within screen,Base
+981,Fast,False,Fast,False,Monitor,Within screen,Base
+982,Fast,False,Fast,False,Monitor,Within screen,Base
+983,Fast,False,Fast,False,Monitor,Within screen,Base
+984,Fast,False,Fast,False,Monitor,Within screen,Base
+985,Fast,False,Fast,False,Monitor,Within screen,Base
+986,Fast,False,Fast,False,Monitor,Within screen,Base
+987,Fast,False,Fast,False,Monitor,Within screen,Base
+988,Fast,False,Fast,False,Monitor,Within screen,Base
+989,Fast,False,Fast,False,Monitor,Within screen,Base
+990,Fast,False,Fast,False,Monitor,Within screen,Base
+991,Fast,False,Fast,False,Monitor,Within screen,Base
+992,Fast,False,Fast,False,Monitor,Within screen,Base
+993,Fast,False,Fast,False,Monitor,Within screen,Base
+994,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+995,No history,False,No history,True,P3,No sales in 37 months,Base
+996,Fast,False,Slow,True,P3,Annual ratio below 1x,Base
+997,Fast,False,Fast,False,Monitor,Within screen,Base
+998,Fast,False,Fast,False,Monitor,Within screen,Base
+999,Fast,False,Fast,False,Monitor,Within screen,Base
+514,No history,False,No history,True,P2,No sales in 37 months,Wide
+515,No history,False,No history,True,P1,No sales in 37 months,Wide
+516,No history,False,No history,True,P1,No sales in 37 months,Wide
+517,No history,False,No history,True,P2,No sales in 37 months,Wide
+518,No history,False,No history,True,P1,No sales in 37 months,Wide
+519,No history,False,No history,True,P1,No sales in 37 months,Wide
+520,No history,False,No history,True,P1,No sales in 37 months,Wide
+521,No history,False,No history,True,P1,No sales in 37 months,Wide
+522,No history,False,No history,True,P1,No sales in 37 months,Wide
+707,Fast,False,Fast,False,Monitor,Within screen,Wide
+708,Fast,False,Fast,False,Monitor,Within screen,Wide
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+711,Fast,False,Fast,False,Monitor,Within screen,Wide
+712,Fast,False,Fast,False,Monitor,Within screen,Wide
+713,Fast,False,Fast,False,Monitor,Within screen,Wide
+714,Fast,False,Fast,False,Monitor,Within screen,Wide
+715,Fast,False,Fast,False,Monitor,Within screen,Wide
+716,Fast,False,Fast,False,Monitor,Within screen,Wide
+747,Moderate,False,Slow,True,P2,Annual ratio below 2x,Wide
+748,Moderate,False,Slow,True,P2,Annual ratio below 2x,Wide
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+759,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+760,Slow,False,Slow,True,P2,Sales gap over 60 days,Wide
+761,Slow,False,Slow,True,P3,Sales gap over 60 days,Wide
+762,Slow,False,Slow,True,P3,Sales gap over 60 days,Wide
+763,Slow,False,Slow,True,P2,Sales gap over 60 days,Wide
+764,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+765,Slow,False,Slow,True,P3,Sales gap over 60 days,Wide
+766,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+767,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+768,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+769,Very slow,False,Very slow,True,P3,Sales gap over 60 days,Wide
+770,Very slow,False,Very slow,True,P2,Sales gap over 60 days,Wide
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+779,Fast,False,Fast,False,Monitor,Within screen,Wide
+780,Fast,False,Fast,False,Monitor,Within screen,Wide
+781,Fast,False,Fast,False,Monitor,Within screen,Wide
+782,Fast,False,Fast,False,Monitor,Within screen,Wide
+783,Fast,False,Fast,False,Monitor,Within screen,Wide
+784,Fast,False,Fast,False,Monitor,Within screen,Wide
+785,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+786,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+787,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+788,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+789,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+790,Very slow,False,Very slow,True,P2,Sales gap over 60 days,Wide
+791,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+792,Fast,False,Slow,True,P2,Annual ratio below 2x,Wide
+793,Fast,False,Fast,False,Monitor,Within screen,Wide
+794,Fast,False,Fast,False,Monitor,Within screen,Wide
+795,Fast,False,Fast,False,Monitor,Within screen,Wide
+796,Fast,False,Fast,False,Monitor,Within screen,Wide
+797,Fast,False,Fast,False,Monitor,Within screen,Wide
+798,Fast,False,Fast,False,Monitor,Within screen,Wide
+799,Fast,False,Fast,False,Monitor,Within screen,Wide
+800,Fast,False,Fast,False,Monitor,Within screen,Wide
+801,Fast,False,Fast,False,Monitor,Within screen,Wide
+802,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+803,No history,False,No history,True,P2,No sales in 37 months,Wide
+804,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+806,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+807,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+808,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+809,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+810,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+811,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+812,No history,False,No history,True,P3,No sales in 37 months,Wide
+813,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+814,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+815,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+816,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Wide
+817,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+818,No history,False,No history,True,P3,No sales in 37 months,Wide
+819,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+820,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+821,No history,False,No history,True,P2,No sales in 37 months,Wide
+822,Moderate,False,Slow,True,P2,Annual ratio below 2x,Wide
+823,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+824,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+825,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+826,Very slow,False,Very slow,True,P3,Sales gap over 60 days,Wide
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+828,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+829,No history,False,No history,True,P2,No sales in 37 months,Wide
+841,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+842,No history,False,No history,True,P3,No sales in 37 months,Wide
+843,Very slow,False,Very slow,True,P3,Sales gap over 60 days,Wide
+844,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+845,No history,False,No history,True,P3,No sales in 37 months,Wide
+846,No history,False,No history,True,P3,No sales in 37 months,Wide
+847,No history,False,No history,True,P3,No sales in 37 months,Wide
+848,No history,False,No history,True,P3,No sales in 37 months,Wide
+849,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+850,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+851,No history,False,No history,True,P3,No sales in 37 months,Wide
+852,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+854,Slow,False,Slow,True,P3,Sales gap over 60 days,Wide
+855,Slow,False,Slow,True,P3,Sales gap over 60 days,Wide
+856,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+857,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+858,Fast,False,Fast,False,Monitor,Within screen,Wide
+860,Fast,False,Fast,False,Monitor,Within screen,Wide
+861,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+862,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+863,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+864,Fast,False,Fast,False,Monitor,Within screen,Wide
+865,Fast,False,Fast,False,Monitor,Within screen,Wide
+866,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+867,Fast,False,Fast,False,Monitor,Within screen,Wide
+868,Fast,False,Fast,False,Monitor,Within screen,Wide
+869,Fast,False,Fast,False,Monitor,Within screen,Wide
+870,Fast,False,Fast,False,Monitor,Within screen,Wide
+871,Fast,False,Fast,False,Monitor,Within screen,Wide
+872,Fast,False,Fast,False,Monitor,Within screen,Wide
+873,Fast,False,Fast,False,Monitor,Within screen,Wide
+874,Fast,False,Fast,False,Monitor,Within screen,Wide
+875,Fast,False,Fast,False,Monitor,Within screen,Wide
+877,Fast,False,Fast,False,Monitor,Within screen,Wide
+878,Fast,False,Fast,False,Monitor,Within screen,Wide
+879,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+880,Fast,False,Fast,False,Monitor,Within screen,Wide
+881,Fast,False,Fast,False,Monitor,Within screen,Wide
+883,Fast,False,Fast,False,Monitor,Within screen,Wide
+884,Fast,False,Fast,False,Monitor,Within screen,Wide
+894,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+907,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+908,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+909,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+910,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+911,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+912,No history,False,No history,True,P3,No sales in 37 months,Wide
+913,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+914,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+915,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+916,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+921,Fast,False,Fast,False,Monitor,Within screen,Wide
+922,Fast,False,Fast,False,Monitor,Within screen,Wide
+923,Fast,False,Fast,False,Monitor,Within screen,Wide
+928,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+929,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+930,Fast,False,Fast,False,Monitor,Within screen,Wide
+931,Fast,False,Fast,False,Monitor,Within screen,Wide
+932,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+933,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+934,Fast,False,Fast,False,Monitor,Within screen,Wide
+935,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+936,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+937,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+938,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+939,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+940,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+941,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+942,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+943,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+944,Moderate,False,Slow,True,P2,Annual ratio below 2x,Wide
+945,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+946,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Wide
+947,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+948,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+949,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+950,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Wide
+951,Moderate,False,Slow,True,P2,Annual ratio below 2x,Wide
+952,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+953,Fast,False,Fast,False,Monitor,Within screen,Wide
+954,Fast,False,Fast,False,Monitor,Within screen,Wide
+955,Fast,False,Fast,False,Monitor,Within screen,Wide
+956,Fast,False,Fast,False,Monitor,Within screen,Wide
+957,Fast,False,Fast,False,Monitor,Within screen,Wide
+958,Fast,False,Fast,False,Monitor,Within screen,Wide
+959,Fast,False,Fast,False,Monitor,Within screen,Wide
+960,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+961,Fast,False,Fast,False,Monitor,Within screen,Wide
+962,Fast,False,Fast,False,Monitor,Within screen,Wide
+963,Moderate,False,Moderate,False,Monitor,Within screen,Wide
+964,Fast,False,Slow,True,P2,Annual ratio below 2x,Wide
+965,Fast,False,Fast,False,Monitor,Within screen,Wide
+966,Fast,False,Fast,False,Monitor,Within screen,Wide
+967,Fast,False,Fast,False,Monitor,Within screen,Wide
+968,Fast,False,Fast,False,Monitor,Within screen,Wide
+969,Fast,False,Fast,False,Monitor,Within screen,Wide
+970,Fast,False,Fast,False,Monitor,Within screen,Wide
+971,Fast,False,Slow,True,P2,Annual ratio below 2x,Wide
+972,Fast,False,Fast,False,Monitor,Within screen,Wide
+973,Fast,False,Fast,False,Monitor,Within screen,Wide
+974,Fast,False,Fast,False,Monitor,Within screen,Wide
+975,Fast,False,Fast,False,Monitor,Within screen,Wide
+976,Fast,False,Fast,False,Monitor,Within screen,Wide
+977,Fast,False,Fast,False,Monitor,Within screen,Wide
+978,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+979,Fast,False,Fast,False,Monitor,Within screen,Wide
+980,Fast,False,Fast,False,Monitor,Within screen,Wide
+981,Fast,False,Fast,False,Monitor,Within screen,Wide
+982,Fast,False,Fast,False,Monitor,Within screen,Wide
+983,Fast,False,Fast,False,Monitor,Within screen,Wide
+984,Fast,False,Fast,False,Monitor,Within screen,Wide
+985,Fast,False,Fast,False,Monitor,Within screen,Wide
+986,Fast,False,Fast,False,Monitor,Within screen,Wide
+987,Fast,False,Fast,False,Monitor,Within screen,Wide
+988,Fast,False,Fast,False,Monitor,Within screen,Wide
+989,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+990,Fast,False,Fast,False,Monitor,Within screen,Wide
+991,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+992,Fast,False,Fast,False,Monitor,Within screen,Wide
+993,Fast,False,Slow,True,P3,Annual ratio below 2x,Wide
+994,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+995,No history,False,No history,True,P3,No sales in 37 months,Wide
+996,Moderate,False,Slow,True,P3,Annual ratio below 2x,Wide
+997,Fast,False,Fast,False,Monitor,Within screen,Wide
+998,Fast,False,Fast,False,Monitor,Within screen,Wide
+999,Fast,False,Fast,False,Monitor,Within screen,Wide
+514,No history,False,No history,True,P2,No sales in 37 months,Ratio 0.5
+515,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+516,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+517,No history,False,No history,True,P2,No sales in 37 months,Ratio 0.5
+518,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+519,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+520,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+521,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+522,No history,False,No history,True,P1,No sales in 37 months,Ratio 0.5
+707,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+708,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+711,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+712,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+713,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+714,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+715,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+716,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+747,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Ratio 0.5
+748,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+759,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 0.5
+760,Moderate,False,Slow,True,P2,Annual ratio below 0.5x,Ratio 0.5
+761,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+762,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+763,Moderate,False,Slow,True,P2,Annual ratio below 0.5x,Ratio 0.5
+764,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 0.5
+765,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+766,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 0.5
+767,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+768,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 0.5
+769,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Ratio 0.5
+770,Slow,False,Slow,True,P2,Sales gap over 90 days,Ratio 0.5
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+779,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+780,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+781,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+782,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+783,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+784,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+785,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+786,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+787,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+788,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Ratio 0.5
+789,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+790,Very slow,False,Very slow,True,P2,Sales gap over 90 days,Ratio 0.5
+791,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+792,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+793,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+794,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+795,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+796,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+797,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+798,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+799,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+800,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+801,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+802,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Ratio 0.5
+803,No history,False,No history,True,P2,No sales in 37 months,Ratio 0.5
+804,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+806,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+807,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+808,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+809,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+810,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+811,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 0.5
+812,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+813,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+814,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+815,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+816,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Ratio 0.5
+817,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+818,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+819,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+820,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+821,No history,False,No history,True,P2,No sales in 37 months,Ratio 0.5
+822,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Ratio 0.5
+823,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+824,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+825,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+826,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Ratio 0.5
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 0.5
+828,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+829,No history,False,No history,True,P2,No sales in 37 months,Ratio 0.5
+841,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+842,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+843,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Ratio 0.5
+844,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+845,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+846,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+847,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+848,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+849,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 0.5
+850,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+851,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+852,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+854,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+855,Slow,False,Slow,True,P3,Sales gap over 90 days,Ratio 0.5
+856,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+857,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 0.5
+858,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+860,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+861,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+862,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+863,Moderate,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+864,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+865,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+866,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+867,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+868,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+869,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+870,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+871,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+872,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+873,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+874,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+875,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+877,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+878,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+879,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+880,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+881,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+883,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+884,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+894,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+907,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+908,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+909,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+910,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+911,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 0.5
+912,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+913,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+914,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 0.5
+915,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+916,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+921,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+922,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+923,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+928,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+929,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+930,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+931,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+932,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+933,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+934,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+935,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+936,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+937,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+938,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+939,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+940,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+941,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+942,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+943,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+944,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Ratio 0.5
+945,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+946,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 0.5
+947,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+948,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+949,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+950,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 0.5
+951,Fast,False,Slow,True,P2,Annual ratio below 0.5x,Ratio 0.5
+952,Fast,False,Moderate,False,Monitor,Sparse sales history,Ratio 0.5
+953,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+954,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+955,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+956,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+957,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+958,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+959,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+960,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+961,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+962,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+963,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+964,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+965,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+966,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+967,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+968,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+969,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+970,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+971,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+972,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+973,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+974,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+975,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+976,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+977,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+978,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+979,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+980,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+981,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+982,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+983,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+984,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+985,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+986,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+987,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+988,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+989,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+990,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+991,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+992,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+993,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+994,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+995,No history,False,No history,True,P3,No sales in 37 months,Ratio 0.5
+996,Fast,False,Slow,True,P3,Annual ratio below 0.5x,Ratio 0.5
+997,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+998,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+999,Fast,False,Fast,False,Monitor,Within screen,Ratio 0.5
+514,No history,False,No history,True,P2,No sales in 37 months,Ratio 2
+515,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+516,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+517,No history,False,No history,True,P2,No sales in 37 months,Ratio 2
+518,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+519,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+520,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+521,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+522,No history,False,No history,True,P1,No sales in 37 months,Ratio 2
+707,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+708,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+711,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+712,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+713,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+714,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+715,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+716,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+747,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+748,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+759,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 2
+760,Moderate,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+761,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+762,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+763,Moderate,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+764,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 2
+765,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+766,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 2
+767,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 2
+768,Very slow,True,Very slow,True,P2,Sales before primary window only,Ratio 2
+769,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Ratio 2
+770,Slow,False,Slow,True,P2,Sales gap over 90 days,Ratio 2
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+779,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+780,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+781,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+782,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+783,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+784,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+785,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+786,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+787,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+788,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Ratio 2
+789,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 2
+790,Very slow,False,Very slow,True,P2,Sales gap over 90 days,Ratio 2
+791,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 2
+792,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+793,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+794,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+795,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+796,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+797,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+798,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+799,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+800,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+801,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+802,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Ratio 2
+803,No history,False,No history,True,P2,No sales in 37 months,Ratio 2
+804,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+806,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+807,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+808,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+809,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+810,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+811,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 2
+812,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+813,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+814,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+815,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+816,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Ratio 2
+817,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+818,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+819,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 2
+820,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+821,No history,False,No history,True,P2,No sales in 37 months,Ratio 2
+822,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+823,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+824,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 2
+825,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+826,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Ratio 2
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Ratio 2
+828,Very slow,True,Very slow,True,P1,Sales before primary window only,Ratio 2
+829,No history,False,No history,True,P2,No sales in 37 months,Ratio 2
+841,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+842,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+843,Very slow,False,Very slow,True,P3,Sales gap over 90 days,Ratio 2
+844,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+845,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+846,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+847,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+848,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+849,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 2
+850,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+851,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+852,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+854,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+855,Slow,False,Slow,True,P3,Sales gap over 90 days,Ratio 2
+856,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+857,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Ratio 2
+858,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+860,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+861,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+862,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+863,Moderate,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+864,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+865,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+866,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+867,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+868,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+869,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+870,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+871,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+872,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+873,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+874,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+875,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+877,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+878,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+879,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+880,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+881,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+883,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+884,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+894,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+907,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+908,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+909,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+910,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+911,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 2
+912,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+913,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+914,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 2
+915,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+916,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+921,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+922,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+923,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+928,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+929,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+930,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+931,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+932,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+933,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+934,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+935,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+936,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+937,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+938,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+939,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+940,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+941,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+942,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 2
+943,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 2
+944,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+945,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+946,Very slow,False,Very slow,True,P3,Sales before primary window only,Ratio 2
+947,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+948,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+949,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+950,Very slow,False,Very slow,True,P1,Sales before primary window only,Ratio 2
+951,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+952,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+953,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+954,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+955,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+956,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+957,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+958,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+959,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+960,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+961,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+962,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+963,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+964,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+965,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+966,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+967,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+968,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+969,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+970,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+971,Fast,False,Slow,True,P2,Annual ratio below 2x,Ratio 2
+972,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+973,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+974,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+975,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+976,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+977,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+978,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+979,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+980,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+981,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+982,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+983,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+984,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+985,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+986,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+987,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+988,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+989,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+990,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+991,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+992,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+993,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+994,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+995,No history,False,No history,True,P3,No sales in 37 months,Ratio 2
+996,Fast,False,Slow,True,P3,Annual ratio below 2x,Ratio 2
+997,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+998,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+999,Fast,False,Fast,False,Monitor,Within screen,Ratio 2
+514,No history,False,No history,True,P2,No sales in 37 months,Gap 60
+515,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+516,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+517,No history,False,No history,True,P2,No sales in 37 months,Gap 60
+518,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+519,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+520,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+521,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+522,No history,False,No history,True,P1,No sales in 37 months,Gap 60
+707,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+708,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+711,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+712,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+713,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+714,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+715,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+716,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+747,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 60
+748,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 60
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+759,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 60
+760,Slow,False,Slow,True,P2,Sales gap over 60 days,Gap 60
+761,Slow,False,Slow,True,P3,Sales gap over 60 days,Gap 60
+762,Slow,False,Slow,True,P3,Sales gap over 60 days,Gap 60
+763,Slow,False,Slow,True,P2,Sales gap over 60 days,Gap 60
+764,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 60
+765,Slow,False,Slow,True,P3,Sales gap over 60 days,Gap 60
+766,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 60
+767,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 60
+768,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 60
+769,Very slow,False,Very slow,True,P3,Sales gap over 60 days,Gap 60
+770,Slow,False,Slow,True,P2,Sales gap over 60 days,Gap 60
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+779,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+780,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+781,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+782,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+783,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+784,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+785,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+786,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+787,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+788,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Gap 60
+789,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 60
+790,Very slow,False,Very slow,True,P2,Sales gap over 60 days,Gap 60
+791,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 60
+792,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+793,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+794,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+795,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+796,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+797,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+798,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+799,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+800,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+801,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+802,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Gap 60
+803,No history,False,No history,True,P2,No sales in 37 months,Gap 60
+804,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+806,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+807,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+808,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+809,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+810,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+811,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 60
+812,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+813,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+814,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+815,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+816,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Gap 60
+817,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+818,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+819,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 60
+820,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+821,No history,False,No history,True,P2,No sales in 37 months,Gap 60
+822,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 60
+823,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+824,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 60
+825,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+826,Very slow,False,Very slow,True,P3,Sales gap over 60 days,Gap 60
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 60
+828,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 60
+829,No history,False,No history,True,P2,No sales in 37 months,Gap 60
+841,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+842,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+843,Very slow,False,Very slow,True,P3,Sales gap over 60 days,Gap 60
+844,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+845,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+846,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+847,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+848,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+849,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 60
+850,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+851,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+852,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+854,Slow,False,Slow,True,P3,Sales gap over 60 days,Gap 60
+855,Slow,False,Slow,True,P3,Sales gap over 60 days,Gap 60
+856,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+857,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 60
+858,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+860,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+861,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+862,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+863,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+864,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+865,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+866,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+867,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+868,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+869,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+870,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+871,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+872,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+873,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+874,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+875,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+877,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+878,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+879,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+880,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+881,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+883,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+884,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+894,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+907,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+908,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+909,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+910,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 60
+911,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 60
+912,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+913,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+914,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 60
+915,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+916,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+921,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+922,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+923,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+928,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+929,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+930,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+931,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+932,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+933,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+934,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+935,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+936,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+937,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 60
+938,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 60
+939,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 60
+940,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+941,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+942,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 60
+943,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 60
+944,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 60
+945,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+946,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 60
+947,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+948,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+949,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+950,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 60
+951,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 60
+952,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+953,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+954,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+955,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+956,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+957,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+958,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+959,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+960,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+961,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+962,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+963,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+964,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+965,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+966,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+967,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+968,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+969,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+970,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+971,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+972,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+973,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+974,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+975,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+976,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+977,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+978,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+979,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+980,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+981,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+982,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+983,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+984,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+985,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+986,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+987,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+988,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+989,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+990,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+991,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+992,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+993,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+994,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+995,No history,False,No history,True,P3,No sales in 37 months,Gap 60
+996,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 60
+997,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+998,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+999,Fast,False,Fast,False,Monitor,Within screen,Gap 60
+514,No history,False,No history,True,P2,No sales in 37 months,Gap 120
+515,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+516,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+517,No history,False,No history,True,P2,No sales in 37 months,Gap 120
+518,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+519,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+520,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+521,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+522,No history,False,No history,True,P1,No sales in 37 months,Gap 120
+707,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+708,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+709,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+710,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+711,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+712,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+713,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+714,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+715,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+716,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+747,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+748,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+749,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+750,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+751,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+752,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+753,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+754,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+755,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+756,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+757,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+758,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+759,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 120
+760,Moderate,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+761,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+762,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+763,Moderate,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+764,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 120
+765,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+766,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 120
+767,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 120
+768,Very slow,True,Very slow,True,P2,Sales before primary window only,Gap 120
+769,Very slow,False,Very slow,True,P3,Sales gap over 120 days,Gap 120
+770,Slow,False,Slow,True,P2,Sales gap over 120 days,Gap 120
+771,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+772,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+773,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+774,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+775,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+776,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+777,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+778,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+779,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+780,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+781,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+782,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+783,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+784,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+785,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+786,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+787,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+788,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Gap 120
+789,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 120
+790,Very slow,False,Very slow,True,P2,Sales gap over 120 days,Gap 120
+791,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 120
+792,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+793,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+794,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+795,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+796,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+797,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+798,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+799,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+800,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+801,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+802,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Gap 120
+803,No history,False,No history,True,P2,No sales in 37 months,Gap 120
+804,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+805,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+806,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+807,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+808,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+809,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+810,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+811,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 120
+812,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+813,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+814,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+815,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+816,Non-moving candidate,False,Non-moving candidate,True,P2,Sales before primary window only,Gap 120
+817,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+818,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+819,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 120
+820,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+821,No history,False,No history,True,P2,No sales in 37 months,Gap 120
+822,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+823,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+824,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 120
+825,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+826,Very slow,False,Very slow,True,P3,Sales gap over 120 days,Gap 120
+827,Non-moving candidate,False,Non-moving candidate,True,P1,Sales before primary window only,Gap 120
+828,Very slow,True,Very slow,True,P1,Sales before primary window only,Gap 120
+829,No history,False,No history,True,P2,No sales in 37 months,Gap 120
+841,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+842,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+843,Very slow,False,Very slow,True,P3,Sales gap over 120 days,Gap 120
+844,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+845,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+846,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+847,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+848,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+849,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 120
+850,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+851,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+852,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+854,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+855,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+856,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+857,Non-moving candidate,False,Non-moving candidate,True,P3,Sales before primary window only,Gap 120
+858,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+860,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+861,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+862,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+863,Moderate,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+864,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+865,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+866,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+867,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+868,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+869,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+870,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+871,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+872,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+873,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+874,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+875,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+877,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+878,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+879,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+880,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+881,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+883,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+884,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+894,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+907,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+908,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+909,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+910,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 120
+911,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 120
+912,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+913,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+914,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 120
+915,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+916,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+921,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+922,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+923,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+928,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+929,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+930,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+931,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+932,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+933,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+934,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+935,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+936,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+937,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 120
+938,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 120
+939,Fast,False,Moderate,False,Monitor,Sparse sales history,Gap 120
+940,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+941,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+942,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 120
+943,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 120
+944,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+945,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+946,Very slow,False,Very slow,True,P3,Sales before primary window only,Gap 120
+947,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+948,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+949,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+950,Very slow,False,Very slow,True,P1,Sales before primary window only,Gap 120
+951,Fast,False,Slow,True,P2,Annual ratio below 1x,Gap 120
+952,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+953,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+954,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+955,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+956,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+957,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+958,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+959,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+960,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+961,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+962,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+963,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+964,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+965,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+966,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+967,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+968,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+969,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+970,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+971,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+972,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+973,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+974,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+975,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+976,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+977,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+978,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+979,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+980,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+981,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+982,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+983,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+984,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+985,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+986,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+987,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+988,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+989,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+990,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+991,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+992,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+993,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+994,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+995,No history,False,No history,True,P3,No sales in 37 months,Gap 120
+996,Fast,False,Slow,True,P3,Annual ratio below 1x,Gap 120
+997,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+998,Fast,False,Fast,False,Monitor,Within screen,Gap 120
+999,Fast,False,Fast,False,Monitor,Within screen,Gap 120

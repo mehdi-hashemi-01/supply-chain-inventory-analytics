@@ -1,0 +1,55 @@
+﻿check,status
+Valid input mode,PASS
+Stage 17 validation,PASS
+One row per catalog product,PASS
+Dates cover the same catalog,PASS
+Primary window,PASS
+Complete unique monthly grid,PASS
+Nonnegative quantities and counts,PASS
+Stock and cost,PASS
+Stock groups,PASS
+Snapshot value at standard cost,PASS
+ABC only on valued products,PASS
+Sales units reconcile to Stage 17,PASS
+Active months reconcile,PASS
+Sales days,PASS
+History screen,PASS
+Annualized ratio reconciles,PASS
+Stage 16 dates match the monthly grid,PASS
+Valid recency bounds,PASS
+Movement classes exhaustive,PASS
+No history kept separate,PASS
+Non-moving candidates strictly beyond 365 days,PASS
+No recent sales always reviewed,PASS
+Priorities match review population,PASS
+No sparse product rated fast,PASS
+Every active ratio below one reviewed,PASS
+P1 contains all silent A items only,PASS
+Positive review pool,PASS
+Pareto sorted and reconciled,PASS
+Smallest prefix reaching 80 percent,PASS
+Unique queue,PASS
+P1 to P3 without missing actions,PASS
+Outside scope receives no exposure,PASS
+Movement rollup,PASS
+ABC rollup,PASS
+category_name rollup,PASS
+priority rollup,PASS
+sales_pattern rollup,PASS
+review_route rollup,PASS
+history rollup,PASS
+recent_context rollup,PASS
+lifecycle rollup,PASS
+supply_type rollup,PASS
+goods_type rollup,PASS
+ABC matrix complete,PASS
+Narrow partition,PASS
+Base partition,PASS
+Wide partition,PASS
+Ratio 0.5 partition,PASS
+Ratio 2 partition,PASS
+Gap 60 partition,PASS
+Gap 120 partition,PASS
+Sensitivity baseline,PASS
+Nested combined screens,PASS
+Recent slow and silent queues partition review,PASS

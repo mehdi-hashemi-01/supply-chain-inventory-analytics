@@ -1,0 +1,505 @@
+product_id,product_name,category_name,inventory_class,goods_type,supply_type,stock_status,stock_quantity,standard_cost,estimated_inventory_value,total_recorded_sales,positive_months,positive_days,history,snapshot_turns_proxy,end_date,start_date
+1,Adjustable Race,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1085.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+2,Bearing Ball,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1109.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+3,BB Ball Bearing,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1352.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+4,Headset Ball Bearings,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1322.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+316,Blade,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1361.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+317,LL Crankarm,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,593.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+318,ML Crankarm,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,439.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+319,HL Crankarm,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,797.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+320,Chainring Bolts,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1136.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+321,Chainring Nut,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1750.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+322,Chainring,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1684.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+323,Crown Race,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1684.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+324,Chain Stays,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1629.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+325,Decal 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1750.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+326,Decal 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1684.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+327,Down Tube,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1364.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+328,Mountain End Caps,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1629.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+329,Road End Caps,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1601.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+330,Touring End Caps,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1571.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+331,Fork End,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1405.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+332,Freewheel,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,844.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+341,Flat Washer 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1103.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+342,Flat Washer 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1093.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+343,Flat Washer 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1673.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+344,Flat Washer 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1072.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+345,Flat Washer 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,936.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+346,Flat Washer 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1702.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+347,Flat Washer 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,896.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+348,Flat Washer 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,911.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+349,Flat Washer 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,926.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+350,Fork Crown,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1341.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+351,Front Derailleur Cage,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,605.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+352,Front Derailleur Linkage,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,773.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+355,Guide Pulley,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,822.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+356,LL Grip Tape,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,780.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+357,ML Grip Tape,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,736.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+358,HL Grip Tape,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,693.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+359,Thin-Jam Hex Nut 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1103.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+360,Thin-Jam Hex Nut 10,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1084.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+361,Thin-Jam Hex Nut 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1631.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+362,Thin-Jam Hex Nut 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1026.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+363,Thin-Jam Hex Nut 15,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1761.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+364,Thin-Jam Hex Nut 16,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1052.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+365,Thin-Jam Hex Nut 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1721.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+366,Thin-Jam Hex Nut 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1029.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+367,Thin-Jam Hex Nut 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1901.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+368,Thin-Jam Hex Nut 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1103.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+369,Thin-Jam Hex Nut 13,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1084.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+370,Thin-Jam Hex Nut 14,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,883.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+371,Thin-Jam Hex Nut 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1781.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+372,Thin-Jam Hex Nut 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,897.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+373,Thin-Jam Hex Nut 12,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,906.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+374,Thin-Jam Hex Nut 11,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,916.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+375,Hex Nut 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,925.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+376,Hex Nut 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1781.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+377,Hex Nut 16,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,941.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+378,Hex Nut 17,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,926.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+379,Hex Nut 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1911.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+380,Hex Nut 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,770.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+381,Hex Nut 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,789.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+382,Hex Nut 22,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,808.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+383,Hex Nut 23,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1901.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+384,Hex Nut 12,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,820.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+385,Hex Nut 13,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1778.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+386,Hex Nut 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,725.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+387,Hex Nut 10,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1888.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+388,Hex Nut 11,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,798.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+389,Hex Nut 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1808.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+390,Hex Nut 20,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,798.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+391,Hex Nut 21,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,809.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+392,Hex Nut 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,818.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+393,Hex Nut 14,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1880.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+394,Hex Nut 15,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,911.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+395,Hex Nut 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,784.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+396,Hex Nut 18,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1824.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+397,Hex Nut 19,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1652.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+398,Handlebar Tube,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1326.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+399,Head Tube,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1308.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+400,LL Hub,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,790.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+401,HL Hub,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,797.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+402,Keyed Washer,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,990.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+403,External Lock Washer 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,981.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+404,External Lock Washer 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,972.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+405,External Lock Washer 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,963.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+406,External Lock Washer 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,952.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+407,External Lock Washer 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1672.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+408,External Lock Washer 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1057.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+409,External Lock Washer 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1046.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+410,External Lock Washer 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1037.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+411,External Lock Washer 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1614.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+412,Internal Lock Washer 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,776.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+413,Internal Lock Washer 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1703.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+414,Internal Lock Washer 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1119.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+415,Internal Lock Washer 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1104.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+416,Internal Lock Washer 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1090.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+417,Internal Lock Washer 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1715.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+418,Internal Lock Washer 10,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,919.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+419,Internal Lock Washer 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,914.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+420,Internal Lock Washer 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,909.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+421,Internal Lock Washer 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,905.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+422,Thin-Jam Lock Nut 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1632.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+423,Thin-Jam Lock Nut 10,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1628.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+424,Thin-Jam Lock Nut 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1623.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+425,Thin-Jam Lock Nut 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1618.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+426,Thin-Jam Lock Nut 15,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1613.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+427,Thin-Jam Lock Nut 16,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1608.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+428,Thin-Jam Lock Nut 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1604.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+429,Thin-Jam Lock Nut 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1599.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+430,Thin-Jam Lock Nut 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1594.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+431,Thin-Jam Lock Nut 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1604.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+432,Thin-Jam Lock Nut 13,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1613.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+433,Thin-Jam Lock Nut 14,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1623.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+434,Thin-Jam Lock Nut 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1632.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+435,Thin-Jam Lock Nut 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1642.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+436,Thin-Jam Lock Nut 12,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1652.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+437,Thin-Jam Lock Nut 11,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1661.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+438,Lock Nut 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1671.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+439,Lock Nut 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1680.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+440,Lock Nut 16,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1690.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+441,Lock Nut 17,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1676.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+442,Lock Nut 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1661.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+443,Lock Nut 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1647.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+444,Lock Nut 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1632.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+445,Lock Nut 22,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1618.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+446,Lock Nut 23,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1604.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+447,Lock Nut 12,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1589.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+448,Lock Nut 13,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1575.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+449,Lock Nut 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1560.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+450,Lock Nut 10,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1546.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+451,Lock Nut 11,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1556.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+452,Lock Nut 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1565.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+453,Lock Nut 20,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1575.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+454,Lock Nut 21,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1584.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+455,Lock Nut 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1594.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+456,Lock Nut 14,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1604.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+457,Lock Nut 15,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1613.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+458,Lock Nut 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1623.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+459,Lock Nut 19,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1632.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+460,Lock Nut 18,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1642.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+461,Lock Ring,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1652.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+462,Lower Head Race,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,701.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+463,Lock Washer 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1685.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+464,Lock Washer 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1690.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+465,Lock Washer 10,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1695.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+466,Lock Washer 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1700.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+467,Lock Washer 13,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1704.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+468,Lock Washer 8,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1709.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+469,Lock Washer 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1714.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+470,Lock Washer 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1719.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+471,Lock Washer 12,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1724.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+472,Lock Washer 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1728.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+473,Lock Washer 9,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1733.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+474,Lock Washer 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1738.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+475,Lock Washer 11,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1743.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+476,Metal Angle,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1083.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+477,Metal Bar 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1079.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+478,Metal Bar 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1687.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+479,Metal Plate 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1029.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+480,Metal Plate 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1661.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+481,Metal Plate 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,997.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+482,Metal Sheet 2,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,924.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+483,Metal Sheet 3,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1681.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+484,Metal Sheet 7,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,997.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+485,Metal Sheet 4,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,924.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+486,Metal Sheet 5,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1661.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+487,Metal Sheet 6,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,992.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+488,Metal Sheet 1,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,935.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+489,Metal Tread Plate,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1837.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+490,LL Nipple,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1780.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+491,HL Nipple,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,922.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+492,Paint - Black,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,47.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+493,Paint - Red,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,93.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+494,Paint - Silver,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,65.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+495,Paint - Blue,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,109.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+496,Paint - Yellow,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,99.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+497,Pinch Bolt,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,973.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+504,Cup-Shaped Race,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1084.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+505,Cone-Shaped Race,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,970.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+506,Reflector,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,827.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+507,LL Mountain Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1215.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+508,ML Mountain Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1231.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+509,HL Mountain Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1247.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+510,LL Road Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,722.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+511,ML Road Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,740.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+512,HL Road Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,615.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+513,Touring Rim,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1364.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+514,LL Mountain Seat Assembly,Unclassified,B,Not salable,Manufactured,Valued,797.0,98.77,78719.69,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+515,ML Mountain Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,802.0,108.99,87409.98,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+516,HL Mountain Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,807.0,145.87,117717.09,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+517,LL Road Seat Assembly,Unclassified,B,Not salable,Manufactured,Valued,812.0,98.77,80201.24,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+518,ML Road Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,816.0,108.99,88935.84,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+519,HL Road Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,821.0,145.87,119759.27,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+520,LL Touring Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,826.0,98.77,81584.02,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+521,ML Touring Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,831.0,108.99,90570.69,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+522,HL Touring Seat Assembly,Unclassified,A,Not salable,Manufactured,Valued,836.0,145.87,121947.32,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+523,LL Spindle/Axle,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,512.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+524,HL Spindle/Axle,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,459.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+525,LL Shell,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1263.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+526,HL Shell,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1211.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+527,Spokes,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1590.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+528,Seat Lug,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,1653.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+529,Stem,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,796.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+530,Seat Post,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,780.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+531,Steerer,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,801.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+532,Seat Stays,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,1257.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+533,Seat Tube,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,831.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+534,Top Tube,Unclassified,Zero standard cost,Not salable,Manufactured,Zero cost,657.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+535,Tension Pulley,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,836.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+679,Rear Derailleur Cage,Unclassified,Zero standard cost,Not salable,Purchased,Zero cost,421.0,0.0,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+680,"HL Road Frame - Black, 58",Components,No inventory record,Salable,Manufactured,Missing record,,1059.31,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+706,"HL Road Frame - Red, 58",Components,No inventory record,Salable,Manufactured,Missing record,,1059.31,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+707,"Sport-100 Helmet, Red",Accessories,C,Salable,Purchased,Valued,288.0,13.0863,3768.8544,3173,10,304,Screened,13.2280816,2014-05-31,2013-08-01
+708,"Sport-100 Helmet, Black",Accessories,C,Salable,Purchased,Valued,324.0,13.0863,4239.9612,3237,10,304,Screened,11.99546174,2014-05-31,2013-08-01
+709,"Mountain Bike Socks, M",Clothing,C,Salable,Purchased,Valued,180.0,3.3963,611.334,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+710,"Mountain Bike Socks, L",Clothing,C,Salable,Purchased,Valued,216.0,3.3963,733.6008,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+711,"Sport-100 Helmet, Blue",Accessories,C,Salable,Purchased,Valued,216.0,13.0863,2826.6408,3248,10,304,Screened,18.05433723,2014-05-31,2013-08-01
+712,AWC Logo Cap,Clothing,C,Salable,Purchased,Valued,288.0,6.9223,1993.6224,3677,10,304,Screened,15.32923291,2014-05-31,2013-08-01
+713,"Long-Sleeve Logo Jersey, S",Clothing,C,Salable,Purchased,Valued,144.0,38.4923,5542.8912,369,10,208,Screened,3.07668586,2014-05-31,2013-08-01
+714,"Long-Sleeve Logo Jersey, M",Clothing,C,Salable,Purchased,Valued,180.0,38.4923,6928.614,1288,10,211,Screened,8.59137427,2014-05-31,2013-08-01
+715,"Long-Sleeve Logo Jersey, L",Clothing,C,Salable,Purchased,Valued,216.0,38.4923,8314.3368,2190,10,220,Screened,12.17333699,2014-05-31,2013-08-01
+716,"Long-Sleeve Logo Jersey, XL",Clothing,C,Salable,Purchased,Valued,252.0,38.4923,9700.0596,896,10,213,Screened,4.26900585,2014-05-31,2013-08-01
+717,"HL Road Frame - Red, 62",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,85,5,6,Sparse,,2014-05-31,2013-08-01
+718,"HL Road Frame - Red, 44",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,87,5,6,Sparse,,2014-05-31,2013-08-01
+719,"HL Road Frame - Red, 48",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+720,"HL Road Frame - Red, 52",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+721,"HL Road Frame - Red, 56",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+722,"LL Road Frame - Black, 58",Components,No inventory record,Salable,Manufactured,Missing record,,204.6251,,173,8,9,Sparse,,2014-05-31,2013-08-01
+723,"LL Road Frame - Black, 60",Components,No inventory record,Salable,Manufactured,Missing record,,204.6251,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+724,"LL Road Frame - Black, 62",Components,No inventory record,Salable,Manufactured,Missing record,,204.6251,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+725,"LL Road Frame - Red, 44",Components,No inventory record,Salable,Manufactured,Missing record,,187.1571,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+726,"LL Road Frame - Red, 48",Components,No inventory record,Salable,Manufactured,Missing record,,187.1571,,2,2,2,Sparse,,2014-05-31,2013-08-01
+727,"LL Road Frame - Red, 52",Components,No inventory record,Salable,Manufactured,Missing record,,187.1571,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+728,"LL Road Frame - Red, 58",Components,No inventory record,Salable,Manufactured,Missing record,,187.1571,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+729,"LL Road Frame - Red, 60",Components,No inventory record,Salable,Manufactured,Missing record,,187.1571,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+730,"LL Road Frame - Red, 62",Components,No inventory record,Salable,Manufactured,Missing record,,187.1571,,1,1,1,Sparse,,2014-05-31,2013-08-01
+731,"ML Road Frame - Red, 44",Components,No inventory record,Salable,Manufactured,Missing record,,352.1394,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+732,"ML Road Frame - Red, 48",Components,No inventory record,Salable,Manufactured,Missing record,,352.1394,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+733,"ML Road Frame - Red, 52",Components,No inventory record,Salable,Manufactured,Missing record,,352.1394,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+734,"ML Road Frame - Red, 58",Components,No inventory record,Salable,Manufactured,Missing record,,352.1394,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+735,"ML Road Frame - Red, 60",Components,No inventory record,Salable,Manufactured,Missing record,,352.1394,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+736,"LL Road Frame - Black, 44",Components,No inventory record,Salable,Manufactured,Missing record,,204.6251,,19,5,5,Sparse,,2014-05-31,2013-08-01
+737,"LL Road Frame - Black, 48",Components,No inventory record,Salable,Manufactured,Missing record,,204.6251,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+738,"LL Road Frame - Black, 52",Components,No inventory record,Salable,Manufactured,Missing record,,204.6251,,327,8,9,Sparse,,2014-05-31,2013-08-01
+739,"HL Mountain Frame - Silver, 42",Components,No inventory record,Salable,Manufactured,Missing record,,747.2002,,51,5,6,Sparse,,2014-05-31,2013-08-01
+740,"HL Mountain Frame - Silver, 44",Components,No inventory record,Salable,Manufactured,Missing record,,706.811,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+741,"HL Mountain Frame - Silver, 48",Components,No inventory record,Salable,Manufactured,Missing record,,706.811,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+742,"HL Mountain Frame - Silver, 46",Components,No inventory record,Salable,Manufactured,Missing record,,747.2002,,186,8,9,Sparse,,2014-05-31,2013-08-01
+743,"HL Mountain Frame - Black, 42",Components,No inventory record,Salable,Manufactured,Missing record,,739.041,,333,8,9,Sparse,,2014-05-31,2013-08-01
+744,"HL Mountain Frame - Black, 44",Components,No inventory record,Salable,Manufactured,Missing record,,699.0928,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+745,"HL Mountain Frame - Black, 48",Components,No inventory record,Salable,Manufactured,Missing record,,699.0928,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+746,"HL Mountain Frame - Black, 46",Components,No inventory record,Salable,Manufactured,Missing record,,739.041,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+747,"HL Mountain Frame - Black, 38",Components,A,Salable,Manufactured,Valued,834.0,739.041,616360.194,191,8,9,Sparse,0.27497081,2014-05-31,2013-08-01
+748,"HL Mountain Frame - Silver, 38",Components,A,Salable,Manufactured,Valued,738.0,747.2002,551433.7476,335,8,9,Sparse,0.54501409,2014-05-31,2013-08-01
+749,"Road-150 Red, 62",Bikes,A,Salable,Manufactured,Valued,133.0,2171.2942,288782.1286,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+750,"Road-150 Red, 44",Bikes,A,Salable,Manufactured,Valued,223.0,2171.2942,484198.6066,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+751,"Road-150 Red, 48",Bikes,A,Salable,Manufactured,Valued,140.0,2171.2942,303981.188,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+752,"Road-150 Red, 52",Bikes,A,Salable,Manufactured,Valued,128.0,2171.2942,277925.6576,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+753,"Road-150 Red, 56",Bikes,A,Salable,Manufactured,Valued,163.0,2171.2942,353920.9546,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+754,"Road-450 Red, 58",Bikes,A,Salable,Manufactured,Valued,148.0,884.7083,130936.8284,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+755,"Road-450 Red, 60",Bikes,A,Salable,Manufactured,Valued,137.0,884.7083,121205.0371,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+756,"Road-450 Red, 44",Bikes,A,Salable,Manufactured,Valued,129.0,884.7083,114127.3707,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+757,"Road-450 Red, 48",Bikes,A,Salable,Manufactured,Valued,134.0,884.7083,118550.9122,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+758,"Road-450 Red, 52",Bikes,A,Salable,Manufactured,Valued,165.0,884.7083,145976.8695,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+759,"Road-650 Red, 58",Bikes,B,Salable,Manufactured,Valued,163.0,486.7066,79333.1758,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+760,"Road-650 Red, 60",Bikes,A,Salable,Manufactured,Valued,185.0,486.7066,90040.721,8,3,3,Sparse,0.05192034,2014-05-31,2013-08-01
+761,"Road-650 Red, 62",Bikes,B,Salable,Manufactured,Valued,148.0,486.7066,72032.5768,5,3,3,Sparse,0.04056277,2014-05-31,2013-08-01
+762,"Road-650 Red, 44",Bikes,B,Salable,Manufactured,Valued,137.0,486.7066,66678.8042,8,3,3,Sparse,0.07011141,2014-05-31,2013-08-01
+763,"Road-650 Red, 48",Bikes,A,Salable,Manufactured,Valued,223.0,486.7066,108535.5718,2,2,2,Sparse,0.01076823,2014-05-31,2013-08-01
+764,"Road-650 Red, 52",Bikes,B,Salable,Manufactured,Valued,140.0,486.7066,68138.924,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+765,"Road-650 Black, 58",Bikes,B,Salable,Manufactured,Valued,134.0,486.7066,65218.6844,4,4,4,Sparse,0.03584053,2014-05-31,2013-08-01
+766,"Road-650 Black, 60",Bikes,B,Salable,Manufactured,Valued,165.0,486.7066,80306.589,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+767,"Road-650 Black, 62",Bikes,A,Salable,Manufactured,Valued,188.0,486.7066,91500.8408,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+768,"Road-650 Black, 44",Bikes,B,Salable,Manufactured,Valued,148.0,486.7066,72032.5768,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+769,"Road-650 Black, 48",Bikes,B,Salable,Manufactured,Valued,133.0,486.7066,64731.9778,1,1,1,Sparse,0.0090275,2014-05-31,2013-08-01
+770,"Road-650 Black, 52",Bikes,A,Salable,Manufactured,Valued,227.0,486.7066,110482.3982,4,2,2,Sparse,0.02115697,2014-05-31,2013-08-01
+771,"Mountain-100 Silver, 38",Bikes,A,Salable,Manufactured,Valued,149.0,1912.1544,284911.0056,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+772,"Mountain-100 Silver, 42",Bikes,A,Salable,Manufactured,Valued,153.0,1912.1544,292559.6232,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+773,"Mountain-100 Silver, 44",Bikes,A,Salable,Manufactured,Valued,158.0,1912.1544,302120.3952,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+774,"Mountain-100 Silver, 48",Bikes,A,Salable,Manufactured,Valued,164.0,1912.1544,313593.3216,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+775,"Mountain-100 Black, 38",Bikes,A,Salable,Manufactured,Valued,155.0,1898.0944,294204.632,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+776,"Mountain-100 Black, 42",Bikes,A,Salable,Manufactured,Valued,194.0,1898.0944,368230.3136,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+777,"Mountain-100 Black, 44",Bikes,A,Salable,Manufactured,Valued,149.0,1898.0944,282816.0656,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+778,"Mountain-100 Black, 48",Bikes,A,Salable,Manufactured,Valued,153.0,1898.0944,290408.4432,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+779,"Mountain-200 Silver, 38",Bikes,A,Salable,Manufactured,Valued,137.0,1265.6195,173389.8715,980,10,216,Screened,8.58864771,2014-05-31,2013-08-01
+780,"Mountain-200 Silver, 42",Bikes,A,Salable,Manufactured,Valued,223.0,1265.6195,282233.1485,870,10,208,Screened,4.68418102,2014-05-31,2013-08-01
+781,"Mountain-200 Silver, 46",Bikes,A,Salable,Manufactured,Valued,140.0,1265.6195,177186.73,867,10,211,Screened,7.43550282,2014-05-31,2013-08-01
+782,"Mountain-200 Black, 38",Bikes,A,Salable,Manufactured,Valued,188.0,1251.9813,235372.4844,1212,10,205,Screened,7.74041153,2014-05-31,2013-08-01
+783,"Mountain-200 Black, 42",Bikes,A,Salable,Manufactured,Valued,148.0,1251.9813,185293.2324,1083,10,212,Screened,8.78589527,2014-05-31,2013-08-01
+784,"Mountain-200 Black, 46",Bikes,A,Salable,Manufactured,Valued,137.0,1251.9813,171521.4381,890,10,203,Screened,7.79989435,2014-05-31,2013-08-01
+785,"Mountain-300 Black, 38",Bikes,A,Salable,Manufactured,Valued,137.0,598.4354,81985.6498,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+786,"Mountain-300 Black, 40",Bikes,A,Salable,Manufactured,Valued,223.0,598.4354,133451.0942,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+787,"Mountain-300 Black, 44",Bikes,A,Salable,Manufactured,Valued,140.0,598.4354,83780.956,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+788,"Mountain-300 Black, 48",Bikes,B,Salable,Manufactured,Valued,128.0,598.4354,76599.7312,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+789,"Road-250 Red, 44",Bikes,A,Salable,Manufactured,Valued,163.0,1518.7864,247562.1832,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+790,"Road-250 Red, 48",Bikes,A,Salable,Manufactured,Valued,185.0,1518.7864,280975.484,3,1,1,Sparse,0.01947013,2014-05-31,2013-08-01
+791,"Road-250 Red, 52",Bikes,A,Salable,Manufactured,Valued,148.0,1518.7864,224780.3872,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+792,"Road-250 Red, 58",Bikes,A,Salable,Manufactured,Valued,227.0,1554.9479,352973.1733,330,10,99,Screened,1.7454498,2014-05-31,2013-08-01
+793,"Road-250 Black, 44",Bikes,A,Salable,Manufactured,Valued,134.0,1554.9479,208363.0186,539,10,97,Screened,4.82951198,2014-05-31,2013-08-01
+794,"Road-250 Black, 48",Bikes,A,Salable,Manufactured,Valued,165.0,1554.9479,256566.4035,511,10,107,Screened,3.71840112,2014-05-31,2013-08-01
+795,"Road-250 Black, 52",Bikes,A,Salable,Manufactured,Valued,188.0,1554.9479,292330.2052,404,10,107,Screened,2.58013718,2014-05-31,2013-08-01
+796,"Road-250 Black, 58",Bikes,A,Salable,Manufactured,Valued,148.0,1554.9479,230132.2892,329,10,97,Screened,2.66903005,2014-05-31,2013-08-01
+797,"Road-550-W Yellow, 38",Bikes,A,Salable,Manufactured,Valued,148.0,713.0798,105535.8104,674,10,140,Screened,5.46786095,2014-05-31,2013-08-01
+798,"Road-550-W Yellow, 40",Bikes,A,Salable,Manufactured,Valued,133.0,713.0798,94839.6134,572,10,138,Screened,5.1637317,2014-05-31,2013-08-01
+799,"Road-550-W Yellow, 42",Bikes,A,Salable,Manufactured,Valued,227.0,713.0798,161869.1146,515,10,157,Screened,2.72395954,2014-05-31,2013-08-01
+800,"Road-550-W Yellow, 44",Bikes,A,Salable,Manufactured,Valued,129.0,713.0798,91987.2942,412,10,142,Screened,3.83465932,2014-05-31,2013-08-01
+801,"Road-550-W Yellow, 48",Bikes,A,Salable,Manufactured,Valued,134.0,713.0798,95552.6932,701,10,128,Screened,6.28105361,2014-05-31,2013-08-01
+802,LL Fork,Components,B,Salable,Manufactured,Valued,863.0,65.8097,56793.7711,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+803,ML Fork,Components,B,Salable,Manufactured,Valued,882.0,77.9176,68723.3232,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+804,HL Fork,Components,A,Salable,Manufactured,Valued,901.0,101.8936,91806.1336,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+805,LL Headset,Components,C,Salable,Manufactured,Valued,761.0,15.1848,11555.6328,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+806,ML Headset,Components,C,Salable,Manufactured,Valued,772.0,45.4168,35061.7696,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+807,HL Headset,Components,C,Salable,Manufactured,Valued,782.0,55.3801,43307.2382,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+808,LL Mountain Handlebars,Components,C,Salable,Manufactured,Valued,859.0,19.7758,16987.4122,251,8,9,Sparse,0.35083252,2014-05-31,2013-08-01
+809,ML Mountain Handlebars,Components,C,Salable,Manufactured,Valued,850.0,27.4925,23368.625,432,8,9,Sparse,0.61021672,2014-05-31,2013-08-01
+810,HL Mountain Handlebars,Components,B,Salable,Manufactured,Valued,840.0,53.3999,44855.916,124,5,6,Sparse,0.17723997,2014-05-31,2013-08-01
+811,LL Road Handlebars,Components,C,Salable,Manufactured,Valued,831.0,19.7758,16433.6898,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+812,ML Road Handlebars,Components,C,Salable,Manufactured,Valued,822.0,27.4925,22598.835,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+813,HL Road Handlebars,Components,B,Salable,Manufactured,Valued,811.0,53.3999,43307.3189,164,5,6,Sparse,0.24279642,2014-05-31,2013-08-01
+814,"ML Mountain Frame - Black, 38",Components,A,Salable,Manufactured,Valued,767.0,185.8193,142523.4031,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+815,LL Mountain Front Wheel,Components,C,Salable,Manufactured,Valued,722.0,26.9708,19472.9176,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+816,ML Mountain Front Wheel,Components,B,Salable,Manufactured,Valued,818.0,92.8071,75916.2078,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+817,HL Mountain Front Wheel,Components,A,Salable,Manufactured,Valued,831.0,133.2955,110768.5605,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+818,LL Road Front Wheel,Components,C,Salable,Manufactured,Valued,888.0,37.9909,33735.9192,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+819,ML Road Front Wheel,Components,A,Salable,Manufactured,Valued,793.0,110.2829,87454.3397,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+820,HL Road Front Wheel,Components,A,Salable,Manufactured,Valued,678.0,146.5466,99358.5948,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+821,Touring Front Wheel,Components,B,Salable,Manufactured,Valued,736.0,96.7964,71242.1504,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+822,"ML Road Frame-W - Yellow, 38",Components,A,Salable,Manufactured,Valued,796.0,360.9428,287310.4688,256,9,10,Sparse,0.38614123,2014-05-31,2013-08-01
+823,LL Mountain Rear Wheel,Components,C,Salable,Manufactured,Valued,681.0,38.9588,26530.9428,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+824,ML Mountain Rear Wheel,Components,A,Salable,Manufactured,Valued,812.0,104.7951,85093.6212,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+825,HL Mountain Rear Wheel,Components,A,Salable,Manufactured,Valued,783.0,145.2835,113756.9805,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+826,LL Road Rear Wheel,Components,C,Salable,Manufactured,Valued,799.0,49.9789,39933.1411,1,1,1,Sparse,0.0015027,2014-05-31,2013-08-01
+827,ML Road Rear Wheel,Components,A,Salable,Manufactured,Valued,837.0,122.2709,102340.7433,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+828,HL Road Rear Wheel,Components,A,Salable,Manufactured,Valued,716.0,158.5346,113510.7736,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+829,Touring Rear Wheel,Components,B,Salable,Manufactured,Valued,741.0,108.7844,80609.2404,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+830,"ML Mountain Frame - Black, 40",Components,No inventory record,Salable,Manufactured,Missing record,,185.8193,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+831,"ML Mountain Frame - Black, 44",Components,No inventory record,Salable,Manufactured,Missing record,,185.8193,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+832,"ML Mountain Frame - Black, 48",Components,No inventory record,Salable,Manufactured,Missing record,,185.8193,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+833,"ML Road Frame-W - Yellow, 40",Components,No inventory record,Salable,Manufactured,Missing record,,360.9428,,8,3,3,Sparse,,2014-05-31,2013-08-01
+834,"ML Road Frame-W - Yellow, 42",Components,No inventory record,Salable,Manufactured,Missing record,,360.9428,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+835,"ML Road Frame-W - Yellow, 44",Components,No inventory record,Salable,Manufactured,Missing record,,360.9428,,362,10,11,Sparse,,2014-05-31,2013-08-01
+836,"ML Road Frame-W - Yellow, 48",Components,No inventory record,Salable,Manufactured,Missing record,,360.9428,,252,9,10,Sparse,,2014-05-31,2013-08-01
+837,"HL Road Frame - Black, 62",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+838,"HL Road Frame - Black, 44",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,89,5,6,Sparse,,2014-05-31,2013-08-01
+839,"HL Road Frame - Black, 48",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+840,"HL Road Frame - Black, 52",Components,No inventory record,Salable,Manufactured,Missing record,,868.6342,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+841,"Men's Sports Shorts, S",Clothing,C,Salable,Purchased,Valued,288.0,24.7459,7126.8192,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+842,"Touring-Panniers, Large",Accessories,C,Salable,Purchased,Valued,72.0,51.5625,3712.5,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+843,Cable Lock,Accessories,C,Salable,Purchased,Valued,252.0,10.3125,2598.75,1,1,1,Sparse,0.00476452,2014-05-31,2013-08-01
+844,Minipump,Accessories,C,Salable,Purchased,Valued,288.0,8.2459,2374.8192,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+845,Mountain Pump,Accessories,C,Salable,Purchased,Valued,324.0,10.3084,3339.9216,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+846,Taillights - Battery-Powered,Accessories,C,Salable,Purchased,Valued,144.0,5.7709,831.0096,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+847,Headlights - Dual-Beam,Accessories,C,Salable,Purchased,Valued,180.0,14.4334,2598.012,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+848,Headlights - Weatherproof,Accessories,C,Salable,Purchased,Valued,216.0,18.5584,4008.6144,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+849,"Men's Sports Shorts, M",Clothing,C,Salable,Purchased,Valued,108.0,24.7459,2672.5572,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+850,"Men's Sports Shorts, L",Clothing,C,Salable,Purchased,Valued,144.0,24.7459,3563.4096,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+851,"Men's Sports Shorts, XL",Clothing,C,Salable,Purchased,Valued,180.0,24.7459,4454.262,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+852,"Women's Tights, S",Clothing,C,Salable,Purchased,Valued,324.0,30.9334,10022.4216,6,2,2,Sparse,0.02223441,2014-05-31,2013-08-01
+853,"Women's Tights, M",Clothing,Zero stock,Salable,Purchased,Zero stock,0.0,30.9334,0.0,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+854,"Women's Tights, L",Clothing,C,Salable,Purchased,Valued,36.0,30.9334,1113.6024,5,2,2,Sparse,0.16675804,2014-05-31,2013-08-01
+855,"Men's Bib-Shorts, S",Clothing,C,Salable,Purchased,Valued,72.0,37.1209,2672.7048,2,1,1,Sparse,0.03335161,2014-05-31,2013-08-01
+856,"Men's Bib-Shorts, M",Clothing,C,Salable,Purchased,Valued,108.0,37.1209,4009.0572,6,2,2,Sparse,0.06670322,2014-05-31,2013-08-01
+857,"Men's Bib-Shorts, L",Clothing,C,Salable,Purchased,Valued,144.0,37.1209,5345.4096,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+858,"Half-Finger Gloves, S",Clothing,C,Salable,Purchased,Valued,324.0,9.1593,2967.6132,1103,10,224,Screened,4.08742487,2014-05-31,2013-08-01
+859,"Half-Finger Gloves, M",Clothing,Zero stock,Salable,Purchased,Zero stock,0.0,9.1593,0.0,1591,10,235,Screened,,2014-05-31,2013-08-01
+860,"Half-Finger Gloves, L",Clothing,C,Salable,Purchased,Valued,36.0,9.1593,329.7348,709,10,218,Screened,23.6462902,2014-05-31,2013-08-01
+861,"Full-Finger Gloves, S",Clothing,C,Salable,Purchased,Valued,72.0,15.6709,1128.3048,5,3,3,Sparse,0.08337902,2014-05-31,2013-08-01
+862,"Full-Finger Gloves, M",Clothing,C,Salable,Purchased,Valued,108.0,15.6709,1692.4572,5,3,3,Sparse,0.05558601,2014-05-31,2013-08-01
+863,"Full-Finger Gloves, L",Clothing,C,Salable,Purchased,Valued,144.0,15.6709,2256.6096,13,3,3,Sparse,0.10839273,2014-05-31,2013-08-01
+864,"Classic Vest, S",Clothing,C,Salable,Purchased,Valued,180.0,23.749,4274.82,2927,10,126,Screened,19.52403143,2014-05-31,2013-08-01
+865,"Classic Vest, M",Clothing,C,Salable,Purchased,Valued,216.0,23.749,5129.784,1462,10,130,Screened,8.12667519,2014-05-31,2013-08-01
+866,"Classic Vest, L",Clothing,C,Salable,Purchased,Valued,252.0,23.749,5984.748,175,10,134,Screened,0.8337902,2014-05-31,2013-08-01
+867,"Women's Mountain Shorts, S",Clothing,C,Salable,Purchased,Valued,216.0,26.1763,5654.0808,2293,10,183,Screened,12.74587293,2014-05-31,2013-08-01
+868,"Women's Mountain Shorts, M",Clothing,C,Salable,Purchased,Valued,252.0,26.1763,6596.4276,833,10,188,Screened,3.96884137,2014-05-31,2013-08-01
+869,"Women's Mountain Shorts, L",Clothing,C,Salable,Purchased,Valued,288.0,26.1763,7538.7744,2254,10,202,Screened,9.39681561,2014-05-31,2013-08-01
+870,Water Bottle - 30 oz.,Accessories,C,Salable,Purchased,Valued,252.0,1.8663,470.3076,5355,10,304,Screened,25.51398026,2014-05-31,2013-08-01
+871,Mountain Bottle Cage,Accessories,C,Salable,Purchased,Valued,288.0,3.7363,1076.0544,1751,10,304,Screened,7.29983324,2014-05-31,2013-08-01
+872,Road Bottle Cage,Accessories,C,Salable,Purchased,Valued,324.0,3.3623,1089.3852,1519,10,300,Screened,5.62901032,2014-05-31,2013-08-01
+873,Patch Kit/8 Patches,Accessories,C,Salable,Purchased,Valued,180.0,0.8565,154.17,3110,10,304,Screened,20.74470029,2014-05-31,2013-08-01
+874,"Racing Socks, M",Clothing,C,Salable,Purchased,Valued,252.0,3.3623,847.2996,1075,10,188,Screened,5.12185411,2014-05-31,2013-08-01
+875,"Racing Socks, L",Clothing,C,Salable,Purchased,Valued,288.0,3.3623,968.3424,1714,10,165,Screened,7.14558205,2014-05-31,2013-08-01
+876,Hitch Rack - 4-Bike,Accessories,Zero stock,Salable,Purchased,Zero stock,0.0,44.88,0.0,2131,10,183,Screened,,2014-05-31,2013-08-01
+877,Bike Wash - Dissolver,Accessories,C,Salable,Purchased,Valued,36.0,2.9733,107.0388,2347,10,282,Screened,78.27622442,2014-05-31,2013-08-01
+878,Fender Set - Mountain,Accessories,C,Salable,Purchased,Valued,108.0,8.2205,887.814,1813,10,301,Screened,20.15548855,2014-05-31,2013-08-01
+879,All-Purpose Bike Stand,Accessories,C,Salable,Purchased,Valued,144.0,59.466,8563.104,213,10,163,Screened,1.77597314,2014-05-31,2013-08-01
+880,Hydration Pack - 70 oz.,Accessories,C,Salable,Purchased,Valued,108.0,20.5663,2221.1604,1911,10,268,Screened,21.24497442,2014-05-31,2013-08-01
+881,"Short-Sleeve Classic Jersey, S",Clothing,C,Salable,Purchased,Valued,324.0,41.5723,13469.4252,1279,10,213,Screened,4.7396341,2014-05-31,2013-08-01
+882,"Short-Sleeve Classic Jersey, M",Clothing,Zero stock,Salable,Purchased,Zero stock,0.0,41.5723,0.0,342,10,207,Screened,,2014-05-31,2013-08-01
+883,"Short-Sleeve Classic Jersey, L",Clothing,C,Salable,Purchased,Valued,36.0,41.5723,1496.6028,1953,10,198,Screened,65.13569079,2014-05-31,2013-08-01
+884,"Short-Sleeve Classic Jersey, XL",Clothing,C,Salable,Purchased,Valued,72.0,41.5723,2993.2056,2627,10,207,Screened,43.80733735,2014-05-31,2013-08-01
+885,"HL Touring Frame - Yellow, 60",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,240,8,9,Sparse,,2014-05-31,2013-08-01
+886,"LL Touring Frame - Yellow, 62",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,205,8,9,Sparse,,2014-05-31,2013-08-01
+887,"HL Touring Frame - Yellow, 46",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,39,4,5,Sparse,,2014-05-31,2013-08-01
+888,"HL Touring Frame - Yellow, 50",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,35,5,5,Sparse,,2014-05-31,2013-08-01
+889,"HL Touring Frame - Yellow, 54",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,337,8,9,Sparse,,2014-05-31,2013-08-01
+890,"HL Touring Frame - Blue, 46",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,66,5,6,Sparse,,2014-05-31,2013-08-01
+891,"HL Touring Frame - Blue, 50",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,74,5,6,Sparse,,2014-05-31,2013-08-01
+892,"HL Touring Frame - Blue, 54",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,337,8,9,Sparse,,2014-05-31,2013-08-01
+893,"HL Touring Frame - Blue, 60",Components,No inventory record,Salable,Manufactured,Missing record,,601.7437,,226,8,9,Sparse,,2014-05-31,2013-08-01
+894,Rear Derailleur,Components,B,Salable,Manufactured,Valued,847.0,53.9282,45677.1854,227,5,6,Sparse,0.32178199,2014-05-31,2013-08-01
+895,"LL Touring Frame - Blue, 50",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,173,8,9,Sparse,,2014-05-31,2013-08-01
+896,"LL Touring Frame - Blue, 54",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,136,8,9,Sparse,,2014-05-31,2013-08-01
+897,"LL Touring Frame - Blue, 58",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+898,"LL Touring Frame - Blue, 62",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+899,"LL Touring Frame - Yellow, 44",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,153,8,9,Sparse,,2014-05-31,2013-08-01
+900,"LL Touring Frame - Yellow, 50",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,147,8,9,Sparse,,2014-05-31,2013-08-01
+901,"LL Touring Frame - Yellow, 54",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+902,"LL Touring Frame - Yellow, 58",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+903,"LL Touring Frame - Blue, 44",Components,No inventory record,Salable,Manufactured,Missing record,,199.8519,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+904,"ML Mountain Frame-W - Silver, 40",Components,No inventory record,Salable,Manufactured,Missing record,,199.3757,,573,8,9,Sparse,,2014-05-31,2013-08-01
+905,"ML Mountain Frame-W - Silver, 42",Components,No inventory record,Salable,Manufactured,Missing record,,199.3757,,403,8,9,Sparse,,2014-05-31,2013-08-01
+906,"ML Mountain Frame-W - Silver, 46",Components,No inventory record,Salable,Manufactured,Missing record,,199.3757,,62,5,6,Sparse,,2014-05-31,2013-08-01
+907,Rear Brakes,Components,C,Salable,Purchased,Valued,723.0,47.286,34187.778,121,5,6,Sparse,0.20093998,2014-05-31,2013-08-01
+908,LL Mountain Seat/Saddle,Components,C,Salable,Purchased,Valued,809.0,12.0413,9741.4117,212,5,6,Sparse,0.3146347,2014-05-31,2013-08-01
+909,ML Mountain Seat/Saddle,Components,C,Salable,Purchased,Valued,422.0,17.3782,7333.6004,326,8,9,Sparse,0.92752245,2014-05-31,2013-08-01
+910,HL Mountain Seat/Saddle,Components,C,Salable,Purchased,Valued,355.0,23.3722,8297.131,323,8,9,Sparse,1.09242958,2014-05-31,2013-08-01
+911,LL Road Seat/Saddle,Components,C,Salable,Purchased,Valued,906.0,12.0413,10909.4178,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+912,ML Road Seat/Saddle,Components,C,Salable,Purchased,Valued,901.0,17.3782,15657.7582,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+913,HL Road Seat/Saddle,Components,C,Salable,Purchased,Valued,467.0,23.3722,10914.8174,18,2,3,Sparse,0.04627803,2014-05-31,2013-08-01
+914,LL Touring Seat/Saddle,Components,C,Salable,Purchased,Valued,801.0,12.0413,9645.0813,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+915,ML Touring Seat/Saddle,Components,C,Salable,Purchased,Valued,402.0,17.3782,6986.0364,36,5,5,Sparse,0.1075216,2014-05-31,2013-08-01
+916,HL Touring Seat/Saddle,Components,C,Salable,Purchased,Valued,989.0,23.3722,23115.1058,261,8,9,Sparse,0.31685714,2014-05-31,2013-08-01
+917,"LL Mountain Frame - Silver, 42",Components,No inventory record,Salable,Manufactured,Missing record,,144.5938,,404,8,9,Sparse,,2014-05-31,2013-08-01
+918,"LL Mountain Frame - Silver, 44",Components,No inventory record,Salable,Manufactured,Missing record,,144.5938,,236,5,6,Sparse,,2014-05-31,2013-08-01
+919,"LL Mountain Frame - Silver, 48",Components,No inventory record,Salable,Manufactured,Missing record,,144.5938,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+920,"LL Mountain Frame - Silver, 52",Components,No inventory record,Salable,Manufactured,Missing record,,144.5938,,253,8,9,Sparse,,2014-05-31,2013-08-01
+921,Mountain Tire Tube,Accessories,C,Salable,Purchased,Valued,529.0,1.8663,987.2727,2627,10,304,Screened,5.96243533,2014-05-31,2013-08-01
+922,Road Tire Tube,Accessories,C,Salable,Purchased,Valued,505.0,1.4923,753.6115,1993,10,304,Screened,4.73843799,2014-05-31,2013-08-01
+923,Touring Tire Tube,Accessories,C,Salable,Purchased,Valued,502.0,1.8663,936.8826,1289,10,301,Screened,3.0829642,2014-05-31,2013-08-01
+924,"LL Mountain Frame - Black, 42",Components,No inventory record,Salable,Manufactured,Missing record,,136.785,,251,8,9,Sparse,,2014-05-31,2013-08-01
+925,"LL Mountain Frame - Black, 44",Components,No inventory record,Salable,Manufactured,Missing record,,136.785,,403,8,9,Sparse,,2014-05-31,2013-08-01
+926,"LL Mountain Frame - Black, 48",Components,No inventory record,Salable,Manufactured,Missing record,,136.785,,251,5,6,Sparse,,2014-05-31,2013-08-01
+927,"LL Mountain Frame - Black, 52",Components,No inventory record,Salable,Manufactured,Missing record,,136.785,,0,0,0,No recorded sales,,2014-05-31,2013-08-01
+928,LL Mountain Tire,Accessories,C,Salable,Purchased,Valued,609.0,9.3463,5691.8967,722,10,280,Screened,1.42344007,2014-05-31,2013-08-01
+929,ML Mountain Tire,Accessories,C,Salable,Purchased,Valued,669.0,11.2163,7503.7047,989,10,289,Screened,1.77496361,2014-05-31,2013-08-01
+930,HL Mountain Tire,Accessories,C,Salable,Purchased,Valued,499.0,13.09,6531.91,1200,10,299,Screened,2.88735365,2014-05-31,2013-08-01
+931,LL Road Tire,Accessories,C,Salable,Purchased,Valued,488.0,8.0373,3922.2024,887,10,286,Screened,2.18234335,2014-05-31,2013-08-01
+932,ML Road Tire,Accessories,C,Salable,Purchased,Valued,574.0,9.3463,5364.7762,804,10,280,Screened,1.68175775,2014-05-31,2013-08-01
+933,HL Road Tire,Accessories,C,Salable,Purchased,Valued,527.0,12.1924,6425.3948,695,10,270,Screened,1.58341032,2014-05-31,2013-08-01
+934,Touring Tire,Accessories,C,Salable,Purchased,Valued,482.0,10.8423,5225.9886,805,10,280,Screened,2.00524814,2014-05-31,2013-08-01
+935,LL Mountain Pedal,Components,C,Salable,Purchased,Valued,512.0,17.9776,9204.5312,258,5,6,Sparse,0.60501902,2014-05-31,2013-08-01
+936,ML Mountain Pedal,Components,C,Salable,Purchased,Valued,507.0,27.568,13976.976,211,5,6,Sparse,0.49968208,2014-05-31,2013-08-01
+937,HL Mountain Pedal,Components,C,Salable,Purchased,Valued,503.0,35.9596,18087.6788,515,8,9,Sparse,1.22930182,2014-05-31,2013-08-01
+938,LL Road Pedal,Components,C,Salable,Purchased,Valued,498.0,17.9776,8952.8448,571,8,9,Sparse,1.37665795,2014-05-31,2013-08-01
+939,ML Road Pedal,Components,C,Salable,Purchased,Valued,494.0,27.568,13618.592,435,8,9,Sparse,1.05725948,2014-05-31,2013-08-01
+940,HL Road Pedal,Components,C,Salable,Purchased,Valued,906.0,35.9596,32579.3976,450,8,9,Sparse,0.59635326,2014-05-31,2013-08-01
+941,Touring Pedal,Components,C,Salable,Purchased,Valued,885.0,35.9596,31824.246,47,5,5,Sparse,0.06376375,2014-05-31,2013-08-01
+942,"ML Mountain Frame-W - Silver, 38",Components,A,Salable,Manufactured,Valued,826.0,199.3757,164684.3282,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+943,"LL Mountain Frame - Black, 40",Components,A,Salable,Manufactured,Valued,719.0,136.785,98348.415,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+944,"LL Mountain Frame - Silver, 40",Components,A,Salable,Manufactured,Valued,682.0,144.5938,98612.9716,270,8,9,Sparse,0.47533377,2014-05-31,2013-08-01
+945,Front Derailleur,Components,C,Salable,Manufactured,Valued,853.0,40.6216,34650.2248,517,8,9,Sparse,0.72771411,2014-05-31,2013-08-01
+946,LL Touring Handlebars,Components,C,Salable,Manufactured,Valued,802.0,20.464,16412.128,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+947,HL Touring Handlebars,Components,C,Salable,Manufactured,Valued,792.0,40.6571,32200.4232,116,5,6,Sparse,0.17585393,2014-05-31,2013-08-01
+948,Front Brakes,Components,C,Salable,Purchased,Valued,767.0,47.286,36268.362,496,8,9,Sparse,0.77643587,2014-05-31,2013-08-01
+949,LL Crankset,Components,B,Salable,Manufactured,Valued,885.0,77.9176,68957.076,299,8,9,Sparse,0.405646,2014-05-31,2013-08-01
+950,ML Crankset,Components,A,Salable,Manufactured,Valued,905.0,113.8816,103062.848,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+951,HL Crankset,Components,A,Salable,Manufactured,Valued,923.0,179.8156,165969.7988,380,8,9,Sparse,0.49431203,2014-05-31,2013-08-01
+952,Chain,Components,C,Salable,Purchased,Valued,589.0,8.9866,5293.1074,487,8,9,Sparse,0.99273412,2014-05-31,2013-08-01
+953,"Touring-2000 Blue, 60",Bikes,A,Salable,Manufactured,Valued,165.0,755.1508,124599.882,591,10,71,Screened,4.30053828,2014-05-31,2013-08-01
+954,"Touring-1000 Yellow, 46",Bikes,A,Salable,Manufactured,Valued,148.0,1481.9379,219326.8092,747,10,128,Screened,6.06007735,2014-05-31,2013-08-01
+955,"Touring-1000 Yellow, 50",Bikes,A,Salable,Manufactured,Valued,137.0,1481.9379,203025.4923,500,10,123,Screened,4.38196312,2014-05-31,2013-08-01
+956,"Touring-1000 Yellow, 54",Bikes,A,Salable,Manufactured,Valued,75.0,1481.9379,111145.3425,313,10,122,Screened,5.01074561,2014-05-31,2013-08-01
+957,"Touring-1000 Yellow, 60",Bikes,A,Salable,Manufactured,Valued,151.0,1481.9379,223772.6229,807,10,117,Screened,6.41676107,2014-05-31,2013-08-01
+958,"Touring-3000 Blue, 54",Bikes,B,Salable,Manufactured,Valued,163.0,461.4448,75215.5024,482,10,53,Screened,3.55041169,2014-05-31,2013-08-01
+959,"Touring-3000 Blue, 58",Bikes,A,Salable,Manufactured,Valued,204.0,461.4448,94134.7392,349,10,57,Screened,2.05406669,2014-05-31,2013-08-01
+960,"Touring-3000 Blue, 62",Bikes,B,Salable,Manufactured,Valued,159.0,461.4448,73369.7232,224,10,63,Screened,1.69149288,2014-05-31,2013-08-01
+961,"Touring-3000 Yellow, 44",Bikes,B,Salable,Manufactured,Valued,168.0,461.4448,77522.7264,613,10,54,Screened,4.38097196,2014-05-31,2013-08-01
+962,"Touring-3000 Yellow, 50",Bikes,B,Salable,Manufactured,Valued,174.0,461.4448,80291.3952,489,10,57,Screened,3.3742627,2014-05-31,2013-08-01
+963,"Touring-3000 Yellow, 54",Bikes,B,Salable,Manufactured,Valued,162.0,461.4448,74754.0576,331,10,50,Screened,2.45319607,2014-05-31,2013-08-01
+964,"Touring-3000 Yellow, 58",Bikes,A,Salable,Manufactured,Valued,197.0,461.4448,90904.6256,202,10,42,Screened,1.23113145,2014-05-31,2013-08-01
+965,"Touring-3000 Yellow, 62",Bikes,B,Salable,Manufactured,Valued,163.0,461.4448,75215.5024,602,10,50,Screened,4.43433161,2014-05-31,2013-08-01
+966,"Touring-1000 Blue, 46",Bikes,A,Salable,Manufactured,Valued,185.0,1481.9379,274158.5115,750,10,124,Screened,4.86753201,2014-05-31,2013-08-01
+967,"Touring-1000 Blue, 50",Bikes,A,Salable,Manufactured,Valued,148.0,1481.9379,219326.8092,499,10,129,Screened,4.04816412,2014-05-31,2013-08-01
+968,"Touring-1000 Blue, 54",Bikes,A,Salable,Manufactured,Valued,133.0,1481.9379,197097.7407,305,10,113,Screened,2.75338841,2014-05-31,2013-08-01
+969,"Touring-1000 Blue, 60",Bikes,A,Salable,Manufactured,Valued,129.0,1481.9379,191169.9891,815,10,119,Screened,7.58555182,2014-05-31,2013-08-01
+970,"Touring-2000 Blue, 46",Bikes,A,Salable,Manufactured,Valued,133.0,755.1508,100435.0564,389,10,78,Screened,3.51169865,2014-05-31,2013-08-01
+971,"Touring-2000 Blue, 50",Bikes,A,Salable,Manufactured,Valued,227.0,755.1508,171419.2316,256,10,87,Screened,1.35404591,2014-05-31,2013-08-01
+972,"Touring-2000 Blue, 54",Bikes,A,Salable,Manufactured,Valued,129.0,755.1508,97414.4532,723,10,77,Screened,6.72926867,2014-05-31,2013-08-01
+973,"Road-350-W Yellow, 40",Bikes,A,Salable,Manufactured,Valued,185.0,1082.51,200264.35,1097,10,162,Screened,7.11957681,2014-05-31,2013-08-01
+974,"Road-350-W Yellow, 42",Bikes,A,Salable,Manufactured,Valued,148.0,1082.51,160211.48,725,10,151,Screened,5.88160117,2014-05-31,2013-08-01
+975,"Road-350-W Yellow, 44",Bikes,A,Salable,Manufactured,Valued,133.0,1082.51,143973.83,424,10,149,Screened,3.82766126,2014-05-31,2013-08-01
+976,"Road-350-W Yellow, 48",Bikes,A,Salable,Manufactured,Valued,227.0,1082.51,245729.77,1198,10,157,Screened,6.33651171,2014-05-31,2013-08-01
+977,"Road-750 Black, 58",Bikes,B,Salable,Manufactured,Valued,153.0,343.6496,52578.3888,686,10,189,Screened,5.38334193,2014-05-31,2013-08-01
+978,"Touring-3000 Blue, 44",Bikes,B,Salable,Manufactured,Valued,163.0,461.4448,75215.5024,209,10,51,Screened,1.53949387,2014-05-31,2013-08-01
+979,"Touring-3000 Blue, 50",Bikes,B,Salable,Manufactured,Valued,164.0,461.4448,75676.9472,596,10,42,Screened,4.3633665,2014-05-31,2013-08-01
+980,"Mountain-400-W Silver, 38",Bikes,B,Salable,Manufactured,Valued,150.0,419.7784,62966.76,338,10,119,Screened,2.70548246,2014-05-31,2013-08-01
+981,"Mountain-400-W Silver, 40",Bikes,B,Salable,Manufactured,Valued,153.0,419.7784,64226.0952,454,10,102,Screened,3.5627365,2014-05-31,2013-08-01
+982,"Mountain-400-W Silver, 42",Bikes,B,Salable,Manufactured,Valued,154.0,419.7784,64645.8736,312,10,112,Screened,2.43250171,2014-05-31,2013-08-01
+983,"Mountain-400-W Silver, 46",Bikes,B,Salable,Manufactured,Valued,164.0,419.7784,68843.6576,321,10,107,Screened,2.3500682,2014-05-31,2013-08-01
+984,"Mountain-500 Silver, 40",Bikes,B,Salable,Manufactured,Valued,154.0,308.2179,47465.5566,298,10,42,Screened,2.32335099,2014-05-31,2013-08-01
+985,"Mountain-500 Silver, 42",Bikes,B,Salable,Manufactured,Valued,164.0,308.2179,50547.7356,326,10,48,Screened,2.38667362,2014-05-31,2013-08-01
+986,"Mountain-500 Silver, 44",Bikes,B,Salable,Manufactured,Valued,153.0,308.2179,47157.3387,258,10,43,Screened,2.0246388,2014-05-31,2013-08-01
+987,"Mountain-500 Silver, 48",Bikes,B,Salable,Manufactured,Valued,155.0,308.2179,47773.7745,325,10,48,Screened,2.51750849,2014-05-31,2013-08-01
+988,"Mountain-500 Silver, 52",Bikes,B,Salable,Manufactured,Valued,194.0,308.2179,59794.2726,364,10,48,Screened,2.25278079,2014-05-31,2013-08-01
+989,"Mountain-500 Black, 40",Bikes,B,Salable,Manufactured,Valued,150.0,294.5797,44186.955,218,10,49,Screened,1.74495614,2014-05-31,2013-08-01
+990,"Mountain-500 Black, 42",Bikes,B,Salable,Manufactured,Valued,153.0,294.5797,45070.6941,261,10,49,Screened,2.04818111,2014-05-31,2013-08-01
+991,"Mountain-500 Black, 44",Bikes,B,Salable,Manufactured,Valued,154.0,294.5797,45365.2738,225,10,49,Screened,1.75420796,2014-05-31,2013-08-01
+992,"Mountain-500 Black, 48",Bikes,B,Salable,Manufactured,Valued,164.0,294.5797,48311.0708,320,10,60,Screened,2.34274711,2014-05-31,2013-08-01
+993,"Mountain-500 Black, 52",Bikes,B,Salable,Manufactured,Valued,153.0,294.5797,45070.6941,212,10,45,Screened,1.66365669,2014-05-31,2013-08-01
+994,LL Bottom Bracket,Components,C,Salable,Manufactured,Valued,814.0,23.9716,19512.8824,251,5,6,Sparse,0.37022743,2014-05-31,2013-08-01
+995,ML Bottom Bracket,Components,C,Salable,Manufactured,Valued,816.0,44.9506,36679.6896,0,0,0,No recorded sales,0.0,2014-05-31,2013-08-01
+996,HL Bottom Bracket,Components,B,Salable,Manufactured,Valued,970.0,53.9416,52323.352,360,8,9,Sparse,0.44560499,2014-05-31,2013-08-01
+997,"Road-750 Black, 44",Bikes,B,Salable,Manufactured,Valued,153.0,343.6496,52578.3888,547,10,206,Screened,4.29254816,2014-05-31,2013-08-01
+998,"Road-750 Black, 48",Bikes,B,Salable,Manufactured,Valued,155.0,343.6496,53265.688,1170,10,199,Screened,9.06303056,2014-05-31,2013-08-01
+999,"Road-750 Black, 52",Bikes,B,Salable,Manufactured,Valued,194.0,343.6496,66668.0224,1019,10,200,Screened,6.30654843,2014-05-31,2013-08-01

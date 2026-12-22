@@ -1,0 +1,505 @@
+﻿product_id,product_name,stock_status,sales_pattern,first_sale_month,last_sale_month,last_sale_date,precision,days_min,days_max,recency_band,boundary_uncertain,sale_months_37m,positive_days,positive_months,total_recorded_sales,recent_context,last_purchase_month,last_work_order_month,lifecycle
+1,Adjustable Race,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+2,Bearing Ball,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+3,BB Ball Bearing,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+4,Headset Ball Bearings,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+316,Blade,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+317,LL Crankarm,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+318,ML Crankarm,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+319,HL Crankarm,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+320,Chainring Bolts,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+321,Chainring Nut,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+322,Chainring,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+323,Crown Race,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+324,Chain Stays,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+325,Decal 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+326,Decal 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+327,Down Tube,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+328,Mountain End Caps,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+329,Road End Caps,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+330,Touring End Caps,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+331,Fork End,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+332,Freewheel,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+341,Flat Washer 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+342,Flat Washer 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+343,Flat Washer 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+344,Flat Washer 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+345,Flat Washer 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+346,Flat Washer 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+347,Flat Washer 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+348,Flat Washer 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+349,Flat Washer 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+350,Fork Crown,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+351,Front Derailleur Cage,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+352,Front Derailleur Linkage,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+355,Guide Pulley,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+356,LL Grip Tape,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+357,ML Grip Tape,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+358,HL Grip Tape,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+359,Thin-Jam Hex Nut 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+360,Thin-Jam Hex Nut 10,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+361,Thin-Jam Hex Nut 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+362,Thin-Jam Hex Nut 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+363,Thin-Jam Hex Nut 15,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+364,Thin-Jam Hex Nut 16,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+365,Thin-Jam Hex Nut 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+366,Thin-Jam Hex Nut 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+367,Thin-Jam Hex Nut 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+368,Thin-Jam Hex Nut 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+369,Thin-Jam Hex Nut 13,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+370,Thin-Jam Hex Nut 14,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+371,Thin-Jam Hex Nut 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+372,Thin-Jam Hex Nut 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+373,Thin-Jam Hex Nut 12,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+374,Thin-Jam Hex Nut 11,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+375,Hex Nut 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+376,Hex Nut 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+377,Hex Nut 16,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+378,Hex Nut 17,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+379,Hex Nut 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+380,Hex Nut 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+381,Hex Nut 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+382,Hex Nut 22,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+383,Hex Nut 23,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+384,Hex Nut 12,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+385,Hex Nut 13,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+386,Hex Nut 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+387,Hex Nut 10,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+388,Hex Nut 11,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+389,Hex Nut 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+390,Hex Nut 20,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+391,Hex Nut 21,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+392,Hex Nut 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+393,Hex Nut 14,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+394,Hex Nut 15,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+395,Hex Nut 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+396,Hex Nut 18,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+397,Hex Nut 19,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+398,Handlebar Tube,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+399,Head Tube,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+400,LL Hub,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+401,HL Hub,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+402,Keyed Washer,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+403,External Lock Washer 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+404,External Lock Washer 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+405,External Lock Washer 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+406,External Lock Washer 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+407,External Lock Washer 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+408,External Lock Washer 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+409,External Lock Washer 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+410,External Lock Washer 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+411,External Lock Washer 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+412,Internal Lock Washer 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+413,Internal Lock Washer 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+414,Internal Lock Washer 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+415,Internal Lock Washer 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+416,Internal Lock Washer 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+417,Internal Lock Washer 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+418,Internal Lock Washer 10,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+419,Internal Lock Washer 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+420,Internal Lock Washer 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+421,Internal Lock Washer 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+422,Thin-Jam Lock Nut 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+423,Thin-Jam Lock Nut 10,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+424,Thin-Jam Lock Nut 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+425,Thin-Jam Lock Nut 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+426,Thin-Jam Lock Nut 15,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+427,Thin-Jam Lock Nut 16,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+428,Thin-Jam Lock Nut 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+429,Thin-Jam Lock Nut 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+430,Thin-Jam Lock Nut 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+431,Thin-Jam Lock Nut 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+432,Thin-Jam Lock Nut 13,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+433,Thin-Jam Lock Nut 14,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+434,Thin-Jam Lock Nut 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+435,Thin-Jam Lock Nut 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+436,Thin-Jam Lock Nut 12,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+437,Thin-Jam Lock Nut 11,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+438,Lock Nut 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+439,Lock Nut 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+440,Lock Nut 16,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+441,Lock Nut 17,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+442,Lock Nut 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+443,Lock Nut 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+444,Lock Nut 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+445,Lock Nut 22,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+446,Lock Nut 23,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+447,Lock Nut 12,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+448,Lock Nut 13,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+449,Lock Nut 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+450,Lock Nut 10,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+451,Lock Nut 11,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+452,Lock Nut 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+453,Lock Nut 20,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+454,Lock Nut 21,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+455,Lock Nut 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+456,Lock Nut 14,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+457,Lock Nut 15,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+458,Lock Nut 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+459,Lock Nut 19,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+460,Lock Nut 18,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+461,Lock Ring,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+462,Lower Head Race,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+463,Lock Washer 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+464,Lock Washer 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+465,Lock Washer 10,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+466,Lock Washer 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+467,Lock Washer 13,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+468,Lock Washer 8,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+469,Lock Washer 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+470,Lock Washer 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+471,Lock Washer 12,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+472,Lock Washer 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+473,Lock Washer 9,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+474,Lock Washer 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+475,Lock Washer 11,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+476,Metal Angle,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+477,Metal Bar 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+478,Metal Bar 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+479,Metal Plate 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+480,Metal Plate 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+481,Metal Plate 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+482,Metal Sheet 2,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+483,Metal Sheet 3,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+484,Metal Sheet 7,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+485,Metal Sheet 4,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+486,Metal Sheet 5,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+487,Metal Sheet 6,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+488,Metal Sheet 1,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+489,Metal Tread Plate,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-04,,Dates unavailable
+490,LL Nipple,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+491,HL Nipple,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+492,Paint - Black,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+493,Paint - Red,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+494,Paint - Silver,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+495,Paint - Blue,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+496,Paint - Yellow,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+497,Pinch Bolt,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+504,Cup-Shaped Race,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+505,Cone-Shaped Race,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+506,Reflector,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+507,LL Mountain Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+508,ML Mountain Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+509,HL Mountain Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+510,LL Road Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+511,ML Road Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+512,HL Road Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+513,Touring Rim,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+514,LL Mountain Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+515,ML Mountain Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,2013-05,Dates unavailable
+516,HL Mountain Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+517,LL Road Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+518,ML Road Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+519,HL Road Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+520,LL Touring Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+521,ML Touring Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+522,HL Touring Seat Assembly,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+523,LL Spindle/Axle,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+524,HL Spindle/Axle,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+525,LL Shell,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+526,HL Shell,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+527,Spokes,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+528,Seat Lug,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+529,Stem,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+530,Seat Post,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+531,Steerer,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+532,Seat Stays,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+533,Seat Tube,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+534,Top Tube,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+535,Tension Pulley,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+679,Rear Derailleur Cage,Zero cost,No history,,,,No sale,,,,,0,0,0,0,Purchase,2014-05,,Dates unavailable
+680,"HL Road Frame - Black, 58",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+706,"HL Road Frame - Red, 58",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+707,"Sport-100 Helmet, Red",Valued,Recent,2011-05,2014-05,2014-05-31,Day,0,0,Fast,False,34,304,10,3173,Neither,,,Dates unavailable
+708,"Sport-100 Helmet, Black",Valued,Recent,2011-05,2014-05,2014-05-31,Day,0,0,Fast,False,34,304,10,3237,Neither,,,Dates unavailable
+709,"Mountain Bike Socks, M",Valued,Earlier only,2011-05,2012-04,,Month,761,790,Non-moving candidate,False,9,0,0,0,Neither,,,Dates unavailable
+710,"Mountain Bike Socks, L",Valued,Earlier only,2011-05,2012-04,,Month,761,790,Non-moving candidate,False,7,0,0,0,Neither,,,Dates unavailable
+711,"Sport-100 Helmet, Blue",Valued,Recent,2011-05,2014-05,2014-05-31,Day,0,0,Fast,False,34,304,10,3248,Neither,,,Dates unavailable
+712,AWC Logo Cap,Valued,Recent,2011-05,2014-05,2014-05-31,Day,0,0,Fast,False,34,304,10,3677,Neither,,,Dates unavailable
+713,"Long-Sleeve Logo Jersey, S",Valued,Recent,2013-06,2014-05,2014-05-31,Day,0,0,Fast,False,12,208,10,369,Neither,,,Dates unavailable
+714,"Long-Sleeve Logo Jersey, M",Valued,Recent,2011-05,2014-05,2014-05-30,Day,1,1,Fast,False,34,211,10,1288,Neither,,,Dates unavailable
+715,"Long-Sleeve Logo Jersey, L",Valued,Recent,2011-05,2014-05,2014-05-31,Day,0,0,Fast,False,34,220,10,2190,Neither,,,Dates unavailable
+716,"Long-Sleeve Logo Jersey, XL",Valued,Recent,2011-05,2014-05,2014-05-31,Day,0,0,Fast,False,34,213,10,896,Neither,,,Dates unavailable
+717,"HL Road Frame - Red, 62",Missing record,Recent,2011-08,2014-05,2014-05-01,Day,30,30,,,22,6,5,85,Work order,,2014-05,Dates unavailable
+718,"HL Road Frame - Red, 44",Missing record,Recent,2011-08,2014-05,2014-05-01,Day,30,30,,,22,6,5,87,Work order,,2014-05,Dates unavailable
+719,"HL Road Frame - Red, 48",Missing record,Earlier only,2012-05,2013-07,,Month,304,334,,,6,0,0,0,Work order,,2013-12,Dates unavailable
+720,"HL Road Frame - Red, 52",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2013-05,Dates unavailable
+721,"HL Road Frame - Red, 56",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2012-05,Dates unavailable
+722,"LL Road Frame - Black, 58",Missing record,Recent,2011-05,2014-05,2014-05-01,Day,30,30,,,32,9,8,173,Work order,,2014-05,Dates unavailable
+723,"LL Road Frame - Black, 60",Missing record,Earlier only,2011-10,2013-07,,Month,304,334,,,7,0,0,0,Work order,,2013-08,Dates unavailable
+724,"LL Road Frame - Black, 62",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2013-05,Dates unavailable
+725,"LL Road Frame - Red, 44",Missing record,Earlier only,2011-05,2013-04,,Month,396,425,,,21,0,0,0,Work order,,2014-04,Dates unavailable
+726,"LL Road Frame - Red, 48",Missing record,Recent,2011-05,2014-02,2014-02-28,Day,92,92,,,23,2,2,2,Work order,,2014-04,Dates unavailable
+727,"LL Road Frame - Red, 52",Missing record,Earlier only,2011-08,2013-04,,Month,396,425,,,13,0,0,0,Neither,,2013-05,Dates unavailable
+728,"LL Road Frame - Red, 58",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2013-05,Dates unavailable
+729,"LL Road Frame - Red, 60",Missing record,Earlier only,2011-05,2013-06,,Month,335,364,,,22,0,0,0,Work order,,2014-04,Dates unavailable
+730,"LL Road Frame - Red, 62",Missing record,Recent,2011-05,2014-03,2014-03-30,Day,62,62,,,23,1,1,1,Work order,,2014-04,Dates unavailable
+731,"ML Road Frame - Red, 44",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2012-05,Dates unavailable
+732,"ML Road Frame - Red, 48",Missing record,Earlier only,2011-05,2012-04,,Month,761,790,,,9,0,0,0,Neither,,2012-05,Dates unavailable
+733,"ML Road Frame - Red, 52",Missing record,Earlier only,2011-05,2012-04,,Month,761,790,,,7,0,0,0,Neither,,2012-05,Dates unavailable
+734,"ML Road Frame - Red, 58",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2012-05,Dates unavailable
+735,"ML Road Frame - Red, 60",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2012-05,Dates unavailable
+736,"LL Road Frame - Black, 44",Missing record,Recent,2011-08,2014-05,2014-05-01,Day,30,30,,,22,5,5,19,Work order,,2014-05,Dates unavailable
+737,"LL Road Frame - Black, 48",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+738,"LL Road Frame - Black, 52",Missing record,Recent,2011-05,2014-05,2014-05-01,Day,30,30,,,32,9,8,327,Work order,,2014-05,Dates unavailable
+739,"HL Mountain Frame - Silver, 42",Missing record,Recent,2011-08,2014-05,2014-05-01,Day,30,30,,,22,6,5,51,Work order,,2014-05,Dates unavailable
+740,"HL Mountain Frame - Silver, 44",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,2012-05,Dates unavailable
+741,"HL Mountain Frame - Silver, 48",Missing record,Earlier only,2011-05,2012-04,,Month,761,790,,,9,0,0,0,Neither,,2012-05,Dates unavailable
+742,"HL Mountain Frame - Silver, 46",Missing record,Recent,2011-05,2014-05,2014-05-01,Day,30,30,,,32,9,8,186,Work order,,2014-05,Dates unavailable
+743,"HL Mountain Frame - Black, 42",Missing record,Recent,2011-05,2014-05,2014-05-01,Day,30,30,,,32,9,8,333,Work order,,2014-05,Dates unavailable
+744,"HL Mountain Frame - Black, 44",Missing record,Earlier only,2011-08,2012-04,,Month,761,790,,,5,0,0,0,Neither,,2012-05,Dates unavailable
+745,"HL Mountain Frame - Black, 48",Missing record,Earlier only,2011-05,2012-04,,Month,761,790,,,9,0,0,0,Neither,,2012-05,Dates unavailable
+746,"HL Mountain Frame - Black, 46",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+747,"HL Mountain Frame - Black, 38",Valued,Recent,2011-05,2014-05,2014-05-01,Day,30,30,Fast,False,31,9,8,191,Work order,,2014-05,Dates unavailable
+748,"HL Mountain Frame - Silver, 38",Valued,Recent,2011-05,2014-05,2014-05-01,Day,30,30,Fast,False,32,9,8,335,Work order,,2014-05,Dates unavailable
+749,"Road-150 Red, 62",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-06,Dates unavailable
+750,"Road-150 Red, 44",Valued,Earlier only,2011-06,2012-05,,Month,730,760,Non-moving candidate,False,12,0,0,0,Neither,,2012-06,Dates unavailable
+751,"Road-150 Red, 48",Valued,Earlier only,2011-06,2012-05,,Month,730,760,Non-moving candidate,False,12,0,0,0,Neither,,2012-06,Dates unavailable
+752,"Road-150 Red, 52",Valued,Earlier only,2011-06,2012-05,,Month,730,760,Non-moving candidate,False,12,0,0,0,Neither,,2012-05,Dates unavailable
+753,"Road-150 Red, 56",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+754,"Road-450 Red, 58",Valued,Earlier only,2011-05,2012-04,,Month,761,790,Non-moving candidate,False,9,0,0,0,Neither,,2012-05,Dates unavailable
+755,"Road-450 Red, 60",Valued,Earlier only,2011-05,2012-04,,Month,761,790,Non-moving candidate,False,9,0,0,0,Neither,,2012-05,Dates unavailable
+756,"Road-450 Red, 44",Valued,Earlier only,2011-05,2012-04,,Month,761,790,Non-moving candidate,False,9,0,0,0,Neither,,2012-05,Dates unavailable
+757,"Road-450 Red, 48",Valued,Earlier only,2011-08,2012-04,,Month,761,790,Non-moving candidate,False,7,0,0,0,Neither,,2012-05,Dates unavailable
+758,"Road-450 Red, 52",Valued,Earlier only,2011-05,2012-04,,Month,761,790,Non-moving candidate,False,9,0,0,0,Neither,,2012-05,Dates unavailable
+759,"Road-650 Red, 58",Valued,Earlier only,2011-07,2013-05,,Month,365,395,Very slow,True,23,0,0,0,Neither,,2013-05,Dates unavailable
+760,"Road-650 Red, 60",Valued,Recent,2011-05,2014-03,2014-03-30,Day,62,62,Moderate,False,28,3,3,8,Work order,,2014-04,Dates unavailable
+761,"Road-650 Red, 62",Valued,Recent,2011-05,2014-03,2014-03-30,Day,62,62,Moderate,False,29,3,3,5,Work order,,2014-04,Dates unavailable
+762,"Road-650 Red, 44",Valued,Recent,2011-05,2014-03,2014-03-30,Day,62,62,Moderate,False,28,3,3,8,Work order,,2014-04,Dates unavailable
+763,"Road-650 Red, 48",Valued,Recent,2011-05,2014-03,2014-03-30,Day,62,62,Moderate,False,27,2,2,2,Work order,,2014-04,Dates unavailable
+764,"Road-650 Red, 52",Valued,Earlier only,2011-05,2013-05,,Month,365,395,Very slow,True,25,0,0,0,Neither,,2013-05,Dates unavailable
+765,"Road-650 Black, 58",Valued,Recent,2011-05,2014-03,2014-03-30,Day,62,62,Moderate,False,30,4,4,4,Work order,,2014-04,Dates unavailable
+766,"Road-650 Black, 60",Valued,Earlier only,2011-05,2013-05,,Month,365,395,Very slow,True,24,0,0,0,Neither,,2013-05,Dates unavailable
+767,"Road-650 Black, 62",Valued,Earlier only,2011-05,2013-05,,Month,365,395,Very slow,True,25,0,0,0,Neither,,2013-05,Dates unavailable
+768,"Road-650 Black, 44",Valued,Earlier only,2011-05,2013-05,,Month,365,395,Very slow,True,24,0,0,0,Neither,,2013-05,Dates unavailable
+769,"Road-650 Black, 48",Valued,Recent,2011-08,2013-11,2013-11-30,Day,182,182,Very slow,False,22,1,1,1,Work order,,2013-12,Dates unavailable
+770,"Road-650 Black, 52",Valued,Recent,2011-05,2013-12,2013-12-31,Day,151,151,Slow,False,27,2,2,4,Work order,,2014-01,Dates unavailable
+771,"Mountain-100 Silver, 38",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+772,"Mountain-100 Silver, 42",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-06,Dates unavailable
+773,"Mountain-100 Silver, 44",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+774,"Mountain-100 Silver, 48",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,12,0,0,0,Neither,,2012-05,Dates unavailable
+775,"Mountain-100 Black, 38",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+776,"Mountain-100 Black, 42",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+777,"Mountain-100 Black, 44",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+778,"Mountain-100 Black, 48",Valued,Earlier only,2011-05,2012-05,,Month,730,760,Non-moving candidate,False,13,0,0,0,Neither,,2012-05,Dates unavailable
+779,"Mountain-200 Silver, 38",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,216,10,980,Work order,,2014-05,Dates unavailable
+780,"Mountain-200 Silver, 42",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,208,10,870,Work order,,2014-05,Dates unavailable
+781,"Mountain-200 Silver, 46",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,211,10,867,Work order,,2014-05,Dates unavailable
+782,"Mountain-200 Black, 38",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,205,10,1212,Work order,,2014-05,Dates unavailable
+783,"Mountain-200 Black, 42",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,212,10,1083,Work order,,2014-05,Dates unavailable
+784,"Mountain-200 Black, 46",Valued,Recent,2012-05,2014-05,2014-05-29,Day,2,2,Fast,False,25,203,10,890,Work order,,2014-05,Dates unavailable
+785,"Mountain-300 Black, 38",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,2013-05,Dates unavailable
+786,"Mountain-300 Black, 40",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,2013-05,Dates unavailable
+787,"Mountain-300 Black, 44",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,2013-05,Dates unavailable
+788,"Mountain-300 Black, 48",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,2013-05,Dates unavailable
+789,"Road-250 Red, 44",Valued,Earlier only,2012-05,2013-05,,Month,365,395,Very slow,True,13,0,0,0,Neither,,2013-05,Dates unavailable
+790,"Road-250 Red, 48",Valued,Recent,2012-05,2013-11,2013-11-30,Day,182,182,Very slow,False,14,1,1,3,Work order,,2013-12,Dates unavailable
+791,"Road-250 Red, 52",Valued,Earlier only,2012-05,2013-05,,Month,365,395,Very slow,True,13,0,0,0,Neither,,2013-05,Dates unavailable
+792,"Road-250 Red, 58",Valued,Recent,2012-05,2014-05,2014-05-29,Day,2,2,Fast,False,25,99,10,330,Work order,,2014-05,Dates unavailable
+793,"Road-250 Black, 44",Valued,Recent,2012-05,2014-05,2014-05-29,Day,2,2,Fast,False,25,97,10,539,Work order,,2014-05,Dates unavailable
+794,"Road-250 Black, 48",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,107,10,511,Work order,,2014-05,Dates unavailable
+795,"Road-250 Black, 52",Valued,Recent,2012-05,2014-05,2014-05-27,Day,4,4,Fast,False,25,107,10,404,Work order,,2014-05,Dates unavailable
+796,"Road-250 Black, 58",Valued,Recent,2012-05,2014-05,2014-05-28,Day,3,3,Fast,False,25,97,10,329,Work order,,2014-05,Dates unavailable
+797,"Road-550-W Yellow, 38",Valued,Recent,2012-05,2014-05,2014-05-28,Day,3,3,Fast,False,25,140,10,674,Work order,,2014-05,Dates unavailable
+798,"Road-550-W Yellow, 40",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,138,10,572,Work order,,2014-05,Dates unavailable
+799,"Road-550-W Yellow, 42",Valued,Recent,2012-05,2014-05,2014-05-28,Day,3,3,Fast,False,25,157,10,515,Work order,,2014-05,Dates unavailable
+800,"Road-550-W Yellow, 44",Valued,Recent,2012-05,2014-05,2014-05-29,Day,2,2,Fast,False,25,142,10,412,Work order,,2014-05,Dates unavailable
+801,"Road-550-W Yellow, 48",Valued,Recent,2012-05,2014-05,2014-05-29,Day,2,2,Fast,False,25,128,10,701,Work order,,2014-05,Dates unavailable
+802,LL Fork,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,9,0,0,0,Work order,,2014-05,Dates unavailable
+803,ML Fork,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+804,HL Fork,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Work order,,2014-05,Dates unavailable
+805,LL Headset,Valued,Earlier only,2012-05,2012-10,,Month,577,607,Non-moving candidate,False,6,0,0,0,Work order,,2014-05,Dates unavailable
+806,ML Headset,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Work order,,2014-05,Dates unavailable
+807,HL Headset,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Work order,,2014-05,Dates unavailable
+808,LL Mountain Handlebars,Valued,Recent,2012-05,2014-05,2014-05-01,Day,30,30,Fast,False,23,9,8,251,Work order,,2014-05,Dates unavailable
+809,ML Mountain Handlebars,Valued,Recent,2012-05,2014-05,2014-05-01,Day,30,30,Fast,False,23,9,8,432,Work order,,2014-05,Dates unavailable
+810,HL Mountain Handlebars,Valued,Recent,2012-05,2014-05,2014-05-01,Day,30,30,Fast,False,17,6,5,124,Work order,,2014-05,Dates unavailable
+811,LL Road Handlebars,Valued,Earlier only,2012-05,2013-07,,Month,304,334,Very slow,False,6,0,0,0,Work order,,2014-05,Dates unavailable
+812,ML Road Handlebars,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+813,HL Road Handlebars,Valued,Recent,2012-05,2014-05,2014-05-01,Day,30,30,Fast,False,17,6,5,164,Work order,,2014-05,Dates unavailable
+814,"ML Mountain Frame - Black, 38",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,2013-05,Dates unavailable
+815,LL Mountain Front Wheel,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Work order,,2014-05,Dates unavailable
+816,ML Mountain Front Wheel,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,9,0,0,0,Work order,,2014-05,Dates unavailable
+817,HL Mountain Front Wheel,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,9,0,0,0,Neither,,2013-05,Dates unavailable
+818,LL Road Front Wheel,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+819,ML Road Front Wheel,Valued,Earlier only,2012-05,2013-06,,Month,335,364,Very slow,False,10,0,0,0,Work order,,2014-05,Dates unavailable
+820,HL Road Front Wheel,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Work order,,2014-05,Dates unavailable
+821,Touring Front Wheel,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+822,"ML Road Frame-W - Yellow, 38",Valued,Recent,2012-05,2014-05,2014-05-01,Day,30,30,Fast,False,24,10,9,256,Work order,,2014-05,Dates unavailable
+823,LL Mountain Rear Wheel,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,9,0,0,0,Work order,,2014-05,Dates unavailable
+824,ML Mountain Rear Wheel,Valued,Earlier only,2012-05,2013-07,,Month,304,334,Very slow,False,13,0,0,0,Work order,,2014-05,Dates unavailable
+825,HL Mountain Rear Wheel,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,2013-05,Dates unavailable
+826,LL Road Rear Wheel,Valued,Recent,2012-05,2013-09,2013-09-30,Day,243,243,Very slow,False,14,1,1,1,Work order,,2014-05,Dates unavailable
+827,ML Road Rear Wheel,Valued,Earlier only,2012-05,2012-07,,Month,669,699,Non-moving candidate,False,3,0,0,0,Work order,,2014-05,Dates unavailable
+828,HL Road Rear Wheel,Valued,Earlier only,2012-05,2013-05,,Month,365,395,Very slow,True,4,0,0,0,Work order,,2014-05,Dates unavailable
+829,Touring Rear Wheel,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+830,"ML Mountain Frame - Black, 40",Missing record,Earlier only,2012-05,2012-07,,Month,669,699,,,3,0,0,0,Neither,,2013-05,Dates unavailable
+831,"ML Mountain Frame - Black, 44",Missing record,Earlier only,2012-05,2013-04,,Month,396,425,,,12,0,0,0,Neither,,2013-05,Dates unavailable
+832,"ML Mountain Frame - Black, 48",Missing record,Earlier only,2012-05,2013-07,,Month,304,334,,,13,0,0,0,Work order,,2013-08,Dates unavailable
+833,"ML Road Frame-W - Yellow, 40",Missing record,Recent,2012-05,2013-10,2013-10-30,Day,213,213,,,15,3,3,8,Work order,,2014-05,Dates unavailable
+834,"ML Road Frame-W - Yellow, 42",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+835,"ML Road Frame-W - Yellow, 44",Missing record,Recent,2012-05,2014-05,2014-05-01,Day,30,30,,,25,11,10,362,Work order,,2014-05,Dates unavailable
+836,"ML Road Frame-W - Yellow, 48",Missing record,Recent,2012-05,2014-05,2014-05-01,Day,30,30,,,24,10,9,252,Work order,,2014-05,Dates unavailable
+837,"HL Road Frame - Black, 62",Missing record,No history,,,,No sale,,,,,0,0,0,0,Neither,,,Dates unavailable
+838,"HL Road Frame - Black, 44",Missing record,Recent,2012-05,2014-05,2014-05-01,Day,30,30,,,17,6,5,89,Work order,,2014-05,Dates unavailable
+839,"HL Road Frame - Black, 48",Missing record,Earlier only,2012-05,2013-07,,Month,304,334,,,6,0,0,0,Work order,,2014-05,Dates unavailable
+840,"HL Road Frame - Black, 52",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+841,"Men's Sports Shorts, S",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,,Dates unavailable
+842,"Touring-Panniers, Large",Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,,Dates unavailable
+843,Cable Lock,Valued,Recent,2012-05,2013-09,2013-09-30,Day,243,243,Very slow,False,13,1,1,1,Neither,,,Dates unavailable
+844,Minipump,Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,,Dates unavailable
+845,Mountain Pump,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,,Dates unavailable
+846,Taillights - Battery-Powered,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,,Dates unavailable
+847,Headlights - Dual-Beam,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,,Dates unavailable
+848,Headlights - Weatherproof,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,,Dates unavailable
+849,"Men's Sports Shorts, M",Valued,Earlier only,2012-05,2013-07,,Month,304,334,Very slow,False,13,0,0,0,Neither,,,Dates unavailable
+850,"Men's Sports Shorts, L",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,,Dates unavailable
+851,"Men's Sports Shorts, XL",Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Neither,,,Dates unavailable
+852,"Women's Tights, S",Valued,Recent,2012-05,2014-04,2014-04-30,Day,31,31,Moderate,False,16,2,2,6,Neither,,,Dates unavailable
+853,"Women's Tights, M",Zero stock,Earlier only,2012-05,2013-04,,Month,396,425,,,9,0,0,0,Neither,,,Dates unavailable
+854,"Women's Tights, L",Valued,Recent,2012-05,2014-03,2014-03-30,Day,62,62,Moderate,False,16,2,2,5,Neither,,,Dates unavailable
+855,"Men's Bib-Shorts, S",Valued,Recent,2012-05,2014-02,2014-02-28,Day,92,92,Slow,False,14,1,1,2,Neither,,,Dates unavailable
+856,"Men's Bib-Shorts, M",Valued,Recent,2012-05,2014-04,2014-04-30,Day,31,31,Moderate,False,16,2,2,6,Neither,,,Dates unavailable
+857,"Men's Bib-Shorts, L",Valued,Earlier only,2012-05,2013-04,,Month,396,425,Non-moving candidate,False,12,0,0,0,Neither,,,Dates unavailable
+858,"Half-Finger Gloves, S",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,25,224,10,1103,Neither,,,Dates unavailable
+859,"Half-Finger Gloves, M",Zero stock,Recent,2012-05,2014-05,2014-05-31,Day,0,0,,,25,235,10,1591,Neither,,,Dates unavailable
+860,"Half-Finger Gloves, L",Valued,Recent,2012-05,2014-05,2014-05-30,Day,1,1,Fast,False,22,218,10,709,Neither,,,Dates unavailable
+861,"Full-Finger Gloves, S",Valued,Recent,2012-05,2014-04,2014-04-30,Day,31,31,Moderate,False,16,3,3,5,Neither,,,Dates unavailable
+862,"Full-Finger Gloves, M",Valued,Recent,2012-05,2014-04,2014-04-30,Day,31,31,Moderate,False,16,3,3,5,Neither,,,Dates unavailable
+863,"Full-Finger Gloves, L",Valued,Recent,2012-05,2014-04,2014-04-30,Day,31,31,Moderate,False,15,3,3,13,Neither,,,Dates unavailable
+864,"Classic Vest, S",Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,126,10,2927,Neither,,,Dates unavailable
+865,"Classic Vest, M",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,130,10,1462,Neither,,,Dates unavailable
+866,"Classic Vest, L",Valued,Recent,2013-06,2014-05,2014-05-31,Day,0,0,Fast,False,12,134,10,175,Neither,,,Dates unavailable
+867,"Women's Mountain Shorts, S",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,183,10,2293,Neither,,,Dates unavailable
+868,"Women's Mountain Shorts, M",Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,188,10,833,Neither,,,Dates unavailable
+869,"Women's Mountain Shorts, L",Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,202,10,2254,Neither,,,Dates unavailable
+870,Water Bottle - 30 oz.,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,304,10,5355,Neither,,,Dates unavailable
+871,Mountain Bottle Cage,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,304,10,1751,Neither,,,Dates unavailable
+872,Road Bottle Cage,Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,300,10,1519,Neither,,,Dates unavailable
+873,Patch Kit/8 Patches,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,304,10,3110,Neither,,,Dates unavailable
+874,"Racing Socks, M",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,188,10,1075,Neither,,,Dates unavailable
+875,"Racing Socks, L",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,165,10,1714,Neither,,,Dates unavailable
+876,Hitch Rack - 4-Bike,Zero stock,Recent,2013-05,2014-05,2014-05-30,Day,1,1,,,13,183,10,2131,Neither,,,Dates unavailable
+877,Bike Wash - Dissolver,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,282,10,2347,Neither,,,Dates unavailable
+878,Fender Set - Mountain,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,301,10,1813,Neither,,,Dates unavailable
+879,All-Purpose Bike Stand,Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,163,10,213,Neither,,,Dates unavailable
+880,Hydration Pack - 70 oz.,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,268,10,1911,Neither,,,Dates unavailable
+881,"Short-Sleeve Classic Jersey, S",Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,213,10,1279,Neither,,,Dates unavailable
+882,"Short-Sleeve Classic Jersey, M",Zero stock,Recent,2013-05,2014-05,2014-05-30,Day,1,1,,,13,207,10,342,Neither,,,Dates unavailable
+883,"Short-Sleeve Classic Jersey, L",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,198,10,1953,Neither,,,Dates unavailable
+884,"Short-Sleeve Classic Jersey, XL",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,207,10,2627,Neither,,,Dates unavailable
+885,"HL Touring Frame - Yellow, 60",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,240,Work order,,2014-05,Dates unavailable
+886,"LL Touring Frame - Yellow, 62",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,205,Work order,,2014-05,Dates unavailable
+887,"HL Touring Frame - Yellow, 46",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,7,5,4,39,Work order,,2014-05,Dates unavailable
+888,"HL Touring Frame - Yellow, 50",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,8,5,5,35,Work order,,2014-05,Dates unavailable
+889,"HL Touring Frame - Yellow, 54",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,337,Work order,,2014-05,Dates unavailable
+890,"HL Touring Frame - Blue, 46",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,8,6,5,66,Work order,,2014-05,Dates unavailable
+891,"HL Touring Frame - Blue, 50",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,8,6,5,74,Work order,,2014-05,Dates unavailable
+892,"HL Touring Frame - Blue, 54",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,337,Work order,,2014-05,Dates unavailable
+893,"HL Touring Frame - Blue, 60",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,226,Work order,,2014-05,Dates unavailable
+894,Rear Derailleur,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,227,Work order,,2014-05,Dates unavailable
+895,"LL Touring Frame - Blue, 50",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,173,Work order,,2014-05,Dates unavailable
+896,"LL Touring Frame - Blue, 54",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,136,Work order,,2014-05,Dates unavailable
+897,"LL Touring Frame - Blue, 58",Missing record,Earlier only,2013-06,2013-06,,Month,335,364,,,1,0,0,0,Work order,,2014-05,Dates unavailable
+898,"LL Touring Frame - Blue, 62",Missing record,Earlier only,2013-05,2013-07,,Month,304,334,,,3,0,0,0,Work order,,2014-05,Dates unavailable
+899,"LL Touring Frame - Yellow, 44",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,153,Work order,,2014-05,Dates unavailable
+900,"LL Touring Frame - Yellow, 50",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,147,Work order,,2014-05,Dates unavailable
+901,"LL Touring Frame - Yellow, 54",Missing record,No history,,,,No sale,,,,,0,0,0,0,Work order,,2014-05,Dates unavailable
+902,"LL Touring Frame - Yellow, 58",Missing record,Earlier only,2013-05,2013-07,,Month,304,334,,,3,0,0,0,Work order,,2014-05,Dates unavailable
+903,"LL Touring Frame - Blue, 44",Missing record,Earlier only,2013-05,2013-07,,Month,304,334,,,3,0,0,0,Work order,,2014-05,Dates unavailable
+904,"ML Mountain Frame-W - Silver, 40",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,573,Work order,,2014-05,Dates unavailable
+905,"ML Mountain Frame-W - Silver, 42",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,403,Work order,,2014-05,Dates unavailable
+906,"ML Mountain Frame-W - Silver, 46",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,8,6,5,62,Work order,,2014-05,Dates unavailable
+907,Rear Brakes,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,121,Purchase,2014-05,,Dates unavailable
+908,LL Mountain Seat/Saddle,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,212,Purchase,2014-05,,Dates unavailable
+909,ML Mountain Seat/Saddle,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,326,Purchase,2014-05,,Dates unavailable
+910,HL Mountain Seat/Saddle,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,323,Purchase,2014-05,,Dates unavailable
+911,LL Road Seat/Saddle,Valued,Earlier only,2013-05,2013-07,,Month,304,334,Very slow,False,2,0,0,0,Purchase,2014-05,,Dates unavailable
+912,ML Road Seat/Saddle,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Purchase,2014-05,,Dates unavailable
+913,HL Road Seat/Saddle,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,5,3,2,18,Purchase,2014-05,,Dates unavailable
+914,LL Touring Seat/Saddle,Valued,Earlier only,2013-05,2013-07,,Month,304,334,Very slow,False,3,0,0,0,Purchase,2014-05,,Dates unavailable
+915,ML Touring Seat/Saddle,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,5,5,36,Purchase,2014-05,,Dates unavailable
+916,HL Touring Seat/Saddle,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,261,Purchase,2014-05,,Dates unavailable
+917,"LL Mountain Frame - Silver, 42",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,404,Work order,,2014-05,Dates unavailable
+918,"LL Mountain Frame - Silver, 44",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,8,6,5,236,Work order,,2014-05,Dates unavailable
+919,"LL Mountain Frame - Silver, 48",Missing record,Earlier only,2013-05,2013-07,,Month,304,334,,,3,0,0,0,Work order,,2014-05,Dates unavailable
+920,"LL Mountain Frame - Silver, 52",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,253,Work order,,2014-05,Dates unavailable
+921,Mountain Tire Tube,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,304,10,2627,Purchase,2014-05,,Dates unavailable
+922,Road Tire Tube,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,304,10,1993,Purchase,2014-05,,Dates unavailable
+923,Touring Tire Tube,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,301,10,1289,Purchase,2014-05,,Dates unavailable
+924,"LL Mountain Frame - Black, 42",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,251,Work order,,2014-05,Dates unavailable
+925,"LL Mountain Frame - Black, 44",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,11,9,8,403,Work order,,2014-05,Dates unavailable
+926,"LL Mountain Frame - Black, 48",Missing record,Recent,2013-05,2014-05,2014-05-01,Day,30,30,,,8,6,5,251,Work order,,2014-05,Dates unavailable
+927,"LL Mountain Frame - Black, 52",Missing record,Earlier only,2013-05,2013-06,,Month,335,364,,,2,0,0,0,Work order,,2014-05,Dates unavailable
+928,LL Mountain Tire,Valued,Recent,2013-06,2014-05,2014-05-31,Day,0,0,Fast,False,12,280,10,722,Purchase,2014-05,,Dates unavailable
+929,ML Mountain Tire,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,289,10,989,Purchase,2014-05,,Dates unavailable
+930,HL Mountain Tire,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,299,10,1200,Purchase,2014-05,,Dates unavailable
+931,LL Road Tire,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,286,10,887,Purchase,2014-05,,Dates unavailable
+932,ML Road Tire,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,280,10,804,Purchase,2014-05,,Dates unavailable
+933,HL Road Tire,Valued,Recent,2013-05,2014-05,2014-05-31,Day,0,0,Fast,False,13,270,10,695,Purchase,2014-05,,Dates unavailable
+934,Touring Tire,Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,280,10,805,Purchase,2014-05,,Dates unavailable
+935,LL Mountain Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,258,Purchase,2014-05,,Dates unavailable
+936,ML Mountain Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,211,Purchase,2014-05,,Dates unavailable
+937,HL Mountain Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,515,Purchase,2014-05,,Dates unavailable
+938,LL Road Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,571,Purchase,2014-05,,Dates unavailable
+939,ML Road Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,435,Purchase,2014-05,,Dates unavailable
+940,HL Road Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,450,Purchase,2014-05,,Dates unavailable
+941,Touring Pedal,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,5,5,47,Purchase,2014-05,,Dates unavailable
+942,"ML Mountain Frame-W - Silver, 38",Valued,Earlier only,2013-05,2013-06,,Month,335,364,Very slow,False,2,0,0,0,Work order,,2014-05,Dates unavailable
+943,"LL Mountain Frame - Black, 40",Valued,Earlier only,2013-05,2013-06,,Month,335,364,Very slow,False,2,0,0,0,Work order,,2014-05,Dates unavailable
+944,"LL Mountain Frame - Silver, 40",Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,270,Work order,,2014-05,Dates unavailable
+945,Front Derailleur,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,517,Work order,,2014-05,Dates unavailable
+946,LL Touring Handlebars,Valued,Earlier only,2013-05,2013-07,,Month,304,334,Very slow,False,3,0,0,0,Work order,,2014-05,Dates unavailable
+947,HL Touring Handlebars,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,116,Work order,,2014-05,Dates unavailable
+948,Front Brakes,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,496,Purchase,2014-05,,Dates unavailable
+949,LL Crankset,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,299,Work order,,2014-05,Dates unavailable
+950,ML Crankset,Valued,Earlier only,2013-05,2013-07,,Month,304,334,Very slow,False,3,0,0,0,Work order,,2014-05,Dates unavailable
+951,HL Crankset,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,380,Work order,,2014-05,Dates unavailable
+952,Chain,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,487,Purchase,2014-05,,Dates unavailable
+953,"Touring-2000 Blue, 60",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,71,10,591,Work order,,2014-05,Dates unavailable
+954,"Touring-1000 Yellow, 46",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,128,10,747,Work order,,2014-05,Dates unavailable
+955,"Touring-1000 Yellow, 50",Valued,Recent,2013-05,2014-05,2014-05-25,Day,6,6,Fast,False,13,123,10,500,Work order,,2014-05,Dates unavailable
+956,"Touring-1000 Yellow, 54",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,122,10,313,Work order,,2014-05,Dates unavailable
+957,"Touring-1000 Yellow, 60",Valued,Recent,2013-05,2014-05,2014-05-25,Day,6,6,Fast,False,13,117,10,807,Work order,,2014-05,Dates unavailable
+958,"Touring-3000 Blue, 54",Valued,Recent,2013-05,2014-05,2014-05-19,Day,12,12,Fast,False,13,53,10,482,Work order,,2014-05,Dates unavailable
+959,"Touring-3000 Blue, 58",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,57,10,349,Work order,,2014-05,Dates unavailable
+960,"Touring-3000 Blue, 62",Valued,Recent,2013-05,2014-05,2014-05-25,Day,6,6,Fast,False,13,63,10,224,Work order,,2014-05,Dates unavailable
+961,"Touring-3000 Yellow, 44",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,54,10,613,Work order,,2014-05,Dates unavailable
+962,"Touring-3000 Yellow, 50",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,57,10,489,Work order,,2014-05,Dates unavailable
+963,"Touring-3000 Yellow, 54",Valued,Recent,2013-05,2014-05,2014-05-11,Day,20,20,Fast,False,13,50,10,331,Work order,,2014-05,Dates unavailable
+964,"Touring-3000 Yellow, 58",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,42,10,202,Work order,,2014-05,Dates unavailable
+965,"Touring-3000 Yellow, 62",Valued,Recent,2013-05,2014-05,2014-05-28,Day,3,3,Fast,False,13,50,10,602,Work order,,2014-05,Dates unavailable
+966,"Touring-1000 Blue, 46",Valued,Recent,2013-05,2014-05,2014-05-25,Day,6,6,Fast,False,13,124,10,750,Work order,,2014-05,Dates unavailable
+967,"Touring-1000 Blue, 50",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,129,10,499,Work order,,2014-05,Dates unavailable
+968,"Touring-1000 Blue, 54",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,113,10,305,Work order,,2014-05,Dates unavailable
+969,"Touring-1000 Blue, 60",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,119,10,815,Work order,,2014-05,Dates unavailable
+970,"Touring-2000 Blue, 46",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,78,10,389,Work order,,2014-05,Dates unavailable
+971,"Touring-2000 Blue, 50",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,87,10,256,Work order,,2014-05,Dates unavailable
+972,"Touring-2000 Blue, 54",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,77,10,723,Work order,,2014-05,Dates unavailable
+973,"Road-350-W Yellow, 40",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,162,10,1097,Work order,,2014-05,Dates unavailable
+974,"Road-350-W Yellow, 42",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,151,10,725,Work order,,2014-05,Dates unavailable
+975,"Road-350-W Yellow, 44",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,149,10,424,Work order,,2014-05,Dates unavailable
+976,"Road-350-W Yellow, 48",Valued,Recent,2013-05,2014-05,2014-05-27,Day,4,4,Fast,False,13,157,10,1198,Work order,,2014-05,Dates unavailable
+977,"Road-750 Black, 58",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,189,10,686,Work order,,2014-05,Dates unavailable
+978,"Touring-3000 Blue, 44",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,51,10,209,Work order,,2014-05,Dates unavailable
+979,"Touring-3000 Blue, 50",Valued,Recent,2013-05,2014-05,2014-05-25,Day,6,6,Fast,False,13,42,10,596,Work order,,2014-05,Dates unavailable
+980,"Mountain-400-W Silver, 38",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,119,10,338,Work order,,2014-05,Dates unavailable
+981,"Mountain-400-W Silver, 40",Valued,Recent,2013-05,2014-05,2014-05-26,Day,5,5,Fast,False,13,102,10,454,Work order,,2014-05,Dates unavailable
+982,"Mountain-400-W Silver, 42",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,112,10,312,Work order,,2014-05,Dates unavailable
+983,"Mountain-400-W Silver, 46",Valued,Recent,2013-05,2014-05,2014-05-26,Day,5,5,Fast,False,13,107,10,321,Work order,,2014-05,Dates unavailable
+984,"Mountain-500 Silver, 40",Valued,Recent,2013-05,2014-05,2014-05-28,Day,3,3,Fast,False,13,42,10,298,Work order,,2014-05,Dates unavailable
+985,"Mountain-500 Silver, 42",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,48,10,326,Work order,,2014-05,Dates unavailable
+986,"Mountain-500 Silver, 44",Valued,Recent,2013-05,2014-05,2014-05-27,Day,4,4,Fast,False,13,43,10,258,Work order,,2014-05,Dates unavailable
+987,"Mountain-500 Silver, 48",Valued,Recent,2013-05,2014-05,2014-05-29,Day,2,2,Fast,False,13,48,10,325,Work order,,2014-05,Dates unavailable
+988,"Mountain-500 Silver, 52",Valued,Recent,2013-05,2014-05,2014-05-27,Day,4,4,Fast,False,13,48,10,364,Work order,,2014-05,Dates unavailable
+989,"Mountain-500 Black, 40",Valued,Recent,2013-05,2014-05,2014-05-15,Day,16,16,Fast,False,13,49,10,218,Work order,,2014-05,Dates unavailable
+990,"Mountain-500 Black, 42",Valued,Recent,2013-05,2014-05,2014-05-27,Day,4,4,Fast,False,13,49,10,261,Work order,,2014-05,Dates unavailable
+991,"Mountain-500 Black, 44",Valued,Recent,2013-05,2014-05,2014-05-27,Day,4,4,Fast,False,13,49,10,225,Work order,,2014-05,Dates unavailable
+992,"Mountain-500 Black, 48",Valued,Recent,2013-05,2014-05,2014-05-28,Day,3,3,Fast,False,13,60,10,320,Work order,,2014-05,Dates unavailable
+993,"Mountain-500 Black, 52",Valued,Recent,2013-05,2014-05,2014-05-26,Day,5,5,Fast,False,13,45,10,212,Work order,,2014-05,Dates unavailable
+994,LL Bottom Bracket,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,8,6,5,251,Work order,,2014-05,Dates unavailable
+995,ML Bottom Bracket,Valued,No history,,,,No sale,,,No history,False,0,0,0,0,Work order,,2014-05,Dates unavailable
+996,HL Bottom Bracket,Valued,Recent,2013-05,2014-05,2014-05-01,Day,30,30,Fast,False,11,9,8,360,Work order,,2014-05,Dates unavailable
+997,"Road-750 Black, 44",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,206,10,547,Work order,,2014-05,Dates unavailable
+998,"Road-750 Black, 48",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,199,10,1170,Work order,,2014-05,Dates unavailable
+999,"Road-750 Black, 52",Valued,Recent,2013-05,2014-05,2014-05-30,Day,1,1,Fast,False,13,200,10,1019,Work order,,2014-05,Dates unavailable

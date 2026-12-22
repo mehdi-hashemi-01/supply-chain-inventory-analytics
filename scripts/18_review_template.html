@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory review | AdventureWorks</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7f7;color:#163447;font:15px/1.45 system-ui,sans-serif}header{background:#153546;color:white;border-bottom:4px solid #1e9688}
+main,.top{margin:auto;max-width:1390px;padding:24px 4%}.top{padding-block:26px}
+small{color:#59717c;font-size:13px}.top small{letter-spacing:2px;color:#87d7c9;font-size:12px;font-weight:700}h1{margin:5px 0;font-size:32px}h2{font-size:19px;margin:0 0 10px}
+.top p{margin:0;color:#d2e2e5}section{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+article,.panel{background:white;border:1px solid #dce6e7;border-radius:10px;padding:16px 20px}article b{display:block;font-size:26px;letter-spacing:-.7px}
+#bar{display:flex;height:9px;margin:12px 0;border-radius:5px;overflow:hidden}.line{display:flex;align-items:center;flex-wrap:wrap;gap:15px}
+.panel{margin-top:18px}.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}label{color:#475e69;font-weight:600;font-size:13px}
+input,select,button{margin-top:4px;padding:9px 10px;display:block;background:white;border:1px solid #bacdd0;border-radius:6px;font:14px system-ui;color:#163447;max-width:100%}
+button{cursor:pointer;background:#0e736e;color:white;border-color:#0e736e}button:hover{background:#095b55}#reset{background:white;color:#0e736e}
+table{width:100%;border-spacing:0;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:13px 10px;border-bottom:1px solid #e4ecee}
+th{background:#edf3f3;color:#475e69;white-space:nowrap;position:sticky;top:0;z-index:1;font-size:13px}
+td:first-child{min-width:230px}td:nth-child(4),th:nth-child(4){text-align:right}td:nth-child(5){min-width:135px}
+tr.row{cursor:pointer}tr.row:hover,tr.open{background:#f1faf8}tr.row:focus{outline:2px solid #168579;outline-offset:-2px}
+.tag{border-radius:5px;padding:3px 8px;font-size:12px;font-weight:bold;white-space:nowrap}.P1{background:#f9e3de;color:#943e30}.P2{background:#fbefd2;color:#816014}.P3{background:#dde9ee;color:#315675}
+details{margin-top:15px;color:#425f6b;font-size:14px}summary{cursor:pointer}.more{background:#f1faf8}.more td{padding:16px 24px}.more p{margin:6px 0}.more b{color:#0e736e}
+#scroll{overflow:auto;max-height:62vh}#hint{margin:6px 0 12px;color:#56717d;font-size:13px}footer{margin-top:14px;font-size:13px;color:#56717d}
+@media(max-width:850px){section{grid-template-columns:1fr 1fr;gap:8px}article,.panel{padding:12px}article b{font-size:20px}h1{font-size:26px}main{padding:14px}select{max-width:100%}}
+</style></head><body>
+<header><div class="top"><small>ADVENTUREWORKS &nbsp; / &nbsp; STAGE 18</small><h1>Inventory review queue</h1>
+<p>August 2013 – May 2014 &nbsp; · &nbsp; Stock at standard cost &nbsp; · &nbsp; Review values do not establish excess inventory or savings.</p></div></header>
+<main>
+<section><article><small>Selected products</small><b id="items"></b></article><article><small>Stock to review</small><b id="value"></b></article>
+<article><small>Share of full review value</small><b id="share"></b></article><article><small>Products in top 80% by value</small><b id="prefix"></b></article></section>
+<div class="panel"><h2>Selected stock by review priority</h2><div id="bar"></div><div class="line" id="key"></div></div>
+<div class="panel">
+<div class="controls"><label>Product or ID<input type="search" id="query" placeholder="Search products"></label>
+<label>Priority<select id="priority"></select></label><label>ABC<select id="inventory_class"></select></label><label>Suggested owner<select id="review_route"></select></label>
+<label>Movement<select id="movement"></select></label><label>Scope<select id="scope"><option>All flagged</option><option>Top 80% by value</option><option>No recent sales</option><option>Uncertain dates</option></select></label>
+<label>Order<select id="order"><option>Review priority</option><option>Stock value</option></select></label><button id="reset">Reset</button></div>
+<div id="hint">Select a row for evidence and next steps. Ranks and the 80% group refer to the full review list.</div>
+<div id="scroll"><table><thead><tr><th>Product</th><th>Priority</th><th>ABC</th><th>Stock value</th><th>Movement</th><th>Last sale</th><th>Suggested owner</th></tr></thead><tbody id="body"></tbody></table></div>
+<details><summary>How to interpret the queue</summary><p>P1 includes A items without recent sales. P2 includes other flagged A and B without recent sales. P3 covers the remaining flagged products. Within each tier, stock value determines order.</p>
+<p>A gap over 90 days, an annualized sales-to-stock ratio below 1× or no recorded sales in the primary window prompts review. Monthly dates use the minimum possible gap. No history covers May 2011 to May 2014 only. Sales recency cannot tell us how old the units are. Work orders alone cannot establish consumption.</p></details>
+</div><footer>Source &nbsp; 18_review_priorities.csv &nbsp; · &nbsp; Offline report &nbsp; · &nbsp; USD at standard cost</footer>
+</main>
+<script>
+const data=__REVIEW_DATA__;
+const $=id=>document.getElementById(id), money=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+function esc(v){let a=document.createElement('span');a.textContent=String(v);return a.innerHTML}
+const sum=d=>d.reduce((s,r)=>s+r.estimated_inventory_value,0), total=sum(data);
+const filters=['priority','inventory_class','review_route','movement'];
+for(const k of filters){$(k).add(new Option('All',''));for(const v of [...new Set(data.map(r=>r[k]))].sort())$(k).add(new Option(v,v))}
+function render(){
+const q=$('query').value.trim().toLowerCase(),scope=$('scope').selectedIndex;
+const rows=data.filter(r=>filters.every(k=>!$(k).value||r[k]===$(k).value)&&
+(r.product_id+' '+r.product_name).toLowerCase().includes(q)&&[true,r.first_80_pct,r.total_recorded_sales===0,r.boundary_uncertain][scope]);
+if($('order').selectedIndex)rows.sort((a,b)=>a.value_rank-b.value_rank);
+const amount=sum(rows);$('items').textContent=rows.length+' / '+data.length;$('value').textContent=money(amount);
+$('share').textContent=(amount*100/total).toFixed(2)+'%';$('prefix').textContent=rows.filter(r=>r.first_80_pct).length;
+$('key').replaceChildren();$('bar').replaceChildren();
+['P1','P2','P3'].forEach((p,i)=>{let set=rows.filter(r=>r.priority===p),v=sum(set),c=['#bb5949','#d59b31','#637d89'][i];
+$('bar').insertAdjacentHTML('beforeend','<div style="background:'+c+';width:'+(amount?100*v/amount:0)+'%"></div>');
+$('key').insertAdjacentHTML('beforeend','<span><b class="tag '+p+'">'+p+'</b> &nbsp;'+set.length+' products · '+money(v)+'</span>')});
+$('body').replaceChildren();$('scroll').scrollTop=0;
+if(!rows.length)$('body').innerHTML='<tr><td colspan="7">No matching products. Reset the filters to restore the full queue.</td></tr>';
+for(const r of rows){
+let tr=$('body').insertRow();tr.className='row';tr.tabIndex=0;tr.setAttribute('aria-expanded','false');
+tr.innerHTML='<td><b>'+esc(r.product_name)+'</b><br><small>ID '+r.product_id+' · '+esc(r.category_name)+'</small></td><td><span class="tag '+r.priority+'">'+r.priority+'</span></td><td>'+r.inventory_class+'</td><td><b>'+money(r.estimated_inventory_value)+'</b></td><td>'+esc(r.movement)+'</td><td>'+(r.last_sale_date||r.last_sale_month||'Unknown')+'</td><td>'+esc(r.review_route)+'</td>';
+let more=$('body').insertRow();more.hidden=true;more.className='more';let detail=more.insertCell();detail.colSpan=7;
+const gap=r.days_min==null?'No positive sale in 37 months':r.days_min+(r.days_max===r.days_min?'':'–'+r.days_max)+' days';
+detail.innerHTML='<b>'+esc(r.next_action)+'</b><p>'+esc(r.reason)+' · '+esc(r.context_check)+' · '+esc(r.lifecycle)+'</p><p>Sales gap &nbsp; '+gap+(r.boundary_uncertain?' (crosses cutoff)':'')+' &nbsp; | &nbsp; Units sold &nbsp; '+r.total_recorded_sales+' &nbsp; | &nbsp; Stock &nbsp; '+r.stock_quantity+' &nbsp; | &nbsp; Ratio &nbsp; '+r.snapshot_turns_proxy.toFixed(3)+'×</p><small>Review rank '+r.review_rank+' &nbsp; · &nbsp; Value rank '+r.value_rank+' &nbsp; · &nbsp; '+(r.first_80_pct?'Inside':'Outside')+' top 80% by value &nbsp; · &nbsp; Recent purchase / work activity &nbsp; '+esc(r.recent_context)+'</small>';
+tr.onclick=()=>{more.hidden=!more.hidden;tr.classList.toggle('open',!more.hidden);tr.setAttribute('aria-expanded',String(!more.hidden))};
+tr.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tr.click()}};
+}}
+document.querySelectorAll('select,input').forEach(el=>el.oninput=render);
+$('reset').onclick=()=>{document.querySelectorAll('select').forEach(el=>el.selectedIndex=0);$('query').value='';render()};
+render();
+</script></body></html>

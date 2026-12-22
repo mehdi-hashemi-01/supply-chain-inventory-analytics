@@ -1,0 +1,127 @@
+﻿value_rank,product_id,product_name,inventory_class,movement,category_name,estimated_inventory_value,share_pct,cumulative_pct,first_80_pct,priority
+1,747,"HL Mountain Frame - Black, 38",A,Slow,Components,616360.19400000,5.07994992,5.07994992,True,P2
+2,748,"HL Mountain Frame - Silver, 38",A,Slow,Components,551433.74760000,4.54483571,9.62478563,True,P2
+3,750,"Road-150 Red, 44",A,Non-moving candidate,Bikes,484198.60660000,3.99069358,13.61547921,True,P1
+4,776,"Mountain-100 Black, 42",A,Non-moving candidate,Bikes,368230.31360000,3.03490000,16.65037921,True,P1
+5,753,"Road-150 Red, 56",A,Non-moving candidate,Bikes,353920.95460000,2.91696437,19.56734357,True,P1
+6,774,"Mountain-100 Silver, 48",A,Non-moving candidate,Bikes,313593.32160000,2.58458996,22.15193353,True,P1
+7,751,"Road-150 Red, 48",A,Non-moving candidate,Bikes,303981.18800000,2.50536817,24.65730170,True,P1
+8,773,"Mountain-100 Silver, 44",A,Non-moving candidate,Bikes,302120.39520000,2.49003179,27.14733349,True,P1
+9,775,"Mountain-100 Black, 38",A,Non-moving candidate,Bikes,294204.63200000,2.42479123,29.57212472,True,P1
+10,772,"Mountain-100 Silver, 42",A,Non-moving candidate,Bikes,292559.62320000,2.41123331,31.98335804,True,P1
+11,778,"Mountain-100 Black, 48",A,Non-moving candidate,Bikes,290408.44320000,2.39350361,34.37686164,True,P1
+12,749,"Road-150 Red, 62",A,Non-moving candidate,Bikes,288782.12860000,2.38009976,36.75696140,True,P1
+13,822,"ML Road Frame-W - Yellow, 38",A,Slow,Components,287310.46880000,2.36797056,39.12493196,True,P2
+14,771,"Mountain-100 Silver, 38",A,Non-moving candidate,Bikes,284911.00560000,2.34819453,41.47312650,True,P1
+15,777,"Mountain-100 Black, 44",A,Non-moving candidate,Bikes,282816.06560000,2.33092835,43.80405484,True,P1
+16,790,"Road-250 Red, 48",A,Very slow,Bikes,280975.48400000,2.31575855,46.11981339,True,P2
+17,752,"Road-150 Red, 52",A,Non-moving candidate,Bikes,277925.65760000,2.29062233,48.41043571,True,P1
+18,789,"Road-250 Red, 44",A,Very slow,Bikes,247562.18320000,2.04037104,50.45080676,True,P1
+19,791,"Road-250 Red, 52",A,Very slow,Bikes,224780.38720000,1.85260684,52.30341359,True,P1
+20,951,HL Crankset,A,Slow,Components,165969.79880000,1.36789863,53.67131222,True,P2
+21,942,"ML Mountain Frame-W - Silver, 38",A,Very slow,Components,164684.32820000,1.35730397,55.02861620,True,P1
+22,758,"Road-450 Red, 52",A,Non-moving candidate,Bikes,145976.86950000,1.20311985,56.23173605,True,P1
+23,814,"ML Mountain Frame - Black, 38",A,Non-moving candidate,Components,142523.40310000,1.17465689,57.40639294,True,P1
+24,786,"Mountain-300 Black, 40",A,Non-moving candidate,Bikes,133451.09420000,1.09988426,58.50627720,True,P1
+25,754,"Road-450 Red, 58",A,Non-moving candidate,Bikes,130936.82840000,1.07916205,59.58543925,True,P1
+26,522,HL Touring Seat Assembly,A,No history,Unclassified,121947.32000000,1.00507185,60.59051110,True,P1
+27,755,"Road-450 Red, 60",A,Non-moving candidate,Bikes,121205.03710000,0.99895406,61.58946516,True,P1
+28,519,HL Road Seat Assembly,A,No history,Unclassified,119759.27000000,0.98703826,62.57650342,True,P1
+29,757,"Road-450 Red, 48",A,Non-moving candidate,Bikes,118550.91220000,0.97707915,63.55358257,True,P1
+30,516,HL Mountain Seat Assembly,A,No history,Unclassified,117717.09000000,0.97020691,64.52378948,True,P1
+31,756,"Road-450 Red, 44",A,Non-moving candidate,Bikes,114127.37070000,0.94062098,65.46441046,True,P1
+32,825,HL Mountain Rear Wheel,A,Non-moving candidate,Components,113756.98050000,0.93756827,66.40197873,True,P1
+33,828,HL Road Rear Wheel,A,Very slow,Components,113510.77360000,0.93553907,67.33751781,True,P1
+34,817,HL Mountain Front Wheel,A,Non-moving candidate,Components,110768.56050000,0.91293816,68.25045596,True,P1
+35,770,"Road-650 Black, 52",A,Slow,Bikes,110482.39820000,0.91057965,69.16103561,True,P2
+36,763,"Road-650 Red, 48",A,Slow,Bikes,108535.57180000,0.89453419,70.05556981,True,P2
+37,950,ML Crankset,A,Very slow,Components,103062.84800000,0.84942881,70.90499862,True,P1
+38,827,ML Road Rear Wheel,A,Non-moving candidate,Components,102340.74330000,0.84347733,71.74847595,True,P1
+39,820,HL Road Front Wheel,A,Non-moving candidate,Components,99358.59480000,0.81889890,72.56737485,True,P1
+40,944,"LL Mountain Frame - Silver, 40",A,Slow,Components,98612.97160000,0.81275358,73.38012843,True,P2
+41,943,"LL Mountain Frame - Black, 40",A,Very slow,Components,98348.41500000,0.81057315,74.19070158,True,P1
+42,804,HL Fork,A,Non-moving candidate,Components,91806.13360000,0.75665263,74.94735421,True,P1
+43,767,"Road-650 Black, 62",A,Very slow,Bikes,91500.84080000,0.75413645,75.70149066,True,P1
+44,521,ML Touring Seat Assembly,A,No history,Unclassified,90570.69000000,0.74647028,76.44796094,True,P1
+45,760,"Road-650 Red, 60",A,Slow,Bikes,90040.72100000,0.74210236,77.19006330,True,P2
+46,518,ML Road Seat Assembly,A,No history,Unclassified,88935.84000000,0.73299609,77.92305939,True,P1
+47,819,ML Road Front Wheel,A,Very slow,Components,87454.33970000,0.72078578,78.64384517,True,P1
+48,515,ML Mountain Seat Assembly,A,No history,Unclassified,87409.98000000,0.72042018,79.36426535,True,P1
+49,824,ML Mountain Rear Wheel,A,Very slow,Components,85093.62120000,0.70132909,80.06559444,True,P1
+50,787,"Mountain-300 Black, 44",A,Non-moving candidate,Bikes,83780.95600000,0.69051030,80.75610474,False,P1
+51,785,"Mountain-300 Black, 38",A,Non-moving candidate,Bikes,81985.64980000,0.67571365,81.43181838,False,P1
+52,520,LL Touring Seat Assembly,A,No history,Unclassified,81584.02000000,0.67240347,82.10422186,False,P1
+53,829,Touring Rear Wheel,B,No history,Components,80609.24040000,0.66436948,82.76859134,False,P2
+54,766,"Road-650 Black, 60",B,Very slow,Bikes,80306.58900000,0.66187508,83.43046642,False,P2
+55,517,LL Road Seat Assembly,B,No history,Unclassified,80201.24000000,0.66100680,84.09147322,False,P2
+56,759,"Road-650 Red, 58",B,Very slow,Bikes,79333.17580000,0.65385235,84.74532557,False,P2
+57,514,LL Mountain Seat Assembly,B,No history,Unclassified,78719.69000000,0.64879609,85.39412166,False,P2
+58,788,"Mountain-300 Black, 48",B,Non-moving candidate,Bikes,76599.73120000,0.63132370,86.02544536,False,P2
+59,816,ML Mountain Front Wheel,B,Non-moving candidate,Components,75916.20780000,0.62569020,86.65113556,False,P2
+60,761,"Road-650 Red, 62",B,Slow,Bikes,72032.57680000,0.59368189,87.24481745,False,P3
+61,768,"Road-650 Black, 44",B,Very slow,Bikes,72032.57680000,0.59368189,87.83849933,False,P2
+62,821,Touring Front Wheel,B,No history,Components,71242.15040000,0.58716731,88.42566664,False,P2
+63,949,LL Crankset,B,Slow,Components,68957.07600000,0.56833406,88.99400070,False,P3
+64,803,ML Fork,B,No history,Components,68723.32320000,0.56640751,89.56040821,False,P2
+65,764,"Road-650 Red, 52",B,Very slow,Bikes,68138.92400000,0.56159097,90.12199918,False,P2
+66,762,"Road-650 Red, 44",B,Slow,Bikes,66678.80420000,0.54955688,90.67155606,False,P3
+67,765,"Road-650 Black, 58",B,Slow,Bikes,65218.68440000,0.53752279,91.20907885,False,P3
+68,769,"Road-650 Black, 48",B,Very slow,Bikes,64731.97780000,0.53351142,91.74259027,False,P3
+69,802,LL Fork,B,Non-moving candidate,Components,56793.77110000,0.46808589,92.21067617,False,P2
+70,996,HL Bottom Bracket,B,Slow,Components,52323.35200000,0.43124136,92.64191753,False,P3
+71,894,Rear Derailleur,B,Slow,Components,45677.18540000,0.37646463,93.01838216,False,P3
+72,810,HL Mountain Handlebars,B,Slow,Components,44855.91600000,0.36969585,93.38807801,False,P3
+73,813,HL Road Handlebars,B,Slow,Components,43307.31890000,0.35693254,93.74501055,False,P3
+74,807,HL Headset,C,Non-moving candidate,Components,43307.23820000,0.35693188,94.10194243,False,P3
+75,826,LL Road Rear Wheel,C,Very slow,Components,39933.14110000,0.32912307,94.43106550,False,P3
+76,995,ML Bottom Bracket,C,No history,Components,36679.68960000,0.30230860,94.73337410,False,P3
+77,948,Front Brakes,C,Slow,Components,36268.36200000,0.29891850,95.03229259,False,P3
+78,806,ML Headset,C,Non-moving candidate,Components,35061.76960000,0.28897394,95.32126653,False,P3
+79,945,Front Derailleur,C,Slow,Components,34650.22480000,0.28558205,95.60684858,False,P3
+80,907,Rear Brakes,C,Slow,Components,34187.77800000,0.28177063,95.88861921,False,P3
+81,818,LL Road Front Wheel,C,No history,Components,33735.91920000,0.27804648,96.16666569,False,P3
+82,940,HL Road Pedal,C,Slow,Components,32579.39760000,0.26851460,96.43518028,False,P3
+83,947,HL Touring Handlebars,C,Slow,Components,32200.42320000,0.26539114,96.70057143,False,P3
+84,941,Touring Pedal,C,Slow,Components,31824.24600000,0.26229075,96.96286217,False,P3
+85,823,LL Mountain Rear Wheel,C,Non-moving candidate,Components,26530.94280000,0.21866412,97.18152629,False,P3
+86,809,ML Mountain Handlebars,C,Slow,Components,23368.62500000,0.19260076,97.37412706,False,P3
+87,916,HL Touring Seat/Saddle,C,Slow,Components,23115.10580000,0.19051130,97.56463836,False,P3
+88,812,ML Road Handlebars,C,No history,Components,22598.83500000,0.18625627,97.75089462,False,P3
+89,994,LL Bottom Bracket,C,Slow,Components,19512.88240000,0.16082230,97.91171693,False,P3
+90,815,LL Mountain Front Wheel,C,Non-moving candidate,Components,19472.91760000,0.16049292,98.07220984,False,P3
+91,808,LL Mountain Handlebars,C,Slow,Components,16987.41220000,0.14000775,98.21221759,False,P3
+92,811,LL Road Handlebars,C,Very slow,Components,16433.68980000,0.13544405,98.34766164,False,P3
+93,946,LL Touring Handlebars,C,Very slow,Components,16412.12800000,0.13526634,98.48292798,False,P3
+94,912,ML Road Seat/Saddle,C,No history,Components,15657.75820000,0.12904894,98.61197692,False,P3
+95,936,ML Mountain Pedal,C,Slow,Components,13976.97600000,0.11519618,98.72717310,False,P3
+96,805,LL Headset,C,Non-moving candidate,Components,11555.63280000,0.09523982,98.82241292,False,P3
+97,913,HL Road Seat/Saddle,C,Slow,Components,10914.81740000,0.08995832,98.91237124,False,P3
+98,911,LL Road Seat/Saddle,C,Very slow,Components,10909.41780000,0.08991381,99.00228505,False,P3
+99,852,"Women's Tights, S",C,Slow,Clothing,10022.42160000,0.08260332,99.08488837,False,P3
+100,908,LL Mountain Seat/Saddle,C,Slow,Components,9741.41170000,0.08028728,99.16517565,False,P3
+101,914,LL Touring Seat/Saddle,C,Very slow,Components,9645.08130000,0.07949334,99.24466899,False,P3
+102,935,LL Mountain Pedal,C,Slow,Components,9204.53120000,0.07586239,99.32053138,False,P3
+103,909,ML Mountain Seat/Saddle,C,Slow,Components,7333.60040000,0.06044245,99.38097384,False,P3
+104,841,"Men's Sports Shorts, S",C,Non-moving candidate,Clothing,7126.81920000,0.05873819,99.43971203,False,P3
+105,915,ML Touring Seat/Saddle,C,Slow,Components,6986.03640000,0.05757788,99.49728992,False,P3
+106,866,"Classic Vest, L",C,Slow,Clothing,5984.74800000,0.04932541,99.54661533,False,P3
+107,857,"Men's Bib-Shorts, L",C,Non-moving candidate,Clothing,5345.40960000,0.04405608,99.59067140,False,P3
+108,952,Chain,C,Slow,Components,5293.10740000,0.04362501,99.63429642,False,P3
+109,851,"Men's Sports Shorts, XL",C,No history,Clothing,4454.26200000,0.03671137,99.67100779,False,P3
+110,856,"Men's Bib-Shorts, M",C,Slow,Clothing,4009.05720000,0.03304206,99.70404985,False,P3
+111,848,Headlights - Weatherproof,C,No history,Accessories,4008.61440000,0.03303841,99.73708826,False,P3
+112,842,"Touring-Panniers, Large",C,No history,Accessories,3712.50000000,0.03059788,99.76768613,False,P3
+113,850,"Men's Sports Shorts, L",C,Non-moving candidate,Clothing,3563.40960000,0.02936910,99.79705523,False,P3
+114,845,Mountain Pump,C,No history,Accessories,3339.92160000,0.02752714,99.82458237,False,P3
+115,855,"Men's Bib-Shorts, S",C,Slow,Clothing,2672.70480000,0.02202804,99.84661041,False,P3
+116,849,"Men's Sports Shorts, M",C,Very slow,Clothing,2672.55720000,0.02202682,99.86863723,False,P3
+117,843,Cable Lock,C,Very slow,Accessories,2598.75000000,0.02141851,99.89005575,False,P3
+118,847,Headlights - Dual-Beam,C,No history,Accessories,2598.01200000,0.02141243,99.91146818,False,P3
+119,844,Minipump,C,Non-moving candidate,Accessories,2374.81920000,0.01957291,99.93104109,False,P3
+120,863,"Full-Finger Gloves, L",C,Slow,Clothing,2256.60960000,0.01859864,99.94963974,False,P3
+121,862,"Full-Finger Gloves, M",C,Slow,Clothing,1692.45720000,0.01394898,99.96358872,False,P3
+122,861,"Full-Finger Gloves, S",C,Slow,Clothing,1128.30480000,0.00929932,99.97288804,False,P3
+123,854,"Women's Tights, L",C,Slow,Clothing,1113.60240000,0.00917815,99.98206619,False,P3
+124,846,Taillights - Battery-Powered,C,No history,Accessories,831.00960000,0.00684906,99.98891525,False,P3
+125,710,"Mountain Bike Socks, L",C,Non-moving candidate,Clothing,733.60080000,0.00604623,99.99496148,False,P3
+126,709,"Mountain Bike Socks, M",C,Non-moving candidate,Clothing,611.33400000,0.00503852,100.00000000,False,P3
