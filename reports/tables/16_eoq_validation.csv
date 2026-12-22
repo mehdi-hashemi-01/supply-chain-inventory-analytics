@@ -1,0 +1,63 @@
+﻿check,status
+Positive scenario assumptions,PASS
+Unique configured scenarios,PASS
+Baseline belongs to grid,PASS
+08_spend_validation.csv: all checks pass,PASS
+12_inventory_validation.csv: all checks pass,PASS
+15_validation.csv: all checks pass,PASS
+Stage 15 product-window keys unique,PASS
+Two complete 504-product windows,PASS
+Stock master product keys,PASS
+Valid quantities and costs,PASS
+Window calendar lengths,PASS
+Calendar day count matches dates,PASS
+Daily mean agrees with sales total,PASS
+Stage 15 history screen,PASS
+Valid supply types,PASS
+Valid inventory coverage,PASS
+Stage 12 matches stage 15: standard_cost,PASS
+Stage 12 matches stage 15: stock_quantity,PASS
+Stage 12 matches stage 15: has_inventory_record,PASS
+Stage 12 matches stage 15: safety_stock_level,PASS
+Stage 12 matches stage 15: reorder_point,PASS
+Stage 12 matches stage 15: product_name,PASS
+Stage 12 matches stage 15: supply_type,PASS
+Stage 12 matches stage 15: goods_type,PASS
+Stage 15 baseline keys unique,PASS
+Baseline matches eligible pairs,PASS
+Baseline lead and service assumptions,PASS
+Scenario thresholds valid,PASS
+Baseline thresholds undefined outside screen,PASS
+Baseline stock flags reconcile,PASS
+Completed spend product keys unique,PASS
+Completed spend positive line counts and quantities,PASS
+Completed historical line value agrees with stage 15,PASS
+Eligible products have positive annual sales and unit cost,PASS
+EOQ eligibility precisely matches all gates,PASS
+At least one eligible product per window,PASS
+Scenario grain unique,PASS
+Exact scenario population,PASS
+All and only eligible products modeled,PASS
+EOQ integer positive,PASS
+Annual holding cost formula,PASS
+Continuous EOQ formula,PASS
+Continuous optimum cost formula,PASS
+Order equivalence formula,PASS
+Order cost formula,PASS
+Cycle holding cost formula,PASS
+Buffer cost formula,PASS
+Total cost reconciles,PASS
+Integer cost not below continuous bound,PASS
+Integer optimum vs neighbor -1,PASS
+Integer optimum vs neighbor +1,PASS
+Order-cost sensitivity monotonic,PASS
+Holding-rate sensitivity monotonic,PASS
+Summary grain and count,PASS
+Summary portfolio costs reconcile,PASS
+Policy comparison grain,PASS
+EOQ no more costly than fixed-day lots under same assumptions,PASS
+Full product review,PASS
+Ineligible model quantities and costs stay missing,PASS
+Window comparison retains 504 products,PASS
+Unmatched window differences stay missing,PASS
+Cost curves contain exact integer optimum,PASS

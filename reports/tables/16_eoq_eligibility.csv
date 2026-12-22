@@ -1,0 +1,9 @@
+﻿window,eoq_status,products
+Coverage check 10 months,EOQ eligible,42
+Coverage check 10 months,Manufactured: separate production model,239
+Coverage check 10 months,Purchased: no recorded sales,199
+Coverage check 10 months,Purchased: sparse sales history,24
+Recent 12 months,EOQ eligible,42
+Recent 12 months,Manufactured: separate production model,239
+Recent 12 months,Purchased: no recorded sales,199
+Recent 12 months,Purchased: sparse sales history,24
