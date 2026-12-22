@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Step_14_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_17_Completed-25665B)
 
-[Overview](#overview) · [Results](#results) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -20,13 +20,17 @@ Buying decisions affect more than the purchase price. Rejected goods, supplier d
 
 This project uses the AdventureWorks2022 OLTP database, focusing on purchasing, suppliers, inventory and manufacturing. SQL Server is used to inspect and query the source tables, and Python exports the results into reproducible CSV reports. The analysis is organized into numbered stages so that the findings can be traced back to the original data.
 
-The first fourteen stages are complete. They cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 94 exported reports (including three supplementary stage 14 checks) and 55 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**.
+Stages 01–14 cover **12 source tables, 117 columns, 81 data quality checks, 12 relationship paths, 10 join-impact tests, five prepared datasets, two additional inventory location extracts, 94 exported reports (including three supplementary stage 14 checks) and 55 figures**. The first stages establish source coverage and safe join patterns; the preparation stage builds five analytical datasets. The reconciliation stage independently reconstructs the expected export values from raw source records and checks the existing CSVs. All 13,969 keys and 428,767 field values match, with **94 of 94 control totals and 17 of 17 integrity checks passing**.
 
 The first procurement analysis builds on those reconciled exports: 3,689 completed orders represent $56.82M in ordered line value across 79 suppliers and 211 products. The completed-order received-unit rejection rate is 1.19%. The time-series analysis establishes that completed-order value increased by 449.25% between the two full calendar years, 2012 and 2013, principally through growth in order count. All 22 temporal aggregation controls reconcile to the stage 06 baseline. Product spend is concentrated: 28 of 211 completed-order products account for 80.29% of ordered line value. Unclassified products represent $20.62M (36.29%) of completed-order value. The August 2013 purchase-mix analysis attributes 93.93% of the recorded increase to products with completed orders in August but not July. All 106 stage 08 validation controls pass.
 
 Supplier performance analysis identifies 38 of 51 volume-eligible suppliers with one or both relative benchmark flags; these suppliers account for $42.00M (73.92%) of completed-order line value. All 142 stage 09 validation controls pass. The detailed quality analysis estimates $685,702.20 of rejected material at recorded line prices in completed orders. Only 39 of 406 observed supplier–product pairs reach 81.25% of that value; 41 of 86 sufficiently observed pairs have higher rejection rates than the other recorded suppliers of the same product. All 284 stage 10 reconciliation checks pass. Planned timing is remarkably uniform: every completed order has a nine-day estimated shipment interval and every completed purchase line has a 14-day expected receipt interval. All 8,169 completed lines are scheduled one to five days shorter than their recorded supplier–product lead-time references. Seven invalid due dates occur in two approved orders. All 451 stage 11 controls pass.
 
 Inventory analysis identifies 432 covered products (85.71%), 69 below at least one recorded threshold and 72 missing inventory records, all manufactured salable frames. The $20.09M estimated valuation is concentrated in bikes and components (94.56%), but 200 positive-stock products have zero recorded standard cost. All 95 stage 12 validation controls pass. Inventory ABC classification assigns 86 of 228 eligible products to class A, representing 80.35% of the estimated inventory value. Nine historical purchase class A products have positive stock but zero standard cost. All 32 stage 13 report-level validation controls pass. Stage 14 extends the inventory analysis from financial importance to recorded activity variability. It reconciles 202,696 transactions and classifies sales, purchasing and work-order activity separately across all 504 products. The recent sales matrix identifies 38 AY and five AZ products, while 43 class A products without recorded sales in the same window hold $7.65M in estimated inventory value. These are review candidates rather than evidence of obsolete stock. All 127 script-level controls and 59 additional report-level checks pass. Removing the final two months changes the work-order class of 101 products, highlighting the importance of stream-specific date coverage before modeling replenishment.
+
+Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) and replenishment cost scenarios**, using stage 15's recorded-sales profiles and modeled stock buffers. Of 504 master products, 42 meet the purchase-lot model's eligibility rules. At the illustrative $50 order-event cost and 20% annual holding rate, the median integer EOQ is 232.5 units and the median modeled cycle lasts 62.42 days. The combined annual ordering, cycle holding and buffer holding cost is $48,582.53, compared with $55,405.07 and $54,105.03 for hypothetical 30- and 60-day sales lots. All 62 exported validation checks pass. The stage adds eight CSV reports and seven figures; its conclusions are conditional on the cost assumptions and sales coverage, not established procurement savings.
+
+[Stage 17](#inventory-turnover-and-inventory-efficiency-stage-17) examines how product selection changes the sales-to-stock ratio. **81 products without recorded sales hold $8.88M (44.20%) of stock value.** Excluding them raises the ratio from 1.88× to 3.36× with no change in recorded sales. In the separate 42-product replenishment model, 30-day lots turn fastest while EOQ has the lowest annual ordering and holding cost.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -51,32 +55,32 @@ One of the most important findings is that joining order lines directly to both 
 | Are the declared foreign keys active? | All **19 declared foreign keys** from the selected tables are enabled and trusted: 11 within the project scope and eight to other tables. | [Foreign keys](reports/tables/03_foreign_keys.csv) |
 | How many suppliers and products have recorded purchase activity? | **86 of 104 vendors** and **265 of 504 products** appear in purchase orders or lines. | [Relationship cardinality](reports/tables/03_relationship_cardinality.csv) |
 | Did the prepared datasets preserve the intended grain? | **5 of 5 passed** the row-count and key checks; 13,969 rows across the five exports, with no missing or duplicate keys. | [Preparation summary](reports/tables/04_preparation_summary.csv) |
-| Did preparation preserve the financial control totals? | The order total of **$70.48M** and line value of **$63.79M** match the stage 03 baseline exactly. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
+| Did preparation preserve the financial control totals? | The order total of **\$70.48M** and line value of **\$63.79M** match the stage 03 baseline exactly. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
 | How many products have recorded zero stock? | **4 of 432** covered products (0.93%) have zero recorded quantity; 72 products have no inventory record. | [Preparation profile](reports/tables/04_preparation_profile.csv) |
 | Have the prepared files been reconciled independently? | **13,969 matched keys**, 428,767 compared field values, no discrepancies, and 94 control totals and 17 integrity checks passed. | [Reconciliation summary](reports/tables/05_reconciliation_summary.csv) · [Integrity checks](reports/tables/05_integrity_checks.csv) |
-| How much ordered value is associated with completed orders? | **$56.82M** in line value and **$62.79M** in header total due across 3,689 completed orders. | [Control totals](reports/tables/05_control_totals.csv) |
+| How much ordered value is associated with completed orders? | **\$56.82M** in line value and **\$62.79M** in header total due across 3,689 completed orders. | [Control totals](reports/tables/05_control_totals.csv) |
 | Does order status change the recorded rejection rate? | **3.12%** across all received units versus **1.19%** for completed orders; rejected-status orders account for 64.30% of rejected units. | [Control totals](reports/tables/05_control_totals.csv) |
 | What is the recorded inventory estimate? | **335,974 recorded units** across covered products, valued at **$20.09M** using standard cost. This is not a verified accounting balance. | [Control totals](reports/tables/05_control_totals.csv) |
 | What does the completed purchasing population look like? | **79 suppliers, 211 products and 8,169 lines** across 3,689 orders; mean order subtotal $15,402.56. | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) |
 | Which order status warrants a closer financial review? | **12 approved orders (0.30%)** represent $2.38M in total due (3.38%); their average subtotal is 11.71 times that of completed orders. | [Status KPIs](reports/tables/06_order_status_kpis.csv) |
-| Is the average order value representative? | The completed-order mean subtotal is **$15,402.56**, versus a median of **$2,366.85**; the distribution is strongly right-skewed. | [Order value distribution](reports/tables/06_order_value_distribution.csv) |
+| Is the average order value representative? | The completed-order mean subtotal is **\$15,402.56**, versus a median of **\$2,366.85**; the distribution is strongly right-skewed. | [Order value distribution](reports/tables/06_order_value_distribution.csv) |
 | How much ordered quantity was recorded as accepted on completed orders? | **2,035,606 units (97.87% of ordered units)**; 19,783 units were not received and 24,445 received units were rejected. | [Procurement KPIs](reports/tables/06_procurement_kpis.csv) |
 | What drove the growth between the full calendar years? | Completed-order value increased **449.25%** from 2012 to 2013, while order count increased 458.59% and mean order value fell 1.67%. | [Yearly procurement](reports/tables/07_yearly_procurement.csv) |
-| When did the purchasing activity change most sharply? | In August 2013, completed-order value rose from $69,961 in July to **$4.996M**, with 328 orders versus 11. | [Monthly procurement](reports/tables/07_monthly_procurement.csv) |
-| Does growth persist over matched calendar months? | May–August completed-order value increased from $5.99M in 2013 to **$15.07M in 2014 (+151.50%)**. | [Comparable years](reports/tables/07_comparable_years.csv) |
+| When did the purchasing activity change most sharply? | In August 2013, completed-order value rose from \$69,961 in July to **\$4.996M**, with 328 orders versus 11. | [Monthly procurement](reports/tables/07_monthly_procurement.csv) |
+| Does growth persist over matched calendar months? | May–August completed-order value increased from \$5.99M in 2013 to **\$15.07M in 2014 (+151.50%)**. | [Comparable years](reports/tables/07_comparable_years.csv) |
 | Does the late-record decline mean no new orders? | August 2014 records **48 orders worth $743,151.66**, but none are marked complete. | [Monthly procurement](reports/tables/07_monthly_procurement.csv) |
 | Do monthly and yearly amounts reconcile to the KPI baseline? | **22 of 22** temporal aggregation controls pass at source precision. | [Trend validation](reports/tables/07_trend_validation.csv) |
 | Which product accounts for the most completed-order purchasing value? | **HL Crankarm ($3.15M, 5.55%)**, with 67,100 recorded ordered units. | [Product spend](reports/tables/08_product_spend.csv) |
-| Which groups account for the most completed-order value? | Components **$24.49M (43.11%)**, unclassified $20.62M (36.29%), and accessories $11.71M (20.60%). | [Category spend](reports/tables/08_category_spend.csv) |
+| Which groups account for the most completed-order value? | Components **\$24.49M (43.11%)**, unclassified \$20.62M (36.29%), and accessories \$11.71M (20.60%). | [Category spend](reports/tables/08_category_spend.csv) |
 | How concentrated is purchasing value? | **28 of 211 products (13.27%)** reach 80.29% of completed-order value; 30 of 265 reach 80.68% of all-status value. | [Spend concentration](reports/tables/08_spend_concentration.csv) |
 | Which products explain the August 2013 change? | **185 August-only products** account for $4.63M (93.93%) of the $4.93M completed-order increase; 17 products appear in both months. | [Product spend change](reports/tables/08_product_spend_change.csv) |
 | Do product and category reports reconcile? | **106 of 106** validation controls pass, including the stage 03 unclassified baseline and stage 06 and 07 totals. | [Spend validation](reports/tables/08_spend_validation.csv) |
 | How much supplier activity is recorded? | Of 104 master suppliers, **79 have completed orders**, seven have only approved orders and 18 have no recorded orders. | [Supplier coverage](reports/tables/09_supplier_coverage.csv) |
-| Which supplier accounts for the most completed-order value? | **Superior Bicycles ($4.10M, 7.22%)**; the top ten suppliers account for $24.81M (43.66%). | [Supplier performance](reports/tables/09_supplier_performance.csv) |
+| Which supplier accounts for the most completed-order value? | **Superior Bicycles (\$4.10M, 7.22%)**; the top ten suppliers account for \$24.81M (43.66%). | [Supplier performance](reports/tables/09_supplier_performance.csv) |
 | Which suppliers merit performance review? | **38 of 51 eligible suppliers** fall outside at least one portfolio benchmark; their completed-order value totals $42.00M (73.92%). | [Supplier review](reports/tables/09_supplier_review.csv) |
 | Do supplier-level results reconcile? | **142 of 142** controls pass across the prepared row counts, procurement baselines, product detail, supplier-status rollups, coverage and review population. | [Supplier validation](reports/tables/09_supplier_validation.csv) |
 | How much material was rejected on completed orders? | **24,445 units (1.19%)**, with an estimated line-price value of $685,702.20, affecting 399 orders (10.82%). | [Quality summary](reports/tables/10_quality_summary.csv) |
-| Which supplier has the largest estimated value of rejected material? | **Superior Bicycles ($49,949.20)**; SUPERSALES INC. leads in quantity (1,061 units) but not value ($222.81). | [Supplier quality](reports/tables/10_supplier_quality.csv) |
+| Which supplier has the largest estimated value of rejected material? | **Superior Bicycles (\$49,949.20)**; SUPERSALES INC. leads in quantity (1,061 units) but not value (\$222.81). | [Supplier quality](reports/tables/10_supplier_quality.csv) |
 | Where is the strongest product-level quality exposure? | **LL Mountain Tire** has the highest rejected quantity (984) and estimated rejected value ($31,987.87). | [Product quality](reports/tables/10_product_quality.csv) |
 | Does overall supplier quality hide product-specific differences? | **41 of 86 eligible supplier–product pairs** have higher rejection rates than other recorded suppliers of the same product; Chicago City Saddles has the largest positive gap (+3.14 pp). | [Supplier–product quality](reports/tables/10_supplier_product_quality.csv) |
 | How concentrated is estimated rejected value? | **39 of 406 pairs (9.61%)** reach 81.25% of completed-order estimated rejected value. | [Rejection concentration](reports/tables/10_rejection_concentration.csv) |
@@ -103,6 +107,19 @@ One of the most important findings is that joining order lines directly to both 
 | Does the historical window affect XYZ results? | Compared with 39 interior months, **186 sales, 211 purchase and 191 work-order** product classes change in the recent 12 months. | [Window comparison](reports/tables/14_xyz_window_comparison.csv) |
 | What happens when the final two months are excluded? | **44 sales, 10 purchase and 101 work-order** classes change; the shorter window is an additional coverage sensitivity test, not proof of data completeness. | [Coverage summary](reports/tables/14_coverage_window_summary.csv) |
 | Do the XYZ reports reconcile? | **127 of 127** script controls and **59 of 59** supplementary report-level checks pass. A fresh recalculation also matches every product class in all three windows. | [XYZ validation](reports/tables/14_xyz_validation.csv) · [Independent review](reports/tables/14_independent_review.csv) |
+| Which products have enough evidence for the purchase EOQ model? | **42 of 504 (8.33%)**; 239 manufactured products, 199 purchased products without recorded sales and 24 with sparse sales are excluded. | [Eligibility](reports/tables/16_eoq_eligibility.csv) |
+| What lot size and replenishment interval does the baseline model produce? | Median EOQ **232.5 units** (range 46–1,476); median cycle **62.42 days** at $50 per order event and a 20% holding rate. | [EOQ scenarios](reports/tables/16_eoq_scenarios.csv) |
+| How do different hypothetical lot quantities compare? | Annual modeled cost with buffer: **\$48,582.53 (EOQ)**, \$55,405.07 (30-day lot) and \$54,105.03 (60-day lot). | [Policy comparison](reports/tables/16_eoq_policy_comparison.csv) |
+| How sensitive is EOQ to assumed cost inputs? | Across nine scenarios, median EOQ ranges from **134.0 to 464.5 units**; aggregate annual cycle cost ranges from $14.99k to $51.93k. | [Scenario summary](reports/tables/16_eoq_scenario_summary.csv) |
+| Is the historical purchase evidence sufficient to establish actual savings? | Only **10 of 42** eligible products have completed PO-line history; 32 do not. | [Product review](reports/tables/16_eoq_product_review.csv) |
+| Does the historical sales window affect lot size? | All **42 matched products** have a lower EOQ in the 12-month window; median product-level change −7.56%. | [Window sensitivity](reports/tables/16_eoq_window_sensitivity.csv) |
+| Do the EOQ results reconcile? | **62 of 62** exported validation checks pass; the scenario and policy formulas were also recalculated from the exported CSVs. | [EOQ validation](reports/tables/16_eoq_validation.csv) |
+| How much valued stock has no recorded sales? | **81 products, $8.88M (44.20%)**, including $7.65M in class A. | [Stock coverage](reports/tables/17_turnover_coverage.csv) · [Product review](reports/tables/17_turnover_review.csv) |
+| How sensitive is the sales-to-stock ratio to product selection? | **1.88×** across 228 valued products, **3.36×** for 147 with sales and **4.63×** for 99 with sufficient history. | [Scope comparison](reports/tables/17_turnover_summary.csv) |
+| Which low ratios warrant more data? | **44 of 45** active products below 1× have sparse sales histories. | [Product results](reports/tables/17_turnover_products.csv) |
+| How much does the observation window matter? | All 99 screened ratios fall in the longer window. **60 products have unchanged sales quantities** across the two windows. | [Window comparison](reports/tables/17_turnover_window_sensitivity.csv) |
+| Does the fastest modeled turnover minimize cost? | The 30-day lot reaches **9.21×** versus **8.23×** for EOQ, with **$6,822.54** more annual ordering and holding expense. | [Policy summary](reports/tables/17_turnover_policy_summary.csv) |
+| Do the stage 17 results reconcile? | **88 of 88 checks passed** in the reference run without an accounting input. | [Turnover validation](reports/tables/17_turnover_validation.csv) |
 
 ### Database coverage and initial checks
 
@@ -414,7 +431,7 @@ The order-header tests sum `TotalDue`, whereas the order-line tests sum `LineTot
 
 ![Financial impact of incorrect joins at order and order-line grain](assets/figures/03_join_amount_impact.png)
 
-Summing repeated header totals after joining the raw order detail table adds $110.26 million to the reported `TotalDue`. Joining both raw product-vendor and inventory records to purchase lines is even more damaging: it adds **$232,427,785.41** to the line value and creates 41,581 additional rows. The correctly grouped or keyed joins return the original financial totals.
+Summing repeated header totals after joining the raw order detail table adds \$110.26 million to the reported `TotalDue`. Joining both raw product-vendor and inventory records to purchase lines is even more damaging: it adds **\$232,427,785.41** to the line value and creates 41,581 additional rows. The correctly grouped or keyed joins return the original financial totals.
 
 All amounts in these tests include every order status. They demonstrate the effect of join design and should not be interpreted as completed purchases, actual payments or financial losses.
 
@@ -600,7 +617,7 @@ All 94 aggregate comparisons passed. Costs, order counts and quantities were che
 | Approved | 12 | 57 | $2,164,338.9150 | $2,380,772.8065 |
 | Rejected | 86 | 142 | $1,301,825.9205 | $1,438,517.6426 |
 | Complete | 3,689 | 8,169 | $56,820,056.5345 | $62,786,162.5048 |
-| **All statuses** | **4,012** | **8,845** | **$63,791,994.8380** | **$70,479,332.6383** |
+| **All statuses** | **4,012** | **8,845** | **\$63,791,994.8380** | **\$70,479,332.6383** |
 
 Completed orders represent 91.95% of the recorded order count and 89.08% of the total due. Their ordered line value and header total are different measures because the latter includes tax and freight. Neither should be described as actual cash payments. Stage 06 reports completed orders and the wider order population separately.
 
@@ -717,7 +734,7 @@ The 12 approved orders stand out. They account for just 0.30% of order count but
 | Ordered line value | $63.79M | 90.51% | $56.82M | 90.50% |
 | Tax | $5.10M | 7.24% | $4.55M | 7.24% |
 | Freight | $1.58M | 2.25% | $1.42M | 2.26% |
-| **Total due** | **$70.48M** | **100.00%** | **$62.79M** | **100.00%** |
+| **Total due** | **\$70.48M** | **100.00%** | **\$62.79M** | **100.00%** |
 
 ![Recorded order total split into subtotal, tax and freight](assets/figures/06_procurement_cost_breakdown.png)
 
@@ -868,7 +885,7 @@ These three months contribute 48.24% of the recorded 2014 completed-order subtot
 
 ![Average recorded completed-order subtotal by calendar month in 2012 and 2013](assets/figures/07_procurement_seasonality.png)
 
-The calendar-month profile uses both full calendar years only, giving every month the same two-year coverage. August has the highest mean completed-order value ($2.71M), followed by December ($2.19M) and September ($1.81M). July has the lowest mean ($0.11M). However, August 2013 alone contributes 92.30% of the combined August value in 2012 and 2013. The sharp activity change and only two full years mean the pattern is descriptive rather than reliable evidence of recurring seasonality. It should not be used by itself for seasonal demand forecasting.
+The calendar-month profile uses both full calendar years only, giving every month the same two-year coverage. August has the highest mean completed-order value (\$2.71M), followed by December (\$2.19M) and September (\$1.81M). July has the lowest mean (\$0.11M). However, August 2013 alone contributes 92.30% of the combined August value in 2012 and 2013. The sharp activity change and only two full years mean the pattern is descriptive rather than reliable evidence of recurring seasonality. It should not be used by itself for seasonal demand forecasting.
 
 [Monthly seasonality](reports/tables/07_monthly_seasonality.csv)
 
@@ -916,7 +933,7 @@ HL Crankarm leads both order populations. Rear Brakes and Front Brakes have equa
 | Unclassified | $22,309,565.40 | $20,619,435.64 | 36.29% | 182 | 6,418 |
 | Accessories | $12,671,935.67 | $11,707,530.45 | 20.60% | 10 | 656 |
 | Clothing | $2,068,470.60 | $0.00 | 0.00% | 0 | 0 |
-| **Total** | **$63,791,994.84** | **$56,820,056.53** | **100.00%** | **211** | **8,169** |
+| **Total** | **\$63,791,994.84** | **\$56,820,056.53** | **100.00%** | **211** | **8,169** |
 
 Clothing appears in the all-status report but not in completed orders. Bikes does not appear in either purchased category population. Displayed amounts are rounded; the CSVs retain source precision. Unclassified products make up 78.57% of completed lines (6,418 of 8,169) and 36.29% of value, demonstrating why an inner category join would obscure a material part of procurement.
 
@@ -970,7 +987,7 @@ The temporal analysis identified a sharp change in purchasing activity between J
 | Unclassified | $35,316.93 | $1,992,457.91 | $1,957,140.98 | 39.73% |
 | Components | $34,644.23 | $1,978,998.00 | $1,944,353.78 | 39.47% |
 | Accessories | $0.00 | $1,024,392.60 | $1,024,392.60 | 20.80% |
-| **Total** | **$69,961.15** | **$4,995,848.51** | **$4,925,887.35** | **100.00%** |
+| **Total** | **\$69,961.15** | **\$4,995,848.51** | **\$4,925,887.35** | **100.00%** |
 
 Accessories has no completed-order baseline in July, so its growth rate is undefined rather than zero. All three groups have positive net changes. The largest product-level increase is HL Crankarm ($337,265.78). None of the 202 products observed in either month shows a negative net line-value change.
 
@@ -1012,7 +1029,7 @@ The analysis preserves all 104 supplier-master records in both the all-status an
 | Completed order activity | 79 | 75.96% | 4,000 | $61,627,655.92 | $56,820,056.53 |
 | Other statuses only | 7 | 6.73% | 12 | $2,164,338.92 | $0.00 |
 | No recorded orders | 18 | 17.31% | 0 | $0.00 | $0.00 |
-| **Total** | **104** | **100.00%** | **4,012** | **$63,791,994.84** | **$56,820,056.53** |
+| **Total** | **104** | **100.00%** | **4,012** | **\$63,791,994.84** | **\$56,820,056.53** |
 
 The seven suppliers with no completed orders account for all 12 approved orders (and all $2.16M of approved-order line value) in the source. Integrated Sport Products alone accounts for $1,078,941.60 across four approved orders. Their recorded status warrants a separate review, but it does not establish a quality issue, a payment or an actual outstanding liability. The 18 suppliers without recorded orders are not necessarily inactive in every business process.
 
@@ -1495,7 +1512,7 @@ The inventory ABC analysis ranks products by recorded stock multiplied by standa
 | Zero stock | 4 | $0 | 0% | 4 | 4 |
 | No inventory record | 72 | Unknown | — | — | — |
 
-Class A contains 37.72% of eligible products, or 17.06% of the full product master. All 86 are marked as manufactured products. The largest estimated inventory value belongs to HL Mountain Frame - Black, 38 ($616,360.19). The inventory value totals $20,092,679.1712 across recorded stock.
+Class A contains 37.72% of eligible products, or 17.06% of the full product master. All 86 are marked as manufactured products. The largest estimated inventory value belongs to HL Mountain Frame - Black, 38 (\$616,360.19). The inventory value totals \$20,092,679.1712 across recorded stock.
 
 ![ABC inventory value concentration](assets/figures/13_inventory_abc_pareto.png)
 
@@ -1630,6 +1647,240 @@ The supplementary script `14_check_window_coverage.py` reproduces the ten-month 
 
 [Window comparison](reports/tables/14_xyz_window_comparison.csv) · [Coverage comparison](reports/tables/14_coverage_window_comparison.csv) · [Coverage summary](reports/tables/14_coverage_window_summary.csv) · [XYZ review](reports/tables/14_xyz_review.csv) · [XYZ validation](reports/tables/14_xyz_validation.csv) · [Independent review](reports/tables/14_independent_review.csv)
 
+### Replenishment inputs used in stages 16 and 17 (stage 15)
+
+Stage 15 provides daily sales profiles for both observation windows. A product meets the history threshold if it records sales on at least 30 days across at least six months. The 14-day lead-time scenario with a nominal 95% cycle service level supplies the modeled safety stock and reorder point. Stage 16 holds that buffer fixed when comparing lot costs. Stage 17 uses the history threshold to compare product groups and carries the buffer into the policy comparison. The nominal service level is a model input.
+
+### Economic order quantity and replenishment cost analysis (stage 16)
+
+**Completed — 62/62 exported validation checks passed.**
+
+An inventory threshold helps identify when stock needs attention, but it does not determine the size of the next replenishment lot. This stage uses the Economic Order Quantity (EOQ) model to explore the balance between the cost of placing an order and the cost of holding cycle inventory. It builds on the daily recorded-sales profiles and the fixed 14-day, nominal 95% safety-stock scenario from stage 15. The stage 15 quantities are inputs, not newly estimated in this analysis.
+
+The primary observation window is August 1, 2013–May 31, 2014 (304 calendar days). August 1, 2013–July 31, 2014 (365 days) is retained for a sensitivity comparison, because the sales stream has weaker coverage toward its end. Days without recorded sales remain in the denominator. Annualizing recorded sales provides a consistent activity proxy for the model; it does not produce a demand forecast.
+
+#### Eligibility and data coverage
+
+| Product group | 10-month window | 12-month window | Share of master products |
+|:--|--:|--:|--:|
+| Eligible purchased products | 42 | 42 | 8.33% |
+| Manufactured products | 239 | 239 | 47.42% |
+| Purchased products with no recorded sales | 199 | 199 | 39.48% |
+| Purchased products with sparse sales | 24 | 24 | 4.76% |
+| Purchased products with nonpositive cost (exclusive reason) | 0 | 0 | 0.00% |
+| Total | 504 | 504 | 100.00% |
+
+EOQ eligibility requires a purchased item, positive sales on at least 30 days and in at least six months, and positive recorded standard cost. The exclusion reasons are mutually exclusive. Of the 265 purchased products, only 42 (15.85%) meet every condition. No product falls into the final nonpositive-cost exclusion category; this does not mean that all purchased products have positive standard cost, since earlier exclusions take precedence.
+
+![Purchase EOQ eligibility in both observation windows](assets/figures/16_eoq_eligibility.png)
+
+The eligible population is identical in both windows. The modest coverage is important: extending the model to every purchased product would require treating missing or sparse sales history as reliable demand information. Manufactured items instead require a production-lot model that accounts for their own production constraints and consumption. EOQ and cost fields remain undefined for ineligible products.
+
+#### Lot-sizing model and baseline results
+
+| Parameter | Definition or setting |
+|:--|:--|
+| D | Annualized recorded sales = recorded sales / calendar days × 365 |
+| S | Assumed cost per product-specific order event: $25, $50 or $100 |
+| C | Recorded product standard cost, used as an illustrative unit-value proxy |
+| i | Assumed annual holding rate: 10%, 20% or 30% |
+| H | Annual holding cost per unit = C × i |
+| Q | Lot size in recorded sales units |
+| SS | Stage 15 modeled integer safety stock for the matching product and window |
+| Baseline | S = $50, i = 20% |
+
+The continuous EOQ is `sqrt(2DS/H)`. Because lots are expressed in whole recorded units, the model compares the feasible floor and ceiling of the continuous optimum and selects the integer quantity with the lower annual cycle cost (the smaller lot wins a tie). Annual order equivalents are D/Q, the modeled cycle length is 365Q/D calendar days, and average cycle stock is Q/2.
+
+| Baseline measure (42 eligible products) | Result |
+|:--|--:|
+| Minimum / maximum integer EOQ | 46 / 1,476 units |
+| Median integer EOQ | 232.5 units |
+| Median modeled cycle length | 62.42 days |
+| Median annual order equivalents | 5.85 |
+| Sales XYZ groups | 28 X / 14 Y |
+
+The median lot size can be fractional because it summarizes an even number of integer observations. Individual modeled lots are whole units. Products with more annualized sales generally have larger EOQs, although the scatter is wide because the optimum also depends on the unit holding cost. The eligible set contains 28 relatively stable X products and 14 Y products with moderate monthly sales variability. These historical classes do not establish that future sales are deterministic.
+
+![Modeled integer lot quantities and replenishment intervals](assets/figures/16_eoq_baseline.png)
+
+A median cycle of just over two months illustrates why assigning one replenishment quantity rule to every product may be unsuitable. The cycle durations and order equivalents are mathematical planning quantities; they are not observed purchase-order counts or a contractual replenishment schedule.
+
+#### Why the EOQ is a modeled cost minimum
+
+The annual ordering cost is DS/Q, while cycle holding cost is HQ/2. Placing larger orders reduces the number of modeled order events but increases average cycle stock. The sum of the two produces a U-shaped cost curve, with the continuous minimum where ordering and cycle holding costs are equal. A fixed safety-stock holding cost H × SS is added to the total relevant cost but does not change the lot-size minimum.
+
+| Example product | Annualized recorded sales | Integer EOQ | Minimum annual cycle cost |
+|:--|--:|--:|--:|
+| Water Bottle - 30 oz. | 6,429.52 | 1,312 | $489.89 |
+| AWC Logo Cap | 4,414.82 | 565 | $781.80 |
+| Sport-100 Helmet, Blue | 3,899.74 | 386 | $1,010.28 |
+
+![Ordering, cycle holding and combined cost curves for selected products](assets/figures/16_eoq_cost_curves.png)
+
+The three examples show why sales volume alone is not enough to determine lot sizes. The helmet has a smaller modeled lot than the water bottle but a higher minimum cycle cost, reflecting the different standard-cost-based holding expenses. Costs rise on either side of the optimum. The curves exclude acquisition, shortage and constant safety-stock holding costs; the slight integer rounding does not materially change the minimum.
+
+#### Cost assumptions and sensitivity
+
+Nine combinations of order-event cost and holding rate are evaluated for the same 42 eligible products in each window.
+
+| Assumed order-event cost | Median EOQ at 10% holding | At 20% | At 30% |
+|:--|--:|--:|--:|
+| $25 | 232.5 | 164.5 | 134.0 |
+| $50 | 328.5 | 232.5 | 190.0 |
+| $100 | 464.5 | 328.5 | 268.5 |
+
+![Sensitivity of median EOQ and aggregate annual cycle cost](assets/figures/16_eoq_cost_sensitivity.png)
+
+At the 20% holding rate, increasing the assumed cost per order event from $25 to $100 raises the median EOQ from 164.5 to 328.5 units. Doubling the $50 baseline order cost increases it by about 41%; tripling the holding rate from 10% to 30% at $50 reduces it from 328.5 to 190.0 units. This direction follows the square-root dependence of the model on S/H.
+
+Across the nine primary-window scenarios, the aggregate annual **cycle** cost ranges from \$14,992.29 (\$25, 10%) to \$51,934.81 (\$100, 30%). The baseline is \$29,984.58 before the safety-stock buffer. The differences reflect changed cost assumptions, not opportunities to choose whichever cost input produces the lowest expense. Without measured order-processing and inventory carrying costs, the sensitivity grid is more informative than a single supposedly precise EOQ value.
+
+#### Comparison with hypothetical replenishment lot sizes
+
+The integer EOQ is compared with lots equal to 30 or 60 calendar days of mean recorded sales, rounded up to whole units. All three alternatives use the same annualized sales, order-event cost, holding rate and safety-stock quantity for each product.
+
+| Modeled annual cost | Integer EOQ | 30-day sales lot | 60-day sales lot |
+|:--|--:|--:|--:|
+| Ordering | $14,993.99 | $25,396.23 | $12,741.09 |
+| Cycle holding | $14,990.59 | $11,410.88 | $22,765.99 |
+| Ordering + cycle holding | $29,984.58 | $36,807.11 | $35,507.08 |
+| Safety-stock holding | $18,597.95 | $18,597.95 | $18,597.95 |
+| Total relevant cost with buffer | **\$48,582.53** | \$55,405.07 | \$54,105.03 |
+
+Totals are calculated before rounding, so displayed components may differ from their displayed sum by one cent.
+
+![Modeled annual cost comparison and product-level cycle-cost premiums](assets/figures/16_eoq_policy_comparison.png)
+
+The 30-day lot incurs more ordering expense; the 60-day lot lowers that expense but increases cycle holding cost. EOQ balances both and is the least expensive of the three under the stated assumptions. Its total modeled cost with buffer is $6,822.54 lower than the 30-day alternative (12.31% relative to the 30-day total) and $5,522.50 lower than the 60-day alternative (10.21% relative to the 60-day total). The constant buffer accounts for about 38.3% of the baseline total and cancels in lot-size cost differences.
+
+At product level, the median cycle-cost premium above EOQ is 27.22% for 30-day lots and 10.36% for 60-day lots; the largest premiums are 161.47% and 52.00%, respectively. This dispersion shows that a common lot-size rule affects products unevenly. Although the 60-day alternative is closer to the median modeled cycle length, it is not necessarily suitable for every product. These are hypothetical lot-size comparisons, not simulations of actual periodic-review systems or evidence of realized savings.
+
+#### Historical purchasing evidence and stock context
+
+Only 10 of the 42 eligible products (23.81%) have completed historical purchase-order line records. The remaining 32 (76.19%) have no such records in the available completed-order population. All ten observed products have the same historical mean ordered PO-line quantity of 550, despite having different modeled EOQs.
+
+![Completed PO-line coverage and descriptive historical lot quantities](assets/figures/16_eoq_purchase_history_context.png)
+
+The historical quantity is therefore useful as context, but not a cost benchmark: a purchase-order line is not necessarily a replenishment event, the purchasing and sales periods differ, and purchase and sales units of measure are not demonstrated to be equivalent. The stage 15 baseline also identifies 18 of 42 eligible products with recorded stock below the modeled reorder point. Those flags describe a comparison with recorded on-hand inventory, not inventory position or a confirmed need to order the calculated EOQ. In practice, reservations, open purchase orders and unit conversions are needed before turning these quantities into purchasing instructions.
+
+#### Sales-window sensitivity
+
+| Baseline measure | 10 months | 12 months |
+|:--|--:|--:|
+| Matched eligible products | 42 | 42 |
+| Median integer EOQ | 232.5 | 217.5 |
+| EOQ range | 46–1,476 | 43–1,385 |
+
+![Matched product EOQ sensitivity to extending the sales window](assets/figures/16_eoq_window_sensitivity.png)
+
+All 42 matched products have lower modeled integer EOQs in the 12-month comparison. The median of the individual percentage changes is −7.56%, with changes ranging from −8.82% to −4.65%. The two months added to the primary window, June and July 2014, have comparatively weak or absent recorded sales coverage, lowering the annualized sales proxy for these products. This result is consistent with the coverage findings of stage 14. It should not be interpreted as a uniform decrease in actual customer demand or as a forecast accuracy measure.
+
+#### Validation and practical interpretation
+
+All 62 checks in the stage 16 validation report pass, including upstream stage 08, 12 and 15 validation statuses, the two complete 504-product windows, eligibility gates, product/scenario keys, formulas, adjacent-integer optimality, cost reconciliation and monotonic cost-input sensitivity. The exported data contain 1,008 product-window records, 756 eligible product-window-cost scenarios and 252 policy comparisons. An additional CSV-level review recalculated annualization, holding costs, EOQs, ordering, cycle and buffer costs for all 756 scenarios, verified the integer minima against adjacent lot quantities, and reproduced the costs and EOQ comparisons for all 252 policy records at the reported precision. The local SQL Server and upstream raw-data extraction were not rerun for this review.
+
+EOQ is best treated here as a transparent baseline for reviewing lot quantities. The model assumes stationary deterministic sales demand, constant unit and order-event costs, instantaneous lot replenishment, continuous review and no planned shortages. It does not account for uncertain lead times, joint ordering, pack sizes, supplier minimums, quantity discounts, storage constraints, capacity, shortage cost or capital budgets. Before operational deployment, establish a reliable demand forecast, actual replenishment-event and holding costs, compatible purchase/sales units, supplier and storage constraints, realized lead times and inventory position. The modeled cost reductions are not realized savings.
+
+[Eligibility](reports/tables/16_eoq_eligibility.csv) · [Product review](reports/tables/16_eoq_product_review.csv) · [EOQ scenarios](reports/tables/16_eoq_scenarios.csv) · [Scenario summary](reports/tables/16_eoq_scenario_summary.csv) · [Policy comparison](reports/tables/16_eoq_policy_comparison.csv) · [Window sensitivity](reports/tables/16_eoq_window_sensitivity.csv) · [Cost curves](reports/tables/16_eoq_cost_curve.csv) · [Validation](reports/tables/16_eoq_validation.csv) · [Methodology](reports/notes/16_eoq_methodology.md)
+
+### Inventory turnover and inventory efficiency (stage 17)
+
+**Which products deserve a closer look?** In the ten months ending May 2014, 81 products with positive inventory value had no recorded sales. They account for **\$8.88M of the \$20.09M stock estimate**. Eight bicycle variants alone account for \$2.71M of that balance. These eight items offer a practical starting point for a review of product availability, sales history and lifecycle.
+
+[Product review](reports/tables/17_turnover_review.csv) · [Scope comparison](reports/tables/17_turnover_summary.csv) · [Policy results](reports/tables/17_turnover_policy_summary.csv) · [Methodology](reports/notes/17_inventory_turnover.md)
+
+#### What the inventory records can tell us
+
+The extracts contain one stock snapshot. Its date cannot be matched reliably to either sales window. Calculating historical accounting turnover would also require cost of goods sold (COGS) and average inventory value for the same period. The analysis therefore uses three distinct measures.
+
+| Measure | Calculation | Use |
+|:--|:--|:--|
+| Sales-to-stock ratio | Annualized recorded sales at standard cost / recorded stock value at standard cost | Compare the scale of sales with the available stock snapshot |
+| Modeled annual turnover | Annualized sales at standard cost / modeled average stock value | Compare the stage 16 lot sizes for the same 42 purchased products |
+| Accounting turnover | Period COGS / average of opening and closing inventory values | Calculate period turnover when matched accounting records are supplied |
+
+For each product, the script multiplies recorded sales units by 365 and divides by calendar days in the window. It values both sales units and stock units at the same standard cost. For a group, it divides the sum of annualized sales at cost by the sum of stock values for those same products. This gives higher-value balances more weight. **Days of cover** equal 365 divided by the positive group ratio. The calculation assumes the observed sales rate continues and cannot predict a stockout date.
+
+#### Which products enter the comparison?
+
+Of 504 products, 72 have no stock record, four have a recorded zero balance and 200 have positive stock with zero standard cost. The script leaves their ratios blank. Sales appear for 36 products with missing stock records and three with zero stock. Checking when those balances were recorded would help explain the apparent mismatch.
+
+The remaining **228 products** have both positive stock and positive standard cost. They fall into three mutually exclusive groups.
+
+| Sales history, August 2013–May 2014 | Products | Stock value | Share of stock value |
+|:--|--:|--:|--:|
+| Sales on at least 30 days across at least six months | 99 | $7,916,513 | 39.40% |
+| Some sales, below the history threshold | 48 | $3,296,032 | 16.40% |
+| No recorded sales | 81 | $8,880,133 | 44.20% |
+
+![Product coverage and estimated stock value by sales history](assets/figures/17_turnover_coverage.png)
+
+#### Why the ratio changes with the product selection
+
+| Products included | Count | Annualized sales at standard cost | Sales-to-stock ratio | Days of cover |
+|:--|--:|--:|--:|--:|
+| All products with positive stock value | 228 | $37.68M | 1.88× | 194.63 |
+| Products with recorded sales | 147 | $37.68M | 3.36× | 108.61 |
+| Products meeting the sales history threshold | 99 | $36.65M | 4.63× | 78.84 |
+
+![Weighted sales-to-stock ratios and days of cover for three nested product groups](assets/figures/17_turnover_scope.png)
+
+The first two rows have exactly the same annualized sales. Removing the $8.88M held in products without recorded sales reduces the denominator enough to raise the ratio from **1.88× to 3.36×**. Applying the history threshold raises it again to 4.63×, but the remaining products represent only 39.40% of stock value. All three rows describe the same period. Comparing them as successive performance improvements would be misleading.
+
+#### Category mix and sales velocity
+
+Bikes and components together represent **94.56% of stock value**. They also illustrate why a single sales-based measure can be difficult to interpret across categories.
+
+| Category | Products | Sales-to-stock ratio | Share of stock value |
+|:--|--:|--:|--:|
+| Bikes | 97 | 2.42× | 72.78% |
+| Components | 62 | 0.23× | 21.78% |
+| Unclassified | 9 | 0.00× | 4.31% |
+| Clothing | 32 | 6.33× | 0.69% |
+| Accessories | 28 | 4.09× | 0.44% |
+
+![Category sales-to-stock ratios alongside each category’s share of recorded stock value](assets/figures/17_turnover_categories.png)
+
+Clothing has the highest ratio, yet it represents less than 1% of stock value. Bikes have a much larger influence on the overall result. For components, 30 of the 62 products have no sales and the other 32 have sparse histories. A sales-only measure can miss parts issued to production. Review material issues and bills of materials before considering reductions in component inventory.
+
+Among the 147 products with sales, 45 have annualized sales below the stock quantity shown in the snapshot. **44 of those 45 have sparse sales histories** and account for 99.82% of the group's $3.25M stock value. Only *Classic Vest, L* meets the history threshold and falls below 1×, at 0.83×. At the other extreme, *Bike Wash - Dissolver* has a ratio of 78.28× and 4.66 days of cover. For that item, check incoming supply and recent availability before interpreting fast movement as good service.
+
+![Stock value against annualized sales relative to stock, with sparse and screened histories separated on logarithmic axes](assets/figures/17_turnover_velocity.png)
+
+#### Where to start the stock review
+
+Of the $8.88M held in items without recorded sales, **43 class A products account for $7.65M (86.17%)**. The eight highest balances are all class A bikes and together represent 30.55% of the no-sales value. *Road-150 Red, 44* leads at $484,199, followed by *Mountain-100 Black, 42* at $368,230.
+
+![Eight largest balances among products without recorded sales in the ten-month window](assets/figures/17_turnover_no_sales.png)
+
+Start with these eight product IDs and check their last sale dates, model replacements and transfers. A separate review is warranted for the nine non-salable items worth $866,845. Internal consumption could explain why stock remains on hand without customer sales. The $8.88M measures the value to investigate. The available records cannot establish how much is obsolete or recoverable.
+
+#### What changes when June and July are included?
+
+The stock snapshot and product membership remain fixed. Extending the window from 304 to 365 days lowers the ratio from 1.88× to 1.56× for all valued products, from 3.36× to 2.80× for active products and from 4.63× to 3.86× for the screened group.
+
+![Ten-month and twelve-month sales-to-stock ratios for matched product groups](assets/figures/17_turnover_windows.png)
+
+All 99 screened products have a lower ratio in the longer window. **For 60 of them, total recorded sales units are identical across the two windows.** For these products, the change in the annualization factor alone gives `304 / 365 − 1 = −16.71%`, which also explains the median product-level change. Stage 14 found fewer sales records in June 2014 and none in July. Confirm the coverage of those months before attributing the decrease to weaker demand.
+
+#### Does faster modeled turnover reduce replenishment cost?
+
+For the 42 purchased products eligible in stage 16, modeled average stock equals half a replenishment lot plus safety stock. The comparison holds sales rates and buffers fixed across lot rules and uses the same $50 order-event cost and 20% annual holding rate. The modeled balances and product population differ from those used in the snapshot analysis.
+
+| Lot rule | Modeled average stock value | Annual turns | Inventory days | Annual ordering and holding cost |
+|:--|--:|--:|--:|--:|
+| 30 days of sales | $150,044 | **9.21×** | 39.61 | $55,405.07 |
+| Integer EOQ | \$167,943 | 8.23× | 44.34 | **\$48,582.53** |
+| 60 days of sales | $206,820 | 6.68× | 54.60 | $54,105.03 |
+
+![Modeled annual turnover and ordering plus holding costs for the three lot rules](assets/figures/17_turnover_policies.png)
+
+The 30-day lot carries about \$17,899 less average stock than EOQ. More frequent ordering raises annual ordering expense by \$10,402.24, while cycle holding expense falls by \$3,579.71. With the same safety-stock buffer, the 30-day lot costs **\$6,822.54 more per year** using unrounded inputs. The 60-day lot also costs more than EOQ, by \$5,522.50, because higher holding expense outweighs the reduction in ordering expense. The preferred policy therefore depends on the objective. The 30-day rule uses the least average stock, while EOQ minimizes modeled ordering and holding cost. Actual savings and service levels remain unmeasured.
+
+#### Validation and reproducibility
+
+The [reference run](reports/tables/17_turnover_validation.csv) passed **88 of 88 checks** using the stage 16 exports. The checks cover 1,008 product-window rows, consistent stock balances, valid denominators, weighted ratios, segment totals, 504 matched product records and 252 product-window-policy comparisons. The optional [accounting report](reports/tables/17_turnover_accounting.csv) contains column headers only because no matched accounting data were supplied.
+
 ## Business questions
 
 | Area | Question |
@@ -1645,7 +1896,10 @@ The supplementary script `14_check_window_coverage.py` reproduces the ten-month 
 | ABC classification | Which products account for the largest share of ordered expenditure or estimated stock value? |
 | XYZ classification | How variable is recorded product activity once zero-activity months are retained, and how sensitive are the classes to the observation window? |
 | ABC–XYZ segmentation | Which financially important products have variable, intermittent or absent recorded sales or replenishment activity? |
-| Replenishment planning (next stage) | How would inventory thresholds change under explicit demand-proxy and lead-time assumptions? |
+| Replenishment planning | How would inventory thresholds change under explicit demand-proxy and lead-time assumptions? |
+| Economic order quantity | How do eligible product lot sizes and modeled relevant costs change with order-event costs, carrying rates and sales coverage? |
+| Inventory efficiency | Where does high stock value coincide with low sales, and how sensitive is the ratio to sales history and product selection? |
+| Replenishment trade-offs | Which lot rule minimizes average stock and which minimizes annual ordering and holding cost? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -1702,6 +1956,12 @@ The supplementary script `14_check_window_coverage.py` reproduces the ten-month 
 | 36 products with recent sales have no inventory record; three more have recorded zero stock. | Investigate stock coverage and timing before inferring actual availability or historical stockouts. |
 | All 28 purchase class A and 18 purchase class B products are X in the recent window. | Use the result for procurement activity review, not as evidence of stable customer demand or material consumption. |
 | Excluding June and July 2014 changes 101 work-order classes, 44 sales classes and ten purchase classes. | Test stream-specific observation windows before moving from descriptive statistics to replenishment scenarios. |
+| Only 42 purchased products meet the EOQ history and cost requirements. | Restrict model-based lot sizing to the screened population; investigate sparse activity and production-specific needs separately. |
+| Baseline EOQ produces 12.31% and 10.21% lower modeled relevant cost than the 30- and 60-day lot alternatives. | Use the comparison to review lot-sizing trade-offs; obtain measured cost inputs and operational constraints before estimating actual savings. |
+| Only 10 eligible EOQ products have completed PO-line history, and all 42 have lower EOQ estimates in the longer window. | Verify historical coverage, unit conversions and demand estimation before using modeled lots in procurement decisions. |
+| Eight class A bike variants account for $2.71M in stock without recorded sales. | Review model replacements, sales dates and transfers for these eight items first. |
+| All 32 components with positive sales and stock value have sparse histories. | Check internal material issues before interpreting low sales as slow consumption. |
+| The 30-day sales lot turns fastest but costs $6,822.54 more per year than EOQ in the model. | Evaluate average inventory, ordering costs and service requirements together. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -1734,6 +1994,9 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **XYZ classification:** CV uses the population standard deviation of monthly recorded quantities divided by their mean, with zero-activity months included. X is CV ≤ 0.50; Y is 0.50 < CV ≤ 1.00; Z is CV > 1.00. CV and ADI are undefined for a product with no positive activity. The thresholds are configurable analytical choices, not validated forecasting or service-level categories.
 - **Transaction streams and coverage:** sales (S) are a proxy for recorded demand, purchase (P) measures replenishment activity and work order (W) measures recorded production activity. The three streams are not combined into consumption. Interior calendar months do not guarantee complete source coverage for each stream. Sales and work orders end before purchasing, so the 12-, 39- and 10-month comparisons are descriptive sensitivity checks rather than forecast validation.
 - **Inventory segmentation:** the ABC–XYZ matrices combine current recorded stock valuation or historical purchase value with historical activity classes. Each population includes all 504 product IDs; values across transaction streams are repeated product-level attributes and must not be added. No recorded activity is not proof of zero demand, and the snapshot cannot establish historical availability or stockouts.
+- **EOQ and modeled replenishment:** annualized recorded sales D = sales quantity × 365 / window days; H = recorded standard cost × assumed annual holding rate; continuous EOQ = sqrt(2DS/H). The modeled integer quantity minimizes ordering plus cycle holding cost, excluding acquisition and shortage costs. The fixed stage 15 safety-stock holding cost is included only in the relevant cost with buffer. The assumed order-event expense and carrying rate are not observed business costs; 30- and 60-day lots are quantity benchmarks, not periodic-review simulations. Historical PO-line quantities are descriptive and may use different units than sales. Recorded stock is not inventory position. Cost and coverage sensitivity cannot establish actual savings, service attainment or forecast accuracy.
+- **Sales-to-stock ratio and cover days.** Include only products with positive stock and standard cost. A valued item without recorded sales contributes zero annualized sales and retains its full stock value. Its individual cover days are undefined. Group ratios divide aggregate annualized sales at standard cost by the matching stock value. The groups overlap and cannot be summed.
+- **Turnover and inventory days.** The policy model uses average cycle stock plus a safety buffer. Accounting turnover requires period COGS and comparable opening and closing values. Period inventory days equal the period length divided by positive period turnover. A two-point average can be sensitive to seasonal balances.
 - **Coverage and quality:** 81 initial checks include uniqueness, selected relationships and reconciliation on the full source tables. Later stage-specific controls and supplementary report-level checks are documented with their outputs. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
@@ -1815,13 +2078,16 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [12_plot_inventory.py](scripts/12_plot_inventory.py) | Visualize stock coverage, thresholds, location distribution, safety-stock gaps and zero-cost valuation coverage | Stage 12 CSV reports | Six inventory PNG figures in `assets/figures/` |
 | [13_analyze_abc_inventory.py](scripts/13_analyze_abc_inventory.py) | Classify positive inventory values, preserve exceptions, compare historical purchasing ABC and reconcile totals | Stage 08 and 12 CSV reports | Seven stage 13 CSV reports |
 | [13_plot_abc_inventory.py](scripts/13_plot_abc_inventory.py) | Visualize class populations, concentration, value, cross-classification and threshold flags | Stage 13 reports | Five PNG figures |
-
 | [14_transaction_history.sql](sql/14_transaction_history.sql) | Combine source tables using UNION ALL while retaining native keys | AdventureWorks2022 | Historical transaction export |
 | [14_export_transaction_history.py](scripts/14_export_transaction_history.py) | Extract transactions and independent SQL control totals | Stage 14 SQL + AdventureWorks2022 | Two local CSV files |
 | [14_analyze_xyz_inventory.py](scripts/14_analyze_xyz_inventory.py) | Build zero-inclusive monthly grids, calculate CV and ADI, classify each stream and compare ABC–XYZ groups and windows | Transaction extracts + stage 13 reports | Nine stage 14 reports |
 | [14_plot_xyz_inventory.py](scripts/14_plot_xyz_inventory.py) | Compare variability classes, activity coverage and cross-classification matrices | Stage 14 reports | Six PNG figures |
 | [14_check_window_coverage.py](scripts/14_check_window_coverage.py) | Test sensitivity to the final two months | Stage 14 reports | Two CSV reports and one PNG |
 | [14_verify_xyz_reports.py](scripts/14_verify_xyz_reports.py) | Independently reconcile reported metrics | Stage 13 and 14 reports | One CSV report |
+| [16_analyze_eoq.py](scripts/16_analyze_eoq.py) | Screen purchase EOQ eligibility, calculate integer lot optima and costs, compare 30/60-day lots, sensitivity and historical purchasing context | Stage 08, 12 and 15 CSV reports | Eight EOQ CSV reports including [validation](reports/tables/16_eoq_validation.csv) |
+| [16_plot_eoq.py](scripts/16_plot_eoq.py) | Visualize eligibility, baseline lots, cost minima, assumptions, policy comparisons, purchase history and window sensitivity | Stage 16 reports | Seven PNG figures |
+| [17_analyze_inventory_turnover.py](scripts/17_analyze_inventory_turnover.py) | Calculate weighted sales-to-stock ratios, cover days, segment summaries, policy turnover and optional accounting metrics | Three stage 16 CSVs and an optional ledger | [Summary](reports/tables/17_turnover_summary.csv) · [Checks](reports/tables/17_turnover_validation.csv) |
+| [17_plot_inventory_turnover.py](scripts/17_plot_inventory_turnover.py) | Compare product coverage, categories, sales history, observation windows and lot rules | Validated stage 17 reports | Seven PNG figures |
 
 ### Stage 01 — Data understanding output files
 
@@ -2054,6 +2320,44 @@ The additional local extracts, `inventory_locations.csv` (1,069 product-location
 | `14_independent_review.csv` | 59 additional report-level checks |
 | `14_xyz_coverage_sensitivity.png` | Comparison of ten- and twelve-month classes |
 
+### Stage 16 — EOQ and replenishment cost output files
+
+| File | Contents |
+|:--|:--|
+| `16_eoq_eligibility.csv` | Eight window and observed exclusive eligibility-state counts |
+| `16_eoq_product_review.csv` | 1,008 product-window records including excluded products and stock/purchase context |
+| `16_eoq_scenarios.csv` | 756 eligible product-window-cost scenarios |
+| `16_eoq_scenario_summary.csv` | 18 window and cost-assumption rollups |
+| `16_eoq_policy_comparison.csv` | 252 product-window-lot-policy comparisons |
+| `16_eoq_window_sensitivity.csv` | 504 matched product records across the two windows |
+| `16_eoq_cost_curve.csv` | 171 lot-quantity observations for the three illustrative products |
+| `16_eoq_validation.csv` | 62 validation checks |
+| `16_eoq_eligibility.png` | Product eligibility by sales observation window |
+| `16_eoq_baseline.png` | Modeled lot size and cycle length |
+| `16_eoq_cost_curves.png` | Ordering/holding-cost trade-off for three products |
+| `16_eoq_cost_sensitivity.png` | Sensitivity to nine cost-input assumptions |
+| `16_eoq_policy_comparison.png` | Cost components and product-level premiums |
+| `16_eoq_purchase_history_context.png` | Completed purchasing evidence and historical line quantities |
+| `16_eoq_window_sensitivity.png` | Matched EOQ changes across sales windows |
+| [16_eoq_methodology.md](reports/notes/16_eoq_methodology.md) | Definitions, assumptions, limitations and verified run summary |
+
+### Stage 17 — Inventory turnover and efficiency output files
+
+| Report | Contents | Reference rows |
+|:--|:--|--:|
+| [Products](reports/tables/17_turnover_products.csv) | One record per product and sales window | 1,008 |
+| [Coverage](reports/tables/17_turnover_coverage.csv) | Mutually exclusive coverage groups by window | 12 |
+| [Summary](reports/tables/17_turnover_summary.csv) | Population, value, weighted ratio and days of cover by scope | 10 |
+| [Segments](reports/tables/17_turnover_segments.csv) | Category, ABC, XYZ, supply type and sales velocity by scope and window | 98 |
+| [Review](reports/tables/17_turnover_review.csv) | Primary review reason and value rank by product | 504 |
+| [Window sensitivity](reports/tables/17_turnover_window_sensitivity.csv) | Matched products with changes in ratios and cover | 504 |
+| [Policy detail](reports/tables/17_turnover_policy_products.csv) | Product, window and lot rule | 252 |
+| [Policy summary](reports/tables/17_turnover_policy_summary.csv) | Average modeled stock value, turns, days and annual cost | 6 |
+| [Accounting](reports/tables/17_turnover_accounting.csv) | Optional product-level ledger calculation | 0 |
+| [Validation](reports/tables/17_turnover_validation.csv) | Control results for the reference run | 88 |
+
+The [analysis section](#inventory-turnover-and-inventory-efficiency-stage-17) includes all seven figures. The [English report](reports/notes/17_inventory_turnover.md) and [Persian run guide](reports/notes/17_run_FA.md) provide additional detail.
+
 ## Run locally
 ### 1. Restore the database
 
@@ -2156,6 +2460,16 @@ Run `scripts/13_analyze_abc_inventory.py` in PyCharm using `08_product_spend.csv
 
 Run `scripts/14_export_transaction_history.py` using the local SQL Server connection (adjust SERVER if necessary). This performs read-only queries and saves `transaction_history.csv` and `transaction_history_controls.csv` under `dataset/processed/`. Next, run `scripts/14_analyze_xyz_inventory.py`, which requires the three existing stage 13 reports: product ABC, ABC summary and ABC validation. Check the stage 14 validation report before running `scripts/14_plot_xyz_inventory.py`. The analysis and plotting steps do not connect to SQL Server. Keep the two raw extracts local and do not commit them to Git. Run `14_check_window_coverage.py` and `14_verify_xyz_reports.py` for the supplementary sensitivity and report-level checks.
 
+### 17. Model economic order quantities and replenishment costs (stage 16)
+
+Ensure the stage 08 and 12 reports and the preceding stage 15 daily-demand, replenishment-scenario and validation CSVs are in `reports/tables/`. In PyCharm, run `scripts/16_analyze_eoq.py`; verify that the 62 checks in `16_eoq_validation.csv` pass. Then run `scripts/16_plot_eoq.py` to recreate the seven PNG figures in `assets/figures/`. Both scripts use paths relative to their own location and require no command-line arguments or database connection. Order-event costs and holding rates are configurable at the top of the analysis script; keep the baseline in the configured grids. See [the methodology notes](reports/notes/16_eoq_methodology.md) for the inputs and assumptions.
+
+### 18. Analyze inventory turnover and efficiency (stage 17)
+
+In PyCharm, run `scripts/17_analyze_inventory_turnover.py` with `16_eoq_product_review.csv`, `16_eoq_policy_comparison.csv` and `16_eoq_validation.csv` in `reports/tables/`. Confirm that all checks in `17_turnover_validation.csv` pass. Then run `scripts/17_plot_inventory_turnover.py` to generate seven PNG figures in `assets/figures/`. Neither script requires a database connection or command-line arguments.
+
+For accounting turnover, copy the [CSV template](reports/notes/17_accounting_input_template.csv) to `dataset/processed/17_accounting_input.csv` and populate it with one row per known product for a common period. Use inclusive dates in `YYYY-MM-DD` format and nonnegative COGS and inventory balances in one currency on the same valuation basis. Omit the input file to reproduce the reference run. Keep private ledger data and any derived accounting results out of public commits.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -2166,7 +2480,7 @@ Run `scripts/14_export_transaction_history.py` using the local SQL Server connec
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Fifty-five figures across stages 03–14; subsequent analysis charts and dashboard previews |
+| `assets/figures/` | Numbered PNG figures, including seven EOQ charts from stage 16 and seven inventory efficiency charts from stage 17 |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.

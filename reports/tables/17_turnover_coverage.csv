@@ -1,0 +1,13 @@
+﻿window,coverage_group,products,products_with_sales,snapshot_value,pct_of_valued_stock
+Coverage check 10 months,Missing record,72,36,,
+Coverage check 10 months,No recorded sales,81,0,8880133.32480000,44.19586482
+Coverage check 10 months,Screened,99,99,7916513.36630000,39.39998892
+Coverage check 10 months,Sparse,48,48,3296032.48010000,16.40414627
+Coverage check 10 months,Zero cost,200,0,0.00000000,0.00000000
+Coverage check 10 months,Zero stock,4,3,0.00000000,0.00000000
+Recent 12 months,Missing record,72,36,,
+Recent 12 months,No recorded sales,81,0,8880133.32480000,44.19586482
+Recent 12 months,Screened,99,99,7916513.36630000,39.39998892
+Recent 12 months,Sparse,48,48,3296032.48010000,16.40414627
+Recent 12 months,Zero cost,200,0,0.00000000,0.00000000
+Recent 12 months,Zero stock,4,3,0.00000000,0.00000000

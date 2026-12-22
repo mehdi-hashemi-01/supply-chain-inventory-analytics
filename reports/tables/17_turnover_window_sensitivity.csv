@@ -1,0 +1,505 @@
+﻿product_id,product_name,stock_status,estimated_inventory_value,history_10m,annual_sales_units_10m,snapshot_turns_proxy_10m,snapshot_cover_days_10m,velocity_band_10m,history_12m,annual_sales_units_12m,snapshot_turns_proxy_12m,snapshot_cover_days_12m,velocity_band_12m,change_turns,change_pct,matched_screened,direction
+1,Adjustable Race,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+2,Bearing Ball,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+3,BB Ball Bearing,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+4,Headset Ball Bearings,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+316,Blade,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+317,LL Crankarm,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+318,ML Crankarm,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+319,HL Crankarm,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+320,Chainring Bolts,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+321,Chainring Nut,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+322,Chainring,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+323,Crown Race,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+324,Chain Stays,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+325,Decal 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+326,Decal 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+327,Down Tube,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+328,Mountain End Caps,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+329,Road End Caps,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+330,Touring End Caps,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+331,Fork End,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+332,Freewheel,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+341,Flat Washer 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+342,Flat Washer 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+343,Flat Washer 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+344,Flat Washer 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+345,Flat Washer 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+346,Flat Washer 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+347,Flat Washer 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+348,Flat Washer 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+349,Flat Washer 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+350,Fork Crown,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+351,Front Derailleur Cage,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+352,Front Derailleur Linkage,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+355,Guide Pulley,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+356,LL Grip Tape,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+357,ML Grip Tape,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+358,HL Grip Tape,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+359,Thin-Jam Hex Nut 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+360,Thin-Jam Hex Nut 10,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+361,Thin-Jam Hex Nut 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+362,Thin-Jam Hex Nut 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+363,Thin-Jam Hex Nut 15,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+364,Thin-Jam Hex Nut 16,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+365,Thin-Jam Hex Nut 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+366,Thin-Jam Hex Nut 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+367,Thin-Jam Hex Nut 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+368,Thin-Jam Hex Nut 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+369,Thin-Jam Hex Nut 13,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+370,Thin-Jam Hex Nut 14,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+371,Thin-Jam Hex Nut 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+372,Thin-Jam Hex Nut 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+373,Thin-Jam Hex Nut 12,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+374,Thin-Jam Hex Nut 11,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+375,Hex Nut 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+376,Hex Nut 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+377,Hex Nut 16,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+378,Hex Nut 17,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+379,Hex Nut 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+380,Hex Nut 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+381,Hex Nut 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+382,Hex Nut 22,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+383,Hex Nut 23,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+384,Hex Nut 12,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+385,Hex Nut 13,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+386,Hex Nut 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+387,Hex Nut 10,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+388,Hex Nut 11,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+389,Hex Nut 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+390,Hex Nut 20,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+391,Hex Nut 21,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+392,Hex Nut 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+393,Hex Nut 14,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+394,Hex Nut 15,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+395,Hex Nut 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+396,Hex Nut 18,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+397,Hex Nut 19,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+398,Handlebar Tube,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+399,Head Tube,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+400,LL Hub,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+401,HL Hub,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+402,Keyed Washer,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+403,External Lock Washer 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+404,External Lock Washer 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+405,External Lock Washer 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+406,External Lock Washer 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+407,External Lock Washer 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+408,External Lock Washer 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+409,External Lock Washer 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+410,External Lock Washer 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+411,External Lock Washer 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+412,Internal Lock Washer 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+413,Internal Lock Washer 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+414,Internal Lock Washer 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+415,Internal Lock Washer 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+416,Internal Lock Washer 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+417,Internal Lock Washer 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+418,Internal Lock Washer 10,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+419,Internal Lock Washer 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+420,Internal Lock Washer 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+421,Internal Lock Washer 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+422,Thin-Jam Lock Nut 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+423,Thin-Jam Lock Nut 10,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+424,Thin-Jam Lock Nut 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+425,Thin-Jam Lock Nut 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+426,Thin-Jam Lock Nut 15,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+427,Thin-Jam Lock Nut 16,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+428,Thin-Jam Lock Nut 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+429,Thin-Jam Lock Nut 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+430,Thin-Jam Lock Nut 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+431,Thin-Jam Lock Nut 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+432,Thin-Jam Lock Nut 13,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+433,Thin-Jam Lock Nut 14,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+434,Thin-Jam Lock Nut 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+435,Thin-Jam Lock Nut 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+436,Thin-Jam Lock Nut 12,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+437,Thin-Jam Lock Nut 11,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+438,Lock Nut 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+439,Lock Nut 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+440,Lock Nut 16,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+441,Lock Nut 17,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+442,Lock Nut 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+443,Lock Nut 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+444,Lock Nut 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+445,Lock Nut 22,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+446,Lock Nut 23,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+447,Lock Nut 12,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+448,Lock Nut 13,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+449,Lock Nut 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+450,Lock Nut 10,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+451,Lock Nut 11,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+452,Lock Nut 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+453,Lock Nut 20,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+454,Lock Nut 21,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+455,Lock Nut 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+456,Lock Nut 14,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+457,Lock Nut 15,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+458,Lock Nut 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+459,Lock Nut 19,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+460,Lock Nut 18,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+461,Lock Ring,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+462,Lower Head Race,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+463,Lock Washer 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+464,Lock Washer 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+465,Lock Washer 10,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+466,Lock Washer 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+467,Lock Washer 13,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+468,Lock Washer 8,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+469,Lock Washer 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+470,Lock Washer 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+471,Lock Washer 12,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+472,Lock Washer 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+473,Lock Washer 9,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+474,Lock Washer 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+475,Lock Washer 11,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+476,Metal Angle,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+477,Metal Bar 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+478,Metal Bar 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+479,Metal Plate 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+480,Metal Plate 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+481,Metal Plate 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+482,Metal Sheet 2,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+483,Metal Sheet 3,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+484,Metal Sheet 7,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+485,Metal Sheet 4,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+486,Metal Sheet 5,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+487,Metal Sheet 6,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+488,Metal Sheet 1,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+489,Metal Tread Plate,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+490,LL Nipple,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+491,HL Nipple,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+492,Paint - Black,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+493,Paint - Red,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+494,Paint - Silver,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+495,Paint - Blue,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+496,Paint - Yellow,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+497,Pinch Bolt,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+504,Cup-Shaped Race,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+505,Cone-Shaped Race,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+506,Reflector,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+507,LL Mountain Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+508,ML Mountain Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+509,HL Mountain Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+510,LL Road Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+511,ML Road Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+512,HL Road Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+513,Touring Rim,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+514,LL Mountain Seat Assembly,Valued,78719.69000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+515,ML Mountain Seat Assembly,Valued,87409.98000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+516,HL Mountain Seat Assembly,Valued,117717.09000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+517,LL Road Seat Assembly,Valued,80201.24000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+518,ML Road Seat Assembly,Valued,88935.84000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+519,HL Road Seat Assembly,Valued,119759.27000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+520,LL Touring Seat Assembly,Valued,81584.02000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+521,ML Touring Seat Assembly,Valued,90570.69000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+522,HL Touring Seat Assembly,Valued,121947.32000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+523,LL Spindle/Axle,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+524,HL Spindle/Axle,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+525,LL Shell,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+526,HL Shell,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+527,Spokes,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+528,Seat Lug,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+529,Stem,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+530,Seat Post,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+531,Steerer,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+532,Seat Stays,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+533,Seat Tube,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+534,Top Tube,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+535,Tension Pulley,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+679,Rear Derailleur Cage,Zero cost,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+680,"HL Road Frame - Black, 58",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+706,"HL Road Frame - Red, 58",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+707,"Sport-100 Helmet, Red",Valued,3768.85440000,Screened,3809.68750000,13.22808160,27.59281437,12 or more,Screened,3250.00000000,11.28472222,32.34461538,4 to <12,-1.94335938,-14.69116561,1,Lower
+708,"Sport-100 Helmet, Black",Valued,4239.96120000,Screened,3886.52960526,11.99546174,30.42817424,4 to <12,Screened,3328.00000000,10.27160494,35.53485577,4 to <12,-1.72385681,-14.37090829,1,Lower
+709,"Mountain Bike Socks, M",Valued,611.33400000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+710,"Mountain Bike Socks, L",Valued,733.60080000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+711,"Sport-100 Helmet, Blue",Valued,2826.64080000,Screened,3899.73684211,18.05433723,20.21674877,12 or more,Screened,3342.00000000,15.47222222,23.59066427,12 or more,-2.58211501,-14.30190971,1,Lower
+712,AWC Logo Cap,Valued,1993.62240000,Screened,4414.81907895,15.32923291,23.81071526,12 or more,Screened,3770.00000000,13.09027778,27.88328912,12 or more,-2.23895514,-14.60578718,1,Lower
+713,"Long-Sleeve Logo Jersey, S",Valued,5542.89120000,Screened,443.04276316,3.07668586,118.63414634,1 to <4,Screened,394.00000000,2.73611111,133.40101523,1 to <4,-0.34057474,-11.06953261,1,Lower
+714,"Long-Sleeve Logo Jersey, M",Valued,6928.61400000,Screened,1546.44736842,8.59137427,42.48447205,4 to <12,Screened,1312.00000000,7.28888889,50.07621951,4 to <12,-1.30248538,-15.16038458,1,Lower
+715,"Long-Sleeve Logo Jersey, L",Valued,8314.33680000,Screened,2629.44078947,12.17333699,29.98356164,12 or more,Screened,2209.00000000,10.22685185,35.69035763,4 to <12,-1.94648514,-15.98974167,1,Lower
+716,"Long-Sleeve Logo Jersey, XL",Valued,9700.05960000,Screened,1075.78947368,4.26900585,85.50000000,4 to <12,Screened,917.00000000,3.63888889,100.30534351,1 to <4,-0.63011696,-14.76027397,1,Lower
+717,"HL Road Frame - Red, 62",Missing record,,Sparse,102.05592105,,,Outside scope,Sparse,85.00000000,,,Outside scope,,,0,Outside scope
+718,"HL Road Frame - Red, 44",Missing record,,Sparse,104.45723684,,,Outside scope,Sparse,87.00000000,,,Outside scope,,,0,Outside scope
+719,"HL Road Frame - Red, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+720,"HL Road Frame - Red, 52",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+721,"HL Road Frame - Red, 56",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+722,"LL Road Frame - Black, 58",Missing record,,Sparse,207.71381579,,,Outside scope,Sparse,173.00000000,,,Outside scope,,,0,Outside scope
+723,"LL Road Frame - Black, 60",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+724,"LL Road Frame - Black, 62",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+725,"LL Road Frame - Red, 44",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+726,"LL Road Frame - Red, 48",Missing record,,Sparse,2.40131579,,,Outside scope,Sparse,2.00000000,,,Outside scope,,,0,Outside scope
+727,"LL Road Frame - Red, 52",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+728,"LL Road Frame - Red, 58",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+729,"LL Road Frame - Red, 60",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+730,"LL Road Frame - Red, 62",Missing record,,Sparse,1.20065789,,,Outside scope,Sparse,1.00000000,,,Outside scope,,,0,Outside scope
+731,"ML Road Frame - Red, 44",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+732,"ML Road Frame - Red, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+733,"ML Road Frame - Red, 52",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+734,"ML Road Frame - Red, 58",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+735,"ML Road Frame - Red, 60",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+736,"LL Road Frame - Black, 44",Missing record,,Sparse,22.81250000,,,Outside scope,Sparse,19.00000000,,,Outside scope,,,0,Outside scope
+737,"LL Road Frame - Black, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+738,"LL Road Frame - Black, 52",Missing record,,Sparse,392.61513158,,,Outside scope,Sparse,327.00000000,,,Outside scope,,,0,Outside scope
+739,"HL Mountain Frame - Silver, 42",Missing record,,Sparse,61.23355263,,,Outside scope,Sparse,51.00000000,,,Outside scope,,,0,Outside scope
+740,"HL Mountain Frame - Silver, 44",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+741,"HL Mountain Frame - Silver, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+742,"HL Mountain Frame - Silver, 46",Missing record,,Sparse,223.32236842,,,Outside scope,Sparse,186.00000000,,,Outside scope,,,0,Outside scope
+743,"HL Mountain Frame - Black, 42",Missing record,,Sparse,399.81907895,,,Outside scope,Sparse,333.00000000,,,Outside scope,,,0,Outside scope
+744,"HL Mountain Frame - Black, 44",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+745,"HL Mountain Frame - Black, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+746,"HL Mountain Frame - Black, 46",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+747,"HL Mountain Frame - Black, 38",Valued,616360.19400000,Sparse,229.32565789,0.27497081,1327.41361257,Below 1,Sparse,191.00000000,0.22901679,1593.76963351,Below 1,-0.04595403,-16.71232877,0,Lower
+748,"HL Mountain Frame - Silver, 38",Valued,551433.74760000,Sparse,402.22039474,0.54501409,669.70746269,Below 1,Sparse,335.00000000,0.45392954,804.08955224,Below 1,-0.09108455,-16.71232877,0,Lower
+749,"Road-150 Red, 62",Valued,288782.12860000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+750,"Road-150 Red, 44",Valued,484198.60660000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+751,"Road-150 Red, 48",Valued,303981.18800000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+752,"Road-150 Red, 52",Valued,277925.65760000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+753,"Road-150 Red, 56",Valued,353920.95460000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+754,"Road-450 Red, 58",Valued,130936.82840000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+755,"Road-450 Red, 60",Valued,121205.03710000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+756,"Road-450 Red, 44",Valued,114127.37070000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+757,"Road-450 Red, 48",Valued,118550.91220000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+758,"Road-450 Red, 52",Valued,145976.86950000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+759,"Road-650 Red, 58",Valued,79333.17580000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+760,"Road-650 Red, 60",Valued,90040.72100000,Sparse,9.60526316,0.05192034,7030.00000000,Below 1,Sparse,8.00000000,0.04324324,8440.62500000,Below 1,-0.00867710,-16.71232877,0,Lower
+761,"Road-650 Red, 62",Valued,72032.57680000,Sparse,6.00328947,0.04056277,8998.40000000,Below 1,Sparse,5.00000000,0.03378378,10804.00000000,Below 1,-0.00677898,-16.71232877,0,Lower
+762,"Road-650 Red, 44",Valued,66678.80420000,Sparse,9.60526316,0.07011141,5206.00000000,Below 1,Sparse,8.00000000,0.05839416,6250.62500000,Below 1,-0.01171725,-16.71232877,0,Lower
+763,"Road-650 Red, 48",Valued,108535.57180000,Sparse,2.40131579,0.01076823,33896.00000000,Below 1,Sparse,2.00000000,0.00896861,40697.50000000,Below 1,-0.00179962,-16.71232877,0,Lower
+764,"Road-650 Red, 52",Valued,68138.92400000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+765,"Road-650 Black, 58",Valued,65218.68440000,Sparse,4.80263158,0.03584053,10184.00000000,Below 1,Sparse,4.00000000,0.02985075,12227.50000000,Below 1,-0.00598979,-16.71232877,0,Lower
+766,"Road-650 Black, 60",Valued,80306.58900000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+767,"Road-650 Black, 62",Valued,91500.84080000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+768,"Road-650 Black, 44",Valued,72032.57680000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+769,"Road-650 Black, 48",Valued,64731.97780000,Sparse,1.20065789,0.00902750,40432.00000000,Below 1,Sparse,1.00000000,0.00751880,48545.00000000,Below 1,-0.00150871,-16.71232877,0,Lower
+770,"Road-650 Black, 52",Valued,110482.39820000,Sparse,4.80263158,0.02115697,17252.00000000,Below 1,Sparse,4.00000000,0.01762115,20713.75000000,Below 1,-0.00353582,-16.71232877,0,Lower
+771,"Mountain-100 Silver, 38",Valued,284911.00560000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+772,"Mountain-100 Silver, 42",Valued,292559.62320000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+773,"Mountain-100 Silver, 44",Valued,302120.39520000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+774,"Mountain-100 Silver, 48",Valued,313593.32160000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+775,"Mountain-100 Black, 38",Valued,294204.63200000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+776,"Mountain-100 Black, 42",Valued,368230.31360000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+777,"Mountain-100 Black, 44",Valued,282816.06560000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+778,"Mountain-100 Black, 48",Valued,290408.44320000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+779,"Mountain-200 Silver, 38",Valued,173389.87150000,Screened,1176.64473684,8.58864771,42.49795918,4 to <12,Screened,980.00000000,7.15328467,51.02551020,4 to <12,-1.43536304,-16.71232877,1,Lower
+780,"Mountain-200 Silver, 42",Valued,282233.14850000,Screened,1044.57236842,4.68418102,77.92183908,4 to <12,Screened,870.00000000,3.90134529,93.55747126,1 to <4,-0.78283573,-16.71232877,1,Lower
+781,"Mountain-200 Silver, 46",Valued,177186.73000000,Screened,1040.97039474,7.43550282,49.08881200,4 to <12,Screened,867.00000000,6.19285714,58.93886967,4 to <12,-1.24264568,-16.71232877,1,Lower
+782,"Mountain-200 Black, 38",Valued,235372.48440000,Screened,1455.19736842,7.74041153,47.15511551,4 to <12,Screened,1212.00000000,6.44680851,56.61716172,4 to <12,-1.29360302,-16.71232877,1,Lower
+783,"Mountain-200 Black, 42",Valued,185293.23240000,Screened,1300.31250000,8.78589527,41.54385965,4 to <12,Screened,1083.00000000,7.31756757,49.87996307,4 to <12,-1.46832770,-16.71232877,1,Lower
+784,"Mountain-200 Black, 46",Valued,171521.43810000,Screened,1068.58552632,7.79989435,46.79550562,4 to <12,Screened,890.00000000,6.49635036,56.18539326,4 to <12,-1.30354399,-16.71232877,1,Lower
+785,"Mountain-300 Black, 38",Valued,81985.64980000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+786,"Mountain-300 Black, 40",Valued,133451.09420000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+787,"Mountain-300 Black, 44",Valued,83780.95600000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+788,"Mountain-300 Black, 48",Valued,76599.73120000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+789,"Road-250 Red, 44",Valued,247562.18320000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+790,"Road-250 Red, 48",Valued,280975.48400000,Sparse,3.60197368,0.01947013,18746.66666667,Below 1,Sparse,3.00000000,0.01621622,22508.33333333,Below 1,-0.00325391,-16.71232877,0,Lower
+791,"Road-250 Red, 52",Valued,224780.38720000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+792,"Road-250 Red, 58",Valued,352973.17330000,Screened,396.21710526,1.74544980,209.11515152,1 to <4,Screened,330.00000000,1.45374449,251.07575758,1 to <4,-0.29170531,-16.71232877,1,Lower
+793,"Road-250 Black, 44",Valued,208363.01860000,Screened,647.15460526,4.82951198,75.57699443,4 to <12,Screened,539.00000000,4.02238806,90.74211503,4 to <12,-0.80712392,-16.71232877,1,Lower
+794,"Road-250 Black, 48",Valued,256566.40350000,Screened,613.53618421,3.71840112,98.16046967,1 to <4,Screened,511.00000000,3.09696970,117.85714286,1 to <4,-0.62143142,-16.71232877,1,Lower
+795,"Road-250 Black, 52",Valued,292330.20520000,Screened,485.06578947,2.58013718,141.46534653,1 to <4,Screened,404.00000000,2.14893617,169.85148515,1 to <4,-0.43120101,-16.71232877,1,Lower
+796,"Road-250 Black, 58",Valued,230132.28920000,Screened,395.01644737,2.66903005,136.75379939,1 to <4,Screened,329.00000000,2.22297297,164.19452888,1 to <4,-0.44605708,-16.71232877,1,Lower
+797,"Road-550-W Yellow, 38",Valued,105535.81040000,Screened,809.24342105,5.46786095,66.75370920,4 to <12,Screened,674.00000000,4.55405405,80.14836795,4 to <12,-0.91380690,-16.71232877,1,Lower
+798,"Road-550-W Yellow, 40",Valued,94839.61340000,Screened,686.77631579,5.16373170,70.68531469,4 to <12,Screened,572.00000000,4.30075188,84.86888112,4 to <12,-0.86297982,-16.71232877,1,Lower
+799,"Road-550-W Yellow, 42",Valued,161869.11460000,Screened,618.33881579,2.72395954,133.99611650,1 to <4,Screened,515.00000000,2.26872247,160.88349515,1 to <4,-0.45523707,-16.71232877,1,Lower
+800,"Road-550-W Yellow, 44",Valued,91987.29420000,Screened,494.67105263,3.83465932,95.18446602,1 to <4,Screened,412.00000000,3.19379845,114.28398058,1 to <4,-0.64086087,-16.71232877,1,Lower
+801,"Road-550-W Yellow, 48",Valued,95552.69320000,Screened,841.66118421,6.28105361,58.11126961,4 to <12,Screened,701.00000000,5.23134328,69.77175464,4 to <12,-1.04971033,-16.71232877,1,Lower
+802,LL Fork,Valued,56793.77110000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+803,ML Fork,Valued,68723.32320000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+804,HL Fork,Valued,91806.13360000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+805,LL Headset,Valued,11555.63280000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+806,ML Headset,Valued,35061.76960000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+807,HL Headset,Valued,43307.23820000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+808,LL Mountain Handlebars,Valued,16987.41220000,Sparse,301.36513158,0.35083252,1040.38247012,Below 1,Sparse,251.00000000,0.29220023,1249.14342629,Below 1,-0.05863228,-16.71232877,0,Lower
+809,ML Mountain Handlebars,Valued,23368.62500000,Sparse,518.68421053,0.61021672,598.14814815,Below 1,Sparse,432.00000000,0.50823529,718.17129630,Below 1,-0.10198142,-16.71232877,0,Lower
+810,HL Mountain Handlebars,Valued,44855.91600000,Sparse,148.88157895,0.17723997,2059.35483871,Below 1,Sparse,124.00000000,0.14761905,2472.58064516,Below 1,-0.02962093,-16.71232877,0,Lower
+811,LL Road Handlebars,Valued,16433.68980000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+812,ML Road Handlebars,Valued,22598.83500000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+813,HL Road Handlebars,Valued,43307.31890000,Sparse,196.90789474,0.24279642,1503.31707317,Below 1,Sparse,164.00000000,0.20221948,1804.96951220,Below 1,-0.04057694,-16.71232877,0,Lower
+814,"ML Mountain Frame - Black, 38",Valued,142523.40310000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+815,LL Mountain Front Wheel,Valued,19472.91760000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+816,ML Mountain Front Wheel,Valued,75916.20780000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+817,HL Mountain Front Wheel,Valued,110768.56050000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+818,LL Road Front Wheel,Valued,33735.91920000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+819,ML Road Front Wheel,Valued,87454.33970000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+820,HL Road Front Wheel,Valued,99358.59480000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+821,Touring Front Wheel,Valued,71242.15040000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+822,"ML Road Frame-W - Yellow, 38",Valued,287310.46880000,Sparse,307.36842105,0.38614123,945.25000000,Below 1,Sparse,256.00000000,0.32160804,1134.92187500,Below 1,-0.06453319,-16.71232877,0,Lower
+823,LL Mountain Rear Wheel,Valued,26530.94280000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+824,ML Mountain Rear Wheel,Valued,85093.62120000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+825,HL Mountain Rear Wheel,Valued,113756.98050000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+826,LL Road Rear Wheel,Valued,39933.14110000,Sparse,1.20065789,0.00150270,242896.00000000,Below 1,Sparse,1.00000000,0.00125156,291635.00000000,Below 1,-0.00025114,-16.71232877,0,Lower
+827,ML Road Rear Wheel,Valued,102340.74330000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+828,HL Road Rear Wheel,Valued,113510.77360000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+829,Touring Rear Wheel,Valued,80609.24040000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+830,"ML Mountain Frame - Black, 40",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+831,"ML Mountain Frame - Black, 44",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+832,"ML Mountain Frame - Black, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+833,"ML Road Frame-W - Yellow, 40",Missing record,,Sparse,9.60526316,,,Outside scope,Sparse,8.00000000,,,Outside scope,,,0,Outside scope
+834,"ML Road Frame-W - Yellow, 42",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+835,"ML Road Frame-W - Yellow, 44",Missing record,,Sparse,434.63815789,,,Outside scope,Sparse,362.00000000,,,Outside scope,,,0,Outside scope
+836,"ML Road Frame-W - Yellow, 48",Missing record,,Sparse,302.56578947,,,Outside scope,Sparse,252.00000000,,,Outside scope,,,0,Outside scope
+837,"HL Road Frame - Black, 62",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+838,"HL Road Frame - Black, 44",Missing record,,Sparse,106.85855263,,,Outside scope,Sparse,89.00000000,,,Outside scope,,,0,Outside scope
+839,"HL Road Frame - Black, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+840,"HL Road Frame - Black, 52",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+841,"Men's Sports Shorts, S",Valued,7126.81920000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+842,"Touring-Panniers, Large",Valued,3712.50000000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+843,Cable Lock,Valued,2598.75000000,Sparse,1.20065789,0.00476452,76608.00000000,Below 1,Sparse,1.00000000,0.00396825,91980.00000000,Below 1,-0.00079626,-16.71232877,0,Lower
+844,Minipump,Valued,2374.81920000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+845,Mountain Pump,Valued,3339.92160000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+846,Taillights - Battery-Powered,Valued,831.00960000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+847,Headlights - Dual-Beam,Valued,2598.01200000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+848,Headlights - Weatherproof,Valued,4008.61440000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+849,"Men's Sports Shorts, M",Valued,2672.55720000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+850,"Men's Sports Shorts, L",Valued,3563.40960000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+851,"Men's Sports Shorts, XL",Valued,4454.26200000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+852,"Women's Tights, S",Valued,10022.42160000,Sparse,7.20394737,0.02223441,16416.00000000,Below 1,Sparse,6.00000000,0.01851852,19710.00000000,Below 1,-0.00371589,-16.71232877,0,Lower
+853,"Women's Tights, M",Zero stock,0.00000000,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+854,"Women's Tights, L",Valued,1113.60240000,Sparse,6.00328947,0.16675804,2188.80000000,Below 1,Sparse,5.00000000,0.13888889,2628.00000000,Below 1,-0.02786915,-16.71232877,0,Lower
+855,"Men's Bib-Shorts, S",Valued,2672.70480000,Sparse,2.40131579,0.03335161,10944.00000000,Below 1,Sparse,2.00000000,0.02777778,13140.00000000,Below 1,-0.00557383,-16.71232877,0,Lower
+856,"Men's Bib-Shorts, M",Valued,4009.05720000,Sparse,7.20394737,0.06670322,5472.00000000,Below 1,Sparse,6.00000000,0.05555556,6570.00000000,Below 1,-0.01114766,-16.71232877,0,Lower
+857,"Men's Bib-Shorts, L",Valued,5345.40960000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+858,"Half-Finger Gloves, S",Valued,2967.61320000,Screened,1324.32565789,4.08742487,89.29827743,4 to <12,Screened,1128.00000000,3.48148148,104.84042553,1 to <4,-0.60594339,-14.82457557,1,Lower
+859,"Half-Finger Gloves, M",Zero stock,0.00000000,Screened,1910.24671053,,,Outside scope,Screened,1615.00000000,,,Outside scope,,,0,Outside scope
+860,"Half-Finger Gloves, L",Valued,329.73480000,Screened,851.26644737,23.64629020,15.43582511,12 or more,Screened,725.00000000,20.13888889,18.12413793,12 or more,-3.50740132,-14.83277624,1,Lower
+861,"Full-Finger Gloves, S",Valued,1128.30480000,Sparse,6.00328947,0.08337902,4377.60000000,Below 1,Sparse,5.00000000,0.06944444,5256.00000000,Below 1,-0.01393458,-16.71232877,0,Lower
+862,"Full-Finger Gloves, M",Valued,1692.45720000,Sparse,6.00328947,0.05558601,6566.40000000,Below 1,Sparse,5.00000000,0.04629630,7884.00000000,Below 1,-0.00928972,-16.71232877,0,Lower
+863,"Full-Finger Gloves, L",Valued,2256.60960000,Sparse,15.60855263,0.10839273,3367.38461538,Below 1,Sparse,13.00000000,0.09027778,4043.07692308,Below 1,-0.01811495,-16.71232877,0,Lower
+864,"Classic Vest, S",Valued,4274.82000000,Screened,3514.32565789,19.52403143,18.69490946,12 or more,Screened,2936.00000000,16.31111111,22.37738420,12 or more,-3.21292032,-16.45623412,1,Lower
+865,"Classic Vest, M",Valued,5129.78400000,Screened,1755.36184211,8.12667519,44.91381669,4 to <12,Screened,1476.00000000,6.83333333,53.41463415,4 to <12,-1.29334186,-15.91477241,1,Lower
+866,"Classic Vest, L",Valued,5984.74800000,Screened,210.11513158,0.83379020,437.76000000,Below 1,Screened,183.00000000,0.72619048,502.62295082,Below 1,-0.10759973,-12.90489237,1,Lower
+867,"Women's Mountain Shorts, S",Valued,5654.08080000,Screened,2753.10855263,12.74587293,28.63672045,12 or more,Screened,2308.00000000,10.68518519,34.15944541,4 to <12,-2.06068774,-16.16749010,1,Lower
+868,"Women's Mountain Shorts, M",Valued,6596.42760000,Screened,1000.14802632,3.96884137,91.96638655,1 to <4,Screened,853.00000000,3.38492063,107.83118406,1 to <4,-0.58392074,-14.71262478,1,Lower
+869,"Women's Mountain Shorts, L",Valued,7538.77440000,Screened,2706.28289474,9.39681561,38.84294587,4 to <12,Screened,2278.00000000,7.90972222,46.14574188,4 to <12,-1.48709338,-15.82550352,1,Lower
+870,Water Bottle - 30 oz.,Valued,470.30760000,Screened,6429.52302632,25.51398026,14.30588235,12 or more,Screened,5516.00000000,21.88888889,16.67512690,12 or more,-3.62509137,-14.20825499,1,Lower
+871,Mountain Bottle Cage,Valued,1076.05440000,Screened,2102.35197368,7.29983324,50.00114220,4 to <12,Screened,1831.00000000,6.35763889,57.41125068,4 to <12,-0.94219435,-12.90706680,1,Lower
+872,Road Bottle Cage,Valued,1089.38520000,Screened,1823.79934211,5.62901032,64.84265964,4 to <12,Screened,1529.00000000,4.71913580,77.34466972,4 to <12,-0.90987451,-16.16402283,1,Lower
+873,Patch Kit/8 Patches,Valued,154.17000000,Screened,3734.04605263,20.74470029,17.59485531,12 or more,Screened,3285.00000000,18.25000000,20.00000000,12 or more,-2.49470029,-12.02572347,1,Lower
+874,"Racing Socks, M",Valued,847.29960000,Screened,1290.70723684,5.12185411,71.26325581,4 to <12,Screened,1092.00000000,4.33333333,84.23076923,4 to <12,-0.78852078,-15.39522141,1,Lower
+875,"Racing Socks, L",Valued,968.34240000,Screened,2057.92763158,7.14558205,51.08051342,4 to <12,Screened,1722.00000000,5.97916667,61.04529617,4 to <12,-1.16641539,-16.32358818,1,Lower
+876,Hitch Rack - 4-Bike,Zero stock,0.00000000,Screened,2558.60197368,,,Outside scope,Screened,2151.00000000,,,Outside scope,,,0,Outside scope
+877,Bike Wash - Dissolver,Valued,107.03880000,Screened,2817.94407895,78.27622442,4.66297401,12 or more,Screened,2389.00000000,66.36111111,5.50020929,12 or more,-11.91511330,-15.22188045,1,Lower
+878,Fender Set - Mountain,Valued,887.81400000,Screened,2176.79276316,20.15548855,18.10921125,12 or more,Screened,1916.00000000,17.74074074,20.57411273,12 or more,-2.41474781,-11.98059676,1,Lower
+879,All-Purpose Bike Stand,Valued,8563.10400000,Screened,255.74013158,1.77597314,205.52112676,1 to <4,Screened,224.00000000,1.55555556,234.64285714,1 to <4,-0.22041758,-12.41108753,1,Lower
+880,Hydration Pack - 70 oz.,Valued,2221.16040000,Screened,2294.45723684,21.24497442,17.18053375,12 or more,Screened,1937.00000000,17.93518519,20.35105834,12 or more,-3.30978923,-15.57916317,1,Lower
+881,"Short-Sleeve Classic Jersey, S",Valued,13469.42520000,Screened,1535.64144737,4.73963410,77.01016419,4 to <12,Screened,1288.00000000,3.97530864,91.81677019,1 to <4,-0.76432545,-16.12625446,1,Lower
+882,"Short-Sleeve Classic Jersey, M",Zero stock,0.00000000,Screened,410.62500000,,,Outside scope,Screened,363.00000000,,,Outside scope,,,0,Outside scope
+883,"Short-Sleeve Classic Jersey, L",Valued,1496.60280000,Screened,2344.88486842,65.13569079,5.60368664,12 or more,Screened,1961.00000000,54.47222222,6.70066293,12 or more,-10.66346857,-16.37116063,1,Lower
+884,"Short-Sleeve Classic Jersey, XL",Valued,2993.20560000,Screened,3154.12828947,43.80733735,8.33193757,12 or more,Screened,2646.00000000,36.75000000,9.93197279,12 or more,-7.05733735,-16.10994363,1,Lower
+885,"HL Touring Frame - Yellow, 60",Missing record,,Sparse,288.15789474,,,Outside scope,Sparse,240.00000000,,,Outside scope,,,0,Outside scope
+886,"LL Touring Frame - Yellow, 62",Missing record,,Sparse,246.13486842,,,Outside scope,Sparse,205.00000000,,,Outside scope,,,0,Outside scope
+887,"HL Touring Frame - Yellow, 46",Missing record,,Sparse,46.82565789,,,Outside scope,Sparse,39.00000000,,,Outside scope,,,0,Outside scope
+888,"HL Touring Frame - Yellow, 50",Missing record,,Sparse,42.02302632,,,Outside scope,Sparse,35.00000000,,,Outside scope,,,0,Outside scope
+889,"HL Touring Frame - Yellow, 54",Missing record,,Sparse,404.62171053,,,Outside scope,Sparse,337.00000000,,,Outside scope,,,0,Outside scope
+890,"HL Touring Frame - Blue, 46",Missing record,,Sparse,79.24342105,,,Outside scope,Sparse,66.00000000,,,Outside scope,,,0,Outside scope
+891,"HL Touring Frame - Blue, 50",Missing record,,Sparse,88.84868421,,,Outside scope,Sparse,74.00000000,,,Outside scope,,,0,Outside scope
+892,"HL Touring Frame - Blue, 54",Missing record,,Sparse,404.62171053,,,Outside scope,Sparse,337.00000000,,,Outside scope,,,0,Outside scope
+893,"HL Touring Frame - Blue, 60",Missing record,,Sparse,271.34868421,,,Outside scope,Sparse,226.00000000,,,Outside scope,,,0,Outside scope
+894,Rear Derailleur,Valued,45677.18540000,Sparse,272.54934211,0.32178199,1134.30837004,Below 1,Sparse,227.00000000,0.26800472,1361.91629956,Below 1,-0.05377726,-16.71232877,0,Lower
+895,"LL Touring Frame - Blue, 50",Missing record,,Sparse,207.71381579,,,Outside scope,Sparse,173.00000000,,,Outside scope,,,0,Outside scope
+896,"LL Touring Frame - Blue, 54",Missing record,,Sparse,163.28947368,,,Outside scope,Sparse,136.00000000,,,Outside scope,,,0,Outside scope
+897,"LL Touring Frame - Blue, 58",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+898,"LL Touring Frame - Blue, 62",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+899,"LL Touring Frame - Yellow, 44",Missing record,,Sparse,183.70065789,,,Outside scope,Sparse,153.00000000,,,Outside scope,,,0,Outside scope
+900,"LL Touring Frame - Yellow, 50",Missing record,,Sparse,176.49671053,,,Outside scope,Sparse,147.00000000,,,Outside scope,,,0,Outside scope
+901,"LL Touring Frame - Yellow, 54",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+902,"LL Touring Frame - Yellow, 58",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+903,"LL Touring Frame - Blue, 44",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+904,"ML Mountain Frame-W - Silver, 40",Missing record,,Sparse,687.97697368,,,Outside scope,Sparse,573.00000000,,,Outside scope,,,0,Outside scope
+905,"ML Mountain Frame-W - Silver, 42",Missing record,,Sparse,483.86513158,,,Outside scope,Sparse,403.00000000,,,Outside scope,,,0,Outside scope
+906,"ML Mountain Frame-W - Silver, 46",Missing record,,Sparse,74.44078947,,,Outside scope,Sparse,62.00000000,,,Outside scope,,,0,Outside scope
+907,Rear Brakes,Valued,34187.77800000,Sparse,145.27960526,0.20093998,1816.46280992,Below 1,Sparse,121.00000000,0.16735823,2180.95041322,Below 1,-0.03358175,-16.71232877,0,Lower
+908,LL Mountain Seat/Saddle,Valued,9741.41170000,Sparse,254.53947368,0.31463470,1160.07547170,Below 1,Sparse,212.00000000,0.26205192,1392.85377358,Below 1,-0.05258279,-16.71232877,0,Lower
+909,ML Mountain Seat/Saddle,Valued,7333.60040000,Sparse,391.41447368,0.92752245,393.52147239,Below 1,Sparse,326.00000000,0.77251185,472.48466258,Below 1,-0.15501060,-16.71232877,0,Lower
+910,HL Mountain Seat/Saddle,Valued,8297.13100000,Sparse,387.81250000,1.09242958,334.11764706,1 to <4,Sparse,323.00000000,0.90985915,401.16099071,Below 1,-0.18257042,-16.71232877,0,Lower
+911,LL Road Seat/Saddle,Valued,10909.41780000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+912,ML Road Seat/Saddle,Valued,15657.75820000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+913,HL Road Seat/Saddle,Valued,10914.81740000,Sparse,21.61184211,0.04627803,7887.11111111,Below 1,Sparse,18.00000000,0.03854390,9469.72222222,Below 1,-0.00773414,-16.71232877,0,Lower
+914,LL Touring Seat/Saddle,Valued,9645.08130000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+915,ML Touring Seat/Saddle,Valued,6986.03640000,Sparse,43.22368421,0.10752160,3394.66666667,Below 1,Sparse,36.00000000,0.08955224,4075.83333333,Below 1,-0.01796936,-16.71232877,0,Lower
+916,HL Touring Seat/Saddle,Valued,23115.10580000,Sparse,313.37171053,0.31685714,1151.93869732,Below 1,Sparse,261.00000000,0.26390293,1383.08429119,Below 1,-0.05295421,-16.71232877,0,Lower
+917,"LL Mountain Frame - Silver, 42",Missing record,,Sparse,485.06578947,,,Outside scope,Sparse,404.00000000,,,Outside scope,,,0,Outside scope
+918,"LL Mountain Frame - Silver, 44",Missing record,,Sparse,283.35526316,,,Outside scope,Sparse,236.00000000,,,Outside scope,,,0,Outside scope
+919,"LL Mountain Frame - Silver, 48",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+920,"LL Mountain Frame - Silver, 52",Missing record,,Sparse,303.76644737,,,Outside scope,Sparse,253.00000000,,,Outside scope,,,0,Outside scope
+921,Mountain Tire Tube,Valued,987.27270000,Screened,3154.12828947,5.96243533,61.21659688,4 to <12,Screened,2809.00000000,5.31001890,68.73798505,4 to <12,-0.65241643,-10.94211325,1,Lower
+922,Road Tire Tube,Valued,753.61150000,Screened,2392.91118421,4.73843799,77.02960361,4 to <12,Screened,2145.00000000,4.24752475,85.93240093,4 to <12,-0.49091324,-10.36023342,1,Lower
+923,Touring Tire Tube,Valued,936.88260000,Screened,1547.64802632,3.08296420,118.39255237,1 to <4,Screened,1379.00000000,2.74701195,132.87164612,1 to <4,-0.33595224,-10.89705304,1,Lower
+924,"LL Mountain Frame - Black, 42",Missing record,,Sparse,301.36513158,,,Outside scope,Sparse,251.00000000,,,Outside scope,,,0,Outside scope
+925,"LL Mountain Frame - Black, 44",Missing record,,Sparse,483.86513158,,,Outside scope,Sparse,403.00000000,,,Outside scope,,,0,Outside scope
+926,"LL Mountain Frame - Black, 48",Missing record,,Sparse,301.36513158,,,Outside scope,Sparse,251.00000000,,,Outside scope,,,0,Outside scope
+927,"LL Mountain Frame - Black, 52",Missing record,,No recorded sales,0.00000000,,,Outside scope,No recorded sales,0.00000000,,,Outside scope,,,0,Outside scope
+928,LL Mountain Tire,Valued,5691.89670000,Screened,866.87500000,1.42344007,256.42105263,1 to <4,Screened,783.00000000,1.28571429,283.88888889,1 to <4,-0.13772578,-9.67555876,1,Lower
+929,ML Mountain Tire,Valued,7503.70470000,Screened,1187.45065789,1.77496361,205.63801820,1 to <4,Screened,1066.00000000,1.59342302,229.06660413,1 to <4,-0.18154059,-10.22784880,1,Lower
+930,HL Mountain Tire,Valued,6531.91000000,Screened,1440.78947368,2.88735365,126.41333333,1 to <4,Screened,1262.00000000,2.52905812,144.32250396,1 to <4,-0.35829554,-12.40913242,1,Lower
+931,LL Road Tire,Valued,3922.20240000,Screened,1064.98355263,2.18234335,167.25140924,1 to <4,Screened,945.00000000,1.93647541,188.48677249,1 to <4,-0.24586794,-11.26623527,1,Lower
+932,ML Road Tire,Valued,5364.77620000,Screened,965.32894737,1.68175775,217.03482587,1 to <4,Screened,838.00000000,1.45993031,250.01193317,1 to <4,-0.22182743,-13.19021332,1,Lower
+933,HL Road Tire,Valued,6425.39480000,Screened,834.45723684,1.58341032,230.51510791,1 to <4,Screened,746.00000000,1.41555977,257.84852547,1 to <4,-0.16785054,-10.60057160,1,Lower
+934,Touring Tire,Valued,5225.98860000,Screened,966.52960526,2.00524814,182.02236025,1 to <4,Screened,859.00000000,1.78215768,204.80791618,1 to <4,-0.22309047,-11.12532970,1,Lower
+935,LL Mountain Pedal,Valued,9204.53120000,Sparse,309.76973684,0.60501902,603.28682171,Below 1,Sparse,258.00000000,0.50390625,724.34108527,Below 1,-0.10111277,-16.71232877,0,Lower
+936,ML Mountain Pedal,Valued,13976.97600000,Sparse,253.33881579,0.49968208,730.46445498,Below 1,Sparse,211.00000000,0.41617357,877.03791469,Below 1,-0.08350851,-16.71232877,0,Lower
+937,HL Mountain Pedal,Valued,18087.67880000,Sparse,618.33881579,1.22930182,296.91650485,1 to <4,Sparse,515.00000000,1.02385686,356.49514563,1 to <4,-0.20544496,-16.71232877,0,Lower
+938,LL Road Pedal,Valued,8952.84480000,Sparse,685.57565789,1.37665795,265.13485114,1 to <4,Sparse,571.00000000,1.14658635,318.33625219,1 to <4,-0.23007160,-16.71232877,0,Lower
+939,ML Road Pedal,Valued,13618.59200000,Sparse,522.28618421,1.05725948,345.23218391,1 to <4,Sparse,435.00000000,0.88056680,414.50574713,Below 1,-0.17669268,-16.71232877,0,Lower
+940,HL Road Pedal,Valued,32579.39760000,Sparse,540.29605263,0.59635326,612.05333333,Below 1,Sparse,450.00000000,0.49668874,734.86666667,Below 1,-0.09966452,-16.71232877,0,Lower
+941,Touring Pedal,Valued,31824.24600000,Sparse,56.43092105,0.06376375,5724.25531915,Below 1,Sparse,47.00000000,0.05310734,6872.87234043,Below 1,-0.01065641,-16.71232877,0,Lower
+942,"ML Mountain Frame-W - Silver, 38",Valued,164684.32820000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+943,"LL Mountain Frame - Black, 40",Valued,98348.41500000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+944,"LL Mountain Frame - Silver, 40",Valued,98612.97160000,Sparse,324.17763158,0.47533377,767.88148148,Below 1,Sparse,270.00000000,0.39589443,921.96296296,Below 1,-0.07943934,-16.71232877,0,Lower
+945,Front Derailleur,Valued,34650.22480000,Sparse,620.74013158,0.72771411,501.57059961,Below 1,Sparse,517.00000000,0.60609613,602.21470019,Below 1,-0.12161797,-16.71232877,0,Lower
+946,LL Touring Handlebars,Valued,16412.12800000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+947,HL Touring Handlebars,Valued,32200.42320000,Sparse,139.27631579,0.17585393,2075.58620690,Below 1,Sparse,116.00000000,0.14646465,2492.06896552,Below 1,-0.02938929,-16.71232877,0,Lower
+948,Front Brakes,Valued,36268.36200000,Sparse,595.52631579,0.77643587,470.09677419,Below 1,Sparse,496.00000000,0.64667536,564.42540323,Below 1,-0.12976052,-16.71232877,0,Lower
+949,LL Crankset,Valued,68957.07600000,Sparse,358.99671053,0.40564600,899.79933110,Below 1,Sparse,299.00000000,0.33785311,1080.35117057,Below 1,-0.06779289,-16.71232877,0,Lower
+950,ML Crankset,Valued,103062.84800000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+951,HL Crankset,Valued,165969.79880000,Sparse,456.25000000,0.49431203,738.40000000,Below 1,Sparse,380.00000000,0.41170098,886.56578947,Below 1,-0.08261105,-16.71232877,0,Lower
+952,Chain,Valued,5293.10740000,Sparse,584.72039474,0.99273412,367.67145791,Below 1,Sparse,487.00000000,0.82682513,441.44763860,Below 1,-0.16590899,-16.71232877,0,Lower
+953,"Touring-2000 Blue, 60",Valued,124599.88200000,Screened,709.58881579,4.30053828,84.87309645,4 to <12,Screened,591.00000000,3.58181818,101.90355330,1 to <4,-0.71872010,-16.71232877,1,Lower
+954,"Touring-1000 Yellow, 46",Valued,219326.80920000,Screened,896.89144737,6.06007735,60.23025435,4 to <12,Screened,747.00000000,5.04729730,72.31593039,4 to <12,-1.01278005,-16.71232877,1,Lower
+955,"Touring-1000 Yellow, 50",Valued,203025.49230000,Screened,600.32894737,4.38196312,83.29600000,4 to <12,Screened,500.00000000,3.64963504,100.01000000,1 to <4,-0.73232808,-16.71232877,1,Lower
+956,"Touring-1000 Yellow, 54",Valued,111145.34250000,Screened,375.80592105,5.01074561,72.84345048,4 to <12,Screened,313.00000000,4.17333333,87.46006390,4 to <12,-0.83741228,-16.71232877,1,Lower
+957,"Touring-1000 Yellow, 60",Valued,223772.62290000,Screened,968.93092105,6.41676107,56.88228005,4 to <12,Screened,807.00000000,5.34437086,68.29615861,4 to <12,-1.07239021,-16.71232877,1,Lower
+958,"Touring-3000 Blue, 54",Valued,75215.50240000,Screened,578.71710526,3.55041169,102.80497925,1 to <4,Screened,482.00000000,2.95705521,123.43360996,1 to <4,-0.59335647,-16.71232877,1,Lower
+959,"Touring-3000 Blue, 58",Valued,94134.73920000,Screened,419.02960526,2.05406669,177.69627507,1 to <4,Screened,349.00000000,1.71078431,213.35243553,1 to <4,-0.34328238,-16.71232877,1,Lower
+960,"Touring-3000 Blue, 62",Valued,73369.72320000,Screened,268.94736842,1.69149288,215.78571429,1 to <4,Screened,224.00000000,1.40880503,259.08482143,1 to <4,-0.28268785,-16.71232877,1,Lower
+961,"Touring-3000 Yellow, 44",Valued,77522.72640000,Screened,736.00328947,4.38097196,83.31484502,4 to <12,Screened,613.00000000,3.64880952,100.03262643,1 to <4,-0.73216244,-16.71232877,1,Lower
+962,"Touring-3000 Yellow, 50",Valued,80291.39520000,Screened,587.12171053,3.37426270,108.17177914,1 to <4,Screened,489.00000000,2.81034483,129.87730061,1 to <4,-0.56391788,-16.71232877,1,Lower
+963,"Touring-3000 Yellow, 54",Valued,74754.05760000,Screened,397.41776316,2.45319607,148.78549849,1 to <4,Screened,331.00000000,2.04320988,178.64048338,1 to <4,-0.40998619,-16.71232877,1,Lower
+964,"Touring-3000 Yellow, 58",Valued,90904.62560000,Screened,242.53289474,1.23113145,296.47524752,1 to <4,Screened,202.00000000,1.02538071,355.96534653,1 to <4,-0.20575073,-16.71232877,1,Lower
+965,"Touring-3000 Yellow, 62",Valued,75215.50240000,Screened,722.79605263,4.43433161,82.31229236,4 to <12,Screened,602.00000000,3.69325153,98.82890365,1 to <4,-0.74108008,-16.71232877,1,Lower
+966,"Touring-1000 Blue, 46",Valued,274158.51150000,Screened,900.49342105,4.86753201,74.98666667,4 to <12,Screened,750.00000000,4.05405405,90.03333333,4 to <12,-0.81347795,-16.71232877,1,Lower
+967,"Touring-1000 Blue, 50",Valued,219326.80920000,Screened,599.12828947,4.04816412,90.16432866,4 to <12,Screened,499.00000000,3.37162162,108.25651303,1 to <4,-0.67654250,-16.71232877,1,Lower
+968,"Touring-1000 Blue, 54",Valued,197097.74070000,Screened,366.20065789,2.75338841,132.56393443,1 to <4,Screened,305.00000000,2.29323308,159.16393443,1 to <4,-0.46015532,-16.71232877,1,Lower
+969,"Touring-1000 Blue, 60",Valued,191169.98910000,Screened,978.53618421,7.58555182,48.11779141,4 to <12,Screened,815.00000000,6.31782946,57.77300613,4 to <12,-1.26772236,-16.71232877,1,Lower
+970,"Touring-2000 Blue, 46",Valued,100435.05640000,Screened,467.05592105,3.51169865,103.93830334,1 to <4,Screened,389.00000000,2.92481203,124.79434447,1 to <4,-0.58688662,-16.71232877,1,Lower
+971,"Touring-2000 Blue, 50",Valued,171419.23160000,Screened,307.36842105,1.35404591,269.56250000,1 to <4,Screened,256.00000000,1.12775330,323.65234375,1 to <4,-0.22629260,-16.71232877,1,Lower
+972,"Touring-2000 Blue, 54",Valued,97414.45320000,Screened,868.07565789,6.72926867,54.24066390,4 to <12,Screened,723.00000000,5.60465116,65.12448133,4 to <12,-1.12461750,-16.71232877,1,Lower
+973,"Road-350-W Yellow, 40",Valued,200264.35000000,Screened,1317.12171053,7.11957681,51.26709207,4 to <12,Screened,1097.00000000,5.92972973,61.55423883,4 to <12,-1.18984708,-16.71232877,1,Lower
+974,"Road-350-W Yellow, 42",Valued,160211.48000000,Screened,870.47697368,5.88160117,62.05793103,4 to <12,Screened,725.00000000,4.89864865,74.51034483,4 to <12,-0.98295252,-16.71232877,1,Lower
+975,"Road-350-W Yellow, 44",Valued,143973.83000000,Screened,509.07894737,3.82766126,95.35849057,1 to <4,Screened,424.00000000,3.18796992,114.49292453,1 to <4,-0.63969133,-16.71232877,1,Lower
+976,"Road-350-W Yellow, 48",Valued,245729.77000000,Screened,1438.38815789,6.33651171,57.60267112,4 to <12,Screened,1198.00000000,5.27753304,69.16110184,4 to <12,-1.05897867,-16.71232877,1,Lower
+977,"Road-750 Black, 58",Valued,52578.38880000,Screened,823.65131579,5.38334193,67.80174927,4 to <12,Screened,686.00000000,4.48366013,81.40670554,4 to <12,-0.89968180,-16.71232877,1,Lower
+978,"Touring-3000 Blue, 44",Valued,75215.50240000,Screened,250.93750000,1.53949387,237.09090909,1 to <4,Screened,209.00000000,1.28220859,284.66507177,1 to <4,-0.25728528,-16.71232877,1,Lower
+979,"Touring-3000 Blue, 50",Valued,75676.94720000,Screened,715.59210526,4.36336650,83.65100671,4 to <12,Screened,596.00000000,3.63414634,100.43624161,1 to <4,-0.72922015,-16.71232877,1,Lower
+980,"Mountain-400-W Silver, 38",Valued,62966.76000000,Screened,405.82236842,2.70548246,134.91124260,1 to <4,Screened,338.00000000,2.25333333,161.98224852,1 to <4,-0.45214912,-16.71232877,1,Lower
+981,"Mountain-400-W Silver, 40",Valued,64226.09520000,Screened,545.09868421,3.56273650,102.44933921,1 to <4,Screened,454.00000000,2.96732026,123.00660793,1 to <4,-0.59541624,-16.71232877,1,Lower
+982,"Mountain-400-W Silver, 42",Valued,64645.87360000,Screened,374.60526316,2.43250171,150.05128205,1 to <4,Screened,312.00000000,2.02597403,180.16025641,1 to <4,-0.40652768,-16.71232877,1,Lower
+983,"Mountain-400-W Silver, 46",Valued,68843.65760000,Screened,385.41118421,2.35006820,155.31464174,1 to <4,Screened,321.00000000,1.95731707,186.47975078,1 to <4,-0.39275112,-16.71232877,1,Lower
+984,"Mountain-500 Silver, 40",Valued,47465.55660000,Screened,357.79605263,2.32335099,157.10067114,1 to <4,Screened,298.00000000,1.93506494,188.62416107,1 to <4,-0.38828606,-16.71232877,1,Lower
+985,"Mountain-500 Silver, 42",Valued,50547.73560000,Screened,391.41447368,2.38667362,152.93251534,1 to <4,Screened,326.00000000,1.98780488,183.61963190,1 to <4,-0.39886874,-16.71232877,1,Lower
+986,"Mountain-500 Silver, 44",Valued,47157.33870000,Screened,309.76973684,2.02463880,180.27906977,1 to <4,Screened,258.00000000,1.68627451,216.45348837,1 to <4,-0.33836429,-16.71232877,1,Lower
+987,"Mountain-500 Silver, 48",Valued,47773.77450000,Screened,390.21381579,2.51750849,144.98461538,1 to <4,Screened,325.00000000,2.09677419,174.07692308,1 to <4,-0.42073430,-16.71232877,1,Lower
+988,"Mountain-500 Silver, 52",Valued,59794.27260000,Screened,437.03947368,2.25278079,162.02197802,1 to <4,Screened,364.00000000,1.87628866,194.53296703,1 to <4,-0.37649213,-16.71232877,1,Lower
+989,"Mountain-500 Black, 40",Valued,44186.95500000,Screened,261.74342105,1.74495614,209.17431193,1 to <4,Screened,218.00000000,1.45333333,251.14678899,1 to <4,-0.29162281,-16.71232877,1,Lower
+990,"Mountain-500 Black, 42",Valued,45070.69410000,Screened,313.37171053,2.04818111,178.20689655,1 to <4,Screened,261.00000000,1.70588235,213.96551724,1 to <4,-0.34229876,-16.71232877,1,Lower
+991,"Mountain-500 Black, 44",Valued,45365.27380000,Screened,270.14802632,1.75420796,208.07111111,1 to <4,Screened,225.00000000,1.46103896,249.82222222,1 to <4,-0.29316900,-16.71232877,1,Lower
+992,"Mountain-500 Black, 48",Valued,48311.07080000,Screened,384.21052632,2.34274711,155.80000000,1 to <4,Screened,320.00000000,1.95121951,187.06250000,1 to <4,-0.39152760,-16.71232877,1,Lower
+993,"Mountain-500 Black, 52",Valued,45070.69410000,Screened,254.53947368,1.66365669,219.39622642,1 to <4,Screened,212.00000000,1.38562092,263.41981132,1 to <4,-0.27803578,-16.71232877,1,Lower
+994,LL Bottom Bracket,Valued,19512.88240000,Sparse,301.36513158,0.37022743,985.88047809,Below 1,Sparse,251.00000000,0.30835381,1183.70517928,Below 1,-0.06187363,-16.71232877,0,Lower
+995,ML Bottom Bracket,Valued,36679.68960000,No recorded sales,0.00000000,0.00000000,,No recorded sales,No recorded sales,0.00000000,0.00000000,,No recorded sales,0.00000000,,0,Unchanged
+996,HL Bottom Bracket,Valued,52323.35200000,Sparse,432.23684211,0.44560499,819.11111111,Below 1,Sparse,360.00000000,0.37113402,983.47222222,Below 1,-0.07447097,-16.71232877,0,Lower
+997,"Road-750 Black, 44",Valued,52578.38880000,Screened,656.75986842,4.29254816,85.03107861,4 to <12,Screened,547.00000000,3.57516340,102.09323583,1 to <4,-0.71738476,-16.71232877,1,Lower
+998,"Road-750 Black, 48",Valued,53265.68800000,Screened,1404.76973684,9.06303056,40.27350427,4 to <12,Screened,1170.00000000,7.54838710,48.35470085,4 to <12,-1.51464346,-16.71232877,1,Lower
+999,"Road-750 Black, 52",Valued,66668.02240000,Screened,1223.47039474,6.30654843,57.87634936,4 to <12,Screened,1019.00000000,5.25257732,69.48969578,4 to <12,-1.05397111,-16.71232877,1,Lower

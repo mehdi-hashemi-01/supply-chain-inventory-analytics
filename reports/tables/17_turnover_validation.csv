@@ -1,0 +1,89 @@
+﻿check,status
+Stage 16 validation,PASS
+Two 504-product windows,PASS
+Unique complete product-window keys,PASS
+Stable product attributes and snapshot,PASS
+Complete classification fields,PASS
+Calendar day counts,PASS
+Aligned start and end dates,PASS
+Inventory availability and missing balances,PASS
+Valid sales and unit costs,PASS
+Snapshot value agrees with source,PASS
+Sales history counts,PASS
+Stage 15 activity screen,PASS
+Stage 16 eligibility,PASS
+Annualized sales agree with stage 16,PASS
+No undefined denominator reported as turns,PASS
+Days calculated only on active valued stock,PASS
+Turns times cover days,PASS
+Consistency with upstream cover days,PASS
+Cost-weighted and quantity ratios agree per product,PASS
+Zero recorded sales have zero flow only on valued stock,PASS
+Coverage check 10 months | positive snapshot value,PASS
+Coverage check 10 months | coverage reconciles,PASS
+Coverage check 10 months | activity groups reconcile,PASS
+Coverage check 10 months | populated scope All valued,PASS
+Coverage check 10 months | weighted ratio All valued,PASS
+Coverage check 10 months | All valued by category_name,PASS
+Coverage check 10 months | All valued by inventory_class,PASS
+Coverage check 10 months | All valued by window_sales_xyz,PASS
+Coverage check 10 months | All valued by supply_type,PASS
+Coverage check 10 months | All valued by velocity_band,PASS
+Coverage check 10 months | populated scope Active,PASS
+Coverage check 10 months | weighted ratio Active,PASS
+Coverage check 10 months | Active by category_name,PASS
+Coverage check 10 months | Active by inventory_class,PASS
+Coverage check 10 months | Active by window_sales_xyz,PASS
+Coverage check 10 months | Active by supply_type,PASS
+Coverage check 10 months | Active by velocity_band,PASS
+Coverage check 10 months | populated scope Screened,PASS
+Coverage check 10 months | weighted ratio Screened,PASS
+Coverage check 10 months | Screened by category_name,PASS
+Coverage check 10 months | Screened by inventory_class,PASS
+Coverage check 10 months | Screened by window_sales_xyz,PASS
+Coverage check 10 months | Screened by supply_type,PASS
+Coverage check 10 months | Screened by velocity_band,PASS
+Recent 12 months | positive snapshot value,PASS
+Recent 12 months | coverage reconciles,PASS
+Recent 12 months | activity groups reconcile,PASS
+Recent 12 months | populated scope All valued,PASS
+Recent 12 months | weighted ratio All valued,PASS
+Recent 12 months | All valued by category_name,PASS
+Recent 12 months | All valued by inventory_class,PASS
+Recent 12 months | All valued by window_sales_xyz,PASS
+Recent 12 months | All valued by supply_type,PASS
+Recent 12 months | All valued by velocity_band,PASS
+Recent 12 months | populated scope Active,PASS
+Recent 12 months | weighted ratio Active,PASS
+Recent 12 months | Active by category_name,PASS
+Recent 12 months | Active by inventory_class,PASS
+Recent 12 months | Active by window_sales_xyz,PASS
+Recent 12 months | Active by supply_type,PASS
+Recent 12 months | Active by velocity_band,PASS
+Recent 12 months | populated scope Screened,PASS
+Recent 12 months | weighted ratio Screened,PASS
+Recent 12 months | Screened by category_name,PASS
+Recent 12 months | Screened by inventory_class,PASS
+Recent 12 months | Screened by window_sales_xyz,PASS
+Recent 12 months | Screened by supply_type,PASS
+Recent 12 months | Screened by velocity_band,PASS
+Matched product comparison,PASS
+No percentage change from zero or missing base,PASS
+Shared stock denominator across windows,PASS
+Primary review retains all products,PASS
+Three policies per eligible product-window,PASS
+Policy sales and product identities,PASS
+Positive lots and constant buffers,PASS
+Modeled average stock,PASS
+Relevant cost agrees with average stock,PASS
+Same annual flow for each policy within window,PASS
+Modeled days identity,PASS
+Finite or blank output products,PASS
+Finite or blank output coverage,PASS
+Finite or blank output summary,PASS
+Finite or blank output segments,PASS
+Finite or blank output window_sensitivity,PASS
+Finite or blank output review,PASS
+Finite or blank output policy_products,PASS
+Finite or blank output policy_summary,PASS
+Finite or blank output accounting,PASS
