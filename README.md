@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Stage_17_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_18_Completed-25665B)
 
-[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -31,6 +31,8 @@ Inventory analysis identifies 432 covered products (85.71%), 69 below at least o
 Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) and replenishment cost scenarios**, using stage 15's recorded-sales profiles and modeled stock buffers. Of 504 master products, 42 meet the purchase-lot model's eligibility rules. At the illustrative $50 order-event cost and 20% annual holding rate, the median integer EOQ is 232.5 units and the median modeled cycle lasts 62.42 days. The combined annual ordering, cycle holding and buffer holding cost is $48,582.53, compared with $55,405.07 and $54,105.03 for hypothetical 30- and 60-day sales lots. All 62 exported validation checks pass. The stage adds eight CSV reports and seven figures; its conclusions are conditional on the cost assumptions and sales coverage, not established procurement savings.
 
 [Stage 17](#inventory-turnover-and-inventory-efficiency-stage-17) examines how product selection changes the sales-to-stock ratio. **81 products without recorded sales hold $8.88M (44.20%) of stock value.** Excluding them raises the ratio from 1.88× to 3.36× with no change in recorded sales. In the separate 42-product replenishment model, 30-day lots turn fastest while EOQ has the lowest annual ordering and holding cost.
+
+[Stage 18](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) combines those 81 products with 45 that still sell slowly relative to their stock. **126 products worth \$12.13M** enter the [review queue](reports/tables/18_review_priorities.csv). Of these, 117 appear under all seven sets of screening rules. The proposed first review covers 43 high-value products without recent sales.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -120,6 +122,10 @@ One of the most important findings is that joining order lines directly to both 
 | How much does the observation window matter? | All 99 screened ratios fall in the longer window. **60 products have unchanged sales quantities** across the two windows. | [Window comparison](reports/tables/17_turnover_window_sensitivity.csv) |
 | Does the fastest modeled turnover minimize cost? | The 30-day lot reaches **9.21×** versus **8.23×** for EOQ, with **$6,822.54** more annual ordering and holding expense. | [Policy summary](reports/tables/17_turnover_policy_summary.csv) |
 | Do the stage 17 results reconcile? | **88 of 88 checks passed** in the reference run without an accounting input. | [Turnover validation](reports/tables/17_turnover_validation.csv) |
+| How much inventory warrants a closer look? | **126 of 228 valued products**, representing **\$12.13M (60.39%)** at standard cost. | [Movement summary](reports/tables/18_movement_summary.csv) |
+| Which products account for most of that value? | The first **49 products** account for **80.07%** of the reviewed balance. | [Pareto ranking](reports/tables/18_inventory_pareto.csv) |
+| Where should the first review start? | **43 class A products** without recent sales, split between sales operations and production planning. | [Priority list](reports/tables/18_review_priorities.csv) · [Offline dashboard](reports/18_inventory_review.html) |
+| Which products remain on the list across scenarios? | **117 products worth \$11.43M** appear in all seven scenarios. | [Sensitivity by product](reports/tables/18_sensitivity_products.csv) |
 
 ### Database coverage and initial checks
 
@@ -1881,6 +1887,103 @@ The 30-day lot carries about \$17,899 less average stock than EOQ. More frequent
 
 The [reference run](reports/tables/17_turnover_validation.csv) passed **88 of 88 checks** using the stage 16 exports. The checks cover 1,008 product-window rows, consistent stock balances, valid denominators, weighted ratios, segment totals, 504 matched product records and 252 product-window-policy comparisons. The optional [accounting report](reports/tables/17_turnover_accounting.csv) contains column headers only because no matched accounting data were supplied.
 
+### Slow-moving and non-moving inventory risk analysis (stage 18)
+
+**Which products should the team investigate first?** Start with the 43 class A products that recorded no sales from August 2013 through May 2014. They account for \$7.65M of the \$12.13M under review. Sales operations can check whether customers moved to replacement models for 24 of these products. Production planners can check internal requirements for the other 19.
+
+[Review queue](reports/tables/18_review_priorities.csv) · [Offline dashboard](reports/18_inventory_review.html) · [Analysis notes](reports/notes/18_inventory_movement.md) · [Validation](reports/tables/18_movement_validation.csv)
+
+#### From 228 valued products to 126 review candidates
+
+Stage 17 identified 81 products with no sales in the ten-month window. Looking back to May 2011 separates products that once sold from those with no recorded sale anywhere in the 37-month history. The distinction matters when choosing what to check next.
+
+| Recorded sales through 31 May 2014 | Products | Stock at standard cost | First question |
+|:--|--:|--:|:--|
+| Sales before August 2013 only | 59 | \$7,665,097 | Did a replacement model or a change in sales coverage explain the gap? |
+| No sale in 37 months | 22 | \$1,215,036 | Was the product intended for external sale or internal use? |
+| Recent sales, annualized units below snapshot stock | 45 | \$3,253,061 | Do intermittent sales or production needs explain the balance? |
+| Recent sales, no review trigger | 102 | \$7,959,485 | Has the sales pattern changed since the last review? |
+
+The first three groups account for **126 products worth \$12,133,194**, or **60.39% of the \$20.09M valued inventory**. The [product register](reports/tables/18_inventory_movement.csv) also retains the 200 products with zero standard cost, four with zero stock and 72 with missing inventory records. Each has a separate data check. The financial analysis covers only the 228 products with positive stock and cost.
+
+![Stock value by movement class, including \$6.09M in non-moving candidates](assets/figures/18_movement_value.png)
+
+#### Why a recent sale can hide a slow-moving balance
+
+Of the 130 products with a sale in the last 30 days, only 98 qualify as Fast. Four have too few selling days or months to qualify. The other **28 hold \$2.33M** and have annualized sales below the recorded quantity on hand. A review based only on the last sale date would miss all 28.
+
+For example, **HL Mountain Frame - Black, 38** (747) sold 191 units in 304 days. Against 834 recorded units, its annualized sales-to-stock ratio is `(191 × 365 / 304) / 834 = 0.275×`. The last sale occurred 30 days before the cutoff. Both this frame and its silver counterpart (748) had work orders in all ten months. Together they account for \$1.17M. Production planners should check material issues and assembly requirements before changing replenishment.
+
+![Eight highest-value products with recorded sales in the review queue](assets/figures/18_movement_slow.png)
+
+The initial classification uses elapsed days since the last positive sale. An active product with a ratio below 1× enters Slow or a slower class. Fewer than 30 selling days or fewer than six active months prevents a Fast classification. The more cautious rule takes precedence.
+
+| Class | Initial sales gap | Products by gap alone | Final products | Final stock value |
+|:--|:--|--:|--:|--:|
+| Fast | 0–30 days | 130 | 98 | \$7,910,529 |
+| Moderate | 31–90 days | 11 | 4 | \$48,956 |
+| Slow | 91–180 days | 2 | 41 | \$2,864,822 |
+| Very slow | 181–365 days | 22 | 22 | \$1,960,121 |
+| Non-moving candidate | More than 365 days since a known sale | 41 | 41 | \$6,093,215 |
+| No history | No sale in 37 months | 22 | 22 | \$1,215,036 |
+
+The last four classes enter review. Of the 81 products with no recent sales, 41 had a known gap above 365 days, 18 fell into Very slow and 22 lacked an observed sale date. The other four Very slow products still had sales in the primary window.
+
+<details>
+<summary>Compare sales gaps, final movement classes and inventory balances</summary>
+
+![Product counts before applying sales frequency and stock coverage rules](assets/figures/18_movement_recency.png)
+
+![Final counts after applying sales history and stock coverage rules](assets/figures/18_movement_distribution.png)
+
+![Stock value for the 206 products with a recorded sale month, with horizontal ranges for uncertain dates](assets/figures/18_movement_stock_recency.png)
+
+</details>
+
+The reference data provide exact dates in the primary window and monthly totals for earlier sales. For eight products worth \$977,165, the last recorded sale was in May 2013. Their possible gaps span **365–395 days**. The baseline uses the shortest gap, so all eight remain in Very slow until exact dates are available. All eight already qualify for review. The scatter plot excludes the 22 products with no recorded sale month.
+
+#### Where value is concentrated
+
+The [ABC matrix](reports/tables/18_abc_movement_matrix.csv) combines stage 13 inventory value classes with the six movement classes. **52 class A products hold \$9.96M, or 82.10% of the reviewed value.** Among them, 27 products worth \$5.73M had a known sales gap above one year. Seven others worth \$707,924 have no recorded sales in the entire history.
+
+![ABC matrix with product counts and standard-cost stock values for each movement class](assets/figures/18_movement_abc.png)
+
+Bikes and components together account for **\$11.19M, or 92.26% of reviewed value**. Bikes have the largest balance under review at \$6.87M, representing 47.0% of bike stock. Components have a smaller balance of \$4.33M but a much larger share of their category at 98.9%. That share makes internal usage records particularly important. Customer sales alone cannot measure how many components an assembly line consumes.
+
+![Reviewed value by category compared with the share of each category under review](assets/figures/18_movement_categories.png)
+
+#### Pareto ranking and operational priorities
+
+The [Pareto ranking](reports/tables/18_inventory_pareto.csv) orders the 126 products by descending stock value. The first 48 account for 79.36%. Adding **ML Mountain Rear Wheel (824)** brings the first 49 to **\$9,714,514, or 80.07%** of the review balance. Those 49 include 40 P1 products and nine P2 products.
+
+![Cumulative share of reviewed stock value crosses 80 percent at product 49](assets/figures/18_movement_pareto.png)
+
+The [operational queue](reports/tables/18_review_priorities.csv) gives precedence to high-value products without recent sales. Within a priority, the largest balances come first. This explains why the two mountain frames rank first and second by value but 44th and 45th in the queue.
+
+| Priority | Selection rule | Products | Stock value | Suggested first reviewers |
+|:--|:--|--:|--:|:--|
+| P1 | Class A without recent sales | 43 | \$7,652,143 | Sales operations 24, production planning 19 |
+| P2 | Remaining flagged A and class B without recent sales | 21 | \$3,198,338 | Sales operations 5, production planning 12, inventory planning 4 |
+| P3 | Remaining flagged B and C | 62 | \$1,282,713 | Sales operations 13, production planning 36, inventory planning 13 |
+
+![Stock value by review priority and proposed team](assets/figures/18_movement_priorities.png)
+
+**A practical first review.** Thirteen Road-150 and Mountain-100 variants worth \$4.14M share May 2012 as their last recorded sales month. Check selling dates, model replacements and transfers together, starting with Road-150 Red, 44 (750). Across the full 81-product group without recent sales, 32 had work orders, three had purchases and 46 had neither during the same ten months. Work orders provide a reason to investigate internal activity. Actual consumption requires material issue records.
+
+#### How much depends on the cutoffs?
+
+| Scenario | Sales gap boundaries in days | Ratio floor | Products under review | Stock value |
+|:--|:--|--:|--:|--:|
+| Narrow | 45 / 120 / 240 / 540 | 0.5× | 117 | \$11.43M |
+| Base | 30 / 90 / 180 / 365 | 1× | 126 | \$12.13M |
+| Wide | 15 / 60 / 120 / 270 | 2× | 143 | \$13.11M |
+
+**117 products appear in all seven scenarios.** They represent 94.18% of the baseline review value. Changing only the ratio floor to 0.5× removes nine products worth \$706,116. Raising it to 2× adds 17 worth \$981,010. Moving only the 90-day cutoff to 60 or 120 days leaves the list unchanged. For this dataset, validating the ratio floor with planners would do more to refine the queue than adjusting the sales gap.
+
+![Seven scenarios compare the number of products and value under review](assets/figures/18_movement_sensitivity.png)
+
+**Limits and validation.** The stock snapshot cannot be reliably aligned with the sales cutoff. Sales recency measures elapsed time since a recorded sale, and the physical age of stock remains unknown. The \$12.13M is the balance to investigate. Estimating excess quantities, write-offs or recoverable cash would require verified usage, lifecycle and inventory records. All 53 reference checks passed, including sales reconciliation, ABC totals, queue membership and the Pareto threshold.
+
 ## Business questions
 
 | Area | Question |
@@ -1900,6 +2003,8 @@ The [reference run](reports/tables/17_turnover_validation.csv) passed **88 of 88
 | Economic order quantity | How do eligible product lot sizes and modeled relevant costs change with order-event costs, carrying rates and sales coverage? |
 | Inventory efficiency | Where does high stock value coincide with low sales, and how sensitive is the ratio to sales history and product selection? |
 | Replenishment trade-offs | Which lot rule minimizes average stock and which minimizes annual ordering and holding cost? |
+| Inventory movement | Which products still warrant review after a recent sale, and how does the choice of thresholds affect the list? |
+| Review priorities | How does a ranking by stock value differ from prioritizing class A products without recent sales? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -1962,6 +2067,8 @@ The [reference run](reports/tables/17_turnover_validation.csv) passed **88 of 88
 | Eight class A bike variants account for $2.71M in stock without recorded sales. | Review model replacements, sales dates and transfers for these eight items first. |
 | All 32 components with positive sales and stock value have sparse histories. | Check internal material issues before interpreting low sales as slow consumption. |
 | The 30-day sales lot turns fastest but costs $6,822.54 more per year than EOQ in the model. | Evaluate average inventory, ordering costs and service requirements together. |
+| 28 products worth \$2.33M sold within 30 days but had annualized sales below recorded stock. | Combine recency with stock coverage and check internal use before changing order sizes. |
+| Thirteen bike variants worth \$4.14M share a last sale month of May 2012. | Check model transitions and sales coverage across the two product families together. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -1997,6 +2104,8 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **EOQ and modeled replenishment:** annualized recorded sales D = sales quantity × 365 / window days; H = recorded standard cost × assumed annual holding rate; continuous EOQ = sqrt(2DS/H). The modeled integer quantity minimizes ordering plus cycle holding cost, excluding acquisition and shortage costs. The fixed stage 15 safety-stock holding cost is included only in the relevant cost with buffer. The assumed order-event expense and carrying rate are not observed business costs; 30- and 60-day lots are quantity benchmarks, not periodic-review simulations. Historical PO-line quantities are descriptive and may use different units than sales. Recorded stock is not inventory position. Cost and coverage sensitivity cannot establish actual savings, service attainment or forecast accuracy.
 - **Sales-to-stock ratio and cover days.** Include only products with positive stock and standard cost. A valued item without recorded sales contributes zero annualized sales and retains its full stock value. Its individual cover days are undefined. Group ratios divide aggregate annualized sales at standard cost by the matching stock value. The groups overlap and cannot be summed.
 - **Turnover and inventory days.** The policy model uses average cycle stock plus a safety buffer. Accounting turnover requires period COGS and comparable opening and closing values. Period inventory days equal the period length divided by positive period turnover. A two-point average can be sensitive to seasonal balances.
+- **Sales recency and movement.** The stage 18 reference run uses the shortest possible gap when only a sale month is known. No history means no positive sale observed from May 2011 through May 2014. Missing sale dates remain blank. The movement classes are review rules and do not measure physical inventory age.
+- **Value under review.** Each flagged product contributes its snapshot quantity times standard cost once. Pareto shares use flagged stock as the denominator. Category review rates use all valued stock in each category. The same products recur in different breakdowns and scenarios.
 - **Coverage and quality:** 81 initial checks include uniqueness, selected relationships and reconciliation on the full source tables. Later stage-specific controls and supplementary report-level checks are documented with their outputs. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
@@ -2088,6 +2197,9 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [16_plot_eoq.py](scripts/16_plot_eoq.py) | Visualize eligibility, baseline lots, cost minima, assumptions, policy comparisons, purchase history and window sensitivity | Stage 16 reports | Seven PNG figures |
 | [17_analyze_inventory_turnover.py](scripts/17_analyze_inventory_turnover.py) | Calculate weighted sales-to-stock ratios, cover days, segment summaries, policy turnover and optional accounting metrics | Three stage 16 CSVs and an optional ledger | [Summary](reports/tables/17_turnover_summary.csv) · [Checks](reports/tables/17_turnover_validation.csv) |
 | [17_plot_inventory_turnover.py](scripts/17_plot_inventory_turnover.py) | Compare product coverage, categories, sales history, observation windows and lot rules | Validated stage 17 reports | Seven PNG figures |
+| [18_export_product_context.py](scripts/18_export_product_context.py) | Optionally retrieve selling dates and last positive sale dates | [Read-only SQL](sql/18_product_context.sql) and AdventureWorks2022 | Local product context CSV |
+| [18_analyze_inventory_movement.py](scripts/18_analyze_inventory_movement.py) | Classify movement, rank review candidates and compare seven scenarios | Stage 14, 16 and 17 reports or reference inputs | 13 CSV reports including validation |
+| [18_plot_inventory_movement.py](scripts/18_plot_inventory_movement.py) | Render movement, value and priority comparisons | Validated stage 18 reports and [HTML template](scripts/18_review_template.html) | Ten PNG figures and an [offline dashboard](reports/18_inventory_review.html) |
 
 ### Stage 01 — Data understanding output files
 
@@ -2358,6 +2470,26 @@ The additional local extracts, `inventory_locations.csv` (1,069 product-location
 
 The [analysis section](#inventory-turnover-and-inventory-efficiency-stage-17) includes all seven figures. The [English report](reports/notes/17_inventory_turnover.md) and [Persian run guide](reports/notes/17_run_FA.md) provide additional detail.
 
+### Stage 18 — Slow-moving and non-moving inventory output files
+
+| Report | Contents | Reference rows |
+|:--|:--|--:|
+| [Product register](reports/tables/18_inventory_movement.csv) | All products with sales, stock, work orders and review status | 504 |
+| [Sales recency](reports/tables/18_sales_recency.csv) | Observed sale dates, minimum and maximum gaps and date precision | 504 |
+| [Movement summary](reports/tables/18_movement_summary.csv) | Counts and values by final class | 6 |
+| [ABC matrix](reports/tables/18_abc_movement_matrix.csv) | Inventory class by movement class, including empty cells | 18 |
+| [Value breakdowns](reports/tables/18_inventory_exposure.csv) | Filter by one dimension at a time before totaling values | 27 |
+| [No recent sales](reports/tables/18_no_recent_sales.csv) | No recorded sale in the primary ten months | 81 |
+| [Non-moving candidates](reports/tables/18_non_moving_products.csv) | Known sales gap strictly above 365 days | 41 |
+| [Active review list](reports/tables/18_slow_moving_products.csv) | Products with recent sales that still trigger review | 45 |
+| [Pareto ranking](reports/tables/18_inventory_pareto.csv) | Stock value rank and cumulative share of reviewed value | 126 |
+| [Priority queue](reports/tables/18_review_priorities.csv) | Operational rank, suggested team and action | 126 |
+| [Scenario summary](reports/tables/18_movement_sensitivity.csv) | Review totals and changes against baseline | 7 |
+| [Scenario detail](reports/tables/18_sensitivity_products.csv) | One row per valued product and scenario | 1,596 |
+| [Validation](reports/tables/18_movement_validation.csv) | Checks for the standalone reference run | 53 |
+
+The [stage 18 analysis](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) includes all ten figures. Download the [interactive review queue](reports/18_inventory_review.html) and open it locally in a browser. Filter by priority, ABC class, owner or movement, then select a product for the evidence behind its rank. The Pareto cutoff always refers to the full queue.
+
 ## Run locally
 ### 1. Restore the database
 
@@ -2470,6 +2602,14 @@ In PyCharm, run `scripts/17_analyze_inventory_turnover.py` with `16_eoq_product_
 
 For accounting turnover, copy the [CSV template](reports/notes/17_accounting_input_template.csv) to `dataset/processed/17_accounting_input.csv` and populate it with one row per known product for a common period. Use inclusive dates in `YYYY-MM-DD` format and nonnegative COGS and inventory balances in one currency on the same valuation basis. Omit the input file to reproduce the reference run. Keep private ledger data and any derived accounting results out of public commits.
 
+### 19. Review slow-moving and non-moving stock (stage 18)
+
+In PyCharm, run [18_analyze_inventory_movement.py](scripts/18_analyze_inventory_movement.py), verify that every row in [validation](reports/tables/18_movement_validation.csv) passes and run [18_plot_inventory_movement.py](scripts/18_plot_inventory_movement.py). Keep the HTML template beside the scripts and retain the reference folder in both modes. See the [Persian run guide](18_run_FA.md) for setup.
+
+- **Reference run.** Set `INPUT_MODE` to `"reference"` to reproduce the figures above from the three files in `reference/18_inputs/`. This runs 53 checks without SQL Server.
+- **Project run.** The default `"auto"` mode uses `14_monthly_product_activity.csv`, `16_eoq_product_review.csv`, `17_turnover_products.csv` and `17_turnover_validation.csv` in `reports/tables/`. With all four files present it runs 54 checks. With none it uses the reference inputs. A partial set stops the run.
+- **Optional date enrichment.** For a project run, configure the local connection in [18_export_product_context.py](scripts/18_export_product_context.py) and run it first. The analysis reads `dataset/processed/18_product_context.csv` and performs three additional checks. Exact dates may change the classification of borderline products. Keep the extract local. Review the embedded product data in the dashboard before publishing a new run.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -2480,7 +2620,9 @@ For accounting turnover, copy the [CSV template](reports/notes/17_accounting_inp
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `assets/figures/` | Numbered PNG figures, including seven EOQ charts from stage 16 and seven inventory efficiency charts from stage 17 |
+| `reports/` | Offline HTML inventory review queue |
+| `reference/18_inputs/` | Stage 18 sample inputs for reproducible offline analysis |
+| `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts and ten inventory movement charts from stages 16–18 |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
