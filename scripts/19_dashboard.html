@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory risk | AdventureWorks</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;font:15px/1.5 system-ui;color:#17364a}header{background:#17364a;color:white;padding:25px 5%;border-bottom:5px solid #148477}h1{margin:4px 0}main{padding:20px 5%}section,nav{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}article{flex:1;min-width:170px;padding:14px;background:white;border-radius:8px}b{display:block;font-size:23px}label,small{font-size:13px}select,input,button{display:block;padding:9px;background:white;border:1px solid #b6c8cc;border-radius:5px;color:#17364a;font:inherit}button{align-self:end;background:#117c76;color:white;cursor:pointer}div{overflow:auto;max-height:58vh}table{width:100%;border-collapse:collapse;font-size:14px;background:white}td,th{padding:10px;border-bottom:1px solid #dfe9ea;text-align:right;white-space:nowrap}th{position:sticky;top:0;background:#dce9ec}td:first-child,th:first-child,td:last-child{text-align:left}td:last-child{white-space:normal;min-width:235px}tr:hover{background:#eef8f7}.red{color:#ac4537}.green{color:#10736a}summary{cursor:pointer}details{margin-top:15px}
+</style>
+<header><small>ADVENTUREWORKS &nbsp; / &nbsp; STAGE 19</small><h1>Inventory risk review</h1>August 2013 – May 2014 sales proxy · 7-day review · USD at standard cost</header>
+<main><nav id="controls"></nav><section id="metrics"></section>
+<p>Scenario gaps update with filters. Priorities and actions reflect the baseline and all stress tests together.</p>
+<div><table><thead><tr><th>Product / ID</th><th>ABC</th><th>Cover · days</th><th>Stock</th><th>Target</th><th>Risk</th><th>Above · USD</th><th>Below · USD</th><th>Next check</th></tr></thead><tbody id="rows"></tbody></table></div>
+<details><summary>Reading the results</summary><p>Lead-time risk means recorded stock falls short of expected sales before replenishment. Buffer risk covers the wait but falls below the reorder threshold. Below target covers the remaining gap to the periodic target. The three groups together make up the below-target total.</p><p>Sales provide a demand proxy. Open orders, allocations and actual receipt times remain unknown. Gaps do not establish stockouts, savings or purchase quantities. Zero stock appears outside ABC. Only screened products enter this page.</p></details></main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id);
+const filters={scenario:"Scenario",category_name:"Category",abc:"ABC",risk:"Risk",priority19:"Priority"};
+const cases=["Baseline · 100% / 14d","Low demand · 80% / 14d","High demand · 120% / 14d","Supply delay · 100% / 21d","Severe delay · 100% / 28d","Combined stress · 120% / 28d","Demand shock · 150% / 21d"];
+for(const [k,title] of Object.entries(filters)){
+ const label=document.createElement("label"),s=document.createElement("select");label.textContent=title;s.id=k;
+ if(k!=="scenario")s.add(new Option("All",""));
+ [...new Set(data.map(r=>r[k]))].forEach((value,i)=>s.add(new Option(k==="scenario"?cases[i]:value,value)));
+ label.append(s);el("controls").append(label)
+}
+el("controls").insertAdjacentHTML("beforeend",'<label>Product or ID<input type="search" id="search"></label><button id="reset">Reset</button>');
+const usd=v=>v.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});
+function render(){
+ const q=el("search").value.trim().toLowerCase();
+ const set=data.filter(r=>Object.keys(filters).every(k=>!el(k).value||el(k).value===r[k])&&(r.product_id+" "+r.product_name).toLowerCase().includes(q));
+ const sum=k=>set.reduce((s,r)=>s+r[k],0);
+ const stats=[["Products",set.length],["Above target",usd(sum("excess_value"))],["Below target",usd(sum("shortfall_value"))],["Lead-time risks",set.filter(r=>r.lead_gap_value>0).length],["Lead-time gap",usd(sum("lead_gap_value"))]];
+ el("metrics").innerHTML=stats.map(([name,v])=>"<article>"+name+"<b>"+v+"</b></article>").join("");
+ const body=el("rows");body.replaceChildren();
+ set.sort((a,b)=>b.lead_gap_value-a.lead_gap_value||b.shortfall_value-a.shortfall_value||b.excess_value-a.excess_value);
+ for(const r of set){
+ const tr=body.insertRow();
+ [r.product_name+" · "+r.product_id,r.abc,r.scenario_cover_days.toFixed(1),r.stock_quantity,r.target_units,r.risk,usd(r.excess_value),usd(r.shortfall_value),r.priority19+" / "+r.owner+" · "+r.action].forEach((v,i)=>{const cell=tr.insertCell();cell.textContent=v;if(i===5)cell.className=r.lead_gap_value>0?"red":r.excess_value>0?"green":""})
+ }
+ if(!set.length)body.insertRow().insertCell().textContent="No matching products";
+ body.parentElement.parentElement.scrollTop=0
+}
+el("controls").oninput=render;el("controls").onchange=render;
+el("reset").onclick=()=>{for(const k of Object.keys(filters))el(k).selectedIndex=0;el("search").value="";render()};
+render()
+</script></html>

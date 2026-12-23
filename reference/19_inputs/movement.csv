@@ -1,0 +1,505 @@
+product_id,movement,priority,stock_status,total_recorded_sales,stock_quantity,standard_cost
+1,Outside scope,Data review,Zero cost,0,1085.0,0.0
+2,Outside scope,Data review,Zero cost,0,1109.0,0.0
+3,Outside scope,Data review,Zero cost,0,1352.0,0.0
+4,Outside scope,Data review,Zero cost,0,1322.0,0.0
+316,Outside scope,Data review,Zero cost,0,1361.0,0.0
+317,Outside scope,Data review,Zero cost,0,593.0,0.0
+318,Outside scope,Data review,Zero cost,0,439.0,0.0
+319,Outside scope,Data review,Zero cost,0,797.0,0.0
+320,Outside scope,Data review,Zero cost,0,1136.0,0.0
+321,Outside scope,Data review,Zero cost,0,1750.0,0.0
+322,Outside scope,Data review,Zero cost,0,1684.0,0.0
+323,Outside scope,Data review,Zero cost,0,1684.0,0.0
+324,Outside scope,Data review,Zero cost,0,1629.0,0.0
+325,Outside scope,Data review,Zero cost,0,1750.0,0.0
+326,Outside scope,Data review,Zero cost,0,1684.0,0.0
+327,Outside scope,Data review,Zero cost,0,1364.0,0.0
+328,Outside scope,Data review,Zero cost,0,1629.0,0.0
+329,Outside scope,Data review,Zero cost,0,1601.0,0.0
+330,Outside scope,Data review,Zero cost,0,1571.0,0.0
+331,Outside scope,Data review,Zero cost,0,1405.0,0.0
+332,Outside scope,Data review,Zero cost,0,844.0,0.0
+341,Outside scope,Data review,Zero cost,0,1103.0,0.0
+342,Outside scope,Data review,Zero cost,0,1093.0,0.0
+343,Outside scope,Data review,Zero cost,0,1673.0,0.0
+344,Outside scope,Data review,Zero cost,0,1072.0,0.0
+345,Outside scope,Data review,Zero cost,0,936.0,0.0
+346,Outside scope,Data review,Zero cost,0,1702.0,0.0
+347,Outside scope,Data review,Zero cost,0,896.0,0.0
+348,Outside scope,Data review,Zero cost,0,911.0,0.0
+349,Outside scope,Data review,Zero cost,0,926.0,0.0
+350,Outside scope,Data review,Zero cost,0,1341.0,0.0
+351,Outside scope,Data review,Zero cost,0,605.0,0.0
+352,Outside scope,Data review,Zero cost,0,773.0,0.0
+355,Outside scope,Data review,Zero cost,0,822.0,0.0
+356,Outside scope,Data review,Zero cost,0,780.0,0.0
+357,Outside scope,Data review,Zero cost,0,736.0,0.0
+358,Outside scope,Data review,Zero cost,0,693.0,0.0
+359,Outside scope,Data review,Zero cost,0,1103.0,0.0
+360,Outside scope,Data review,Zero cost,0,1084.0,0.0
+361,Outside scope,Data review,Zero cost,0,1631.0,0.0
+362,Outside scope,Data review,Zero cost,0,1026.0,0.0
+363,Outside scope,Data review,Zero cost,0,1761.0,0.0
+364,Outside scope,Data review,Zero cost,0,1052.0,0.0
+365,Outside scope,Data review,Zero cost,0,1721.0,0.0
+366,Outside scope,Data review,Zero cost,0,1029.0,0.0
+367,Outside scope,Data review,Zero cost,0,1901.0,0.0
+368,Outside scope,Data review,Zero cost,0,1103.0,0.0
+369,Outside scope,Data review,Zero cost,0,1084.0,0.0
+370,Outside scope,Data review,Zero cost,0,883.0,0.0
+371,Outside scope,Data review,Zero cost,0,1781.0,0.0
+372,Outside scope,Data review,Zero cost,0,897.0,0.0
+373,Outside scope,Data review,Zero cost,0,906.0,0.0
+374,Outside scope,Data review,Zero cost,0,916.0,0.0
+375,Outside scope,Data review,Zero cost,0,925.0,0.0
+376,Outside scope,Data review,Zero cost,0,1781.0,0.0
+377,Outside scope,Data review,Zero cost,0,941.0,0.0
+378,Outside scope,Data review,Zero cost,0,926.0,0.0
+379,Outside scope,Data review,Zero cost,0,1911.0,0.0
+380,Outside scope,Data review,Zero cost,0,770.0,0.0
+381,Outside scope,Data review,Zero cost,0,789.0,0.0
+382,Outside scope,Data review,Zero cost,0,808.0,0.0
+383,Outside scope,Data review,Zero cost,0,1901.0,0.0
+384,Outside scope,Data review,Zero cost,0,820.0,0.0
+385,Outside scope,Data review,Zero cost,0,1778.0,0.0
+386,Outside scope,Data review,Zero cost,0,725.0,0.0
+387,Outside scope,Data review,Zero cost,0,1888.0,0.0
+388,Outside scope,Data review,Zero cost,0,798.0,0.0
+389,Outside scope,Data review,Zero cost,0,1808.0,0.0
+390,Outside scope,Data review,Zero cost,0,798.0,0.0
+391,Outside scope,Data review,Zero cost,0,809.0,0.0
+392,Outside scope,Data review,Zero cost,0,818.0,0.0
+393,Outside scope,Data review,Zero cost,0,1880.0,0.0
+394,Outside scope,Data review,Zero cost,0,911.0,0.0
+395,Outside scope,Data review,Zero cost,0,784.0,0.0
+396,Outside scope,Data review,Zero cost,0,1824.0,0.0
+397,Outside scope,Data review,Zero cost,0,1652.0,0.0
+398,Outside scope,Data review,Zero cost,0,1326.0,0.0
+399,Outside scope,Data review,Zero cost,0,1308.0,0.0
+400,Outside scope,Data review,Zero cost,0,790.0,0.0
+401,Outside scope,Data review,Zero cost,0,797.0,0.0
+402,Outside scope,Data review,Zero cost,0,990.0,0.0
+403,Outside scope,Data review,Zero cost,0,981.0,0.0
+404,Outside scope,Data review,Zero cost,0,972.0,0.0
+405,Outside scope,Data review,Zero cost,0,963.0,0.0
+406,Outside scope,Data review,Zero cost,0,952.0,0.0
+407,Outside scope,Data review,Zero cost,0,1672.0,0.0
+408,Outside scope,Data review,Zero cost,0,1057.0,0.0
+409,Outside scope,Data review,Zero cost,0,1046.0,0.0
+410,Outside scope,Data review,Zero cost,0,1037.0,0.0
+411,Outside scope,Data review,Zero cost,0,1614.0,0.0
+412,Outside scope,Data review,Zero cost,0,776.0,0.0
+413,Outside scope,Data review,Zero cost,0,1703.0,0.0
+414,Outside scope,Data review,Zero cost,0,1119.0,0.0
+415,Outside scope,Data review,Zero cost,0,1104.0,0.0
+416,Outside scope,Data review,Zero cost,0,1090.0,0.0
+417,Outside scope,Data review,Zero cost,0,1715.0,0.0
+418,Outside scope,Data review,Zero cost,0,919.0,0.0
+419,Outside scope,Data review,Zero cost,0,914.0,0.0
+420,Outside scope,Data review,Zero cost,0,909.0,0.0
+421,Outside scope,Data review,Zero cost,0,905.0,0.0
+422,Outside scope,Data review,Zero cost,0,1632.0,0.0
+423,Outside scope,Data review,Zero cost,0,1628.0,0.0
+424,Outside scope,Data review,Zero cost,0,1623.0,0.0
+425,Outside scope,Data review,Zero cost,0,1618.0,0.0
+426,Outside scope,Data review,Zero cost,0,1613.0,0.0
+427,Outside scope,Data review,Zero cost,0,1608.0,0.0
+428,Outside scope,Data review,Zero cost,0,1604.0,0.0
+429,Outside scope,Data review,Zero cost,0,1599.0,0.0
+430,Outside scope,Data review,Zero cost,0,1594.0,0.0
+431,Outside scope,Data review,Zero cost,0,1604.0,0.0
+432,Outside scope,Data review,Zero cost,0,1613.0,0.0
+433,Outside scope,Data review,Zero cost,0,1623.0,0.0
+434,Outside scope,Data review,Zero cost,0,1632.0,0.0
+435,Outside scope,Data review,Zero cost,0,1642.0,0.0
+436,Outside scope,Data review,Zero cost,0,1652.0,0.0
+437,Outside scope,Data review,Zero cost,0,1661.0,0.0
+438,Outside scope,Data review,Zero cost,0,1671.0,0.0
+439,Outside scope,Data review,Zero cost,0,1680.0,0.0
+440,Outside scope,Data review,Zero cost,0,1690.0,0.0
+441,Outside scope,Data review,Zero cost,0,1676.0,0.0
+442,Outside scope,Data review,Zero cost,0,1661.0,0.0
+443,Outside scope,Data review,Zero cost,0,1647.0,0.0
+444,Outside scope,Data review,Zero cost,0,1632.0,0.0
+445,Outside scope,Data review,Zero cost,0,1618.0,0.0
+446,Outside scope,Data review,Zero cost,0,1604.0,0.0
+447,Outside scope,Data review,Zero cost,0,1589.0,0.0
+448,Outside scope,Data review,Zero cost,0,1575.0,0.0
+449,Outside scope,Data review,Zero cost,0,1560.0,0.0
+450,Outside scope,Data review,Zero cost,0,1546.0,0.0
+451,Outside scope,Data review,Zero cost,0,1556.0,0.0
+452,Outside scope,Data review,Zero cost,0,1565.0,0.0
+453,Outside scope,Data review,Zero cost,0,1575.0,0.0
+454,Outside scope,Data review,Zero cost,0,1584.0,0.0
+455,Outside scope,Data review,Zero cost,0,1594.0,0.0
+456,Outside scope,Data review,Zero cost,0,1604.0,0.0
+457,Outside scope,Data review,Zero cost,0,1613.0,0.0
+458,Outside scope,Data review,Zero cost,0,1623.0,0.0
+459,Outside scope,Data review,Zero cost,0,1632.0,0.0
+460,Outside scope,Data review,Zero cost,0,1642.0,0.0
+461,Outside scope,Data review,Zero cost,0,1652.0,0.0
+462,Outside scope,Data review,Zero cost,0,701.0,0.0
+463,Outside scope,Data review,Zero cost,0,1685.0,0.0
+464,Outside scope,Data review,Zero cost,0,1690.0,0.0
+465,Outside scope,Data review,Zero cost,0,1695.0,0.0
+466,Outside scope,Data review,Zero cost,0,1700.0,0.0
+467,Outside scope,Data review,Zero cost,0,1704.0,0.0
+468,Outside scope,Data review,Zero cost,0,1709.0,0.0
+469,Outside scope,Data review,Zero cost,0,1714.0,0.0
+470,Outside scope,Data review,Zero cost,0,1719.0,0.0
+471,Outside scope,Data review,Zero cost,0,1724.0,0.0
+472,Outside scope,Data review,Zero cost,0,1728.0,0.0
+473,Outside scope,Data review,Zero cost,0,1733.0,0.0
+474,Outside scope,Data review,Zero cost,0,1738.0,0.0
+475,Outside scope,Data review,Zero cost,0,1743.0,0.0
+476,Outside scope,Data review,Zero cost,0,1083.0,0.0
+477,Outside scope,Data review,Zero cost,0,1079.0,0.0
+478,Outside scope,Data review,Zero cost,0,1687.0,0.0
+479,Outside scope,Data review,Zero cost,0,1029.0,0.0
+480,Outside scope,Data review,Zero cost,0,1661.0,0.0
+481,Outside scope,Data review,Zero cost,0,997.0,0.0
+482,Outside scope,Data review,Zero cost,0,924.0,0.0
+483,Outside scope,Data review,Zero cost,0,1681.0,0.0
+484,Outside scope,Data review,Zero cost,0,997.0,0.0
+485,Outside scope,Data review,Zero cost,0,924.0,0.0
+486,Outside scope,Data review,Zero cost,0,1661.0,0.0
+487,Outside scope,Data review,Zero cost,0,992.0,0.0
+488,Outside scope,Data review,Zero cost,0,935.0,0.0
+489,Outside scope,Data review,Zero cost,0,1837.0,0.0
+490,Outside scope,Data review,Zero cost,0,1780.0,0.0
+491,Outside scope,Data review,Zero cost,0,922.0,0.0
+492,Outside scope,Data review,Zero cost,0,47.0,0.0
+493,Outside scope,Data review,Zero cost,0,93.0,0.0
+494,Outside scope,Data review,Zero cost,0,65.0,0.0
+495,Outside scope,Data review,Zero cost,0,109.0,0.0
+496,Outside scope,Data review,Zero cost,0,99.0,0.0
+497,Outside scope,Data review,Zero cost,0,973.0,0.0
+504,Outside scope,Data review,Zero cost,0,1084.0,0.0
+505,Outside scope,Data review,Zero cost,0,970.0,0.0
+506,Outside scope,Data review,Zero cost,0,827.0,0.0
+507,Outside scope,Data review,Zero cost,0,1215.0,0.0
+508,Outside scope,Data review,Zero cost,0,1231.0,0.0
+509,Outside scope,Data review,Zero cost,0,1247.0,0.0
+510,Outside scope,Data review,Zero cost,0,722.0,0.0
+511,Outside scope,Data review,Zero cost,0,740.0,0.0
+512,Outside scope,Data review,Zero cost,0,615.0,0.0
+513,Outside scope,Data review,Zero cost,0,1364.0,0.0
+514,No history,P2,Valued,0,797.0,98.77
+515,No history,P1,Valued,0,802.0,108.99
+516,No history,P1,Valued,0,807.0,145.87
+517,No history,P2,Valued,0,812.0,98.77
+518,No history,P1,Valued,0,816.0,108.99
+519,No history,P1,Valued,0,821.0,145.87
+520,No history,P1,Valued,0,826.0,98.77
+521,No history,P1,Valued,0,831.0,108.99
+522,No history,P1,Valued,0,836.0,145.87
+523,Outside scope,Data review,Zero cost,0,512.0,0.0
+524,Outside scope,Data review,Zero cost,0,459.0,0.0
+525,Outside scope,Data review,Zero cost,0,1263.0,0.0
+526,Outside scope,Data review,Zero cost,0,1211.0,0.0
+527,Outside scope,Data review,Zero cost,0,1590.0,0.0
+528,Outside scope,Data review,Zero cost,0,1653.0,0.0
+529,Outside scope,Data review,Zero cost,0,796.0,0.0
+530,Outside scope,Data review,Zero cost,0,780.0,0.0
+531,Outside scope,Data review,Zero cost,0,801.0,0.0
+532,Outside scope,Data review,Zero cost,0,1257.0,0.0
+533,Outside scope,Data review,Zero cost,0,831.0,0.0
+534,Outside scope,Data review,Zero cost,0,657.0,0.0
+535,Outside scope,Data review,Zero cost,0,836.0,0.0
+679,Outside scope,Data review,Zero cost,0,421.0,0.0
+680,Outside scope,Data review,Missing record,0,,1059.31
+706,Outside scope,Data review,Missing record,0,,1059.31
+707,Fast,Monitor,Valued,3173,288.0,13.0863
+708,Fast,Monitor,Valued,3237,324.0,13.0863
+709,Non-moving candidate,P3,Valued,0,180.0,3.3963
+710,Non-moving candidate,P3,Valued,0,216.0,3.3963
+711,Fast,Monitor,Valued,3248,216.0,13.0863
+712,Fast,Monitor,Valued,3677,288.0,6.9223
+713,Fast,Monitor,Valued,369,144.0,38.4923
+714,Fast,Monitor,Valued,1288,180.0,38.4923
+715,Fast,Monitor,Valued,2190,216.0,38.4923
+716,Fast,Monitor,Valued,896,252.0,38.4923
+717,Outside scope,Data review,Missing record,85,,868.6342
+718,Outside scope,Data review,Missing record,87,,868.6342
+719,Outside scope,Data review,Missing record,0,,868.6342
+720,Outside scope,Data review,Missing record,0,,868.6342
+721,Outside scope,Data review,Missing record,0,,868.6342
+722,Outside scope,Data review,Missing record,173,,204.6251
+723,Outside scope,Data review,Missing record,0,,204.6251
+724,Outside scope,Data review,Missing record,0,,204.6251
+725,Outside scope,Data review,Missing record,0,,187.1571
+726,Outside scope,Data review,Missing record,2,,187.1571
+727,Outside scope,Data review,Missing record,0,,187.1571
+728,Outside scope,Data review,Missing record,0,,187.1571
+729,Outside scope,Data review,Missing record,0,,187.1571
+730,Outside scope,Data review,Missing record,1,,187.1571
+731,Outside scope,Data review,Missing record,0,,352.1394
+732,Outside scope,Data review,Missing record,0,,352.1394
+733,Outside scope,Data review,Missing record,0,,352.1394
+734,Outside scope,Data review,Missing record,0,,352.1394
+735,Outside scope,Data review,Missing record,0,,352.1394
+736,Outside scope,Data review,Missing record,19,,204.6251
+737,Outside scope,Data review,Missing record,0,,204.6251
+738,Outside scope,Data review,Missing record,327,,204.6251
+739,Outside scope,Data review,Missing record,51,,747.2002
+740,Outside scope,Data review,Missing record,0,,706.811
+741,Outside scope,Data review,Missing record,0,,706.811
+742,Outside scope,Data review,Missing record,186,,747.2002
+743,Outside scope,Data review,Missing record,333,,739.041
+744,Outside scope,Data review,Missing record,0,,699.0928
+745,Outside scope,Data review,Missing record,0,,699.0928
+746,Outside scope,Data review,Missing record,0,,739.041
+747,Slow,P2,Valued,191,834.0,739.041
+748,Slow,P2,Valued,335,738.0,747.2002
+749,Non-moving candidate,P1,Valued,0,133.0,2171.2942
+750,Non-moving candidate,P1,Valued,0,223.0,2171.2942
+751,Non-moving candidate,P1,Valued,0,140.0,2171.2942
+752,Non-moving candidate,P1,Valued,0,128.0,2171.2942
+753,Non-moving candidate,P1,Valued,0,163.0,2171.2942
+754,Non-moving candidate,P1,Valued,0,148.0,884.7083
+755,Non-moving candidate,P1,Valued,0,137.0,884.7083
+756,Non-moving candidate,P1,Valued,0,129.0,884.7083
+757,Non-moving candidate,P1,Valued,0,134.0,884.7083
+758,Non-moving candidate,P1,Valued,0,165.0,884.7083
+759,Very slow,P2,Valued,0,163.0,486.7066
+760,Slow,P2,Valued,8,185.0,486.7066
+761,Slow,P3,Valued,5,148.0,486.7066
+762,Slow,P3,Valued,8,137.0,486.7066
+763,Slow,P2,Valued,2,223.0,486.7066
+764,Very slow,P2,Valued,0,140.0,486.7066
+765,Slow,P3,Valued,4,134.0,486.7066
+766,Very slow,P2,Valued,0,165.0,486.7066
+767,Very slow,P1,Valued,0,188.0,486.7066
+768,Very slow,P2,Valued,0,148.0,486.7066
+769,Very slow,P3,Valued,1,133.0,486.7066
+770,Slow,P2,Valued,4,227.0,486.7066
+771,Non-moving candidate,P1,Valued,0,149.0,1912.1544
+772,Non-moving candidate,P1,Valued,0,153.0,1912.1544
+773,Non-moving candidate,P1,Valued,0,158.0,1912.1544
+774,Non-moving candidate,P1,Valued,0,164.0,1912.1544
+775,Non-moving candidate,P1,Valued,0,155.0,1898.0944
+776,Non-moving candidate,P1,Valued,0,194.0,1898.0944
+777,Non-moving candidate,P1,Valued,0,149.0,1898.0944
+778,Non-moving candidate,P1,Valued,0,153.0,1898.0944
+779,Fast,Monitor,Valued,980,137.0,1265.6195
+780,Fast,Monitor,Valued,870,223.0,1265.6195
+781,Fast,Monitor,Valued,867,140.0,1265.6195
+782,Fast,Monitor,Valued,1212,188.0,1251.9813
+783,Fast,Monitor,Valued,1083,148.0,1251.9813
+784,Fast,Monitor,Valued,890,137.0,1251.9813
+785,Non-moving candidate,P1,Valued,0,137.0,598.4354
+786,Non-moving candidate,P1,Valued,0,223.0,598.4354
+787,Non-moving candidate,P1,Valued,0,140.0,598.4354
+788,Non-moving candidate,P2,Valued,0,128.0,598.4354
+789,Very slow,P1,Valued,0,163.0,1518.7864
+790,Very slow,P2,Valued,3,185.0,1518.7864
+791,Very slow,P1,Valued,0,148.0,1518.7864
+792,Fast,Monitor,Valued,330,227.0,1554.9479
+793,Fast,Monitor,Valued,539,134.0,1554.9479
+794,Fast,Monitor,Valued,511,165.0,1554.9479
+795,Fast,Monitor,Valued,404,188.0,1554.9479
+796,Fast,Monitor,Valued,329,148.0,1554.9479
+797,Fast,Monitor,Valued,674,148.0,713.0798
+798,Fast,Monitor,Valued,572,133.0,713.0798
+799,Fast,Monitor,Valued,515,227.0,713.0798
+800,Fast,Monitor,Valued,412,129.0,713.0798
+801,Fast,Monitor,Valued,701,134.0,713.0798
+802,Non-moving candidate,P2,Valued,0,863.0,65.8097
+803,No history,P2,Valued,0,882.0,77.9176
+804,Non-moving candidate,P1,Valued,0,901.0,101.8936
+805,Non-moving candidate,P3,Valued,0,761.0,15.1848
+806,Non-moving candidate,P3,Valued,0,772.0,45.4168
+807,Non-moving candidate,P3,Valued,0,782.0,55.3801
+808,Slow,P3,Valued,251,859.0,19.7758
+809,Slow,P3,Valued,432,850.0,27.4925
+810,Slow,P3,Valued,124,840.0,53.3999
+811,Very slow,P3,Valued,0,831.0,19.7758
+812,No history,P3,Valued,0,822.0,27.4925
+813,Slow,P3,Valued,164,811.0,53.3999
+814,Non-moving candidate,P1,Valued,0,767.0,185.8193
+815,Non-moving candidate,P3,Valued,0,722.0,26.9708
+816,Non-moving candidate,P2,Valued,0,818.0,92.8071
+817,Non-moving candidate,P1,Valued,0,831.0,133.2955
+818,No history,P3,Valued,0,888.0,37.9909
+819,Very slow,P1,Valued,0,793.0,110.2829
+820,Non-moving candidate,P1,Valued,0,678.0,146.5466
+821,No history,P2,Valued,0,736.0,96.7964
+822,Slow,P2,Valued,256,796.0,360.9428
+823,Non-moving candidate,P3,Valued,0,681.0,38.9588
+824,Very slow,P1,Valued,0,812.0,104.7951
+825,Non-moving candidate,P1,Valued,0,783.0,145.2835
+826,Very slow,P3,Valued,1,799.0,49.9789
+827,Non-moving candidate,P1,Valued,0,837.0,122.2709
+828,Very slow,P1,Valued,0,716.0,158.5346
+829,No history,P2,Valued,0,741.0,108.7844
+830,Outside scope,Data review,Missing record,0,,185.8193
+831,Outside scope,Data review,Missing record,0,,185.8193
+832,Outside scope,Data review,Missing record,0,,185.8193
+833,Outside scope,Data review,Missing record,8,,360.9428
+834,Outside scope,Data review,Missing record,0,,360.9428
+835,Outside scope,Data review,Missing record,362,,360.9428
+836,Outside scope,Data review,Missing record,252,,360.9428
+837,Outside scope,Data review,Missing record,0,,868.6342
+838,Outside scope,Data review,Missing record,89,,868.6342
+839,Outside scope,Data review,Missing record,0,,868.6342
+840,Outside scope,Data review,Missing record,0,,868.6342
+841,Non-moving candidate,P3,Valued,0,288.0,24.7459
+842,No history,P3,Valued,0,72.0,51.5625
+843,Very slow,P3,Valued,1,252.0,10.3125
+844,Non-moving candidate,P3,Valued,0,288.0,8.2459
+845,No history,P3,Valued,0,324.0,10.3084
+846,No history,P3,Valued,0,144.0,5.7709
+847,No history,P3,Valued,0,180.0,14.4334
+848,No history,P3,Valued,0,216.0,18.5584
+849,Very slow,P3,Valued,0,108.0,24.7459
+850,Non-moving candidate,P3,Valued,0,144.0,24.7459
+851,No history,P3,Valued,0,180.0,24.7459
+852,Slow,P3,Valued,6,324.0,30.9334
+853,Outside scope,Data review,Zero stock,0,0.0,30.9334
+854,Slow,P3,Valued,5,36.0,30.9334
+855,Slow,P3,Valued,2,72.0,37.1209
+856,Slow,P3,Valued,6,108.0,37.1209
+857,Non-moving candidate,P3,Valued,0,144.0,37.1209
+858,Fast,Monitor,Valued,1103,324.0,9.1593
+859,Outside scope,Data review,Zero stock,1591,0.0,9.1593
+860,Fast,Monitor,Valued,709,36.0,9.1593
+861,Slow,P3,Valued,5,72.0,15.6709
+862,Slow,P3,Valued,5,108.0,15.6709
+863,Slow,P3,Valued,13,144.0,15.6709
+864,Fast,Monitor,Valued,2927,180.0,23.749
+865,Fast,Monitor,Valued,1462,216.0,23.749
+866,Slow,P3,Valued,175,252.0,23.749
+867,Fast,Monitor,Valued,2293,216.0,26.1763
+868,Fast,Monitor,Valued,833,252.0,26.1763
+869,Fast,Monitor,Valued,2254,288.0,26.1763
+870,Fast,Monitor,Valued,5355,252.0,1.8663
+871,Fast,Monitor,Valued,1751,288.0,3.7363
+872,Fast,Monitor,Valued,1519,324.0,3.3623
+873,Fast,Monitor,Valued,3110,180.0,0.8565
+874,Fast,Monitor,Valued,1075,252.0,3.3623
+875,Fast,Monitor,Valued,1714,288.0,3.3623
+876,Outside scope,Data review,Zero stock,2131,0.0,44.88
+877,Fast,Monitor,Valued,2347,36.0,2.9733
+878,Fast,Monitor,Valued,1813,108.0,8.2205
+879,Fast,Monitor,Valued,213,144.0,59.466
+880,Fast,Monitor,Valued,1911,108.0,20.5663
+881,Fast,Monitor,Valued,1279,324.0,41.5723
+882,Outside scope,Data review,Zero stock,342,0.0,41.5723
+883,Fast,Monitor,Valued,1953,36.0,41.5723
+884,Fast,Monitor,Valued,2627,72.0,41.5723
+885,Outside scope,Data review,Missing record,240,,601.7437
+886,Outside scope,Data review,Missing record,205,,199.8519
+887,Outside scope,Data review,Missing record,39,,601.7437
+888,Outside scope,Data review,Missing record,35,,601.7437
+889,Outside scope,Data review,Missing record,337,,601.7437
+890,Outside scope,Data review,Missing record,66,,601.7437
+891,Outside scope,Data review,Missing record,74,,601.7437
+892,Outside scope,Data review,Missing record,337,,601.7437
+893,Outside scope,Data review,Missing record,226,,601.7437
+894,Slow,P3,Valued,227,847.0,53.9282
+895,Outside scope,Data review,Missing record,173,,199.8519
+896,Outside scope,Data review,Missing record,136,,199.8519
+897,Outside scope,Data review,Missing record,0,,199.8519
+898,Outside scope,Data review,Missing record,0,,199.8519
+899,Outside scope,Data review,Missing record,153,,199.8519
+900,Outside scope,Data review,Missing record,147,,199.8519
+901,Outside scope,Data review,Missing record,0,,199.8519
+902,Outside scope,Data review,Missing record,0,,199.8519
+903,Outside scope,Data review,Missing record,0,,199.8519
+904,Outside scope,Data review,Missing record,573,,199.3757
+905,Outside scope,Data review,Missing record,403,,199.3757
+906,Outside scope,Data review,Missing record,62,,199.3757
+907,Slow,P3,Valued,121,723.0,47.286
+908,Slow,P3,Valued,212,809.0,12.0413
+909,Slow,P3,Valued,326,422.0,17.3782
+910,Moderate,Monitor,Valued,323,355.0,23.3722
+911,Very slow,P3,Valued,0,906.0,12.0413
+912,No history,P3,Valued,0,901.0,17.3782
+913,Slow,P3,Valued,18,467.0,23.3722
+914,Very slow,P3,Valued,0,801.0,12.0413
+915,Slow,P3,Valued,36,402.0,17.3782
+916,Slow,P3,Valued,261,989.0,23.3722
+917,Outside scope,Data review,Missing record,404,,144.5938
+918,Outside scope,Data review,Missing record,236,,144.5938
+919,Outside scope,Data review,Missing record,0,,144.5938
+920,Outside scope,Data review,Missing record,253,,144.5938
+921,Fast,Monitor,Valued,2627,529.0,1.8663
+922,Fast,Monitor,Valued,1993,505.0,1.4923
+923,Fast,Monitor,Valued,1289,502.0,1.8663
+924,Outside scope,Data review,Missing record,251,,136.785
+925,Outside scope,Data review,Missing record,403,,136.785
+926,Outside scope,Data review,Missing record,251,,136.785
+927,Outside scope,Data review,Missing record,0,,136.785
+928,Fast,Monitor,Valued,722,609.0,9.3463
+929,Fast,Monitor,Valued,989,669.0,11.2163
+930,Fast,Monitor,Valued,1200,499.0,13.09
+931,Fast,Monitor,Valued,887,488.0,8.0373
+932,Fast,Monitor,Valued,804,574.0,9.3463
+933,Fast,Monitor,Valued,695,527.0,12.1924
+934,Fast,Monitor,Valued,805,482.0,10.8423
+935,Slow,P3,Valued,258,512.0,17.9776
+936,Slow,P3,Valued,211,507.0,27.568
+937,Moderate,Monitor,Valued,515,503.0,35.9596
+938,Moderate,Monitor,Valued,571,498.0,17.9776
+939,Moderate,Monitor,Valued,435,494.0,27.568
+940,Slow,P3,Valued,450,906.0,35.9596
+941,Slow,P3,Valued,47,885.0,35.9596
+942,Very slow,P1,Valued,0,826.0,199.3757
+943,Very slow,P1,Valued,0,719.0,136.785
+944,Slow,P2,Valued,270,682.0,144.5938
+945,Slow,P3,Valued,517,853.0,40.6216
+946,Very slow,P3,Valued,0,802.0,20.464
+947,Slow,P3,Valued,116,792.0,40.6571
+948,Slow,P3,Valued,496,767.0,47.286
+949,Slow,P3,Valued,299,885.0,77.9176
+950,Very slow,P1,Valued,0,905.0,113.8816
+951,Slow,P2,Valued,380,923.0,179.8156
+952,Slow,P3,Valued,487,589.0,8.9866
+953,Fast,Monitor,Valued,591,165.0,755.1508
+954,Fast,Monitor,Valued,747,148.0,1481.9379
+955,Fast,Monitor,Valued,500,137.0,1481.9379
+956,Fast,Monitor,Valued,313,75.0,1481.9379
+957,Fast,Monitor,Valued,807,151.0,1481.9379
+958,Fast,Monitor,Valued,482,163.0,461.4448
+959,Fast,Monitor,Valued,349,204.0,461.4448
+960,Fast,Monitor,Valued,224,159.0,461.4448
+961,Fast,Monitor,Valued,613,168.0,461.4448
+962,Fast,Monitor,Valued,489,174.0,461.4448
+963,Fast,Monitor,Valued,331,162.0,461.4448
+964,Fast,Monitor,Valued,202,197.0,461.4448
+965,Fast,Monitor,Valued,602,163.0,461.4448
+966,Fast,Monitor,Valued,750,185.0,1481.9379
+967,Fast,Monitor,Valued,499,148.0,1481.9379
+968,Fast,Monitor,Valued,305,133.0,1481.9379
+969,Fast,Monitor,Valued,815,129.0,1481.9379
+970,Fast,Monitor,Valued,389,133.0,755.1508
+971,Fast,Monitor,Valued,256,227.0,755.1508
+972,Fast,Monitor,Valued,723,129.0,755.1508
+973,Fast,Monitor,Valued,1097,185.0,1082.51
+974,Fast,Monitor,Valued,725,148.0,1082.51
+975,Fast,Monitor,Valued,424,133.0,1082.51
+976,Fast,Monitor,Valued,1198,227.0,1082.51
+977,Fast,Monitor,Valued,686,153.0,343.6496
+978,Fast,Monitor,Valued,209,163.0,461.4448
+979,Fast,Monitor,Valued,596,164.0,461.4448
+980,Fast,Monitor,Valued,338,150.0,419.7784
+981,Fast,Monitor,Valued,454,153.0,419.7784
+982,Fast,Monitor,Valued,312,154.0,419.7784
+983,Fast,Monitor,Valued,321,164.0,419.7784
+984,Fast,Monitor,Valued,298,154.0,308.2179
+985,Fast,Monitor,Valued,326,164.0,308.2179
+986,Fast,Monitor,Valued,258,153.0,308.2179
+987,Fast,Monitor,Valued,325,155.0,308.2179
+988,Fast,Monitor,Valued,364,194.0,308.2179
+989,Fast,Monitor,Valued,218,150.0,294.5797
+990,Fast,Monitor,Valued,261,153.0,294.5797
+991,Fast,Monitor,Valued,225,154.0,294.5797
+992,Fast,Monitor,Valued,320,164.0,294.5797
+993,Fast,Monitor,Valued,212,153.0,294.5797
+994,Slow,P3,Valued,251,814.0,23.9716
+995,No history,P3,Valued,0,816.0,44.9506
+996,Slow,P3,Valued,360,970.0,53.9416
+997,Fast,Monitor,Valued,547,153.0,343.6496
+998,Fast,Monitor,Valued,1170,155.0,343.6496
+999,Fast,Monitor,Valued,1019,194.0,343.6496

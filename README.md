@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Stage_18_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_19_Completed-25665B)
 
-[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -33,6 +33,8 @@ Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) an
 [Stage 17](#inventory-turnover-and-inventory-efficiency-stage-17) examines how product selection changes the sales-to-stock ratio. **81 products without recorded sales hold $8.88M (44.20%) of stock value.** Excluding them raises the ratio from 1.88× to 3.36× with no change in recorded sales. In the separate 42-product replenishment model, 30-day lots turn fastest while EOQ has the lowest annual ordering and holding cost.
 
 [Stage 18](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) combines those 81 products with 45 that still sell slowly relative to their stock. **126 products worth \$12.13M** enter the [review queue](reports/tables/18_review_priorities.csv). Of these, 117 appear under all seven sets of screening rules. The proposed first review covers 43 high-value products without recent sales.
+
+[Stage 19](#excess-inventory-and-stockout-risk-analysis-stage-19) tests whether stock can cover demand until replenishment. Six products fall short in every scenario. At the other end, 42 products stay above target in all seven cases. These groups give procurement and production planners separate starting points for review.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -126,6 +128,9 @@ One of the most important findings is that joining order lines directly to both 
 | Which products account for most of that value? | The first **49 products** account for **80.07%** of the reviewed balance. | [Pareto ranking](reports/tables/18_inventory_pareto.csv) |
 | Where should the first review start? | **43 class A products** without recent sales, split between sales operations and production planning. | [Priority list](reports/tables/18_review_priorities.csv) · [Offline dashboard](reports/18_inventory_review.html) |
 | Which products remain on the list across scenarios? | **117 products worth \$11.43M** appear in all seven scenarios. | [Sensitivity by product](reports/tables/18_sensitivity_products.csv) |
+| Which products could run out before replenishment? | **Six** have less than 14 days of cover. Three have zero recorded units. | [Stockout screen](reports/tables/19_stockout_risk.csv) |
+| How much stock differs from the baseline target? | **70 products** are \$2.74M above target and **31** are \$300,578 below. One matches its target. | [Baseline targets](reports/tables/19_target_inventory.csv) |
+| How does a one-week supply delay affect availability? | At unchanged demand, the lead-time risk count rises from **6 to 13**. | [Scenario results](reports/tables/19_scenario_summary.csv) |
 
 ### Database coverage and initial checks
 
@@ -1984,6 +1989,119 @@ The [operational queue](reports/tables/18_review_priorities.csv) gives precedenc
 
 **Limits and validation.** The stock snapshot cannot be reliably aligned with the sales cutoff. Sales recency measures elapsed time since a recorded sale, and the physical age of stock remains unknown. The \$12.13M is the balance to investigate. Estimating excess quantities, write-offs or recoverable cash would require verified usage, lifecycle and inventory records. All 53 reference checks passed, including sales reconciliation, ABC totals, queue membership and the Pareto threshold.
 
+### Excess inventory and stockout risk analysis (stage 19)
+
+**Protect availability first.** Six products cannot cover the assumed 14-day wait at the recorded sales rate. Meanwhile, bikes account for 97.5% of the value above target. Reducing orders across the board would expose the items with the least cover to further risk.
+
+[Analysis notes](reports/notes/19_inventory_risk.md) · [Review queue](reports/tables/19_inventory_actions.csv) · [Offline dashboard](reports/19_inventory_risk_dashboard.html) · [Run guide in Persian](19_run_FA.md)
+
+#### Which products enter the model?
+
+Of 504 products, 102 meet the selection criteria. They have a recorded balance, positive standard cost, eligibility for external sales and sales on at least 30 days across at least six months from August 2013 through May 2014. The model retains three zero balances alongside 99 positive balances. It covers 42 purchased products and 60 manufactured bikes.
+
+The screen excludes 72 missing balances, 200 zero-cost products, 71 components or potential internal-use items, 43 remaining products without recent sales and 16 with sparse histories, in that order. Only one of the 126 stage 18 review candidates qualifies here. Stage 18 values whole balances with movement concerns. Stage 19 values only deviations from targets. Adding those amounts would mix measures and risk double counting.
+
+#### Baseline inventory risk matrix
+
+The baseline assumes 14 days to replenish and seven days between reviews. Median cover is **82.8 days**. Six products have less than 14 days of cover, while 16 have at least 180 days. A single median conceals both extremes.
+
+| Stock value class | Lead-time risk | Buffer risk | Other below target | At target | Above target | Total |
+|:--|--:|--:|--:|--:|--:|--:|
+| A | 0 | 0 | 8 | 1 | 25 | 34 |
+| B | 0 | 0 | 1 | 0 | 25 | 26 |
+| C | 3 | 12 | 4 | 0 | 20 | 39 |
+| Zero stock | 3 | 0 | 0 | 0 | 0 | 3 |
+| **Total** | **6** | **12** | **13** | **1** | **70** | **102** |
+
+The six immediate cases have less stock than expected sales during the wait. Twelve more can cover that demand but fall below the reorder threshold. Another 13 reach the threshold but fall short of the weekly review target. All 18 products in the first two groups fall outside classes A and B. Prioritizing by stock value alone would miss every one of them.
+
+![Baseline risk by ABC class and zero balance](assets/figures/19_inventory_matrix.png)
+
+<details>
+<summary>Inspect the distribution, days of cover and product targets</summary>
+
+![Products by risk group](assets/figures/19_inventory_distribution.png)
+
+![Calendar days of cover](assets/figures/19_inventory_coverage.png)
+
+![Recorded units versus modeled target units](assets/figures/19_inventory_target.png)
+
+</details>
+
+#### Which gaps need action?
+
+Recorded inventory totals \$7.92M against a modeled target of \$5.48M. Summing the gaps separately by product gives **\$2,737,163 above target** and **\$300,578 below** at standard cost. Different sizes and models cannot automatically substitute for one another.
+
+| Category | Products | Above target | Below target | Lead-time risks |
+|:--|--:|--:|--:|--:|
+| Bikes | 60 | \$2,669,368 | \$198,062 | 0 |
+| Clothing | 20 | \$22,443 | \$70,744 | 4 |
+| Accessories | 22 | \$45,353 | \$31,772 | 2 |
+
+Category amounts are rounded independently. Fifty bikes exceed target, nine fall short and one matches it. **Road-250 Red, 58** has the largest baseline excess at \$259,676. Even its smallest modeled excess is \$181,929. Check size-specific orders and production commitments before postponing a build.
+
+The **\$10,223 lead-time gap** is part of the \$300,578 target shortfall. Hitch Rack - 4-Bike accounts for \$4,404. Three sizes of Short-Sleeve Classic Jersey, Half-Finger Gloves M and Bike Wash - Dissolver make up the rest. Verify physical quantities, reservations and confirmed receipts for these six first.
+
+<details>
+<summary>Compare values by category and inspect individual products</summary>
+
+![Gross gaps at standard cost](assets/figures/19_inventory_valuation.png)
+
+![Gaps within each category](assets/figures/19_inventory_categories.png)
+
+![Six lead-time gaps](assets/figures/19_inventory_stockout.png)
+
+![Eight largest excess balances](assets/figures/19_inventory_excess.png)
+
+</details>
+
+#### Demand and replenishment scenarios
+
+All seven cases hold recorded stock and the 102 products fixed. Each row describes a separate assumption. Lead risks are included in the below-target count. Products exactly at target appear in neither directional count.
+
+| Scenario | Demand | Lead days | Above target | Below target | Lead risks | Above value | Below value |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Baseline | 100% | 14 | 70 | 31 | 6 | \$2,737,163 | \$300,578 |
+| Low demand | 80% | 14 | 80 | 22 | 6 | \$3,593,038 | \$73,192 |
+| High demand | 120% | 14 | 65 | 37 | 8 | \$2,152,453 | \$800,350 |
+| Supply delay | 100% | 21 | 64 | 38 | 13 | \$2,091,487 | \$874,760 |
+| Severe supply delay | 100% | 28 | 53 | 48 | 15 | \$1,619,465 | \$1,555,810 |
+| Combined stress | 120% | 28 | 49 | 53 | 18 | \$1,174,475 | \$2,672,717 |
+| Demand shock | 150% | 21 | 42 | 58 | 18 | \$1,050,418 | \$3,154,124 |
+
+At baseline demand, adding seven days to supply time raises lead risks from six to 13. A 20% demand rise alone adds two. Combined stress and demand shock both flag 18 products. Combined stress has the larger lead gap (\$44,361 versus \$39,105), while demand shock has the larger full target gap. Timing matters for the immediate check. The longer protection period also includes the weekly review and safety buffer.
+
+With a 28-day wait and unchanged demand, the two sides differ by just \$63,655. That small net difference hides **\$3.18M in gross product-level gaps**. Check availability by product even when the portfolio appears balanced.
+
+![Above-target and below-target values across seven scenarios](assets/figures/19_inventory_scenarios.png)
+
+<details>
+<summary>Isolate demand and lead-time effects</summary>
+
+![Demand changes at a fixed 14-day wait](assets/figures/19_inventory_demand.png)
+
+![Lead-time changes at historical demand](assets/figures/19_inventory_lead_time.png)
+
+</details>
+
+#### Review sequence and stage 20 inputs
+
+| Priority | Products | Planner action |
+|:--|--:|:--|
+| P1 | 6 | Check available units and delivery dates immediately. All six face lead-time risk in every case. |
+| P2 | 14 | Review baseline buffer risks and additional products exposed under stress. Check alternative supply dates. |
+| P3 | 53 | Review remaining baseline shortfalls and persistent excess against open orders and production plans. |
+| Monitor | 29 | Reassess after updated demand or receipt information. |
+
+<details>
+<summary>View the proposed review sequence</summary>
+
+![One priority per product across scenarios](assets/figures/19_inventory_actions.png)
+
+</details>
+
+For stage 20, filter the review queue to `above_cases = 7`. These **42 products** have \$1.86M above target at baseline. Summing their individual minimum excess values across the seven cases gives **\$1,050,418**. Use this group to investigate deferrable purchases and production. Confirm commitments, minimum lots and the timing of cash payments before estimating working capital release. The scenario results alone establish neither recoverable cash nor realized savings.
+
 ## Business questions
 
 | Area | Question |
@@ -2005,6 +2123,7 @@ The [operational queue](reports/tables/18_review_priorities.csv) gives precedenc
 | Replenishment trade-offs | Which lot rule minimizes average stock and which minimizes annual ordering and holding cost? |
 | Inventory movement | Which products still warrant review after a recent sale, and how does the choice of thresholds affect the list? |
 | Review priorities | How does a ranking by stock value differ from prioritizing class A products without recent sales? |
+| Excess and stockout risk | Which products may run out before replenishment, and which remain above target when demand or lead time changes? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -2069,6 +2188,7 @@ The [operational queue](reports/tables/18_review_priorities.csv) gives precedenc
 | The 30-day sales lot turns fastest but costs $6,822.54 more per year than EOQ in the model. | Evaluate average inventory, ordering costs and service requirements together. |
 | 28 products worth \$2.33M sold within 30 days but had annualized sales below recorded stock. | Combine recency with stock coverage and check internal use before changing order sizes. |
 | Thirteen bike variants worth \$4.14M share a last sale month of May 2012. | Check model transitions and sales coverage across the two product families together. |
+| Three immediate risks have zero stock and three are in class C. | Check coverage independently of the ABC ranking. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -2106,6 +2226,8 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **Turnover and inventory days.** The policy model uses average cycle stock plus a safety buffer. Accounting turnover requires period COGS and comparable opening and closing values. Period inventory days equal the period length divided by positive period turnover. A two-point average can be sensitive to seasonal balances.
 - **Sales recency and movement.** The stage 18 reference run uses the shortest possible gap when only a sale month is known. No history means no positive sale observed from May 2011 through May 2014. Missing sale dates remain blank. The movement classes are review rules and do not measure physical inventory age.
 - **Value under review.** Each flagged product contributes its snapshot quantity times standard cost once. Pareto shares use flagged stock as the denominator. Category review rates use all valued stock in each category. The same products recur in different breakdowns and scenarios.
+- **Stage 19 assumptions.** Daily demand `d` is recorded sales divided by 304 calendar days times scenario factor `m`. Cover is recorded stock divided by daily demand. For horizon `h`, the buffer is `ceil(B × m × sqrt(h / 14))`, using the stage 16 rounded 14-day safety stock `B`. This assumes independent daily variation and a fixed lead time per case.
+- **Planning thresholds.** For lead time `L`, the reorder threshold is `ceil(d × L + buffer(L))`. The target is `ceil(d × (L + 7) + buffer(L + 7))`. Multiply each positive unit gap by product standard cost. The immediate gap uses unrounded lead-time demand. The model uses recorded stock as a proxy for inventory position. Snapshot timing, allocations, outstanding orders and actual receipts remain unverified. Flags do not establish historical stockouts or their probabilities.
 - **Coverage and quality:** 81 initial checks include uniqueness, selected relationships and reconciliation on the full source tables. Later stage-specific controls and supplementary report-level checks are documented with their outputs. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
@@ -2200,6 +2322,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [18_export_product_context.py](scripts/18_export_product_context.py) | Optionally retrieve selling dates and last positive sale dates | [Read-only SQL](sql/18_product_context.sql) and AdventureWorks2022 | Local product context CSV |
 | [18_analyze_inventory_movement.py](scripts/18_analyze_inventory_movement.py) | Classify movement, rank review candidates and compare seven scenarios | Stage 14, 16 and 17 reports or reference inputs | 13 CSV reports including validation |
 | [18_plot_inventory_movement.py](scripts/18_plot_inventory_movement.py) | Render movement, value and priority comparisons | Validated stage 18 reports and [HTML template](scripts/18_review_template.html) | Ten PNG figures and an [offline dashboard](reports/18_inventory_review.html) |
+| [19_analyze_inventory_risk.py](scripts/19_analyze_inventory_risk.py) | Calculate product targets, value gaps and assign review priorities | Stage 16 and 18 reports or reference inputs | 12 CSV reports including validation |
+| [19_plot_inventory_risk.py](scripts/19_plot_inventory_risk.py) | Compare inventory risks and scenarios | Stage 19 reports and [HTML template](scripts/19_dashboard.html) | 12 PNG figures and an [offline dashboard](reports/19_inventory_risk_dashboard.html) |
 
 ### Stage 01 — Data understanding output files
 
@@ -2490,6 +2614,23 @@ The [analysis section](#inventory-turnover-and-inventory-efficiency-stage-17) in
 
 The [stage 18 analysis](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) includes all ten figures. Download the [interactive review queue](reports/18_inventory_review.html) and open it locally in a browser. Filter by priority, ABC class, owner or movement, then select a product for the evidence behind its rank. The Pareto cutoff always refers to the full queue.
 
+### Stage 19 — Excess inventory and stockout risk output files
+
+| Reference report | Rows | Contents |
+|:--|--:|:--|
+| [19_inventory_coverage.csv](reports/tables/19_inventory_coverage.csv) | 504 | Stock and sales coverage |
+| [19_inventory_risk.csv](reports/tables/19_inventory_risk.csv) | 504 | Catalog eligibility and baseline status |
+| [19_target_inventory.csv](reports/tables/19_target_inventory.csv) | 102 | Baseline targets and buffers |
+| [19_abc_risk_matrix.csv](reports/tables/19_abc_risk_matrix.csv) | 20 | ABC class by risk group |
+| [19_category_risk.csv](reports/tables/19_category_risk.csv) | 3 | Gross gaps by category |
+| [19_excess_inventory.csv](reports/tables/19_excess_inventory.csv) | 70 | Above-target products |
+| [19_inventory_shortfall.csv](reports/tables/19_inventory_shortfall.csv) | 31 | All below-target products |
+| [19_stockout_risk.csv](reports/tables/19_stockout_risk.csv) | 18 | Lead-time risk in at least one case |
+| [19_scenario_analysis.csv](reports/tables/19_scenario_analysis.csv) | 714 | Product and scenario combinations |
+| [19_scenario_summary.csv](reports/tables/19_scenario_summary.csv) | 7 | One row per scenario |
+| [19_inventory_actions.csv](reports/tables/19_inventory_actions.csv) | 102 | One ranked action per product |
+| [19_inventory_validation.csv](reports/tables/19_inventory_validation.csv) | 63 | Reference checks |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -2610,6 +2751,12 @@ In PyCharm, run [18_analyze_inventory_movement.py](scripts/18_analyze_inventory_
 - **Project run.** The default `"auto"` mode uses `14_monthly_product_activity.csv`, `16_eoq_product_review.csv`, `17_turnover_products.csv` and `17_turnover_validation.csv` in `reports/tables/`. With all four files present it runs 54 checks. With none it uses the reference inputs. A partial set stops the run.
 - **Optional date enrichment.** For a project run, configure the local connection in [18_export_product_context.py](scripts/18_export_product_context.py) and run it first. The analysis reads `dataset/processed/18_product_context.csv` and performs three additional checks. Exact dates may change the classification of borderline products. Keep the extract local. Review the embedded product data in the dashboard before publishing a new run.
 
+### 20. Compare inventory targets and stockout risks (stage 19)
+
+Run [19_analyze_inventory_risk.py](scripts/19_analyze_inventory_risk.py) with pandas and NumPy. Check that every [validation row](reports/tables/19_inventory_validation.csv) passes. Then run [19_plot_inventory_risk.py](scripts/19_plot_inventory_risk.py) with Matplotlib and open the downloaded dashboard locally.
+
+Set `MODE` to `reference` for the bundled inputs. The default `auto` mode uses `16_eoq_product_review.csv`, `16_eoq_validation.csv`, `18_inventory_movement.csv` and `18_movement_validation.csv` from `reports/tables/` when all four exist. A partial set stops the run. With none present the script uses the reference inputs. Rerunning replaces stage 19 outputs.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -2620,9 +2767,10 @@ In PyCharm, run [18_analyze_inventory_movement.py](scripts/18_analyze_inventory_
 | `scripts/` | Python scripts for database access, report exports and further analysis |
 | `reports/tables/` | Numbered CSV reports |
 | `reports/notes/` | Analysis notes and metric definitions |
-| `reports/` | Offline HTML inventory review queue |
+| `reports/` | Offline HTML inventory review and risk dashboards |
 | `reference/18_inputs/` | Stage 18 sample inputs for reproducible offline analysis |
-| `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts and ten inventory movement charts from stages 16–18 |
+| `reference/19_inputs/` | Stage 19 product and movement inputs for offline analysis |
+| `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts, ten inventory movement charts and twelve risk charts from stages 16–19 |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
