@@ -1,0 +1,70 @@
+﻿check,status,source
+Upstream checks,PASS,project
+Seven unique cases,PASS,project
+Complete product grid,PASS,project
+Fixed costs and balances,PASS,project
+Positive cost,PASS,project
+Whole nonnegative units,PASS,project
+Threshold order,PASS,project
+Stock valuation,PASS,project
+Excess valuation,PASS,project
+Gap valuation,PASS,project
+Reconcile stock_value,PASS,project
+Reconcile excess_value,PASS,project
+Reconcile shortfall_value,PASS,project
+Reconcile target_value,PASS,project
+Per-product minimum,PASS,project
+No overlap,PASS,project
+Owners assigned,PASS,project
+Baseline targets 0,PASS,project
+Value bridge 0,PASS,project
+No new shortfall 0 Baseline,PASS,project
+No new shortfall 0 Low demand,PASS,project
+No new shortfall 0 High demand,PASS,project
+No new shortfall 0 Supply delay,PASS,project
+No new shortfall 0 Severe supply delay,PASS,project
+No new shortfall 0 Combined stress,PASS,project
+No new shortfall 0 Demand shock,PASS,project
+Baseline targets 25,PASS,project
+Value bridge 25,PASS,project
+No new shortfall 25 Baseline,PASS,project
+No new shortfall 25 Low demand,PASS,project
+No new shortfall 25 High demand,PASS,project
+No new shortfall 25 Supply delay,PASS,project
+No new shortfall 25 Severe supply delay,PASS,project
+No new shortfall 25 Combined stress,PASS,project
+No new shortfall 25 Demand shock,PASS,project
+Baseline targets 50,PASS,project
+Value bridge 50,PASS,project
+No new shortfall 50 Baseline,PASS,project
+No new shortfall 50 Low demand,PASS,project
+No new shortfall 50 High demand,PASS,project
+No new shortfall 50 Supply delay,PASS,project
+No new shortfall 50 Severe supply delay,PASS,project
+No new shortfall 50 Combined stress,PASS,project
+No new shortfall 50 Demand shock,PASS,project
+Baseline targets 75,PASS,project
+Value bridge 75,PASS,project
+No new shortfall 75 Baseline,PASS,project
+No new shortfall 75 Low demand,PASS,project
+No new shortfall 75 High demand,PASS,project
+No new shortfall 75 Supply delay,PASS,project
+No new shortfall 75 Severe supply delay,PASS,project
+No new shortfall 75 Combined stress,PASS,project
+No new shortfall 75 Demand shock,PASS,project
+Baseline targets 100,PASS,project
+Value bridge 100,PASS,project
+No new shortfall 100 Baseline,PASS,project
+No new shortfall 100 Low demand,PASS,project
+No new shortfall 100 High demand,PASS,project
+No new shortfall 100 Supply delay,PASS,project
+No new shortfall 100 Severe supply delay,PASS,project
+No new shortfall 100 Combined stress,PASS,project
+No new shortfall 100 Demand shock,PASS,project
+Monotone reductions,PASS,project
+Residual gaps independent of cuts,PASS,project
+Annual cost bridge,PASS,project
+Category reconciliation,PASS,project
+Pilot reaches feasible amount,PASS,project
+Minimum product count,PASS,project
+Pilot respects limits,PASS,project

@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Stage_19_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_20_Completed-25665B)
 
-[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -35,6 +35,8 @@ Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) an
 [Stage 18](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) combines those 81 products with 45 that still sell slowly relative to their stock. **126 products worth \$12.13M** enter the [review queue](reports/tables/18_review_priorities.csv). Of these, 117 appear under all seven sets of screening rules. The proposed first review covers 43 high-value products without recent sales.
 
 [Stage 19](#excess-inventory-and-stockout-risk-analysis-stage-19) tests whether stock can cover demand until replenishment. Six products fall short in every scenario. At the other end, 42 products stay above target in all seven cases. These groups give procurement and production planners separate starting points for review.
+
+[Stage 20](#working-capital-and-inventory-optimization-analysis-stage-20) compares five inventory reduction plans. Bringing 31 products up to target while cutting only stock above all seven targets could reduce modeled inventory by **9.47%**. The result reverses under a 28-day supply delay.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -131,6 +133,9 @@ One of the most important findings is that joining order lines directly to both 
 | Which products could run out before replenishment? | **Six** have less than 14 days of cover. Three have zero recorded units. | [Stockout screen](reports/tables/19_stockout_risk.csv) |
 | How much stock differs from the baseline target? | **70 products** are \$2.74M above target and **31** are \$300,578 below. One matches its target. | [Baseline targets](reports/tables/19_target_inventory.csv) |
 | How does a one-week supply delay affect availability? | At unchanged demand, the lead-time risk count rises from **6 to 13**. | [Scenario results](reports/tables/19_scenario_summary.csv) |
+| What can planners reduce after filling baseline gaps? | Across 102 products, the full plan lowers inventory value by **\$749,839 (9.47%)**. | [Five policies](reports/tables/20_policies.csv) |
+| How sensitive is the result to supply delays? | At historical demand, a 28-day wait requires **\$505,393 more** than the recorded balance. | [Stress tests](reports/tables/20_stress.csv) |
+| Where should production planning start? | Seven bike variants account for **58.2%** of the eligible reduction. | [Product ranking](reports/tables/20_pilot.csv) |
 
 ### Database coverage and initial checks
 
@@ -2102,6 +2107,101 @@ With a 28-day wait and unchanged demand, the two sides differ by just \$63,655. 
 
 For stage 20, filter the review queue to `above_cases = 7`. These **42 products** have \$1.86M above target at baseline. Summing their individual minimum excess values across the seven cases gives **\$1,050,418**. Use this group to investigate deferrable purchases and production. Confirm commitments, minimum lots and the timing of cash payments before estimating working capital release. The scenario results alone establish neither recoverable cash nor realized savings.
 
+### Working capital and inventory optimization analysis (stage 20)
+
+**The full plan lowers inventory value from \$7.92M to \$7.17M after replenishing 31 products.** The opportunity is concentrated in bikes, while clothing needs more investment. Start by checking the next production runs for three bike variants and confirming inbound deliveries for the six products at immediate risk.
+
+[Product balances](reports/tables/20_products.csv) · [Replenishment needs](reports/tables/20_funding.csv) · [Validation checks](reports/tables/20_validation.csv)
+
+#### How much of the balance can planners review?
+
+The comparison covers 102 products worth \$7,916,513. It carries forward the August 2013 to May 2014 sales rates, a weekly review and seven stage 19 scenarios. For each product, the reduction limit is the positive difference between recorded units and the highest target across the seven cases. This leaves 42 products with \$1,050,418 eligible for review, about 38.4% of the \$2,737,163 baseline excess. The other \$1.69M protects against higher targets in at least one case.
+
+For a fixed stock snapshot, taking every eligible unit maximizes the reduction subject to keeping each affected product at or above all seven targets. The calculation ignores minimum lots, substitution, transition time and contractual restrictions. Products already below a scenario target receive no cuts.
+
+#### How much funding does each plan require?
+
+Covering expected lead-time demand on six products requires \$10,285 after rounding units up per product. Stage 19 valued fractional gaps at \$10,223. Reaching reorder thresholds costs \$63,581 across 18 products. Restoring all 31 baseline targets requires \$300,578. Each estimate starts from the original stock. Only the last enters the plans below.
+
+| Share of eligible units | Gross reduction | Net reduction after funding | Ending inventory | Annual cost reduction at 20% |
+|---|---:|---:|---:|---:|
+| 0% | \$0 | −\$300,578 | \$8,217,092 | −\$60,116 |
+| 25% | \$256,967 | −\$43,611 | \$7,960,124 | −\$8,722 |
+| 50% | \$520,818 | \$220,239 | \$7,696,274 | \$44,048 |
+| 75% | \$781,422 | \$480,843 | \$7,435,670 | \$96,169 |
+| 100% | \$1,050,418 | \$749,839 | \$7,166,674 | \$149,968 |
+
+The percentages apply only to units above each product’s highest target. All five plans restore baseline shortages, so even the 0% plan changes inventory. At 25%, the reductions leave \$43,611 to fund. At 50%, the first positive option in the chart, they exceed the funding requirement by \$220,239. The full plan lowers inventory value by 9.47%. Totals use unrounded standard costs.
+
+**Where does the result turn positive?** A separate calculation using [product balances](reports/tables/20_products.csv) tests every whole percentage from 0 to 100. At 29%, the plan still requires \$5,785. At **30%**, it reduces net inventory value by \$7,737. The threshold reflects whole units and this specific product mix.
+
+For each percentage, multiply each product’s eligible units by the proposed share, round down to whole units and multiply by its standard cost. Sum these values and subtract the baseline funding requirement once.
+
+![Net inventory reduction by policy](assets/figures/20_policies.png)
+
+#### Which categories need additional stock?
+
+| Category | Products eligible for cuts | Gross reduction | Baseline funding | Net reduction |
+|---|---:|---:|---:|---:|
+| Bikes | 27 | \$1,005,121 | \$198,062 | \$807,059 |
+| Accessories | 13 | \$37,241 | \$31,772 | \$5,469 |
+| Clothing | 2 | \$8,055 | \$70,744 | −\$62,689 |
+
+Bikes account for 95.7% of the gross reduction, yet nine bike variants still need replenishment. Accessories show a small net change because reductions on 13 products largely offset funding needs on nine others. For clothing, review receipts and allocations first. Cutting every category by the same percentage would overlook these differences. Values round independently.
+
+<details>
+<summary>Funding thresholds and category effects</summary>
+
+![Whole-unit replenishment costs](assets/figures/20_funding.png)
+
+![Category impact](assets/figures/20_categories.png)
+
+</details>
+
+#### What is the smallest pilot by product count?
+
+The seven products in the chart are all bikes and account for **58.2%** of the eligible reduction. The two largest together reach \$290,671, short of the \$300,578 funding benchmark. Adding seven units of Road-250 Black, 52 closes the difference. Its chart label of \$85,522 covers all 55 eligible units. The [pilot](reports/tables/20_pilot.csv) uses only seven of them.
+
+| Product | Units to review | Value |
+|---|---:|---:|
+| Road-250 Red, 58 | 117 | \$181,929 |
+| Touring-2000 Blue, 50 | 144 | \$108,742 |
+| Road-250 Black, 52 | 7 | \$10,885 |
+
+The three lines total \$301,555 before individual display rounding. This minimizes the number of products touched for the benchmark. Other combinations may have lower execution costs. Check reserved quantities and build schedules before acting. A deferred build may avoid only part of its standard cost.
+
+![Largest eligible balances](assets/figures/20_products.png)
+
+#### What changes if supply slows or demand rises?
+
+Apply the same full plan to each scenario. For each product, calculate the remaining positive difference between the scenario target and planned units. Value that gap at standard cost and subtract it from the baseline net reduction. The last column assumes those extra units can be supplied. The risk count is measured before this extra replenishment.
+
+| Scenario | Remaining target gap | Lead-time risks | Net reduction after extra funding |
+|---|---:|---:|---:|
+| Baseline | \$0 | 0 | \$749,839 |
+| Low demand | \$0 | 0 | \$749,839 |
+| High demand | \$499,771 | 0 | \$250,068 |
+| Supply delay | \$574,181 | 0 | \$175,658 |
+| Severe supply delay | \$1,255,232 | 2 | −\$505,393 |
+| Combined stress | \$2,372,139 | 3 | −\$1,622,300 |
+| Demand shock | \$2,853,546 | 3 | −\$2,103,707 |
+
+At historical demand, extending lead time from 14 to 21 days leaves \$175,658 of the modeled reduction. At 28 days, the plan requires \$505,393 above the original inventory balance. The shortfalls occur on products that already lack enough stock for the stress cases. Across all five policies, changing the cut percentage leaves each scenario’s remaining gap unchanged.
+
+The baseline and low-demand results coincide because both retain the same baseline replenishment and neither requires further purchases or production. The model makes no second round of cuts when demand falls. Treat the seven cases as alternatives. Their probabilities are unknown.
+
+![Investment under stress](assets/figures/20_stress.png)
+
+#### How should finance interpret the result?
+
+At an illustrative 20% annual rate, carrying cost falls from \$1,583,303 to \$1,433,335 if both balances represent year-round averages. Each five-point increase in the rate adds about \$37,492 to the full plan’s estimated annual benefit. The 25% plan increases carrying cost at every positive rate because replenishment exceeds the reduction. Changing the rate changes the magnitude of the result while preserving the ranking of the five policies.
+
+The [cost table](reports/tables/20_holding_cost.csv) estimates annual reductions of \$74,984 to \$224,952 for the full plan. Keep these annual estimates separate from the one-time inventory change. Fixed storage costs may remain unchanged.
+
+![Annual carrying cost sensitivity](assets/figures/20_holding.png)
+
+With all other working capital accounts fixed, the full plan reduces the inventory component of operating working capital by \$749,839. The data cannot establish the change in total net working capital or cash flow. A cash purchase, supplier credit and a sale on account affect different balance sheet accounts. Verify actual purchasing and production costs, payment dates, receivables and payables before forecasting liquidity. The model assumes replenishment is available when needed and does not measure realized service levels.
+
 ## Business questions
 
 | Area | Question |
@@ -2124,6 +2224,7 @@ For stage 20, filter the review queue to `above_cases = 7`. These **42 products*
 | Inventory movement | Which products still warrant review after a recent sale, and how does the choice of thresholds affect the list? |
 | Review priorities | How does a ranking by stock value differ from prioritizing class A products without recent sales? |
 | Excess and stockout risk | Which products may run out before replenishment, and which remain above target when demand or lead time changes? |
+| Working capital | Which reductions preserve all tested targets, and when would the portfolio need extra funding? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -2189,6 +2290,7 @@ For stage 20, filter the review queue to `above_cases = 7`. These **42 products*
 | 28 products worth \$2.33M sold within 30 days but had annualized sales below recorded stock. | Combine recency with stock coverage and check internal use before changing order sizes. |
 | Thirteen bike variants worth \$4.14M share a last sale month of May 2012. | Check model transitions and sales coverage across the two product families together. |
 | Three immediate risks have zero stock and three are in class C. | Check coverage independently of the ABC ranking. |
+| The full plan reduces bike inventory by \$807,059 while clothing needs \$62,689 more. | Review production lots and clothing receipts separately. Confirm timing and avoidable costs before forecasting cash flow. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -2324,6 +2426,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [18_plot_inventory_movement.py](scripts/18_plot_inventory_movement.py) | Render movement, value and priority comparisons | Validated stage 18 reports and [HTML template](scripts/18_review_template.html) | Ten PNG figures and an [offline dashboard](reports/18_inventory_review.html) |
 | [19_analyze_inventory_risk.py](scripts/19_analyze_inventory_risk.py) | Calculate product targets, value gaps and assign review priorities | Stage 16 and 18 reports or reference inputs | 12 CSV reports including validation |
 | [19_plot_inventory_risk.py](scripts/19_plot_inventory_risk.py) | Compare inventory risks and scenarios | Stage 19 reports and [HTML template](scripts/19_dashboard.html) | 12 PNG figures and an [offline dashboard](reports/19_inventory_risk_dashboard.html) |
+| [20_working_capital.py](scripts/20_working_capital.py) | Model inventory investment and reductions | Stage 19 or reference data | Eight CSV reports |
+| [20_plot_capital.py](scripts/20_plot_capital.py) | Compare policies and stress cases | Stage 20 reports | Six PNG figures |
 
 ### Stage 01 — Data understanding output files
 
@@ -2631,6 +2735,21 @@ The [stage 18 analysis](#slow-moving-and-non-moving-inventory-risk-analysis-stag
 | [19_inventory_actions.csv](reports/tables/19_inventory_actions.csv) | 102 | One ranked action per product |
 | [19_inventory_validation.csv](reports/tables/19_inventory_validation.csv) | 63 | Reference checks |
 
+### Stage 20 — Working capital output files
+
+[Analysis](reports/notes/20_capital.md) · [Persian run guide](20_run_FA.md)
+
+| Report | Reference rows | Use |
+|---|---:|---|
+| [20_products.csv](reports/tables/20_products.csv) | 102 | Product limits and owners |
+| [20_categories.csv](reports/tables/20_categories.csv) | 3 | Financial impact by category |
+| [20_funding.csv](reports/tables/20_funding.csv) | 31 | Baseline replenishment needs |
+| [20_policies.csv](reports/tables/20_policies.csv) | 5 | Five reduction policies |
+| [20_holding_cost.csv](reports/tables/20_holding_cost.csv) | 25 | Annual rate sensitivity |
+| [20_stress.csv](reports/tables/20_stress.csv) | 35 | Fixed plans under seven scenarios |
+| [20_pilot.csv](reports/tables/20_pilot.csv) | 42 | Ranked reduction candidates |
+| [20_validation.csv](reports/tables/20_validation.csv) | 69 | Input and model checks |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -2757,6 +2876,10 @@ Run [19_analyze_inventory_risk.py](scripts/19_analyze_inventory_risk.py) with pa
 
 Set `MODE` to `reference` for the bundled inputs. The default `auto` mode uses `16_eoq_product_review.csv`, `16_eoq_validation.csv`, `18_inventory_movement.csv` and `18_movement_validation.csv` from `reports/tables/` when all four exist. A partial set stops the run. With none present the script uses the reference inputs. Rerunning replaces stage 19 outputs.
 
+### 21. Assess working capital (stage 20)
+
+Run [20_working_capital.py](scripts/20_working_capital.py) in PyCharm with pandas and NumPy, verify the validation report and run [20_plot_capital.py](scripts/20_plot_capital.py) with Matplotlib. The default `auto` mode uses `19_scenario_analysis.csv`, `19_scenario_summary.csv` and `19_inventory_validation.csv` in `reports/tables/`. A partial set stops the run. With none present the script uses the bundled inputs. Set `MODE` to `reference` to reproduce the figures independently.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -2769,8 +2892,9 @@ Set `MODE` to `reference` for the bundled inputs. The default `auto` mode uses `
 | `reports/notes/` | Analysis notes and metric definitions |
 | `reports/` | Offline HTML inventory review and risk dashboards |
 | `reference/18_inputs/` | Stage 18 sample inputs for reproducible offline analysis |
+| `reference/20_inputs/` | Stage 19 inputs for offline working capital analysis |
 | `reference/19_inputs/` | Stage 19 product and movement inputs for offline analysis |
-| `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts, ten inventory movement charts and twelve risk charts from stages 16–19 |
+| `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts, ten inventory movement charts, twelve risk charts and six working capital charts from stages 16–20 |
 | `powerbi/` | Power BI report files, reserved for the reporting stage |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.

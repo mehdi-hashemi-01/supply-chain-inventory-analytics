@@ -1,0 +1,64 @@
+check,status
+Input mode and review horizon,PASS
+Catalog and matching IDs,PASS
+Window,PASS
+Consistent total_recorded_sales,PASS
+Consistent stock_quantity,PASS
+Consistent standard_cost,PASS
+Valid values,PASS
+"Separate missing, zero and unvalued",PASS
+Sales frequency,PASS
+Modeled inputs complete,PASS
+ABC and zero stock,PASS
+No zero demand assigned coverage,PASS
+Baseline target exceeds or equals reorder,PASS
+Baseline unit balance,PASS
+Baseline dollar balance,PASS
+Baseline mutually exclusive,PASS
+Baseline coverage flag,PASS
+Baseline nested gaps,PASS
+Low demand target exceeds or equals reorder,PASS
+Low demand unit balance,PASS
+Low demand dollar balance,PASS
+Low demand mutually exclusive,PASS
+Low demand coverage flag,PASS
+Low demand nested gaps,PASS
+High demand target exceeds or equals reorder,PASS
+High demand unit balance,PASS
+High demand dollar balance,PASS
+High demand mutually exclusive,PASS
+High demand coverage flag,PASS
+High demand nested gaps,PASS
+Supply delay target exceeds or equals reorder,PASS
+Supply delay unit balance,PASS
+Supply delay dollar balance,PASS
+Supply delay mutually exclusive,PASS
+Supply delay coverage flag,PASS
+Supply delay nested gaps,PASS
+Severe supply delay target exceeds or equals reorder,PASS
+Severe supply delay unit balance,PASS
+Severe supply delay dollar balance,PASS
+Severe supply delay mutually exclusive,PASS
+Severe supply delay coverage flag,PASS
+Severe supply delay nested gaps,PASS
+Combined stress target exceeds or equals reorder,PASS
+Combined stress unit balance,PASS
+Combined stress dollar balance,PASS
+Combined stress mutually exclusive,PASS
+Combined stress coverage flag,PASS
+Combined stress nested gaps,PASS
+Demand shock target exceeds or equals reorder,PASS
+Demand shock unit balance,PASS
+Demand shock dollar balance,PASS
+Demand shock mutually exclusive,PASS
+Demand shock coverage flag,PASS
+Demand shock nested gaps,PASS
+Unique product and scenario,PASS
+Monotone targets Low demand,PASS
+Monotone targets Baseline,PASS
+All products have a route,PASS
+No targets on exclusions,PASS
+ABC totals,PASS
+Category totals,PASS
+Same stock in every scenario,PASS
+Stable excess bounded by baseline,PASS
