@@ -1,0 +1,217 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000008",
+  "position": {
+    "x": 20,
+    "y": 535,
+    "width": 1320,
+    "height": 225,
+    "z": 8000,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "category_name"
+                }
+              },
+              "queryRef": "Planning.category_name",
+              "displayName": "Category name"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "Modeled items"
+                }
+              },
+              "queryRef": "Planning.Modeled items",
+              "displayName": "Modeled items"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "Modeled stock"
+                }
+              },
+              "queryRef": "Planning.Modeled stock",
+              "displayName": "Modeled stock"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "Eligible reduction"
+                }
+              },
+              "queryRef": "Planning.Eligible reduction",
+              "displayName": "Eligible reduction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "Funding required"
+                }
+              },
+              "queryRef": "Planning.Funding required",
+              "displayName": "Funding required"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "Net reduction"
+                }
+              },
+              "queryRef": "Planning.Net reduction",
+              "displayName": "Net reduction"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Planning"
+                    }
+                  },
+                  "Property": "Urgent cases"
+                }
+              },
+              "queryRef": "Planning.Urgent cases",
+              "displayName": "Urgent cases"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Planning"
+                  }
+                },
+                "Property": "Net reduction"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Full reduction plan by category  \u00b7  positive values indicate lower inventory'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#143448'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

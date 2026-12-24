@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Stage_20_Completed-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_21_Desktop_Verification_Pending-25665B)
 
-[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Power BI](#supply-chain-executive-dashboard-stage-21) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -2202,6 +2202,16 @@ The [cost table](reports/tables/20_holding_cost.csv) estimates annual reductions
 
 With all other working capital accounts fixed, the full plan reduces the inventory component of operating working capital by \$749,839. The data cannot establish the change in total net working capital or cash flow. A cash purchase, supplier credit and a sale on account affect different balance sheet accounts. Verify actual purchasing and production costs, payment dates, receivables and payables before forecasting liquidity. The model assumes replenishment is available when needed and does not measure realized service levels.
 
+### Supply chain executive dashboard (stage 21)
+
+[Power BI project](powerbi/SupplyChain.pbip) · [Report guide](powerbi/README.md) · [DAX](powerbi/Measures.dax) · [Reference preview](Preview.html) · [Setup in Persian](START_FA.md)
+
+Download the project folders together and refresh in Desktop. The six pages cover executive results, procurement, supplier performance, inventory movement, replenishment risk and working capital. The independent HTML summary opens locally. Structural checks passed. Desktop rendering remains unverified.
+
+Across 3,689 completed orders, 38 of the 51 suppliers meeting the volume thresholds warrant review. Check the six immediate availability risks separately. Under baseline assumptions the full plan reduces modeled stock value by 9.47%. With a 28-day wait at historical demand, the portfolio instead requires an additional USD 505,393.
+
+The [model builder](scripts/21_dashboard.py) embeds eight CSV inputs into seven reporting tables. Monthly purchases and supplier totals cover the same orders. Adding them would double count purchasing. The 228 valued products and 102 planning items also overlap. Keep their results separate.
+
 ## Business questions
 
 | Area | Question |
@@ -2895,7 +2905,7 @@ Run [20_working_capital.py](scripts/20_working_capital.py) in PyCharm with panda
 | `reference/20_inputs/` | Stage 19 inputs for offline working capital analysis |
 | `reference/19_inputs/` | Stage 19 product and movement inputs for offline analysis |
 | `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts, ten inventory movement charts, twelve risk charts and six working capital charts from stages 16–20 |
-| `powerbi/` | Power BI report files, reserved for the reporting stage |
+| `powerbi/` | Stage 21 report, semantic model and DAX reference |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
 
