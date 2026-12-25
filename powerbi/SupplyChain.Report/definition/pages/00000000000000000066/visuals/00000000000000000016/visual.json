@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.Fulfillment",
-              "displayName": "Fulfillment"
+              "displayName": "Fulfillment",
+              "nativeQueryRef": "Fulfillment",
+              "active": true
             }
           ]
         }

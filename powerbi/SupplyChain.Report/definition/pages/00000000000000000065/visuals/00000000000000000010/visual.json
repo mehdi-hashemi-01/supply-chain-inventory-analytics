@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.month",
-              "displayName": "Month"
+              "displayName": "Month",
+              "nativeQueryRef": "month",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Buying.Orders",
-              "displayName": "Orders"
+              "displayName": "Orders",
+              "nativeQueryRef": "Orders"
             }
           ]
         }

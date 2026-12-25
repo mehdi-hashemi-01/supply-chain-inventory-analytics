@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Base excess",
-              "displayName": "Base excess"
+              "displayName": "Base excess",
+              "nativeQueryRef": "Base excess",
+              "active": true
             }
           ]
         }

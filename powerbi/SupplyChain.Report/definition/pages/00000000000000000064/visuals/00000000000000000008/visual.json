@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.category_name",
-              "displayName": "Category name"
+              "displayName": "Category name",
+              "nativeQueryRef": "category_name",
+              "active": true
             },
             {
               "field": {
@@ -42,7 +44,9 @@
                 }
               },
               "queryRef": "Planning.Modeled items",
-              "displayName": "Modeled items"
+              "displayName": "Modeled items",
+              "nativeQueryRef": "Modeled items",
+              "active": true
             },
             {
               "field": {
@@ -56,7 +60,9 @@
                 }
               },
               "queryRef": "Planning.Modeled stock",
-              "displayName": "Modeled stock"
+              "displayName": "Modeled stock",
+              "nativeQueryRef": "Modeled stock",
+              "active": true
             },
             {
               "field": {
@@ -70,7 +76,9 @@
                 }
               },
               "queryRef": "Planning.Eligible reduction",
-              "displayName": "Eligible reduction"
+              "displayName": "Eligible reduction",
+              "nativeQueryRef": "Eligible reduction",
+              "active": true
             },
             {
               "field": {
@@ -84,7 +92,9 @@
                 }
               },
               "queryRef": "Planning.Funding required",
-              "displayName": "Funding required"
+              "displayName": "Funding required",
+              "nativeQueryRef": "Funding required",
+              "active": true
             },
             {
               "field": {
@@ -98,7 +108,9 @@
                 }
               },
               "queryRef": "Planning.Net reduction",
-              "displayName": "Net reduction"
+              "displayName": "Net reduction",
+              "nativeQueryRef": "Net reduction",
+              "active": true
             },
             {
               "field": {
@@ -112,7 +124,9 @@
                 }
               },
               "queryRef": "Planning.Urgent cases",
-              "displayName": "Urgent cases"
+              "displayName": "Urgent cases",
+              "nativeQueryRef": "Urgent cases",
+              "active": true
             }
           ]
         }
@@ -149,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Full reduction plan by category  \u00b7  positive values indicate lower inventory'"
+                  "Value": "'Full reduction plan by category  ·  positive values indicate lower inventory'"
                 }
               }
             },

@@ -1,0 +1,103 @@
+product_id,product_name,category_name,supply_type,priority19,risk,owner,action,stock_value,potential,funding,net,urgent,candidate,lead_gap_value,cover_days,excess_value
+707,"Sport-100 Helmet, Red",Accessories,Purchased,P2,Buffer risk,Procurement,Check inbound supply,3768.8544,0.0,1583.4423,-1583.4423,0,0,0.0,27.59281437,0.0
+708,"Sport-100 Helmet, Black",Accessories,Purchased,P2,Below target,Procurement,Check inbound supply,4239.9612,0.0,1491.8382,-1491.8382,0,0,0.0,30.42817424,0.0
+711,"Sport-100 Helmet, Blue",Accessories,Purchased,P2,Buffer risk,Procurement,Check inbound supply,2826.6408,0.0,2918.2449,-2918.2449,0,0,0.0,20.21674877,0.0
+712,AWC Logo Cap,Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,1993.6224,0.0,1619.8182,-1619.8182,0,0,0.0,23.81071526,0.0
+713,"Long-Sleeve Logo Jersey, S",Clothing,Purchased,P3,Above target,Procurement,Review future lots,5542.8912,2925.4148,0.0,2925.4148,0,1,0.0,118.63414634,4157.1684
+714,"Long-Sleeve Logo Jersey, M",Clothing,Purchased,P3,Below target,Procurement,Check inbound supply,6928.614,0.0,1732.1535,-1732.1535,0,0,0.0,42.48447205,0.0
+715,"Long-Sleeve Logo Jersey, L",Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,8314.3368,0.0,7736.9523,-7736.9523,0,0,0.0,29.98356164,0.0
+716,"Long-Sleeve Logo Jersey, XL",Clothing,Purchased,Monitor,Above target,Procurement,Hold,9700.0596,0.0,0.0,0.0,0,0,0.0,85.5,4234.153
+779,"Mountain-200 Silver, 38",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,173389.8715,0.0,26578.0095,-26578.0095,0,0,0.0,42.49795918,0.0
+780,"Mountain-200 Silver, 42",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,282233.1485,0.0,0.0,0.0,0,0,0.0,77.92183908,106312.038
+781,"Mountain-200 Silver, 46",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,177186.73,0.0,0.0,0.0,0,0,0.0,49.088812,6328.0975
+782,"Mountain-200 Black, 38",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,235372.4844,0.0,26291.6073,-26291.6073,0,0,0.0,47.15511551,0.0
+783,"Mountain-200 Black, 42",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,185293.2324,0.0,40063.4016,-40063.4016,0,0,0.0,41.54385965,0.0
+784,"Mountain-200 Black, 46",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,171521.4381,0.0,3755.9439,-3755.9439,0,0,0.0,46.79550562,0.0
+792,"Road-250 Red, 58",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,352973.1733,181928.9043,0.0,181928.9043,0,1,0.0,209.11515152,259676.2993
+793,"Road-250 Black, 44",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,208363.0186,0.0,0.0,0.0,0,0,0.0,75.57699443,49758.3328
+794,"Road-250 Black, 48",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,256566.4035,0.0,0.0,0.0,0,0,0.0,98.16046967,110401.3009
+795,"Road-250 Black, 52",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,292330.2052,85522.1345,0.0,85522.1345,0,1,0.0,141.46534653,178819.0085
+796,"Road-250 Black, 58",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,230132.2892,65307.8118,0.0,65307.8118,0,1,0.0,136.75379939,139945.311
+797,"Road-550-W Yellow, 38",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,105535.8104,0.0,0.0,0.0,0,0,0.0,66.7537092,18540.0748
+798,"Road-550-W Yellow, 40",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,94839.6134,0.0,0.0,0.0,0,0,0.0,70.68531469,24957.793
+799,"Road-550-W Yellow, 42",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,161869.1146,54194.0648,0.0,54194.0648,0,1,0.0,133.9961165,103396.571
+800,"Road-550-W Yellow, 44",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,91987.2942,5704.6384,0.0,5704.6384,0,1,0.0,95.18446602,44924.0274
+801,"Road-550-W Yellow, 48",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,95552.6932,0.0,0.0,0.0,0,0,0.0,58.11126961,4991.5586
+858,"Half-Finger Gloves, S",Clothing,Purchased,Monitor,Above target,Procurement,Hold,2967.6132,0.0,0.0,0.0,0,0,0.0,89.29827743,1337.2578
+859,"Half-Finger Gloves, M",Clothing,Purchased,P1,Lead-time risk,Procurement,Check inbound supply,0.0,0.0,2619.5598,-2619.5598,1,0,671.09950066,0.0,0.0
+860,"Half-Finger Gloves, L",Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,329.7348,0.0,659.4696,-659.4696,0,0,0.0,15.43582511,0.0
+864,"Classic Vest, S",Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,4274.82,0.0,10283.317,-10283.317,0,0,0.0,18.69490946,0.0
+865,"Classic Vest, M",Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,5129.784,0.0,1876.171,-1876.171,0,0,0.0,44.91381669,0.0
+866,"Classic Vest, L",Clothing,Purchased,P3,Above target,Procurement,Review future lots,5984.748,5129.784,0.0,5129.784,0,1,0.0,437.76,5509.768
+867,"Women's Mountain Shorts, S",Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,5654.0808,0.0,6256.1357,-6256.1357,0,0,0.0,28.63672045,0.0
+868,"Women's Mountain Shorts, M",Clothing,Purchased,Monitor,Above target,Procurement,Hold,6596.4276,0.0,0.0,0.0,0,0,0.0,91.96638655,3010.2745
+869,"Women's Mountain Shorts, L",Clothing,Purchased,P2,Buffer risk,Procurement,Check inbound supply,7538.7744,0.0,3952.6213,-3952.6213,0,0,0.0,38.84294587,0.0
+870,Water Bottle - 30 oz.,Accessories,Purchased,P2,Buffer risk,Procurement,Check inbound supply,470.3076,0.0,696.1299,-696.1299,0,0,0.0,14.30588235,0.0
+871,Mountain Bottle Cage,Accessories,Purchased,P3,Above target,Procurement,Review future lots,1076.0544,44.8356,0.0,44.8356,0,1,0.0,50.0011422,549.2361
+872,Road Bottle Cage,Accessories,Purchased,P3,Above target,Procurement,Review future lots,1089.3852,268.984,0.0,268.984,0,1,0.0,64.84265964,669.0977
+873,Patch Kit/8 Patches,Accessories,Purchased,P2,Buffer risk,Procurement,Check inbound supply,154.17,0.0,89.9325,-89.9325,0,0,0.0,17.59485531,0.0
+874,"Racing Socks, M",Clothing,Purchased,Monitor,Above target,Procurement,Hold,847.2996,0.0,0.0,0.0,0,0,0.0,71.26325581,161.3904
+875,"Racing Socks, L",Clothing,Purchased,P3,Below target,Procurement,Check inbound supply,968.3424,0.0,168.115,-168.115,0,0,0.0,51.08051342,0.0
+876,Hitch Rack - 4-Bike,Accessories,Purchased,P1,Lead-time risk,Procurement,Check inbound supply,0.0,0.0,19074.0,-19074.0,1,0,4404.44052632,0.0,0.0
+877,Bike Wash - Dissolver,Accessories,Purchased,P1,Lead-time risk,Procurement,Check inbound supply,107.0388,0.0,1073.3613,-1073.3613,1,0,214.33189539,4.66297401,0.0
+878,Fender Set - Mountain,Accessories,Purchased,P2,Below target,Procurement,Check inbound supply,887.814,0.0,320.5995,-320.5995,0,0,0.0,18.10921125,0.0
+879,All-Purpose Bike Stand,Accessories,Purchased,P3,Above target,Procurement,Review future lots,8563.104,6124.998,0.0,6124.998,0,1,0.0,205.52112676,7254.852
+880,Hydration Pack - 70 oz.,Accessories,Purchased,P2,Buffer risk,Procurement,Check inbound supply,2221.1604,0.0,4524.586,-4524.586,0,0,0.0,17.18053375,0.0
+881,"Short-Sleeve Classic Jersey, S",Clothing,Purchased,Monitor,Above target,Procurement,Hold,13469.4252,0.0,0.0,0.0,0,0,0.0,77.01016419,4032.5131
+882,"Short-Sleeve Classic Jersey, M",Clothing,Purchased,P1,Lead-time risk,Procurement,Check inbound supply,0.0,0.0,1371.8859,-1371.8859,1,0,654.763725,0.0,0.0
+883,"Short-Sleeve Classic Jersey, L",Clothing,Purchased,P1,Lead-time risk,Procurement,Check inbound supply,1496.6028,0.0,14134.582,-14134.582,1,0,2242.44268224,5.60368664,0.0
+884,"Short-Sleeve Classic Jersey, XL",Clothing,Purchased,P1,Lead-time risk,Procurement,Check inbound supply,2993.2056,0.0,18333.3843,-18333.3843,1,0,2036.22219408,8.33193757,0.0
+921,Mountain Tire Tube,Accessories,Purchased,P3,Above target,Procurement,Review future lots,987.2727,229.5549,0.0,229.5549,0,1,0.0,61.21659688,600.9486
+922,Road Tire Tube,Accessories,Purchased,P3,Above target,Procurement,Review future lots,753.6115,290.9985,0.0,290.9985,0,1,0.0,77.02960361,517.8281
+923,Touring Tire Tube,Accessories,Purchased,P3,Above target,Procurement,Review future lots,936.8826,550.5585,0.0,550.5585,0,1,0.0,118.39255237,739.0548
+928,LL Mountain Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,5691.8967,4551.6481,0.0,4551.6481,0,1,0.0,256.42105263,5103.0798
+929,ML Mountain Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,7503.7047,5653.0152,0.0,5653.0152,0,1,0.0,205.6380182,6550.3192
+930,HL Mountain Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,6531.91,3966.27,0.0,3966.27,0,1,0.0,126.41333333,5209.82
+931,LL Road Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,3922.2024,2740.7193,0.0,2740.7193,0,1,0.0,167.25140924,3311.3676
+932,ML Road Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,5364.7762,4093.6794,0.0,4093.6794,0,1,0.0,217.03482587,4710.5352
+933,HL Road Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,6425.3948,4974.4992,0.0,4974.4992,0,1,0.0,230.51510791,5669.466
+934,Touring Tire,Accessories,Purchased,P3,Above target,Procurement,Review future lots,5225.9886,3751.4358,0.0,3751.4358,0,1,0.0,182.02236025,4467.0276
+953,"Touring-2000 Blue, 60",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,124599.882,0.0,0.0,0.0,0,0,0.0,84.87309645,34736.9368
+954,"Touring-1000 Yellow, 46",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,219326.8092,0.0,0.0,0.0,0,0,0.0,60.23025435,10373.5653
+955,"Touring-1000 Yellow, 50",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,203025.4923,0.0,0.0,0.0,0,0,0.0,83.296,68169.1434
+956,"Touring-1000 Yellow, 54",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,111145.3425,0.0,0.0,0.0,0,0,0.0,72.84345048,34084.5717
+957,"Touring-1000 Yellow, 60",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,223772.6229,0.0,8891.6274,-8891.6274,0,0,0.0,56.88228005,0.0
+958,"Touring-3000 Blue, 54",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,75215.5024,0.0,0.0,0.0,0,0,0.0,102.80497925,29532.4672
+959,"Touring-3000 Blue, 58",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,94134.7392,35069.8048,0.0,35069.8048,0,1,0.0,177.69627507,61372.1584
+960,"Touring-3000 Blue, 62",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,73369.7232,36454.1392,0.0,36454.1392,0,1,0.0,215.78571429,52604.7072
+961,"Touring-3000 Yellow, 44",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,77522.7264,0.0,0.0,0.0,0,0,0.0,83.31484502,18457.792
+962,"Touring-3000 Yellow, 50",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,80291.3952,0.0,0.0,0.0,0,0,0.0,108.17177914,34608.36
+963,"Touring-3000 Yellow, 54",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,74754.0576,17996.3472,0.0,17996.3472,0,1,0.0,148.78549849,43375.8112
+964,"Touring-3000 Yellow, 58",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,90904.6256,55373.376,0.0,55373.376,0,1,0.0,296.47524752,71062.4992
+965,"Touring-3000 Yellow, 62",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,75215.5024,0.0,0.0,0.0,0,0,0.0,82.31229236,16150.568
+966,"Touring-1000 Blue, 46",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,274158.5115,0.0,0.0,0.0,0,0,0.0,74.98666667,68169.1434
+967,"Touring-1000 Blue, 50",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,219326.8092,0.0,0.0,0.0,0,0,0.0,90.16432866,88916.274
+968,"Touring-1000 Blue, 54",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,197097.7407,60759.4539,0.0,60759.4539,0,1,0.0,132.56393443,121518.9078
+969,"Touring-1000 Blue, 60",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,191169.9891,0.0,42976.1991,-42976.1991,0,0,0.0,48.11779141,0.0
+970,"Touring-2000 Blue, 46",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,100435.0564,0.0,0.0,0.0,0,0,0.0,103.93830334,44553.8972
+971,"Touring-2000 Blue, 50",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,171419.2316,108741.7152,0.0,108741.7152,0,1,0.0,269.5625,137437.4456
+972,"Touring-2000 Blue, 54",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,97414.4532,0.0,12837.5636,-12837.5636,0,0,0.0,54.2406639,0.0
+973,"Road-350-W Yellow, 40",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,200264.35,0.0,19485.18,-19485.18,0,0,0.0,51.26709207,0.0
+974,"Road-350-W Yellow, 42",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,160211.48,0.0,0.0,0.0,0,0,0.0,62.05793103,23815.22
+975,"Road-350-W Yellow, 44",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,143973.83,10825.1,0.0,10825.1,0,1,0.0,95.35849057,71445.66
+976,"Road-350-W Yellow, 48",Bikes,Manufactured,Monitor,At target,Production planning,Hold,245729.77,0.0,0.0,0.0,0,0,0.0,57.60267112,0.0
+977,"Road-750 Black, 58",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,52578.3888,0.0,0.0,0.0,0,0,0.0,67.80174927,15807.8816
+978,"Touring-3000 Blue, 44",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,75215.5024,39222.808,0.0,39222.808,0,1,0.0,237.09090909,54911.9312
+979,"Touring-3000 Blue, 50",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,75676.9472,0.0,0.0,0.0,0,0,0.0,83.65100671,17534.9024
+980,"Mountain-400-W Silver, 38",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,62966.76,21828.4768,0.0,21828.4768,0,1,0.0,134.9112426,40298.7264
+981,"Mountain-400-W Silver, 40",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,64226.0952,0.0,0.0,0.0,0,0,0.0,102.44933921,28964.7096
+982,"Mountain-400-W Silver, 42",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,64645.8736,24766.9256,0.0,24766.9256,0,1,0.0,150.05128205,42817.3968
+983,"Mountain-400-W Silver, 46",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,68843.6576,27285.596,0.0,27285.596,0,1,0.0,155.31464174,46175.624
+984,"Mountain-500 Silver, 40",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,47465.5566,12020.4981,0.0,12020.4981,0,1,0.0,157.10067114,28047.8289
+985,"Mountain-500 Silver, 42",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,50547.7356,12636.9339,0.0,12636.9339,0,1,0.0,152.93251534,29588.9184
+986,"Mountain-500 Silver, 44",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,47157.3387,17568.4203,0.0,17568.4203,0,1,0.0,180.27906977,30821.79
+987,"Mountain-500 Silver, 48",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,47773.7745,10171.1907,0.0,10171.1907,0,1,0.0,144.98461538,26814.9573
+988,"Mountain-500 Silver, 52",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,59794.2726,18493.074,0.0,18493.074,0,1,0.0,162.02197802,36986.148
+989,"Mountain-500 Black, 40",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,44186.955,21798.8978,0.0,21798.8978,0,1,0.0,209.17431193,31814.6076
+990,"Mountain-500 Black, 42",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,45070.6941,16496.4632,0.0,16496.4632,0,1,0.0,178.20689655,29163.3903
+991,"Mountain-500 Black, 44",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,45365.2738,22682.6369,0.0,22682.6369,0,1,0.0,208.07111111,32992.9264
+992,"Mountain-500 Black, 48",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,48311.0708,14139.8256,0.0,14139.8256,0,1,0.0,155.8,29457.97
+993,"Mountain-500 Black, 52",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,45070.6941,22977.2166,0.0,22977.2166,0,1,0.0,219.39622642,32992.9264
+997,"Road-750 Black, 44",Bikes,Manufactured,P3,Above target,Production planning,Review future lots,52578.3888,5154.744,0.0,5154.744,0,1,0.0,85.03107861,27148.3184
+998,"Road-750 Black, 48",Bikes,Manufactured,P3,Below target,Production planning,Check inbound supply,53265.688,0.0,17182.48,-17182.48,0,0,0.0,40.27350427,0.0
+999,"Road-750 Black, 52",Bikes,Manufactured,Monitor,Above target,Production planning,Hold,66668.0224,0.0,0.0,0.0,0,0,0.0,57.87634936,8591.24

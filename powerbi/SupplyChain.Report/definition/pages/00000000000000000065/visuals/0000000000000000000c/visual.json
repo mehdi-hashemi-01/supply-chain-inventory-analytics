@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.Order value",
-              "displayName": "Order value"
+              "displayName": "Order value",
+              "nativeQueryRef": "Order value",
+              "active": true
             }
           ]
         }

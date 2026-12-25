@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Policies.plan",
-              "displayName": "Plan"
+              "displayName": "Plan",
+              "nativeQueryRef": "plan",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Policies.Policy impact",
-              "displayName": "Policy impact"
+              "displayName": "Policy impact",
+              "nativeQueryRef": "Policy impact"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Eligible units cut (%)  \u00b7  net reduction in USD'"
+                  "Value": "'Eligible units cut (%)  ·  net reduction in USD'"
                 }
               }
             },

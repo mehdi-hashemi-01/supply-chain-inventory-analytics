@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Urgent cases",
-              "displayName": "Urgent cases"
+              "displayName": "Urgent cases",
+              "nativeQueryRef": "Urgent cases",
+              "active": true
             }
           ]
         }

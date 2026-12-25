@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.month",
-              "displayName": "Month"
+              "displayName": "Month",
+              "nativeQueryRef": "month",
+              "active": true
             },
             {
               "field": {
@@ -42,7 +44,9 @@
                 }
               },
               "queryRef": "Buying.Orders",
-              "displayName": "Orders"
+              "displayName": "Orders",
+              "nativeQueryRef": "Orders",
+              "active": true
             },
             {
               "field": {
@@ -56,7 +60,9 @@
                 }
               },
               "queryRef": "Buying.Order value",
-              "displayName": "Order value"
+              "displayName": "Order value",
+              "nativeQueryRef": "Order value",
+              "active": true
             },
             {
               "field": {
@@ -70,7 +76,9 @@
                 }
               },
               "queryRef": "Buying.Mean order",
-              "displayName": "Mean order"
+              "displayName": "Mean order",
+              "nativeQueryRef": "Mean order",
+              "active": true
             },
             {
               "field": {
@@ -84,7 +92,9 @@
                 }
               },
               "queryRef": "Buying.Total due",
-              "displayName": "Total due"
+              "displayName": "Total due",
+              "nativeQueryRef": "Total due",
+              "active": true
             },
             {
               "field": {
@@ -98,7 +108,9 @@
                 }
               },
               "queryRef": "Buying.Rejection rate",
-              "displayName": "Rejection rate"
+              "displayName": "Rejection rate",
+              "nativeQueryRef": "Rejection rate",
+              "active": true
             }
           ]
         }
@@ -135,7 +147,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Monthly purchasing  \u00b7  total due includes tax and freight'"
+                  "Value": "'Monthly purchasing  ·  total due includes tax and freight'"
                 }
               }
             },

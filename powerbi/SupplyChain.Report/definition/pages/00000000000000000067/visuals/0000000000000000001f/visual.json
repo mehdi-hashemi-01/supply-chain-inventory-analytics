@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.Review count",
-              "displayName": "Review count"
+              "displayName": "Review count",
+              "nativeQueryRef": "Review count",
+              "active": true
             }
           ]
         }

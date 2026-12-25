@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Funding required",
-              "displayName": "Funding required"
+              "displayName": "Funding required",
+              "nativeQueryRef": "Funding required",
+              "active": true
             }
           ]
         }

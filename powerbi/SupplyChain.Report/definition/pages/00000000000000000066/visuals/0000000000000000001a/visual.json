@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.vendor_name",
-              "displayName": "Vendor name"
+              "displayName": "Vendor name",
+              "nativeQueryRef": "vendor_name",
+              "active": true
             },
             {
               "field": {
@@ -42,7 +44,9 @@
                 }
               },
               "queryRef": "Vendors.review",
-              "displayName": "Review"
+              "displayName": "Review",
+              "nativeQueryRef": "review",
+              "active": true
             },
             {
               "field": {
@@ -56,7 +60,9 @@
                 }
               },
               "queryRef": "Vendors.Supplier value",
-              "displayName": "Supplier value"
+              "displayName": "Supplier value",
+              "nativeQueryRef": "Supplier value",
+              "active": true
             },
             {
               "field": {
@@ -70,7 +76,9 @@
                 }
               },
               "queryRef": "Vendors.Fulfillment",
-              "displayName": "Fulfillment"
+              "displayName": "Fulfillment",
+              "nativeQueryRef": "Fulfillment",
+              "active": true
             },
             {
               "field": {
@@ -84,7 +92,9 @@
                 }
               },
               "queryRef": "Vendors.Reject share",
-              "displayName": "Reject share"
+              "displayName": "Reject share",
+              "nativeQueryRef": "Reject share",
+              "active": true
             }
           ]
         }
@@ -121,7 +131,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Supplier review  \u00b7  ordered by completed spend'"
+                  "Value": "'Supplier review  ·  ordered by completed spend'"
                 }
               }
             },

@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Annual at 20%",
-              "displayName": "Annual at 20%"
+              "displayName": "Annual at 20%",
+              "nativeQueryRef": "Annual at 20%",
+              "active": true
             }
           ]
         }

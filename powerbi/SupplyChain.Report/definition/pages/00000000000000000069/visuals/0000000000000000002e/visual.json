@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Rates.rate",
-              "displayName": "Rate"
+              "displayName": "Rate",
+              "nativeQueryRef": "rate",
+              "active": true
             }
           ]
         }
@@ -48,7 +50,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Annual rate  \u00b7  table only'"
+                  "Value": "'Annual rate  ·  table only'"
                 }
               }
             },

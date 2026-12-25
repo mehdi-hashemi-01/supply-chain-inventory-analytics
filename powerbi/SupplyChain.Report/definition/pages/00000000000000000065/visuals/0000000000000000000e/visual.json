@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.Total due",
-              "displayName": "Total due"
+              "displayName": "Total due",
+              "nativeQueryRef": "Total due",
+              "active": true
             }
           ]
         }

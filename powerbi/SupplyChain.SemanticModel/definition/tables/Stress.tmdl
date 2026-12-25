@@ -1,0 +1,52 @@
+table Stress
+	lineageTag: 1fb8831e-d528-5a27-ba42-fff92b8f9e3c
+
+	measure 'Stress impact' = IF(COUNTROWS('Stress') = 1, SUM('Stress'[net_after_extra_fill]))
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: be993bbd-c599-52ac-a701-5c4c6fff2b4b
+
+	measure 'Extra funding' = IF(COUNTROWS('Stress') = 1, SUM('Stress'[remaining_gap]))
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: 122ceb68-2d65-53c0-af9f-0230f9b56bd6
+
+	measure 'Residual risks' = IF(COUNTROWS('Stress') = 1, SUM('Stress'[lead_risks]))
+		formatString: #,0
+		lineageTag: bf8fdaf8-479c-5927-b90b-16011817a81b
+
+	column scenario
+		dataType: string
+		lineageTag: 7eedc975-13a8-5302-bbb4-f0fe711457f3
+		summarizeBy: none
+		sourceColumn: scenario
+
+	column remaining_gap
+		dataType: double
+		lineageTag: 528061f8-13da-537c-8c0d-cd3f31f8b87c
+		summarizeBy: none
+		sourceColumn: remaining_gap
+
+	column lead_risks
+		dataType: int64
+		lineageTag: e7221714-47c8-5ebb-b971-d1536a4e34a5
+		summarizeBy: none
+		sourceColumn: lead_risks
+
+	column net_after_extra_fill
+		dataType: double
+		lineageTag: 613f4491-6ddd-5457-b090-317f285329b4
+		summarizeBy: none
+		sourceColumn: net_after_extra_fill
+
+	partition Stress = m
+		mode: import
+		source =
+				let
+				    Raw = Binary.FromText("c2NlbmFyaW8scmVtYWluaW5nX2dhcCxsZWFkX3Jpc2tzLG5ldF9hZnRlcl9leHRyYV9maWxsCkJhc2VsaW5lLDAuMCwwLDc0OTgzOS4yODAzCkxvdyBkZW1hbmQsMC4wLDAsNzQ5ODM5LjI4MDMKSGlnaCBkZW1hbmQsNDk5NzcxLjM5NTcsMCwyNTAwNjcuODg0NgpTdXBwbHkgZGVsYXksNTc0MTgxLjQ5ODEsMCwxNzU2NTcuNzgyMgpTZXZlcmUgc3VwcGx5IGRlbGF5LDEyNTUyMzIuMDI1MywyLC01MDUzOTIuNzQ1CkNvbWJpbmVkIHN0cmVzcywyMzcyMTM4LjkzMzgsMywtMTYyMjI5OS42NTM1CkRlbWFuZCBzaG9jaywyODUzNTQ2LjE0MywzLC0yMTAzNzA2Ljg2MjcK", BinaryEncoding.Base64),
+				    Rows = Csv.Document(Raw, [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"scenario", type text}, {"remaining_gap", type number}, {"lead_risks", Int64.Type}, {"net_after_extra_fill", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

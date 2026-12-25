@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.Reject share",
-              "displayName": "Reject share"
+              "displayName": "Reject share",
+              "nativeQueryRef": "Reject share",
+              "active": true
             }
           ]
         }

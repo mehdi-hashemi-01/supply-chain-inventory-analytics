@@ -1,6 +1,6 @@
 # Executive dashboard
 
-Open **SupplyChain.pbip** in Power BI Desktop and refresh the embedded import partitions. The project includes no local cache. See [Microsoft's project documentation](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) and the [Persian setup guide](../START_FA.md).
+Open **SupplyChain.pbip** in Power BI Desktop and refresh the embedded TMDL import partitions. The project includes the base-theme resource and no machine-specific cache. See [Microsoft's project documentation](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) and the [Persian setup guide](../START_FA.md).
 
 | Page | Decision | Scope |
 |---|---|---|
@@ -20,3 +20,7 @@ The 33 measures are defined in the model and listed in [Measures.dax](Measures.d
 ## Validation
 
 The reference build reconciles monthly and vendor amounts, checks product keys and recomputes policy totals. The report JSON, project shortcut and model pointer files passed structural schema checks. Desktop rendering and DAX engine execution require Windows verification. See the [standalone preview](../Preview.html) for a separate, fixed reference summary.
+
+## Recovery
+
+The alternate entry point is `SupplyChain.Report/definition.pbir`. In a blank PBIX, paste `Recovery/RestoreModel.tmdl` into TMDL view, Apply and Refresh to reconstruct the model. The six report pages remain in the PBIP project. The seven model CSVs and a DAX totals query accompany the recovery script.

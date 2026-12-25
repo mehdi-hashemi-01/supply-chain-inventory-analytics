@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.risk",
-              "displayName": "Risk"
+              "displayName": "Risk",
+              "nativeQueryRef": "risk",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Planning.Modeled items",
-              "displayName": "Modeled items"
+              "displayName": "Modeled items",
+              "nativeQueryRef": "Modeled items"
             }
           ]
         }

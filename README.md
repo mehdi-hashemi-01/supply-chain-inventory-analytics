@@ -2890,6 +2890,10 @@ Set `MODE` to `reference` for the bundled inputs. The default `auto` mode uses `
 
 Run [20_working_capital.py](scripts/20_working_capital.py) in PyCharm with pandas and NumPy, verify the validation report and run [20_plot_capital.py](scripts/20_plot_capital.py) with Matplotlib. The default `auto` mode uses `19_scenario_analysis.csv`, `19_scenario_summary.csv` and `19_inventory_validation.csv` in `reports/tables/`. A partial set stops the run. With none present the script uses the bundled inputs. Set `MODE` to `reference` to reproduce the figures independently.
 
+### 22. Open the executive dashboard (stage 21)
+
+Extract the complete project and open `powerbi/SupplyChain.pbip` or `powerbi/SupplyChain.Report/definition.pbir` in Power BI Desktop. Refresh the embedded TMDL partitions. The project includes its base-theme resource, seven model tables and 33 DAX measures. See [the Persian guide](START_FA.md) for recovery steps if the project fails to load.
+
 ## Repository structure
 
 | Folder | Contents |

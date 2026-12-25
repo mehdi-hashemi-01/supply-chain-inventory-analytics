@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.Suppliers",
-              "displayName": "Suppliers"
+              "displayName": "Suppliers",
+              "nativeQueryRef": "Suppliers",
+              "active": true
             }
           ]
         }

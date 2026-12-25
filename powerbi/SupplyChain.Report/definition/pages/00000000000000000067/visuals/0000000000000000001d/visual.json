@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.Valued items",
-              "displayName": "Valued items"
+              "displayName": "Valued items",
+              "nativeQueryRef": "Valued items",
+              "active": true
             }
           ]
         }

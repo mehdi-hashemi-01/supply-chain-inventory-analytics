@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.vendor_name",
-              "displayName": "Vendor name"
+              "displayName": "Vendor name",
+              "nativeQueryRef": "vendor_name",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Vendors.Supplier value",
-              "displayName": "Supplier value"
+              "displayName": "Supplier value",
+              "nativeQueryRef": "Supplier value"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Completed value by supplier  \u00b7  USD'"
+                  "Value": "'Completed value by supplier  ·  USD'"
                 }
               }
             },

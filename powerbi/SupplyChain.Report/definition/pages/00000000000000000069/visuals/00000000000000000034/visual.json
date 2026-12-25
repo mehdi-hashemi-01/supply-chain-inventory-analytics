@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Stress.scenario",
-              "displayName": "Scenario"
+              "displayName": "Scenario",
+              "nativeQueryRef": "scenario",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Stress.Stress impact",
-              "displayName": "Stress impact"
+              "displayName": "Stress impact",
+              "nativeQueryRef": "Stress impact"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Full plan after additional scenario funding  \u00b7  USD'"
+                  "Value": "'Full plan after additional scenario funding  ·  USD'"
                 }
               }
             },

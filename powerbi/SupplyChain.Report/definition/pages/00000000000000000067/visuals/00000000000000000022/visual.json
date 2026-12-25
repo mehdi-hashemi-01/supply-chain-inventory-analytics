@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.movement",
-              "displayName": "Movement"
+              "displayName": "Movement",
+              "nativeQueryRef": "movement",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Inventory.Stock value",
-              "displayName": "Stock value"
+              "displayName": "Stock value",
+              "nativeQueryRef": "Stock value"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Snapshot value by sales movement  \u00b7  USD'"
+                  "Value": "'Snapshot value by sales movement  ·  USD'"
                 }
               }
             },

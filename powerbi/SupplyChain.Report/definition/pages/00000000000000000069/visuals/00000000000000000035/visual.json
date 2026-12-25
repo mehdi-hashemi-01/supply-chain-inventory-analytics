@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Rates.plan",
-              "displayName": "Plan"
+              "displayName": "Plan",
+              "nativeQueryRef": "plan",
+              "active": true
             },
             {
               "field": {
@@ -42,7 +44,9 @@
                 }
               },
               "queryRef": "Rates.rate",
-              "displayName": "Rate"
+              "displayName": "Rate",
+              "nativeQueryRef": "rate",
+              "active": true
             },
             {
               "field": {
@@ -56,7 +60,9 @@
                 }
               },
               "queryRef": "Rates.Annual change",
-              "displayName": "Annual change"
+              "displayName": "Annual change",
+              "nativeQueryRef": "Annual change",
+              "active": true
             }
           ]
         }
@@ -93,7 +99,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Annual cost reduction by plan (%) and rate  \u00b7  USD'"
+                  "Value": "'Annual cost reduction by plan (%) and rate  ·  USD'"
                 }
               }
             },

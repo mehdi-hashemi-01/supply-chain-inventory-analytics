@@ -1,0 +1,8 @@
+scenario,remaining_gap,lead_risks,net_after_extra_fill
+Baseline,0.0,0,749839.2803
+Low demand,0.0,0,749839.2803
+High demand,499771.3957,0,250067.8846
+Supply delay,574181.4981,0,175657.7822
+Severe supply delay,1255232.0253,2,-505392.745
+Combined stress,2372138.9338,3,-1622299.6535
+Demand shock,2853546.143,3,-2103706.8627

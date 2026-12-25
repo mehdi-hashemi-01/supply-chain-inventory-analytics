@@ -1,0 +1,48 @@
+table Policies
+	lineageTag: 12de596f-4100-5592-9312-dd98a0eacfcb
+
+	measure 'Gross cut' = IF(COUNTROWS('Policies') = 1, SUM('Policies'[gross_reduction]))
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: 036fc956-ac22-5f5d-898d-9304ed7b7b2d
+
+	measure 'Policy impact' = IF(COUNTROWS('Policies') = 1, SUM('Policies'[net_release]))
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: 83a3cb12-a012-5a21-9062-3f519d906b2e
+
+	column plan
+		dataType: int64
+		lineageTag: 4d553fab-9006-52d6-a456-d5c3ed04497b
+		summarizeBy: none
+		sourceColumn: plan
+
+	column gross_reduction
+		dataType: double
+		lineageTag: 77c965d5-c48f-5216-a2f1-8029a74c5875
+		summarizeBy: none
+		sourceColumn: gross_reduction
+
+	column net_release
+		dataType: double
+		lineageTag: a3c051b5-1a7b-5c5a-9318-c7c0f5ef8758
+		summarizeBy: none
+		sourceColumn: net_release
+
+	column ending_value
+		dataType: double
+		lineageTag: 3904fc74-6f3f-5fa1-9e99-be3cc55502a4
+		summarizeBy: none
+		sourceColumn: ending_value
+
+	partition Policies = m
+		mode: import
+		source =
+				let
+				    Raw = Binary.FromText("cGxhbixncm9zc19yZWR1Y3Rpb24sbmV0X3JlbGVhc2UsZW5kaW5nX3ZhbHVlCjAsMC4wLC0zMDA1NzguMzEyNiw4MjE3MDkxLjY3ODkKMjUsMjU2OTY3LjE5MjQsLTQzNjExLjEyMDIsNzk2MDEyNC40ODY1CjUwLDUyMDgxNy44MDEzLDIyMDIzOS40ODg3LDc2OTYyNzMuODc3Ngo3NSw3ODE0MjEuNjA0Myw0ODA4NDMuMjkxNyw3NDM1NjcwLjA3NDYKMTAwLDEwNTA0MTcuNTkyOSw3NDk4MzkuMjgwMyw3MTY2Njc0LjA4Ngo=", BinaryEncoding.Base64),
+				    Rows = Csv.Document(Raw, [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"plan", Int64.Type}, {"gross_reduction", type number}, {"net_release", type number}, {"ending_value", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

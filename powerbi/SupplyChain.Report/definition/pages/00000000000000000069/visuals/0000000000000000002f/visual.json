@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Eligible reduction",
-              "displayName": "Eligible reduction"
+              "displayName": "Eligible reduction",
+              "nativeQueryRef": "Eligible reduction",
+              "active": true
             }
           ]
         }

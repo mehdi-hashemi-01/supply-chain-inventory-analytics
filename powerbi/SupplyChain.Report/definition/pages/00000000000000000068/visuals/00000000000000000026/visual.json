@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Modeled items",
-              "displayName": "Modeled items"
+              "displayName": "Modeled items",
+              "nativeQueryRef": "Modeled items",
+              "active": true
             }
           ]
         }

@@ -1,0 +1,9 @@
+EVALUATE
+ROW (
+    "Orders", [Orders],
+    "Suppliers", [Suppliers],
+    "Valued items", [Valued items],
+    "Modeled items", [Modeled items],
+    "Urgent cases", [Urgent cases],
+    "Full plan net reduction", ROUND([Net reduction], 0)
+)

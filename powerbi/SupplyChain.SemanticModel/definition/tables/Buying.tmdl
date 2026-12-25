@@ -1,0 +1,90 @@
+table Buying
+	lineageTag: 6c5cae65-c321-5e12-8e1b-3fa94c6ca439
+
+	measure Orders = SUM('Buying'[order_count])
+		formatString: #,0
+		lineageTag: 27aacf93-8730-5100-9499-e08b0281f963
+
+	measure 'Order value' = SUM('Buying'[ordered_line_value])
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: 197db140-4d5f-5ae2-8653-c6ab94e6e0ad
+
+	measure 'Total due' = SUM('Buying'[total_due])
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: 0d6e1f1c-9a26-5680-a807-3e3d9d661808
+
+	measure 'Rejection rate' = DIVIDE(SUM('Buying'[rejected_quantity]), SUM('Buying'[received_quantity]))
+		formatString: 0.00%
+		lineageTag: b95480ff-4efe-5d7a-b8b4-d5843bea9acf
+
+	measure 'Mean order' = DIVIDE([Order value], [Orders])
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: 9540d8fc-412d-5cc5-a33a-a68596d9a8d0
+
+	column month
+		dataType: string
+		lineageTag: 6e374a54-1e59-555b-b6da-6fcebefc79cd
+		summarizeBy: none
+		sourceColumn: month
+
+	column period
+		dataType: string
+		lineageTag: 7009465a-fdcd-57c9-8cdb-c2a59d52db85
+		summarizeBy: none
+		sourceColumn: period
+
+	column order_count
+		dataType: int64
+		lineageTag: 182eda33-3ee2-51ce-8fbe-3181f5611a6d
+		summarizeBy: none
+		sourceColumn: order_count
+
+	column line_count
+		dataType: int64
+		lineageTag: 4d3ce37f-493e-5d83-975a-3133de5b994a
+		summarizeBy: none
+		sourceColumn: line_count
+
+	column ordered_line_value
+		dataType: double
+		lineageTag: de3f06a4-71ae-5ea0-a1b3-9a43d81a790a
+		summarizeBy: none
+		sourceColumn: ordered_line_value
+
+	column total_due
+		dataType: double
+		lineageTag: 747a668c-5fa4-5ab1-9d16-db9ea8bd30d8
+		summarizeBy: none
+		sourceColumn: total_due
+
+	column ordered_quantity
+		dataType: int64
+		lineageTag: ce770578-b257-5417-977a-a9e3706cce10
+		summarizeBy: none
+		sourceColumn: ordered_quantity
+
+	column received_quantity
+		dataType: double
+		lineageTag: c7a1f999-982f-52c7-a1e7-967352a459b9
+		summarizeBy: none
+		sourceColumn: received_quantity
+
+	column rejected_quantity
+		dataType: double
+		lineageTag: 21955d0b-6c14-54f3-93e5-017cd3990157
+		summarizeBy: none
+		sourceColumn: rejected_quantity
+
+	partition Buying = m
+		mode: import
+		source =
+				let
+				    Raw = Binary.FromText("bW9udGgscGVyaW9kLG9yZGVyX2NvdW50LGxpbmVfY291bnQsb3JkZXJlZF9saW5lX3ZhbHVlLHRvdGFsX2R1ZSxvcmRlcmVkX3F1YW50aXR5LHJlY2VpdmVkX3F1YW50aXR5LHJlamVjdGVkX3F1YW50aXR5CjIwMTEtMDQsMjAxMSw2LDEyLDEwMzQ1Mi42NDMsMTE0MzE1LjE3MDYsMzMxOSwzMjM2LjAsMC4wCjIwMTEtMDUsMjAxMSwwLDAsMC4wLDAuMCwwLDAuMCwwLjAKMjAxMS0wNiwyMDExLDAsMCwwLjAsMC4wLDAsMC4wLDAuMAoyMDExLTA3LDIwMTEsMCwwLDAuMCwwLjAsMCwwLjAsMC4wCjIwMTEtMDgsMjAxMSwwLDAsMC4wLDAuMCwwLDAuMCwwLjAKMjAxMS0wOSwyMDExLDAsMCwwLjAsMC4wLDAsMC4wLDAuMAoyMDExLTEwLDIwMTEsMCwwLDAuMCwwLjAsMCwwLjAsMC4wCjIwMTEtMTEsMjAxMSwwLDAsMC4wLDAuMCwwLDAuMCwwLjAKMjAxMS0xMiwyMDExLDE4LDUwLDI5NDg3Ny45NDcsMzI1ODQwLjEzMTQsMTE1NDYsMTE1MTkuMCwxOTEuMAoyMDEyLTAxLDIwMTIsNDAsOTEsNjU0ODI5LjcwNyw3MjM1ODYuODI2NywyMzA4NiwyMjg2OC4wLDU2Ni4wCjIwMTItMDIsMjAxMiwyMSw0OCwyNjM0NzguMDQzNSwyOTExNDMuMjM4Myw3OTE2LDc2NDMuMCw4Mi4wCjIwMTItMDMsMjAxMiwzNiwxMDMsNTg4MDU2LjE0MzUsNjQ5ODAyLjAzOSwyMTk1MCwyMTgyMy4wLDEzNy4wCjIwMTItMDQsMjAxMiwxNSwzNywyNTgyNzMuOTE4LDI4NTM5Mi42Nzk3LDg3MzYsODY1NC4wLDkuMAoyMDEyLTA1LDIwMTIsMTgsNDMsMTk5OTM3LjI2MiwyMjA5MzAuNjc0Nyw2MjYwLDYxMjQuMCwwLjAKMjAxMi0wNiwyMDEyLDI1LDY1LDQ4MjY1My42Nzg1LDUzMzMzMi4zMTUsMjE5MjcsMjE3MjQuMCwzMDEuMAoyMDEyLTA3LDIwMTIsMTEsMjYsMTU2NjI5Ljg1NDUsMTczMDc1Ljk4OTMsNDY4Miw0NjQ2LjAsODIuMAoyMDEyLTA4LDIwMTIsMjEsNDcsNDE2NTY4LjU3OSw0NjAzMDguMjgwMiwxMjc2NiwxMjY1NC4wLDE5Mi4wCjIwMTItMDksMjAxMiwxOCwzOCwxMzkxMDEuNTk1NSwxNTM3MDcuMjYyNyw0MTE0LDQwMzIuMCw4Mi4wCjIwMTItMTAsMjAxMiwyMiwzOCwzODgxNzMuMzk3NSw0Mjg5MzEuNjA0NCwxNTQ4NywxNTM1MS4wLDIxOS4wCjIwMTItMTEsMjAxMiwwLDAsMC4wLDAuMCwwLDAuMCwwLjAKMjAxMi0xMiwyMDEyLDAsMCwwLjAsMC4wLDAsMC4wLDAuMAoyMDEzLTAxLDIwMTMsMCwwLDAuMCwwLjAsMCwwLjAsMC4wCjIwMTMtMDIsMjAxMywxNCwyOCw4NzE0NS41NDgsOTYyOTUuODMwNiwzNDgwLDMzOTguMCw5MS4wCjIwMTMtMDMsMjAxMywwLDAsMC4wLDAuMCwwLDAuMCwwLjAKMjAxMy0wNCwyMDEzLDM2LDg0LDU3MDQyMS42MjQ1LDYzMDMxNS44OTUyLDE5OTg4LDE5ODcwLjAsMjQ2LjAKMjAxMy0wNSwyMDEzLDUxLDEwMiw4MjM2MjguNjYyNSw5MTAxMDkuNjcyNSwzMjczNywzMjI3Ny4wLDQxMS4wCjIwMTMtMDYsMjAxMywxMCwxOCwxMDQ0NTYuODM1LDExNTQyNC44MDI3LDMzMzYsMzMzNi4wLDgyLjAKMjAxMy0wNywyMDEzLDExLDIwLDY5OTYxLjE1MzUsNzczMDcuMDc0NywzNjg0LDM2MDIuMCw4Mi4wCjIwMTMtMDgsMjAxMywzMjgsNzM2LDQ5OTU4NDguNTA4LDU1MjA0MTIuNjA0OCwxODgzMjEsMTg2NjE0LjAsMjI3MS4wCjIwMTMtMDksMjAxMywyMzcsNTM2LDM0NzY4ODcuMTM0LDM4NDE5NjAuMjg1LDEyNjQxMywxMjUyNTIuMCwxNjU5LjAKMjAxMy0xMCwyMDEzLDk0LDI0MiwxNzMzOTMzLjgyNzUsMTkxNTk5Ni44ODA1LDYwNzIyLDYwMjIyLjAsNjQ3LjAKMjAxMy0xMSwyMDEzLDIxNyw1MTMsMzI0Mzk4OC40ODIsMzU4NDYwNy4yNzQ4LDEyMTk3OSwxMjA3NTcuMCwxMzc4LjAKMjAxMy0xMiwyMDEzLDI3MCw1NzUsNDM3OTUyOS42NzIsNDgzOTM4MC4yOTA3LDE1NzQzMiwxNTYwNTAuMCwxNjUwLjAKMjAxNC0wMSwyMDE0LDI3Myw2MDksNDA2MTk1Mi41MzEsNDQ4ODQ1Ny41NDk1LDE0NjY4NywxNDUxNzMuMCwxNzU4LjAKMjAxNC0wMiwyMDE0LDI4OSw2MDgsNDQ3MjU2OS44MDQ1LDQ5NDIxODkuNjM2MywxNjcxMjgsMTY1NTMzLjAsMTk2Mi4wCjIwMTQtMDMsMjAxNCwzMDUsNjU2LDQ3NzYzNDMuMjE1LDUyNzc4NTkuMjU1NiwxNjk2NzUsMTY4MDc1LjAsMjA5NC4wCjIwMTQtMDQsMjAxNCwzMzMsNzQ1LDUwMDI3NjIuMTkxLDU1MjgwNTIuMjIzMywxODc3ODgsMTg1OTk2LjAsMTk5OC4wCjIwMTQtMDUsMjAxNCwzNDQsNzI2LDU0NzY0MTMuOTA0NSw2MDUxNDM3LjM2ODEsMTk0NzQ5LDE5Mjk1MC4wLDIwODguMAoyMDE0LTA2LDIwMTQsMzcyLDg0NCw1NjI2OTE5LjAyNSw2MjE3NzQ1LjUyNTYsMjA1NzI2LDIwMzc2Ni4wLDI0NDIuMAoyMDE0LTA3LDIwMTQsMjU0LDUyOSwzOTcxMjYxLjY0NzUsNDM4ODI0NC4xMjI5LDE0ODIwMCwxNDY5MDYuMCwxNzI1LjAKMjAxNC0wOCwyMDE0LDAsMCwwLjAsMC4wLDAsMC4wLDAuMAoyMDE0LTA5LDIwMTQsMCwwLDAuMCwwLjAsMCwwLjAsMC4wCg==", BinaryEncoding.Base64),
+				    Rows = Csv.Document(Raw, [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"month", type text}, {"period", type text}, {"order_count", Int64.Type}, {"line_count", Int64.Type}, {"ordered_line_value", type number}, {"total_due", type number}, {"ordered_quantity", Int64.Type}, {"received_quantity", type number}, {"rejected_quantity", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

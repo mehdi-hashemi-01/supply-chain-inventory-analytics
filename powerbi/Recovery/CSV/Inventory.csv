@@ -1,0 +1,229 @@
+product_id,product_name,category_name,movement,priority,flag,estimated_inventory_value,flagged_value
+514,LL Mountain Seat Assembly,Unclassified,No history,P2,1,78719.69,78719.69
+515,ML Mountain Seat Assembly,Unclassified,No history,P1,1,87409.98,87409.98
+516,HL Mountain Seat Assembly,Unclassified,No history,P1,1,117717.09,117717.09
+517,LL Road Seat Assembly,Unclassified,No history,P2,1,80201.24,80201.24
+518,ML Road Seat Assembly,Unclassified,No history,P1,1,88935.84,88935.84
+519,HL Road Seat Assembly,Unclassified,No history,P1,1,119759.27,119759.27
+520,LL Touring Seat Assembly,Unclassified,No history,P1,1,81584.02,81584.02
+521,ML Touring Seat Assembly,Unclassified,No history,P1,1,90570.69,90570.69
+522,HL Touring Seat Assembly,Unclassified,No history,P1,1,121947.32,121947.32
+707,"Sport-100 Helmet, Red",Accessories,Fast,Monitor,0,3768.8544,0.0
+708,"Sport-100 Helmet, Black",Accessories,Fast,Monitor,0,4239.9612,0.0
+709,"Mountain Bike Socks, M",Clothing,Non-moving candidate,P3,1,611.334,611.334
+710,"Mountain Bike Socks, L",Clothing,Non-moving candidate,P3,1,733.6008,733.6008
+711,"Sport-100 Helmet, Blue",Accessories,Fast,Monitor,0,2826.6408,0.0
+712,AWC Logo Cap,Clothing,Fast,Monitor,0,1993.6224,0.0
+713,"Long-Sleeve Logo Jersey, S",Clothing,Fast,Monitor,0,5542.8912,0.0
+714,"Long-Sleeve Logo Jersey, M",Clothing,Fast,Monitor,0,6928.614,0.0
+715,"Long-Sleeve Logo Jersey, L",Clothing,Fast,Monitor,0,8314.3368,0.0
+716,"Long-Sleeve Logo Jersey, XL",Clothing,Fast,Monitor,0,9700.0596,0.0
+747,"HL Mountain Frame - Black, 38",Components,Slow,P2,1,616360.194,616360.194
+748,"HL Mountain Frame - Silver, 38",Components,Slow,P2,1,551433.7476,551433.7476
+749,"Road-150 Red, 62",Bikes,Non-moving candidate,P1,1,288782.1286,288782.1286
+750,"Road-150 Red, 44",Bikes,Non-moving candidate,P1,1,484198.6066,484198.6066
+751,"Road-150 Red, 48",Bikes,Non-moving candidate,P1,1,303981.188,303981.188
+752,"Road-150 Red, 52",Bikes,Non-moving candidate,P1,1,277925.6576,277925.6576
+753,"Road-150 Red, 56",Bikes,Non-moving candidate,P1,1,353920.9546,353920.9546
+754,"Road-450 Red, 58",Bikes,Non-moving candidate,P1,1,130936.8284,130936.8284
+755,"Road-450 Red, 60",Bikes,Non-moving candidate,P1,1,121205.0371,121205.0371
+756,"Road-450 Red, 44",Bikes,Non-moving candidate,P1,1,114127.3707,114127.3707
+757,"Road-450 Red, 48",Bikes,Non-moving candidate,P1,1,118550.9122,118550.9122
+758,"Road-450 Red, 52",Bikes,Non-moving candidate,P1,1,145976.8695,145976.8695
+759,"Road-650 Red, 58",Bikes,Very slow,P2,1,79333.1758,79333.1758
+760,"Road-650 Red, 60",Bikes,Slow,P2,1,90040.721,90040.721
+761,"Road-650 Red, 62",Bikes,Slow,P3,1,72032.5768,72032.5768
+762,"Road-650 Red, 44",Bikes,Slow,P3,1,66678.8042,66678.8042
+763,"Road-650 Red, 48",Bikes,Slow,P2,1,108535.5718,108535.5718
+764,"Road-650 Red, 52",Bikes,Very slow,P2,1,68138.924,68138.924
+765,"Road-650 Black, 58",Bikes,Slow,P3,1,65218.6844,65218.6844
+766,"Road-650 Black, 60",Bikes,Very slow,P2,1,80306.589,80306.589
+767,"Road-650 Black, 62",Bikes,Very slow,P1,1,91500.8408,91500.8408
+768,"Road-650 Black, 44",Bikes,Very slow,P2,1,72032.5768,72032.5768
+769,"Road-650 Black, 48",Bikes,Very slow,P3,1,64731.9778,64731.9778
+770,"Road-650 Black, 52",Bikes,Slow,P2,1,110482.3982,110482.3982
+771,"Mountain-100 Silver, 38",Bikes,Non-moving candidate,P1,1,284911.0056,284911.0056
+772,"Mountain-100 Silver, 42",Bikes,Non-moving candidate,P1,1,292559.6232,292559.6232
+773,"Mountain-100 Silver, 44",Bikes,Non-moving candidate,P1,1,302120.3952,302120.3952
+774,"Mountain-100 Silver, 48",Bikes,Non-moving candidate,P1,1,313593.3216,313593.3216
+775,"Mountain-100 Black, 38",Bikes,Non-moving candidate,P1,1,294204.632,294204.632
+776,"Mountain-100 Black, 42",Bikes,Non-moving candidate,P1,1,368230.3136,368230.3136
+777,"Mountain-100 Black, 44",Bikes,Non-moving candidate,P1,1,282816.0656,282816.0656
+778,"Mountain-100 Black, 48",Bikes,Non-moving candidate,P1,1,290408.4432,290408.4432
+779,"Mountain-200 Silver, 38",Bikes,Fast,Monitor,0,173389.8715,0.0
+780,"Mountain-200 Silver, 42",Bikes,Fast,Monitor,0,282233.1485,0.0
+781,"Mountain-200 Silver, 46",Bikes,Fast,Monitor,0,177186.73,0.0
+782,"Mountain-200 Black, 38",Bikes,Fast,Monitor,0,235372.4844,0.0
+783,"Mountain-200 Black, 42",Bikes,Fast,Monitor,0,185293.2324,0.0
+784,"Mountain-200 Black, 46",Bikes,Fast,Monitor,0,171521.4381,0.0
+785,"Mountain-300 Black, 38",Bikes,Non-moving candidate,P1,1,81985.6498,81985.6498
+786,"Mountain-300 Black, 40",Bikes,Non-moving candidate,P1,1,133451.0942,133451.0942
+787,"Mountain-300 Black, 44",Bikes,Non-moving candidate,P1,1,83780.956,83780.956
+788,"Mountain-300 Black, 48",Bikes,Non-moving candidate,P2,1,76599.7312,76599.7312
+789,"Road-250 Red, 44",Bikes,Very slow,P1,1,247562.1832,247562.1832
+790,"Road-250 Red, 48",Bikes,Very slow,P2,1,280975.484,280975.484
+791,"Road-250 Red, 52",Bikes,Very slow,P1,1,224780.3872,224780.3872
+792,"Road-250 Red, 58",Bikes,Fast,Monitor,0,352973.1733,0.0
+793,"Road-250 Black, 44",Bikes,Fast,Monitor,0,208363.0186,0.0
+794,"Road-250 Black, 48",Bikes,Fast,Monitor,0,256566.4035,0.0
+795,"Road-250 Black, 52",Bikes,Fast,Monitor,0,292330.2052,0.0
+796,"Road-250 Black, 58",Bikes,Fast,Monitor,0,230132.2892,0.0
+797,"Road-550-W Yellow, 38",Bikes,Fast,Monitor,0,105535.8104,0.0
+798,"Road-550-W Yellow, 40",Bikes,Fast,Monitor,0,94839.6134,0.0
+799,"Road-550-W Yellow, 42",Bikes,Fast,Monitor,0,161869.1146,0.0
+800,"Road-550-W Yellow, 44",Bikes,Fast,Monitor,0,91987.2942,0.0
+801,"Road-550-W Yellow, 48",Bikes,Fast,Monitor,0,95552.6932,0.0
+802,LL Fork,Components,Non-moving candidate,P2,1,56793.7711,56793.7711
+803,ML Fork,Components,No history,P2,1,68723.3232,68723.3232
+804,HL Fork,Components,Non-moving candidate,P1,1,91806.1336,91806.1336
+805,LL Headset,Components,Non-moving candidate,P3,1,11555.6328,11555.6328
+806,ML Headset,Components,Non-moving candidate,P3,1,35061.7696,35061.7696
+807,HL Headset,Components,Non-moving candidate,P3,1,43307.2382,43307.2382
+808,LL Mountain Handlebars,Components,Slow,P3,1,16987.4122,16987.4122
+809,ML Mountain Handlebars,Components,Slow,P3,1,23368.625,23368.625
+810,HL Mountain Handlebars,Components,Slow,P3,1,44855.916,44855.916
+811,LL Road Handlebars,Components,Very slow,P3,1,16433.6898,16433.6898
+812,ML Road Handlebars,Components,No history,P3,1,22598.835,22598.835
+813,HL Road Handlebars,Components,Slow,P3,1,43307.3189,43307.3189
+814,"ML Mountain Frame - Black, 38",Components,Non-moving candidate,P1,1,142523.4031,142523.4031
+815,LL Mountain Front Wheel,Components,Non-moving candidate,P3,1,19472.9176,19472.9176
+816,ML Mountain Front Wheel,Components,Non-moving candidate,P2,1,75916.2078,75916.2078
+817,HL Mountain Front Wheel,Components,Non-moving candidate,P1,1,110768.5605,110768.5605
+818,LL Road Front Wheel,Components,No history,P3,1,33735.9192,33735.9192
+819,ML Road Front Wheel,Components,Very slow,P1,1,87454.3397,87454.3397
+820,HL Road Front Wheel,Components,Non-moving candidate,P1,1,99358.5948,99358.5948
+821,Touring Front Wheel,Components,No history,P2,1,71242.1504,71242.1504
+822,"ML Road Frame-W - Yellow, 38",Components,Slow,P2,1,287310.4688,287310.4688
+823,LL Mountain Rear Wheel,Components,Non-moving candidate,P3,1,26530.9428,26530.9428
+824,ML Mountain Rear Wheel,Components,Very slow,P1,1,85093.6212,85093.6212
+825,HL Mountain Rear Wheel,Components,Non-moving candidate,P1,1,113756.9805,113756.9805
+826,LL Road Rear Wheel,Components,Very slow,P3,1,39933.1411,39933.1411
+827,ML Road Rear Wheel,Components,Non-moving candidate,P1,1,102340.7433,102340.7433
+828,HL Road Rear Wheel,Components,Very slow,P1,1,113510.7736,113510.7736
+829,Touring Rear Wheel,Components,No history,P2,1,80609.2404,80609.2404
+841,"Men's Sports Shorts, S",Clothing,Non-moving candidate,P3,1,7126.8192,7126.8192
+842,"Touring-Panniers, Large",Accessories,No history,P3,1,3712.5,3712.5
+843,Cable Lock,Accessories,Very slow,P3,1,2598.75,2598.75
+844,Minipump,Accessories,Non-moving candidate,P3,1,2374.8192,2374.8192
+845,Mountain Pump,Accessories,No history,P3,1,3339.9216,3339.9216
+846,Taillights - Battery-Powered,Accessories,No history,P3,1,831.0096,831.0096
+847,Headlights - Dual-Beam,Accessories,No history,P3,1,2598.012,2598.012
+848,Headlights - Weatherproof,Accessories,No history,P3,1,4008.6144,4008.6144
+849,"Men's Sports Shorts, M",Clothing,Very slow,P3,1,2672.5572,2672.5572
+850,"Men's Sports Shorts, L",Clothing,Non-moving candidate,P3,1,3563.4096,3563.4096
+851,"Men's Sports Shorts, XL",Clothing,No history,P3,1,4454.262,4454.262
+852,"Women's Tights, S",Clothing,Slow,P3,1,10022.4216,10022.4216
+854,"Women's Tights, L",Clothing,Slow,P3,1,1113.6024,1113.6024
+855,"Men's Bib-Shorts, S",Clothing,Slow,P3,1,2672.7048,2672.7048
+856,"Men's Bib-Shorts, M",Clothing,Slow,P3,1,4009.0572,4009.0572
+857,"Men's Bib-Shorts, L",Clothing,Non-moving candidate,P3,1,5345.4096,5345.4096
+858,"Half-Finger Gloves, S",Clothing,Fast,Monitor,0,2967.6132,0.0
+860,"Half-Finger Gloves, L",Clothing,Fast,Monitor,0,329.7348,0.0
+861,"Full-Finger Gloves, S",Clothing,Slow,P3,1,1128.3048,1128.3048
+862,"Full-Finger Gloves, M",Clothing,Slow,P3,1,1692.4572,1692.4572
+863,"Full-Finger Gloves, L",Clothing,Slow,P3,1,2256.6096,2256.6096
+864,"Classic Vest, S",Clothing,Fast,Monitor,0,4274.82,0.0
+865,"Classic Vest, M",Clothing,Fast,Monitor,0,5129.784,0.0
+866,"Classic Vest, L",Clothing,Slow,P3,1,5984.748,5984.748
+867,"Women's Mountain Shorts, S",Clothing,Fast,Monitor,0,5654.0808,0.0
+868,"Women's Mountain Shorts, M",Clothing,Fast,Monitor,0,6596.4276,0.0
+869,"Women's Mountain Shorts, L",Clothing,Fast,Monitor,0,7538.7744,0.0
+870,Water Bottle - 30 oz.,Accessories,Fast,Monitor,0,470.3076,0.0
+871,Mountain Bottle Cage,Accessories,Fast,Monitor,0,1076.0544,0.0
+872,Road Bottle Cage,Accessories,Fast,Monitor,0,1089.3852,0.0
+873,Patch Kit/8 Patches,Accessories,Fast,Monitor,0,154.17,0.0
+874,"Racing Socks, M",Clothing,Fast,Monitor,0,847.2996,0.0
+875,"Racing Socks, L",Clothing,Fast,Monitor,0,968.3424,0.0
+877,Bike Wash - Dissolver,Accessories,Fast,Monitor,0,107.0388,0.0
+878,Fender Set - Mountain,Accessories,Fast,Monitor,0,887.814,0.0
+879,All-Purpose Bike Stand,Accessories,Fast,Monitor,0,8563.104,0.0
+880,Hydration Pack - 70 oz.,Accessories,Fast,Monitor,0,2221.1604,0.0
+881,"Short-Sleeve Classic Jersey, S",Clothing,Fast,Monitor,0,13469.4252,0.0
+883,"Short-Sleeve Classic Jersey, L",Clothing,Fast,Monitor,0,1496.6028,0.0
+884,"Short-Sleeve Classic Jersey, XL",Clothing,Fast,Monitor,0,2993.2056,0.0
+894,Rear Derailleur,Components,Slow,P3,1,45677.1854,45677.1854
+907,Rear Brakes,Components,Slow,P3,1,34187.778,34187.778
+908,LL Mountain Seat/Saddle,Components,Slow,P3,1,9741.4117,9741.4117
+909,ML Mountain Seat/Saddle,Components,Slow,P3,1,7333.6004,7333.6004
+910,HL Mountain Seat/Saddle,Components,Moderate,Monitor,0,8297.131,0.0
+911,LL Road Seat/Saddle,Components,Very slow,P3,1,10909.4178,10909.4178
+912,ML Road Seat/Saddle,Components,No history,P3,1,15657.7582,15657.7582
+913,HL Road Seat/Saddle,Components,Slow,P3,1,10914.8174,10914.8174
+914,LL Touring Seat/Saddle,Components,Very slow,P3,1,9645.0813,9645.0813
+915,ML Touring Seat/Saddle,Components,Slow,P3,1,6986.0364,6986.0364
+916,HL Touring Seat/Saddle,Components,Slow,P3,1,23115.1058,23115.1058
+921,Mountain Tire Tube,Accessories,Fast,Monitor,0,987.2727,0.0
+922,Road Tire Tube,Accessories,Fast,Monitor,0,753.6115,0.0
+923,Touring Tire Tube,Accessories,Fast,Monitor,0,936.8826,0.0
+928,LL Mountain Tire,Accessories,Fast,Monitor,0,5691.8967,0.0
+929,ML Mountain Tire,Accessories,Fast,Monitor,0,7503.7047,0.0
+930,HL Mountain Tire,Accessories,Fast,Monitor,0,6531.91,0.0
+931,LL Road Tire,Accessories,Fast,Monitor,0,3922.2024,0.0
+932,ML Road Tire,Accessories,Fast,Monitor,0,5364.7762,0.0
+933,HL Road Tire,Accessories,Fast,Monitor,0,6425.3948,0.0
+934,Touring Tire,Accessories,Fast,Monitor,0,5225.9886,0.0
+935,LL Mountain Pedal,Components,Slow,P3,1,9204.5312,9204.5312
+936,ML Mountain Pedal,Components,Slow,P3,1,13976.976,13976.976
+937,HL Mountain Pedal,Components,Moderate,Monitor,0,18087.6788,0.0
+938,LL Road Pedal,Components,Moderate,Monitor,0,8952.8448,0.0
+939,ML Road Pedal,Components,Moderate,Monitor,0,13618.592,0.0
+940,HL Road Pedal,Components,Slow,P3,1,32579.3976,32579.3976
+941,Touring Pedal,Components,Slow,P3,1,31824.246,31824.246
+942,"ML Mountain Frame-W - Silver, 38",Components,Very slow,P1,1,164684.3282,164684.3282
+943,"LL Mountain Frame - Black, 40",Components,Very slow,P1,1,98348.415,98348.415
+944,"LL Mountain Frame - Silver, 40",Components,Slow,P2,1,98612.9716,98612.9716
+945,Front Derailleur,Components,Slow,P3,1,34650.2248,34650.2248
+946,LL Touring Handlebars,Components,Very slow,P3,1,16412.128,16412.128
+947,HL Touring Handlebars,Components,Slow,P3,1,32200.4232,32200.4232
+948,Front Brakes,Components,Slow,P3,1,36268.362,36268.362
+949,LL Crankset,Components,Slow,P3,1,68957.076,68957.076
+950,ML Crankset,Components,Very slow,P1,1,103062.848,103062.848
+951,HL Crankset,Components,Slow,P2,1,165969.7988,165969.7988
+952,Chain,Components,Slow,P3,1,5293.1074,5293.1074
+953,"Touring-2000 Blue, 60",Bikes,Fast,Monitor,0,124599.882,0.0
+954,"Touring-1000 Yellow, 46",Bikes,Fast,Monitor,0,219326.8092,0.0
+955,"Touring-1000 Yellow, 50",Bikes,Fast,Monitor,0,203025.4923,0.0
+956,"Touring-1000 Yellow, 54",Bikes,Fast,Monitor,0,111145.3425,0.0
+957,"Touring-1000 Yellow, 60",Bikes,Fast,Monitor,0,223772.6229,0.0
+958,"Touring-3000 Blue, 54",Bikes,Fast,Monitor,0,75215.5024,0.0
+959,"Touring-3000 Blue, 58",Bikes,Fast,Monitor,0,94134.7392,0.0
+960,"Touring-3000 Blue, 62",Bikes,Fast,Monitor,0,73369.7232,0.0
+961,"Touring-3000 Yellow, 44",Bikes,Fast,Monitor,0,77522.7264,0.0
+962,"Touring-3000 Yellow, 50",Bikes,Fast,Monitor,0,80291.3952,0.0
+963,"Touring-3000 Yellow, 54",Bikes,Fast,Monitor,0,74754.0576,0.0
+964,"Touring-3000 Yellow, 58",Bikes,Fast,Monitor,0,90904.6256,0.0
+965,"Touring-3000 Yellow, 62",Bikes,Fast,Monitor,0,75215.5024,0.0
+966,"Touring-1000 Blue, 46",Bikes,Fast,Monitor,0,274158.5115,0.0
+967,"Touring-1000 Blue, 50",Bikes,Fast,Monitor,0,219326.8092,0.0
+968,"Touring-1000 Blue, 54",Bikes,Fast,Monitor,0,197097.7407,0.0
+969,"Touring-1000 Blue, 60",Bikes,Fast,Monitor,0,191169.9891,0.0
+970,"Touring-2000 Blue, 46",Bikes,Fast,Monitor,0,100435.0564,0.0
+971,"Touring-2000 Blue, 50",Bikes,Fast,Monitor,0,171419.2316,0.0
+972,"Touring-2000 Blue, 54",Bikes,Fast,Monitor,0,97414.4532,0.0
+973,"Road-350-W Yellow, 40",Bikes,Fast,Monitor,0,200264.35,0.0
+974,"Road-350-W Yellow, 42",Bikes,Fast,Monitor,0,160211.48,0.0
+975,"Road-350-W Yellow, 44",Bikes,Fast,Monitor,0,143973.83,0.0
+976,"Road-350-W Yellow, 48",Bikes,Fast,Monitor,0,245729.77,0.0
+977,"Road-750 Black, 58",Bikes,Fast,Monitor,0,52578.3888,0.0
+978,"Touring-3000 Blue, 44",Bikes,Fast,Monitor,0,75215.5024,0.0
+979,"Touring-3000 Blue, 50",Bikes,Fast,Monitor,0,75676.9472,0.0
+980,"Mountain-400-W Silver, 38",Bikes,Fast,Monitor,0,62966.76,0.0
+981,"Mountain-400-W Silver, 40",Bikes,Fast,Monitor,0,64226.0952,0.0
+982,"Mountain-400-W Silver, 42",Bikes,Fast,Monitor,0,64645.8736,0.0
+983,"Mountain-400-W Silver, 46",Bikes,Fast,Monitor,0,68843.6576,0.0
+984,"Mountain-500 Silver, 40",Bikes,Fast,Monitor,0,47465.5566,0.0
+985,"Mountain-500 Silver, 42",Bikes,Fast,Monitor,0,50547.7356,0.0
+986,"Mountain-500 Silver, 44",Bikes,Fast,Monitor,0,47157.3387,0.0
+987,"Mountain-500 Silver, 48",Bikes,Fast,Monitor,0,47773.7745,0.0
+988,"Mountain-500 Silver, 52",Bikes,Fast,Monitor,0,59794.2726,0.0
+989,"Mountain-500 Black, 40",Bikes,Fast,Monitor,0,44186.955,0.0
+990,"Mountain-500 Black, 42",Bikes,Fast,Monitor,0,45070.6941,0.0
+991,"Mountain-500 Black, 44",Bikes,Fast,Monitor,0,45365.2738,0.0
+992,"Mountain-500 Black, 48",Bikes,Fast,Monitor,0,48311.0708,0.0
+993,"Mountain-500 Black, 52",Bikes,Fast,Monitor,0,45070.6941,0.0
+994,LL Bottom Bracket,Components,Slow,P3,1,19512.8824,19512.8824
+995,ML Bottom Bracket,Components,No history,P3,1,36679.6896,36679.6896
+996,HL Bottom Bracket,Components,Slow,P3,1,52323.352,52323.352
+997,"Road-750 Black, 44",Bikes,Fast,Monitor,0,52578.3888,0.0
+998,"Road-750 Black, 48",Bikes,Fast,Monitor,0,53265.688,0.0
+999,"Road-750 Black, 52",Bikes,Fast,Monitor,0,66668.0224,0.0

@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.review",
-              "displayName": "Review"
+              "displayName": "Review",
+              "nativeQueryRef": "review",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Vendors.Suppliers",
-              "displayName": "Suppliers"
+              "displayName": "Suppliers",
+              "nativeQueryRef": "Suppliers"
             }
           ]
         }

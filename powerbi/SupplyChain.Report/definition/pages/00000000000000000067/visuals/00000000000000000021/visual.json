@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.category_name",
-              "displayName": "Category name"
+              "displayName": "Category name",
+              "nativeQueryRef": "category_name",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Inventory.Review value",
-              "displayName": "Review value"
+              "displayName": "Review value",
+              "nativeQueryRef": "Review value"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Stock under review by category  \u00b7  USD'"
+                  "Value": "'Stock under review by category  ·  USD'"
                 }
               }
             },

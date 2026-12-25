@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.period",
-              "displayName": "Period"
+              "displayName": "Period",
+              "nativeQueryRef": "period",
+              "active": true
             }
           ]
         }

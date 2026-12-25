@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Net reduction",
-              "displayName": "Net reduction"
+              "displayName": "Net reduction",
+              "nativeQueryRef": "Net reduction",
+              "active": true
             }
           ]
         }

@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.Review share",
-              "displayName": "Review share"
+              "displayName": "Review share",
+              "nativeQueryRef": "Review share",
+              "active": true
             }
           ]
         }

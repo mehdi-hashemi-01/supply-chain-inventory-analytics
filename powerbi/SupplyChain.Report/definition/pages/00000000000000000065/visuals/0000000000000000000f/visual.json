@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.month",
-              "displayName": "Month"
+              "displayName": "Month",
+              "nativeQueryRef": "month",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Buying.Order value",
-              "displayName": "Order value"
+              "displayName": "Order value",
+              "nativeQueryRef": "Order value"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Completed line value by month  \u00b7  USD'"
+                  "Value": "'Completed line value by month  ·  USD'"
                 }
               }
             },

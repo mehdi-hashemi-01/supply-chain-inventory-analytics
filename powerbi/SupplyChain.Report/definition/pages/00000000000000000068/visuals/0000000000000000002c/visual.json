@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.product_name",
-              "displayName": "Product name"
+              "displayName": "Product name",
+              "nativeQueryRef": "product_name",
+              "active": true
             },
             {
               "field": {
@@ -42,7 +44,9 @@
                 }
               },
               "queryRef": "Planning.priority19",
-              "displayName": "Priority19"
+              "displayName": "Priority19",
+              "nativeQueryRef": "priority19",
+              "active": true
             },
             {
               "field": {
@@ -56,7 +60,9 @@
                 }
               },
               "queryRef": "Planning.owner",
-              "displayName": "Owner"
+              "displayName": "Owner",
+              "nativeQueryRef": "owner",
+              "active": true
             },
             {
               "field": {
@@ -70,7 +76,9 @@
                 }
               },
               "queryRef": "Planning.risk",
-              "displayName": "Risk"
+              "displayName": "Risk",
+              "nativeQueryRef": "risk",
+              "active": true
             },
             {
               "field": {
@@ -84,7 +92,9 @@
                 }
               },
               "queryRef": "Planning.Median cover (days)",
-              "displayName": "Median cover (days)"
+              "displayName": "Median cover (days)",
+              "nativeQueryRef": "Median cover (days)",
+              "active": true
             },
             {
               "field": {
@@ -98,7 +108,9 @@
                 }
               },
               "queryRef": "Planning.Lead gap",
-              "displayName": "Lead gap"
+              "displayName": "Lead gap",
+              "nativeQueryRef": "Lead gap",
+              "active": true
             },
             {
               "field": {
@@ -112,7 +124,9 @@
                 }
               },
               "queryRef": "Planning.Funding required",
-              "displayName": "Funding required"
+              "displayName": "Funding required",
+              "nativeQueryRef": "Funding required",
+              "active": true
             }
           ]
         }
@@ -149,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Availability checks  \u00b7  largest immediate gaps first'"
+                  "Value": "'Availability checks  ·  largest immediate gaps first'"
                 }
               }
             },

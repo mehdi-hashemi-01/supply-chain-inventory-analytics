@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.product_name",
-              "displayName": "Product name"
+              "displayName": "Product name",
+              "nativeQueryRef": "product_name",
+              "active": true
             },
             {
               "field": {
@@ -42,7 +44,9 @@
                 }
               },
               "queryRef": "Inventory.category_name",
-              "displayName": "Category name"
+              "displayName": "Category name",
+              "nativeQueryRef": "category_name",
+              "active": true
             },
             {
               "field": {
@@ -56,7 +60,9 @@
                 }
               },
               "queryRef": "Inventory.movement",
-              "displayName": "Movement"
+              "displayName": "Movement",
+              "nativeQueryRef": "movement",
+              "active": true
             },
             {
               "field": {
@@ -70,7 +76,9 @@
                 }
               },
               "queryRef": "Inventory.priority",
-              "displayName": "Priority"
+              "displayName": "Priority",
+              "nativeQueryRef": "priority",
+              "active": true
             },
             {
               "field": {
@@ -84,7 +92,9 @@
                 }
               },
               "queryRef": "Inventory.Stock value",
-              "displayName": "Stock value"
+              "displayName": "Stock value",
+              "nativeQueryRef": "Stock value",
+              "active": true
             },
             {
               "field": {
@@ -98,7 +108,9 @@
                 }
               },
               "queryRef": "Inventory.Review value",
-              "displayName": "Review value"
+              "displayName": "Review value",
+              "nativeQueryRef": "Review value",
+              "active": true
             }
           ]
         }
@@ -135,7 +147,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Review balances  \u00b7  prioritize by value within each movement class'"
+                  "Value": "'Review balances  ·  prioritize by value within each movement class'"
                 }
               }
             },

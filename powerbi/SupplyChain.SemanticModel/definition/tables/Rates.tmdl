@@ -1,0 +1,38 @@
+table Rates
+	lineageTag: bbabcc50-64b0-5786-97cd-526b61a1e16f
+
+	measure 'Annual change' = IF(COUNTROWS('Rates') = 1, SUM('Rates'[annual_cost_reduction]))
+		formatString: "$"#,0;("$"#,0);"$"0
+		lineageTag: e1b6cf8a-0351-53d5-a257-4afcbcae137f
+
+	column plan
+		dataType: int64
+		lineageTag: e7b19a40-dee1-5669-ae83-13075d249b25
+		summarizeBy: none
+		sourceColumn: plan
+
+	column rate
+		dataType: string
+		lineageTag: 90d242c9-de53-527f-97e9-bbe276021613
+		summarizeBy: none
+		sourceColumn: rate
+
+	column annual_cost_reduction
+		dataType: double
+		lineageTag: 8b16eff1-04a3-528e-ad25-9e110f57189e
+		summarizeBy: none
+		sourceColumn: annual_cost_reduction
+
+	partition Rates = m
+		mode: import
+		source =
+				let
+				    Raw = Binary.FromText("cGxhbixyYXRlLGFubnVhbF9jb3N0X3JlZHVjdGlvbgowLDEwJSwtMzAwNTcuODMxMjYKMCwxNSUsLTQ1MDg2Ljc0Njg5CjAsMjAlLC02MDExNS42NjI1MgowLDI1JSwtNzUxNDQuNTc4MTUKMCwzMCUsLTkwMTczLjQ5Mzc4CjI1LDEwJSwtNDM2MS4xMTIwMgoyNSwxNSUsLTY1NDEuNjY4MDMKMjUsMjAlLC04NzIyLjIyNDA0CjI1LDI1JSwtMTA5MDIuNzgwMDUKMjUsMzAlLC0xMzA4My4zMzYwNgo1MCwxMCUsMjIwMjMuOTQ4ODcKNTAsMTUlLDMzMDM1LjkyMzMwNQo1MCwyMCUsNDQwNDcuODk3NzQKNTAsMjUlLDU1MDU5Ljg3MjE3NQo1MCwzMCUsNjYwNzEuODQ2NjEKNzUsMTAlLDQ4MDg0LjMyOTE3Cjc1LDE1JSw3MjEyNi40OTM3NTUKNzUsMjAlLDk2MTY4LjY1ODM0Cjc1LDI1JSwxMjAyMTAuODIyOTI1Cjc1LDMwJSwxNDQyNTIuOTg3NTEKMTAwLDEwJSw3NDk4My45MjgwMwoxMDAsMTUlLDExMjQ3NS44OTIwNDUKMTAwLDIwJSwxNDk5NjcuODU2MDYKMTAwLDI1JSwxODc0NTkuODIwMDc1CjEwMCwzMCUsMjI0OTUxLjc4NDA5Cg==", BinaryEncoding.Base64),
+				    Rows = Csv.Document(Raw, [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Rows, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"plan", Int64.Type}, {"rate", type text}, {"annual_cost_reduction", type number}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

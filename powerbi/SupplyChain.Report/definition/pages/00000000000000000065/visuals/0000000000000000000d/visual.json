@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Buying.Mean order",
-              "displayName": "Mean order"
+              "displayName": "Mean order",
+              "nativeQueryRef": "Mean order",
+              "active": true
             }
           ]
         }

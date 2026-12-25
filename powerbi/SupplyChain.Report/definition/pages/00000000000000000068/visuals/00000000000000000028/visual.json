@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.Median cover (days)",
-              "displayName": "Median cover (days)"
+              "displayName": "Median cover (days)",
+              "nativeQueryRef": "Median cover (days)",
+              "active": true
             }
           ]
         }

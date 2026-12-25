@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.priority19",
-              "displayName": "Priority19"
+              "displayName": "Priority19",
+              "nativeQueryRef": "priority19",
+              "active": true
             }
           ]
         }

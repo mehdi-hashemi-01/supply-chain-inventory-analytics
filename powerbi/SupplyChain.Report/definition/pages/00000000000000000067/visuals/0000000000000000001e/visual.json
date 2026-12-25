@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Inventory.Stock value",
-              "displayName": "Stock value"
+              "displayName": "Stock value",
+              "nativeQueryRef": "Stock value",
+              "active": true
             }
           ]
         }

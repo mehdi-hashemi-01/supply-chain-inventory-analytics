@@ -2,6 +2,8 @@
 from pathlib import Path
 import json, base64
 import pandas as pd
+from importlib import import_module
+write_tmdl = import_module("21_tmdl").write_tmdl
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'powerbi'
@@ -116,5 +118,5 @@ measure('Planning','Net percent','DIVIDE([Net reduction], [Modeled stock])',pct)
 measure('Planning','Annual at 20%','[Net reduction] * 0.2')
 measure('Planning','Median cover (days)',"MEDIAN('Planning'[cover_days])",'0.0')
 model=dict(name='SupplyChain',compatibilityLevel=1567,model=dict(culture='en-US',defaultPowerBIDataSourceVersion='powerBI_V3',sourceQueryCulture='en-US',tables=tables))
-save(OUT/'SupplyChain.SemanticModel/model.bim',model)
+write_tmdl(model, OUT)
 print(MODE,'validated',len(tables),'tables',sum(len(t['measures']) for t in tables),'measures')

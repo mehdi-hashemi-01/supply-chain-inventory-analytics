@@ -1,0 +1,80 @@
+vendor_id,vendor_name,review,flag,order_count,ordered_line_value,received_quantity,ordered_quantity,rejected_quantity
+1576,Superior Bicycles,Review,1,45,4100307.75,48955.0,49500,603.0
+1684,Professional Athletic Consultants,Within benchmarks,0,47,2931505.5,74282.0,74800,712.0
+1696,Chicago City Saddles,Within benchmarks,0,47,2831442.075,91223.0,91850,602.0
+1680,Jackson Authority,Review,1,47,2317871.325,59432.0,59950,712.0
+1578,"Vision Cycles, Inc.",Review,1,46,2315809.65,60064.0,60500,849.0
+1632,Sport Fan Co.,Review,1,46,2196919.725,57864.0,58300,712.0
+1678,"Proseware, Inc.",Review,1,46,2104664.1,58414.0,58850,794.0
+1506,Greenwood Athletic Company,Review,1,46,2018408.7,50055.0,50600,575.0
+1658,Crowley Sport,Review,1,46,2018408.7,50137.0,50600,712.0
+1586,Mitchell Sports,Review,1,45,1974530.25,49146.0,49500,685.0
+1570,First Rate Bicycles,Review,1,47,1904352.45,60973.0,61600,685.0
+1646,Electronic Bike Repair & Supplies,Within benchmarks,0,48,1873196.325,63750.0,64350,630.0
+1588,Signature Cycles,Review,1,45,1821204.0,49064.0,49500,740.0
+1538,Vista Road Bikes,Review,1,47,1778648.025,51264.0,51700,822.0
+1652,Victory Bikes,Within benchmarks,0,47,1709400.0,73346.0,73700,739.0
+1638,Inline Accessories,Review,1,48,1662922.8,25990.0,26400,492.0
+1628,Bicycle Specialists,Review,1,47,1628278.575,25358.0,25850,410.0
+1508,"Compete Enterprises, Inc",Within benchmarks,0,47,1457096.025,64382.0,64900,603.0
+1542,Hill's Bicycle Service,Review,1,47,1332153.9,51155.0,51700,576.0
+1624,Competition Bike Training Systems,Review,1,47,1329982.5,51237.0,51700,740.0
+1526,International Bicycles,Review,1,47,1325368.275,51210.0,51700,767.0
+1530,Comfort Road Bicycles,Review,1,47,1319396.925,51073.0,51700,630.0
+1498,"Trikes, Inc.",Review,1,48,1269853.2,52200.0,52800,603.0
+1556,West Junction Cycles,Review,1,47,1199969.925,25522.0,25850,492.0
+1568,"Custom Frames, Inc.",Within benchmarks,0,47,1136895.375,108905.0,109450,711.0
+1610,Hybrid Bicycle Center,Review,1,48,1080802.8,25990.0,26400,328.0
+1672,Expert Bike Co,Within benchmarks,0,46,983782.0965,31737.0,31737,163.0
+1682,"Premier Sport, Inc.",Review,1,45,970113.375,24340.0,24750,246.0
+1654,American Bikes,Review,1,47,958673.1,25604.0,25850,492.0
+1664,Anderson's Custom Bikes,Review,1,46,672891.45,24890.0,25300,410.0
+1560,Capital Road Cycles,Review,1,46,628793.55,50164.0,50600,767.0
+1584,Trey Research,Within benchmarks,0,46,477127.98,8712.0,8760,75.0
+1692,Carlson Specialties,Within benchmarks,0,46,462513.87,8418.0,8460,87.0
+1494,Allenson Cycles,Review,1,49,433517.7,26540.0,26950,328.0
+1626,Hill Bicycle Center,Review,1,47,335209.875,25440.0,25850,410.0
+1694,"Compete, Inc.",Within benchmarks,0,47,293081.25,62814.0,63250,630.0
+1544,Circuit Cycles,Review,1,47,279510.0,65346.0,66000,520.0
+1608,Sport Playground,Review,1,46,273619.5,24890.0,25300,492.0
+1620,Lakewood Bicycle,Review,1,46,262727.85,24890.0,25300,328.0
+1644,International Sport Assoc.,Review,1,47,174526.275,25358.0,25850,410.0
+1522,First National Sport Co.,Review,1,47,94184.475,25522.0,25850,410.0
+1514,Training Systems,Within benchmarks,0,48,80429.2335,2646.0,2646,12.0
+1604,Bike Satellite Inc.,Within benchmarks,0,48,75419.7255,2706.0,2706,0.0
+1602,Beaumont Bikes,Within benchmarks,0,47,67978.5435,2493.0,2502,0.0
+1600,Federal Sport,Review,1,47,59984.925,25522.0,25850,410.0
+1674,Varsity Sport Co.,Review,1,47,44385.39,2784.0,2820,36.0
+1656,Mountain Works,Below minimum volume,0,46,33746.454,771.0,771,0.0
+1540,Bergeron Off-Roads,Below minimum volume,0,47,33577.5825,792.0,792,0.0
+1562,Norstan Bike Hut,Below minimum volume,0,46,27019.629,648.0,648,0.0
+1536,Cruger Bike Company,Below minimum volume,0,48,27010.998,642.0,642,0.0
+1504,Chicago Rent-All,Review,1,47,25938.36,2775.0,2820,36.0
+1616,Aurora Bike Center,Below minimum volume,0,47,25427.43,597.0,597,0.0
+1496,Advanced Bicycles,Below minimum volume,0,47,24551.415,570.0,570,0.0
+1686,Pro Sport Industries,Below minimum volume,0,47,24463.8135,576.0,576,0.0
+1590,SUPERSALES INC.,Review,1,45,23625.0,111193.0,112500,1061.0
+1666,Leaf River Terrain,Below minimum volume,0,47,23178.6765,537.0,537,0.0
+1582,Inner City Bikes,Below minimum volume,0,47,22589.1855,513.0,513,0.0
+1554,WestAmerica Bicycle Co.,Below minimum volume,0,47,21806.3475,507.0,507,0.0
+1622,Speed Corporation,Below minimum volume,0,46,21647.115,477.0,477,0.0
+1516,Gardner Touring Cycles,Review,1,47,21378.42,5580.0,5640,75.0
+1492,Australia Bike Retailer,Below minimum volume,0,47,21305.151,495.0,495,0.0
+1572,National Bike Association,Review,1,46,21242.34,5460.0,5520,78.0
+1614,"Reliance Fitness, Inc.",Below minimum volume,0,45,21164.094,465.0,465,0.0
+1534,Ready Rentals,Below minimum volume,0,46,20326.5405,471.0,471,0.0
+1500,Morgan Bike Accessories,Review,1,46,19271.7,2724.0,2760,45.0
+1598,Continental Pro Cycles,Below minimum volume,0,46,18889.479,483.0,483,0.0
+1650,American Bicycles and Wheels,Below minimum volume,0,48,8211.672,144.0,144,0.0
+1580,"Litware, Inc.",Below minimum volume,0,48,7288.1935,144.0,145,0.0
+1698,Business Equipment Center,Below minimum volume,0,47,7087.1535,141.0,141,0.0
+1690,Bloomington Multisport,Below minimum volume,0,47,6875.442,141.0,141,0.0
+1648,Wide World Importers,Below minimum volume,0,48,6835.752,144.0,144,0.0
+1510,International,Below minimum volume,0,45,6436.8675,135.0,135,0.0
+1612,"Midwest Sport, Inc.",Below minimum volume,0,46,6101.739,138.0,138,0.0
+1688,Wood Fitness,Below minimum volume,0,47,5910.156,141.0,141,0.0
+1618,Metro Sport Equipment,Below minimum volume,0,47,5380.137,141.0,141,0.0
+1566,Burnett Road Warriors,Below minimum volume,0,47,4820.508,141.0,141,0.0
+1592,Lindell,Below minimum volume,0,47,4604.355,282.0,282,0.0
+1548,Consumer Cycles,Below minimum volume,0,47,2817.3915,141.0,141,0.0
+1662,Northern Bike Travel,Below minimum volume,0,45,1668.3975,135.0,135,0.0

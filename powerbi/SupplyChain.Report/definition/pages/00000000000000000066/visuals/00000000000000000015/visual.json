@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Vendors.Flagged vendors",
-              "displayName": "Flagged vendors"
+              "displayName": "Flagged vendors",
+              "nativeQueryRef": "Flagged vendors",
+              "active": true
             }
           ]
         }

@@ -28,7 +28,9 @@
                 }
               },
               "queryRef": "Planning.category_name",
-              "displayName": "Category name"
+              "displayName": "Category name",
+              "nativeQueryRef": "category_name",
+              "active": true
             }
           ]
         },
@@ -46,7 +48,8 @@
                 }
               },
               "queryRef": "Planning.Funding required",
-              "displayName": "Funding required"
+              "displayName": "Funding required",
+              "nativeQueryRef": "Funding required"
             }
           ]
         }
@@ -83,7 +86,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Value required to reach target  \u00b7  USD'"
+                  "Value": "'Value required to reach target  ·  USD'"
                 }
               }
             },
