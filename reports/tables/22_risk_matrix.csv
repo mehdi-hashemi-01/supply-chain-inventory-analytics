@@ -1,0 +1,10 @@
+﻿inventory_class,risk,products,excess_value,shortfall_value
+A,Above target,26,1947547.91850000,0.00000000
+A,Below target,8,0.00000000,193346.63840000
+B,Above target,25,810421.87070000,0.00000000
+B,Below target,1,0.00000000,19931.67680000
+C,Above target,20,65598.84210000,0.00000000
+C,Below target,3,0.00000000,4860.66590000
+C,Buffer risk,10,0.00000000,41504.06360000
+C,Lead-time risk,6,0.00000000,42579.31190000
+Zero stock,Lead-time risk,3,0.00000000,24589.07430000

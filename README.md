@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Stage_21_Desktop_Verification_Pending-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_22_Analysis_Verified-25665B)
 
-[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Power BI](#supply-chain-executive-dashboard-stage-21) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Power BI](#supply-chain-executive-dashboard-stage-21) · [Demand forecasting](#demand-forecasting-and-predictive-inventory-planning-stage-22) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -37,6 +37,8 @@ Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) an
 [Stage 19](#excess-inventory-and-stockout-risk-analysis-stage-19) tests whether stock can cover demand until replenishment. Six products fall short in every scenario. At the other end, 42 products stay above target in all seven cases. These groups give procurement and production planners separate starting points for review.
 
 [Stage 20](#working-capital-and-inventory-optimization-analysis-stage-20) compares five inventory reduction plans. Bringing 31 products up to target while cutting only stock above all seven targets could reduce modeled inventory by **9.47%**. The result reverses under a 28-day supply delay.
+
+[Stage 22](#demand-forecasting-and-predictive-inventory-planning-stage-22) compares eight forecast methods. The three-month moving average gives the lowest WAPE among methods covering all 408 test observations. Its error still reaches **62.75%**. The first operational check covers nine purchased items with insufficient stock for 14 days of expected sales.
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -136,6 +138,8 @@ One of the most important findings is that joining order lines directly to both 
 | What can planners reduce after filling baseline gaps? | Across 102 products, the full plan lowers inventory value by **\$749,839 (9.47%)**. | [Five policies](reports/tables/20_policies.csv) |
 | How sensitive is the result to supply delays? | At historical demand, a 28-day wait requires **\$505,393 more** than the recorded balance. | [Stress tests](reports/tables/20_stress.csv) |
 | Where should production planning start? | Seven bike variants account for **58.2%** of the eligible reduction. | [Product ranking](reports/tables/20_pilot.csv) |
+| Which forecast covers the planning set most accurately? | Three-month moving average, with 62.75% WAPE across 408 observations. | [Matched comparisons](reports/tables/22_matched_models.csv) |
+| Which risks persist across assumptions? | Six products have a lead-time gap in all 12 cases. Another 38 have stock above every target. | [Review queue](reports/tables/22_review_queue.csv) |
 
 ### Database coverage and initial checks
 
@@ -2212,6 +2216,31 @@ Across 3,689 completed orders, 38 of the 51 suppliers meeting the volume thresho
 
 The [model builder](scripts/21_dashboard.py) embeds eight CSV inputs into seven reporting tables. Monthly purchases and supplier totals cover the same orders. Adding them would double count purchasing. The 228 valued products and 102 planning items also overlap. Keep their results separate.
 
+### Demand forecasting and predictive inventory planning (stage 22)
+
+[Analysis notes](reports/notes/22_demand_forecasting.md) · [Forecast accuracy](reports/tables/22_model_accuracy.csv) · [Planning queue](reports/tables/22_review_queue.csv) · [Run guide in Persian](22_run_FA.md)
+
+I wanted to see whether the historical-average replenishment model could be improved by forecasting sales directly. The monthly Stage 14 sales grid reconciles to Stage 19 for all 504 products over the common ten-month window. June and July 2014 are excluded because recorded sales thin out. The remaining 37 months support a rolling-origin evaluation, with October 2013–January 2014 reserved for model selection and February–May 2014 for holdout testing.
+
+The simple three-month moving average (MA3) performs better than the per-product selection strategy on the same 408 planning SKU-months. WAPE is **62.75% vs. 76.59%**; MAE is 64.08 vs. 78.21 units. Both methods have substantial error. This is why I kept MA3 as a planning anchor and the selected strategy as a challenger rather than using complex models to justify automated purchasing.
+
+MA3 error rose from 19.07% in the selection window to 62.75% in the test window. Recorded volume fell to 4,275 units in February and jumped to 18,764 in March. Review the timing of sales postings before interpreting these swings as a recurring customer pattern.
+
+![Forecast accuracy](assets/figures/22_model_accuracy.png)
+![Forecasts](assets/figures/22_future_forecast.png)
+![Multi-horizon validation](assets/figures/22_multihorizon_accuracy.png)
+
+The MA3 plan projects 12,464 units per month for 102 screened products. At a modeled 14-day lead time and seven-day review interval, **9 products** may not cover expected lead-time demand; all six previous Stage 19 flags remain. The modeled above-target value is $2.82M and below-target value is $326.8k. Under the combined 28-day and +20% demand scenario, 21 products face lead-time risk and the full-target shortfall grows to $3.82M. These are alternative scenario estimates at recorded standard cost, not expected losses or realized savings.
+
+![Inventory risks](assets/figures/22_stockout_matrix.png)
+![Scenario comparison](assets/figures/22_risk_scenarios.png)
+
+The [review queue](reports/tables/22_review_queue.csv) places nine purchased items first. Six remain at risk under both strategies in all six scenarios. At the other end, 38 products exceed every target across the same 12 combinations. Their summed minimum excess at standard cost is **$921,380**. Bikes account for $879,418 of that total. Confirm actual demand, commitments and open orders before changing production.
+
+![Excess inventory matrix](assets/figures/22_excess_matrix.png)
+
+The full 504-product catalog is retained; 16 sparse-sales products are forecast for review only. Sales do not measure unmet demand or internal consumption. Monthly error buffers are illustrative and do not establish a service probability. The fixed population is selected using data through the cutoff; product eligibility is not independently backtested. Recorded inventory is the existing snapshot, not reconstructed historical stock. The 28 CSV reports and 19 PNG figures can be reproduced independently of SQL Server using packaged verified inputs. All 36 validation checks and 20 numerical controls pass, and project and reference CSVs match byte for byte. Power BI Desktop rendering from Stage 21 remains a separate verification task.
+
 ## Business questions
 
 | Area | Question |
@@ -2235,6 +2264,7 @@ The [model builder](scripts/21_dashboard.py) embeds eight CSV inputs into seven 
 | Review priorities | How does a ranking by stock value differ from prioritizing class A products without recent sales? |
 | Excess and stockout risk | Which products may run out before replenishment, and which remain above target when demand or lead time changes? |
 | Working capital | Which reductions preserve all tested targets, and when would the portfolio need extra funding? |
+| Demand forecasting | Does a more complex method beat a simple moving average on held-out sales, and how does forecast uncertainty affect the reorder threshold? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -2438,6 +2468,8 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [19_plot_inventory_risk.py](scripts/19_plot_inventory_risk.py) | Compare inventory risks and scenarios | Stage 19 reports and [HTML template](scripts/19_dashboard.html) | 12 PNG figures and an [offline dashboard](reports/19_inventory_risk_dashboard.html) |
 | [20_working_capital.py](scripts/20_working_capital.py) | Model inventory investment and reductions | Stage 19 or reference data | Eight CSV reports |
 | [20_plot_capital.py](scripts/20_plot_capital.py) | Compare policies and stress cases | Stage 20 reports | Six PNG figures |
+| [22_analyze_demand_forecasting.py](scripts/22_analyze_demand_forecasting.py) | Score eight methods and build SKU review priorities | Stage 14 and 19 exports or reference files | 28 CSV reports |
+| [22_plot_demand_forecasting.py](scripts/22_plot_demand_forecasting.py) | Compare forecast errors, stock thresholds and scenarios | Validated Stage 22 tables | 19 PNG figures |
 
 ### Stage 01 — Data understanding output files
 
@@ -2760,6 +2792,24 @@ The [stage 18 analysis](#slow-moving-and-non-moving-inventory-risk-analysis-stag
 | [20_pilot.csv](reports/tables/20_pilot.csv) | 42 | Ranked reduction candidates |
 | [20_validation.csv](reports/tables/20_validation.csv) | 69 | Input and model checks |
 
+### Stage 22 — Demand forecasting output files
+
+| Output | Description |
+|:--|:--|
+| [22_model_accuracy.csv](reports/tables/22_model_accuracy.csv) | Eight model families and selected strategy with matched coverage |
+| [22_sparse_model_accuracy.csv](reports/tables/22_sparse_model_accuracy.csv) | Sparse-product performance with matched MA3 results |
+| [22_multihorizon_accuracy.csv](reports/tables/22_multihorizon_accuracy.csv) | Separate horizon 1–3 results |
+| [22_ma3_forecast.csv](reports/tables/22_ma3_forecast.csv) | Planning-anchor three-month projections |
+| [22_future_forecast.csv](reports/tables/22_future_forecast.csv) | Selected-strategy projections |
+| [22_inventory_plan.csv](reports/tables/22_inventory_plan.csv) | Product-level baseline plan |
+| [22_inventory_strategy_comparison.csv](reports/tables/22_inventory_strategy_comparison.csv) | Both strategies across the six scenarios |
+| [22_matched_models.csv](reports/tables/22_matched_models.csv) | Two validation windows with matched MA3 comparisons |
+| [22_monthly_accuracy.csv](reports/tables/22_monthly_accuracy.csv) | Monthly units, errors and bias |
+| [22_excess_matrix.csv](reports/tables/22_excess_matrix.csv) | Class and scenario, with count, units and value |
+| [22_buffer_sensitivity.csv](reports/tables/22_buffer_sensitivity.csv) | Four error-buffer assumptions |
+| [22_review_queue.csv](reports/tables/22_review_queue.csv) | Ranked review list, owners, indicators and unit gaps |
+| [22_validation.csv](reports/tables/22_validation.csv) | 36 passed checks |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -2890,9 +2940,9 @@ Set `MODE` to `reference` for the bundled inputs. The default `auto` mode uses `
 
 Run [20_working_capital.py](scripts/20_working_capital.py) in PyCharm with pandas and NumPy, verify the validation report and run [20_plot_capital.py](scripts/20_plot_capital.py) with Matplotlib. The default `auto` mode uses `19_scenario_analysis.csv`, `19_scenario_summary.csv` and `19_inventory_validation.csv` in `reports/tables/`. A partial set stops the run. With none present the script uses the bundled inputs. Set `MODE` to `reference` to reproduce the figures independently.
 
-### 22. Open the executive dashboard (stage 21)
+### 22. Forecast recorded sales and plan inventory (stage 22)
 
-Extract the complete project and open `powerbi/SupplyChain.pbip` or `powerbi/SupplyChain.Report/definition.pbir` in Power BI Desktop. Refresh the embedded TMDL partitions. The project includes its base-theme resource, seven model tables and 33 DAX measures. See [the Persian guide](START_FA.md) for recovery steps if the project fails to load.
+Run [22_analyze_demand_forecasting.py](scripts/22_analyze_demand_forecasting.py) in PyCharm; check the validation CSV and run [22_plot_demand_forecasting.py](scripts/22_plot_demand_forecasting.py). Set MODE to reference for the embedded inputs; auto uses all six Stage 14 and 19 input files when present and rejects partial sets. Run [numerical tests](tests/test_22_forecasting.py) separately. The optional [SQL source check](sql/22_monthly_recorded_sales.sql) can recreate the Sales-only monthly grid from AdventureWorks; it is not required to run Stage 22. See the [Persian run guide](22_run_FA.md).
 
 ## Repository structure
 
@@ -2910,6 +2960,8 @@ Extract the complete project and open `powerbi/SupplyChain.pbip` or `powerbi/Sup
 | `reference/19_inputs/` | Stage 19 product and movement inputs for offline analysis |
 | `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts, ten inventory movement charts, twelve risk charts and six working capital charts from stages 16–20 |
 | `powerbi/` | Stage 21 report, semantic model and DAX reference |
+| `reference/22_inputs/` | Validated Stage 14 and 19 inputs for offline forecasting |
+| `tests/` | Stage 22 numerical controls |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
 

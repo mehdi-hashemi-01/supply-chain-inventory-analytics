@@ -1,0 +1,505 @@
+﻿product_id,history_months,recent_months,positive_recent_months,adi,cv2,pattern,first_positive_month,product_name,category_name,scope
+1,0,0,0,,,No history,,Adjustable Race,Unclassified,Zero cost
+2,0,0,0,,,No history,,Bearing Ball,Unclassified,Zero cost
+3,0,0,0,,,No history,,BB Ball Bearing,Unclassified,Zero cost
+4,0,0,0,,,No history,,Headset Ball Bearings,Unclassified,Zero cost
+316,0,0,0,,,No history,,Blade,Unclassified,Zero cost
+317,0,0,0,,,No history,,LL Crankarm,Unclassified,Zero cost
+318,0,0,0,,,No history,,ML Crankarm,Unclassified,Zero cost
+319,0,0,0,,,No history,,HL Crankarm,Unclassified,Zero cost
+320,0,0,0,,,No history,,Chainring Bolts,Unclassified,Zero cost
+321,0,0,0,,,No history,,Chainring Nut,Unclassified,Zero cost
+322,0,0,0,,,No history,,Chainring,Unclassified,Zero cost
+323,0,0,0,,,No history,,Crown Race,Unclassified,Zero cost
+324,0,0,0,,,No history,,Chain Stays,Unclassified,Zero cost
+325,0,0,0,,,No history,,Decal 1,Unclassified,Zero cost
+326,0,0,0,,,No history,,Decal 2,Unclassified,Zero cost
+327,0,0,0,,,No history,,Down Tube,Unclassified,Zero cost
+328,0,0,0,,,No history,,Mountain End Caps,Unclassified,Zero cost
+329,0,0,0,,,No history,,Road End Caps,Unclassified,Zero cost
+330,0,0,0,,,No history,,Touring End Caps,Unclassified,Zero cost
+331,0,0,0,,,No history,,Fork End,Unclassified,Zero cost
+332,0,0,0,,,No history,,Freewheel,Unclassified,Zero cost
+341,0,0,0,,,No history,,Flat Washer 1,Unclassified,Zero cost
+342,0,0,0,,,No history,,Flat Washer 6,Unclassified,Zero cost
+343,0,0,0,,,No history,,Flat Washer 2,Unclassified,Zero cost
+344,0,0,0,,,No history,,Flat Washer 9,Unclassified,Zero cost
+345,0,0,0,,,No history,,Flat Washer 4,Unclassified,Zero cost
+346,0,0,0,,,No history,,Flat Washer 3,Unclassified,Zero cost
+347,0,0,0,,,No history,,Flat Washer 8,Unclassified,Zero cost
+348,0,0,0,,,No history,,Flat Washer 5,Unclassified,Zero cost
+349,0,0,0,,,No history,,Flat Washer 7,Unclassified,Zero cost
+350,0,0,0,,,No history,,Fork Crown,Unclassified,Zero cost
+351,0,0,0,,,No history,,Front Derailleur Cage,Unclassified,Zero cost
+352,0,0,0,,,No history,,Front Derailleur Linkage,Unclassified,Zero cost
+355,0,0,0,,,No history,,Guide Pulley,Unclassified,Zero cost
+356,0,0,0,,,No history,,LL Grip Tape,Unclassified,Zero cost
+357,0,0,0,,,No history,,ML Grip Tape,Unclassified,Zero cost
+358,0,0,0,,,No history,,HL Grip Tape,Unclassified,Zero cost
+359,0,0,0,,,No history,,Thin-Jam Hex Nut 9,Unclassified,Zero cost
+360,0,0,0,,,No history,,Thin-Jam Hex Nut 10,Unclassified,Zero cost
+361,0,0,0,,,No history,,Thin-Jam Hex Nut 1,Unclassified,Zero cost
+362,0,0,0,,,No history,,Thin-Jam Hex Nut 2,Unclassified,Zero cost
+363,0,0,0,,,No history,,Thin-Jam Hex Nut 15,Unclassified,Zero cost
+364,0,0,0,,,No history,,Thin-Jam Hex Nut 16,Unclassified,Zero cost
+365,0,0,0,,,No history,,Thin-Jam Hex Nut 5,Unclassified,Zero cost
+366,0,0,0,,,No history,,Thin-Jam Hex Nut 6,Unclassified,Zero cost
+367,0,0,0,,,No history,,Thin-Jam Hex Nut 3,Unclassified,Zero cost
+368,0,0,0,,,No history,,Thin-Jam Hex Nut 4,Unclassified,Zero cost
+369,0,0,0,,,No history,,Thin-Jam Hex Nut 13,Unclassified,Zero cost
+370,0,0,0,,,No history,,Thin-Jam Hex Nut 14,Unclassified,Zero cost
+371,0,0,0,,,No history,,Thin-Jam Hex Nut 7,Unclassified,Zero cost
+372,0,0,0,,,No history,,Thin-Jam Hex Nut 8,Unclassified,Zero cost
+373,0,0,0,,,No history,,Thin-Jam Hex Nut 12,Unclassified,Zero cost
+374,0,0,0,,,No history,,Thin-Jam Hex Nut 11,Unclassified,Zero cost
+375,0,0,0,,,No history,,Hex Nut 5,Unclassified,Zero cost
+376,0,0,0,,,No history,,Hex Nut 6,Unclassified,Zero cost
+377,0,0,0,,,No history,,Hex Nut 16,Unclassified,Zero cost
+378,0,0,0,,,No history,,Hex Nut 17,Unclassified,Zero cost
+379,0,0,0,,,No history,,Hex Nut 7,Unclassified,Zero cost
+380,0,0,0,,,No history,,Hex Nut 8,Unclassified,Zero cost
+381,0,0,0,,,No history,,Hex Nut 9,Unclassified,Zero cost
+382,0,0,0,,,No history,,Hex Nut 22,Unclassified,Zero cost
+383,0,0,0,,,No history,,Hex Nut 23,Unclassified,Zero cost
+384,0,0,0,,,No history,,Hex Nut 12,Unclassified,Zero cost
+385,0,0,0,,,No history,,Hex Nut 13,Unclassified,Zero cost
+386,0,0,0,,,No history,,Hex Nut 1,Unclassified,Zero cost
+387,0,0,0,,,No history,,Hex Nut 10,Unclassified,Zero cost
+388,0,0,0,,,No history,,Hex Nut 11,Unclassified,Zero cost
+389,0,0,0,,,No history,,Hex Nut 2,Unclassified,Zero cost
+390,0,0,0,,,No history,,Hex Nut 20,Unclassified,Zero cost
+391,0,0,0,,,No history,,Hex Nut 21,Unclassified,Zero cost
+392,0,0,0,,,No history,,Hex Nut 3,Unclassified,Zero cost
+393,0,0,0,,,No history,,Hex Nut 14,Unclassified,Zero cost
+394,0,0,0,,,No history,,Hex Nut 15,Unclassified,Zero cost
+395,0,0,0,,,No history,,Hex Nut 4,Unclassified,Zero cost
+396,0,0,0,,,No history,,Hex Nut 18,Unclassified,Zero cost
+397,0,0,0,,,No history,,Hex Nut 19,Unclassified,Zero cost
+398,0,0,0,,,No history,,Handlebar Tube,Unclassified,Zero cost
+399,0,0,0,,,No history,,Head Tube,Unclassified,Zero cost
+400,0,0,0,,,No history,,LL Hub,Unclassified,Zero cost
+401,0,0,0,,,No history,,HL Hub,Unclassified,Zero cost
+402,0,0,0,,,No history,,Keyed Washer,Unclassified,Zero cost
+403,0,0,0,,,No history,,External Lock Washer 3,Unclassified,Zero cost
+404,0,0,0,,,No history,,External Lock Washer 4,Unclassified,Zero cost
+405,0,0,0,,,No history,,External Lock Washer 9,Unclassified,Zero cost
+406,0,0,0,,,No history,,External Lock Washer 5,Unclassified,Zero cost
+407,0,0,0,,,No history,,External Lock Washer 7,Unclassified,Zero cost
+408,0,0,0,,,No history,,External Lock Washer 6,Unclassified,Zero cost
+409,0,0,0,,,No history,,External Lock Washer 1,Unclassified,Zero cost
+410,0,0,0,,,No history,,External Lock Washer 8,Unclassified,Zero cost
+411,0,0,0,,,No history,,External Lock Washer 2,Unclassified,Zero cost
+412,0,0,0,,,No history,,Internal Lock Washer 3,Unclassified,Zero cost
+413,0,0,0,,,No history,,Internal Lock Washer 4,Unclassified,Zero cost
+414,0,0,0,,,No history,,Internal Lock Washer 9,Unclassified,Zero cost
+415,0,0,0,,,No history,,Internal Lock Washer 5,Unclassified,Zero cost
+416,0,0,0,,,No history,,Internal Lock Washer 7,Unclassified,Zero cost
+417,0,0,0,,,No history,,Internal Lock Washer 6,Unclassified,Zero cost
+418,0,0,0,,,No history,,Internal Lock Washer 10,Unclassified,Zero cost
+419,0,0,0,,,No history,,Internal Lock Washer 1,Unclassified,Zero cost
+420,0,0,0,,,No history,,Internal Lock Washer 8,Unclassified,Zero cost
+421,0,0,0,,,No history,,Internal Lock Washer 2,Unclassified,Zero cost
+422,0,0,0,,,No history,,Thin-Jam Lock Nut 9,Unclassified,Zero cost
+423,0,0,0,,,No history,,Thin-Jam Lock Nut 10,Unclassified,Zero cost
+424,0,0,0,,,No history,,Thin-Jam Lock Nut 1,Unclassified,Zero cost
+425,0,0,0,,,No history,,Thin-Jam Lock Nut 2,Unclassified,Zero cost
+426,0,0,0,,,No history,,Thin-Jam Lock Nut 15,Unclassified,Zero cost
+427,0,0,0,,,No history,,Thin-Jam Lock Nut 16,Unclassified,Zero cost
+428,0,0,0,,,No history,,Thin-Jam Lock Nut 5,Unclassified,Zero cost
+429,0,0,0,,,No history,,Thin-Jam Lock Nut 6,Unclassified,Zero cost
+430,0,0,0,,,No history,,Thin-Jam Lock Nut 3,Unclassified,Zero cost
+431,0,0,0,,,No history,,Thin-Jam Lock Nut 4,Unclassified,Zero cost
+432,0,0,0,,,No history,,Thin-Jam Lock Nut 13,Unclassified,Zero cost
+433,0,0,0,,,No history,,Thin-Jam Lock Nut 14,Unclassified,Zero cost
+434,0,0,0,,,No history,,Thin-Jam Lock Nut 7,Unclassified,Zero cost
+435,0,0,0,,,No history,,Thin-Jam Lock Nut 8,Unclassified,Zero cost
+436,0,0,0,,,No history,,Thin-Jam Lock Nut 12,Unclassified,Zero cost
+437,0,0,0,,,No history,,Thin-Jam Lock Nut 11,Unclassified,Zero cost
+438,0,0,0,,,No history,,Lock Nut 5,Unclassified,Zero cost
+439,0,0,0,,,No history,,Lock Nut 6,Unclassified,Zero cost
+440,0,0,0,,,No history,,Lock Nut 16,Unclassified,Zero cost
+441,0,0,0,,,No history,,Lock Nut 17,Unclassified,Zero cost
+442,0,0,0,,,No history,,Lock Nut 7,Unclassified,Zero cost
+443,0,0,0,,,No history,,Lock Nut 8,Unclassified,Zero cost
+444,0,0,0,,,No history,,Lock Nut 9,Unclassified,Zero cost
+445,0,0,0,,,No history,,Lock Nut 22,Unclassified,Zero cost
+446,0,0,0,,,No history,,Lock Nut 23,Unclassified,Zero cost
+447,0,0,0,,,No history,,Lock Nut 12,Unclassified,Zero cost
+448,0,0,0,,,No history,,Lock Nut 13,Unclassified,Zero cost
+449,0,0,0,,,No history,,Lock Nut 1,Unclassified,Zero cost
+450,0,0,0,,,No history,,Lock Nut 10,Unclassified,Zero cost
+451,0,0,0,,,No history,,Lock Nut 11,Unclassified,Zero cost
+452,0,0,0,,,No history,,Lock Nut 2,Unclassified,Zero cost
+453,0,0,0,,,No history,,Lock Nut 20,Unclassified,Zero cost
+454,0,0,0,,,No history,,Lock Nut 21,Unclassified,Zero cost
+455,0,0,0,,,No history,,Lock Nut 3,Unclassified,Zero cost
+456,0,0,0,,,No history,,Lock Nut 14,Unclassified,Zero cost
+457,0,0,0,,,No history,,Lock Nut 15,Unclassified,Zero cost
+458,0,0,0,,,No history,,Lock Nut 4,Unclassified,Zero cost
+459,0,0,0,,,No history,,Lock Nut 19,Unclassified,Zero cost
+460,0,0,0,,,No history,,Lock Nut 18,Unclassified,Zero cost
+461,0,0,0,,,No history,,Lock Ring,Unclassified,Zero cost
+462,0,0,0,,,No history,,Lower Head Race,Unclassified,Zero cost
+463,0,0,0,,,No history,,Lock Washer 4,Unclassified,Zero cost
+464,0,0,0,,,No history,,Lock Washer 5,Unclassified,Zero cost
+465,0,0,0,,,No history,,Lock Washer 10,Unclassified,Zero cost
+466,0,0,0,,,No history,,Lock Washer 6,Unclassified,Zero cost
+467,0,0,0,,,No history,,Lock Washer 13,Unclassified,Zero cost
+468,0,0,0,,,No history,,Lock Washer 8,Unclassified,Zero cost
+469,0,0,0,,,No history,,Lock Washer 1,Unclassified,Zero cost
+470,0,0,0,,,No history,,Lock Washer 7,Unclassified,Zero cost
+471,0,0,0,,,No history,,Lock Washer 12,Unclassified,Zero cost
+472,0,0,0,,,No history,,Lock Washer 2,Unclassified,Zero cost
+473,0,0,0,,,No history,,Lock Washer 9,Unclassified,Zero cost
+474,0,0,0,,,No history,,Lock Washer 3,Unclassified,Zero cost
+475,0,0,0,,,No history,,Lock Washer 11,Unclassified,Zero cost
+476,0,0,0,,,No history,,Metal Angle,Unclassified,Zero cost
+477,0,0,0,,,No history,,Metal Bar 1,Unclassified,Zero cost
+478,0,0,0,,,No history,,Metal Bar 2,Unclassified,Zero cost
+479,0,0,0,,,No history,,Metal Plate 2,Unclassified,Zero cost
+480,0,0,0,,,No history,,Metal Plate 1,Unclassified,Zero cost
+481,0,0,0,,,No history,,Metal Plate 3,Unclassified,Zero cost
+482,0,0,0,,,No history,,Metal Sheet 2,Unclassified,Zero cost
+483,0,0,0,,,No history,,Metal Sheet 3,Unclassified,Zero cost
+484,0,0,0,,,No history,,Metal Sheet 7,Unclassified,Zero cost
+485,0,0,0,,,No history,,Metal Sheet 4,Unclassified,Zero cost
+486,0,0,0,,,No history,,Metal Sheet 5,Unclassified,Zero cost
+487,0,0,0,,,No history,,Metal Sheet 6,Unclassified,Zero cost
+488,0,0,0,,,No history,,Metal Sheet 1,Unclassified,Zero cost
+489,0,0,0,,,No history,,Metal Tread Plate,Unclassified,Zero cost
+490,0,0,0,,,No history,,LL Nipple,Unclassified,Zero cost
+491,0,0,0,,,No history,,HL Nipple,Unclassified,Zero cost
+492,0,0,0,,,No history,,Paint - Black,Unclassified,Zero cost
+493,0,0,0,,,No history,,Paint - Red,Unclassified,Zero cost
+494,0,0,0,,,No history,,Paint - Silver,Unclassified,Zero cost
+495,0,0,0,,,No history,,Paint - Blue,Unclassified,Zero cost
+496,0,0,0,,,No history,,Paint - Yellow,Unclassified,Zero cost
+497,0,0,0,,,No history,,Pinch Bolt,Unclassified,Zero cost
+504,0,0,0,,,No history,,Cup-Shaped Race,Unclassified,Zero cost
+505,0,0,0,,,No history,,Cone-Shaped Race,Unclassified,Zero cost
+506,0,0,0,,,No history,,Reflector,Unclassified,Zero cost
+507,0,0,0,,,No history,,LL Mountain Rim,Unclassified,Zero cost
+508,0,0,0,,,No history,,ML Mountain Rim,Unclassified,Zero cost
+509,0,0,0,,,No history,,HL Mountain Rim,Unclassified,Zero cost
+510,0,0,0,,,No history,,LL Road Rim,Unclassified,Zero cost
+511,0,0,0,,,No history,,ML Road Rim,Unclassified,Zero cost
+512,0,0,0,,,No history,,HL Road Rim,Unclassified,Zero cost
+513,0,0,0,,,No history,,Touring Rim,Unclassified,Zero cost
+514,0,0,0,,,No history,,LL Mountain Seat Assembly,Unclassified,Check internal use
+515,0,0,0,,,No history,,ML Mountain Seat Assembly,Unclassified,Check internal use
+516,0,0,0,,,No history,,HL Mountain Seat Assembly,Unclassified,Check internal use
+517,0,0,0,,,No history,,LL Road Seat Assembly,Unclassified,Check internal use
+518,0,0,0,,,No history,,ML Road Seat Assembly,Unclassified,Check internal use
+519,0,0,0,,,No history,,HL Road Seat Assembly,Unclassified,Check internal use
+520,0,0,0,,,No history,,LL Touring Seat Assembly,Unclassified,Check internal use
+521,0,0,0,,,No history,,ML Touring Seat Assembly,Unclassified,Check internal use
+522,0,0,0,,,No history,,HL Touring Seat Assembly,Unclassified,Check internal use
+523,0,0,0,,,No history,,LL Spindle/Axle,Unclassified,Zero cost
+524,0,0,0,,,No history,,HL Spindle/Axle,Unclassified,Zero cost
+525,0,0,0,,,No history,,LL Shell,Unclassified,Zero cost
+526,0,0,0,,,No history,,HL Shell,Unclassified,Zero cost
+527,0,0,0,,,No history,,Spokes,Unclassified,Zero cost
+528,0,0,0,,,No history,,Seat Lug,Unclassified,Zero cost
+529,0,0,0,,,No history,,Stem,Unclassified,Zero cost
+530,0,0,0,,,No history,,Seat Post,Unclassified,Zero cost
+531,0,0,0,,,No history,,Steerer,Unclassified,Zero cost
+532,0,0,0,,,No history,,Seat Stays,Unclassified,Zero cost
+533,0,0,0,,,No history,,Seat Tube,Unclassified,Zero cost
+534,0,0,0,,,No history,,Top Tube,Unclassified,Zero cost
+535,0,0,0,,,No history,,Tension Pulley,Unclassified,Zero cost
+679,0,0,0,,,No history,,Rear Derailleur Cage,Unclassified,Zero cost
+680,0,0,0,,,No history,,"HL Road Frame - Black, 58",Components,Missing stock
+706,0,0,0,,,No history,,"HL Road Frame - Red, 58",Components,Missing stock
+707,37,12,12,1.00000000,0.08699759,Smooth,2011-05,"Sport-100 Helmet, Red",Accessories,Modeled
+708,37,12,12,1.00000000,0.10421496,Smooth,2011-05,"Sport-100 Helmet, Black",Accessories,Modeled
+709,37,12,0,,,No recent activity,2011-05,"Mountain Bike Socks, M",Clothing,No recent sales
+710,37,12,0,,,No recent activity,2011-05,"Mountain Bike Socks, L",Clothing,No recent sales
+711,37,12,12,1.00000000,0.09264927,Smooth,2011-05,"Sport-100 Helmet, Blue",Accessories,Modeled
+712,37,12,12,1.00000000,0.11209173,Smooth,2011-05,AWC Logo Cap,Clothing,Modeled
+713,12,12,12,1.00000000,0.12150770,Smooth,2013-06,"Long-Sleeve Logo Jersey, S",Clothing,Modeled
+714,37,12,12,1.00000000,0.25205734,Smooth,2011-05,"Long-Sleeve Logo Jersey, M",Clothing,Modeled
+715,37,12,12,1.00000000,0.28280440,Smooth,2011-05,"Long-Sleeve Logo Jersey, L",Clothing,Modeled
+716,37,12,12,1.00000000,0.21407058,Smooth,2011-05,"Long-Sleeve Logo Jersey, XL",Clothing,Modeled
+717,34,12,7,1.71428571,0.33735234,Intermittent,2011-08,"HL Road Frame - Red, 62",Components,Missing stock
+718,34,12,7,1.71428571,0.27782566,Intermittent,2011-08,"HL Road Frame - Red, 44",Components,Missing stock
+719,25,12,2,6.00000000,0.04000000,Intermittent,2012-05,"HL Road Frame - Red, 48",Components,Missing stock
+720,0,0,0,,,No history,,"HL Road Frame - Red, 52",Components,Missing stock
+721,0,0,0,,,No history,,"HL Road Frame - Red, 56",Components,Missing stock
+722,37,12,10,1.20000000,0.28397193,Smooth,2011-05,"LL Road Frame - Black, 58",Components,Missing stock
+723,32,12,2,6.00000000,0.05165289,Intermittent,2011-10,"LL Road Frame - Black, 60",Components,Missing stock
+724,0,0,0,,,No history,,"LL Road Frame - Black, 62",Components,Missing stock
+725,37,12,0,,,No recent activity,2011-05,"LL Road Frame - Red, 44",Components,Missing stock
+726,37,12,2,6.00000000,0.00000000,Intermittent,2011-05,"LL Road Frame - Red, 48",Components,Missing stock
+727,34,12,0,,,No recent activity,2011-08,"LL Road Frame - Red, 52",Components,Missing stock
+728,0,0,0,,,No history,,"LL Road Frame - Red, 58",Components,Missing stock
+729,37,12,1,12.00000000,0.00000000,Insufficient events,2011-05,"LL Road Frame - Red, 60",Components,Missing stock
+730,37,12,2,6.00000000,0.00000000,Intermittent,2011-05,"LL Road Frame - Red, 62",Components,Missing stock
+731,0,0,0,,,No history,,"ML Road Frame - Red, 44",Components,Missing stock
+732,37,12,0,,,No recent activity,2011-05,"ML Road Frame - Red, 48",Components,Missing stock
+733,37,12,0,,,No recent activity,2011-05,"ML Road Frame - Red, 52",Components,Missing stock
+734,0,0,0,,,No history,,"ML Road Frame - Red, 58",Components,Missing stock
+735,0,0,0,,,No history,,"ML Road Frame - Red, 60",Components,Missing stock
+736,34,12,7,1.71428571,1.02901465,Lumpy,2011-08,"LL Road Frame - Black, 44",Components,Missing stock
+737,0,0,0,,,No history,,"LL Road Frame - Black, 48",Components,Missing stock
+738,37,12,10,1.20000000,0.31114007,Smooth,2011-05,"LL Road Frame - Black, 52",Components,Missing stock
+739,34,12,7,1.71428571,0.71357143,Lumpy,2011-08,"HL Mountain Frame - Silver, 42",Components,Missing stock
+740,0,0,0,,,No history,,"HL Mountain Frame - Silver, 44",Components,Missing stock
+741,37,12,0,,,No recent activity,2011-05,"HL Mountain Frame - Silver, 48",Components,Missing stock
+742,37,12,10,1.20000000,0.16043986,Smooth,2011-05,"HL Mountain Frame - Silver, 46",Components,Missing stock
+743,37,12,10,1.20000000,0.21702784,Smooth,2011-05,"HL Mountain Frame - Black, 42",Components,Missing stock
+744,34,12,0,,,No recent activity,2011-08,"HL Mountain Frame - Black, 44",Components,Missing stock
+745,37,12,0,,,No recent activity,2011-05,"HL Mountain Frame - Black, 48",Components,Missing stock
+746,0,0,0,,,No history,,"HL Mountain Frame - Black, 46",Components,Missing stock
+747,37,12,10,1.20000000,0.18752000,Smooth,2011-05,"HL Mountain Frame - Black, 38",Components,Check internal use
+748,37,12,10,1.20000000,0.20175041,Smooth,2011-05,"HL Mountain Frame - Silver, 38",Components,Check internal use
+749,37,12,0,,,No recent activity,2011-05,"Road-150 Red, 62",Bikes,No recent sales
+750,36,12,0,,,No recent activity,2011-06,"Road-150 Red, 44",Bikes,No recent sales
+751,36,12,0,,,No recent activity,2011-06,"Road-150 Red, 48",Bikes,No recent sales
+752,36,12,0,,,No recent activity,2011-06,"Road-150 Red, 52",Bikes,No recent sales
+753,37,12,0,,,No recent activity,2011-05,"Road-150 Red, 56",Bikes,No recent sales
+754,37,12,0,,,No recent activity,2011-05,"Road-450 Red, 58",Bikes,No recent sales
+755,37,12,0,,,No recent activity,2011-05,"Road-450 Red, 60",Bikes,No recent sales
+756,37,12,0,,,No recent activity,2011-05,"Road-450 Red, 44",Bikes,No recent sales
+757,34,12,0,,,No recent activity,2011-08,"Road-450 Red, 48",Bikes,No recent sales
+758,37,12,0,,,No recent activity,2011-05,"Road-450 Red, 52",Bikes,No recent sales
+759,35,12,0,,,No recent activity,2011-07,"Road-650 Red, 58",Bikes,No recent sales
+760,37,12,4,3.00000000,0.28925620,Intermittent,2011-05,"Road-650 Red, 60",Bikes,Sparse sales
+761,37,12,4,3.00000000,0.12500000,Intermittent,2011-05,"Road-650 Red, 62",Bikes,Sparse sales
+762,37,12,4,3.00000000,0.04000000,Intermittent,2011-05,"Road-650 Red, 44",Bikes,Sparse sales
+763,37,12,2,6.00000000,0.00000000,Intermittent,2011-05,"Road-650 Red, 48",Bikes,Sparse sales
+764,37,12,0,,,No recent activity,2011-05,"Road-650 Red, 52",Bikes,No recent sales
+765,37,12,5,2.40000000,0.11111111,Intermittent,2011-05,"Road-650 Black, 58",Bikes,Sparse sales
+766,37,12,0,,,No recent activity,2011-05,"Road-650 Black, 60",Bikes,No recent sales
+767,37,12,0,,,No recent activity,2011-05,"Road-650 Black, 62",Bikes,No recent sales
+768,37,12,0,,,No recent activity,2011-05,"Road-650 Black, 44",Bikes,No recent sales
+769,34,12,1,12.00000000,0.00000000,Insufficient events,2011-08,"Road-650 Black, 48",Bikes,Sparse sales
+770,37,12,3,4.00000000,0.32000000,Intermittent,2011-05,"Road-650 Black, 52",Bikes,Sparse sales
+771,37,12,0,,,No recent activity,2011-05,"Mountain-100 Silver, 38",Bikes,No recent sales
+772,37,12,0,,,No recent activity,2011-05,"Mountain-100 Silver, 42",Bikes,No recent sales
+773,37,12,0,,,No recent activity,2011-05,"Mountain-100 Silver, 44",Bikes,No recent sales
+774,37,12,0,,,No recent activity,2011-05,"Mountain-100 Silver, 48",Bikes,No recent sales
+775,37,12,0,,,No recent activity,2011-05,"Mountain-100 Black, 38",Bikes,No recent sales
+776,37,12,0,,,No recent activity,2011-05,"Mountain-100 Black, 42",Bikes,No recent sales
+777,37,12,0,,,No recent activity,2011-05,"Mountain-100 Black, 44",Bikes,No recent sales
+778,37,12,0,,,No recent activity,2011-05,"Mountain-100 Black, 48",Bikes,No recent sales
+779,25,12,12,1.00000000,0.15230646,Smooth,2012-05,"Mountain-200 Silver, 38",Bikes,Modeled
+780,25,12,12,1.00000000,0.14544770,Smooth,2012-05,"Mountain-200 Silver, 42",Bikes,Modeled
+781,25,12,12,1.00000000,0.09345227,Smooth,2012-05,"Mountain-200 Silver, 46",Bikes,Modeled
+782,25,12,12,1.00000000,0.16213287,Smooth,2012-05,"Mountain-200 Black, 38",Bikes,Modeled
+783,25,12,12,1.00000000,0.12555317,Smooth,2012-05,"Mountain-200 Black, 42",Bikes,Modeled
+784,25,12,12,1.00000000,0.10471778,Smooth,2012-05,"Mountain-200 Black, 46",Bikes,Modeled
+785,25,12,0,,,No recent activity,2012-05,"Mountain-300 Black, 38",Bikes,No recent sales
+786,25,12,0,,,No recent activity,2012-05,"Mountain-300 Black, 40",Bikes,No recent sales
+787,25,12,0,,,No recent activity,2012-05,"Mountain-300 Black, 44",Bikes,No recent sales
+788,25,12,0,,,No recent activity,2012-05,"Mountain-300 Black, 48",Bikes,No recent sales
+789,25,12,0,,,No recent activity,2012-05,"Road-250 Red, 44",Bikes,No recent sales
+790,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,"Road-250 Red, 48",Bikes,Sparse sales
+791,25,12,0,,,No recent activity,2012-05,"Road-250 Red, 52",Bikes,No recent sales
+792,25,12,12,1.00000000,0.27040790,Smooth,2012-05,"Road-250 Red, 58",Bikes,Modeled
+793,25,12,12,1.00000000,0.21912233,Smooth,2012-05,"Road-250 Black, 44",Bikes,Modeled
+794,25,12,12,1.00000000,0.21384688,Smooth,2012-05,"Road-250 Black, 48",Bikes,Modeled
+795,25,12,12,1.00000000,0.22802421,Smooth,2012-05,"Road-250 Black, 52",Bikes,Modeled
+796,25,12,12,1.00000000,0.19406697,Smooth,2012-05,"Road-250 Black, 58",Bikes,Modeled
+797,25,12,12,1.00000000,0.14718339,Smooth,2012-05,"Road-550-W Yellow, 38",Bikes,Modeled
+798,25,12,12,1.00000000,0.19575422,Smooth,2012-05,"Road-550-W Yellow, 40",Bikes,Modeled
+799,25,12,12,1.00000000,0.15995784,Smooth,2012-05,"Road-550-W Yellow, 42",Bikes,Modeled
+800,25,12,12,1.00000000,0.15803402,Smooth,2012-05,"Road-550-W Yellow, 44",Bikes,Modeled
+801,25,12,12,1.00000000,0.17154768,Smooth,2012-05,"Road-550-W Yellow, 48",Bikes,Modeled
+802,25,12,0,,,No recent activity,2012-05,LL Fork,Components,Check internal use
+803,0,0,0,,,No history,,ML Fork,Components,Check internal use
+804,25,12,0,,,No recent activity,2012-05,HL Fork,Components,Check internal use
+805,25,12,0,,,No recent activity,2012-05,LL Headset,Components,Check internal use
+806,25,12,0,,,No recent activity,2012-05,ML Headset,Components,Check internal use
+807,25,12,0,,,No recent activity,2012-05,HL Headset,Components,Check internal use
+808,25,12,10,1.20000000,0.36672036,Smooth,2012-05,LL Mountain Handlebars,Components,Check internal use
+809,25,12,10,1.20000000,0.18319559,Smooth,2012-05,ML Mountain Handlebars,Components,Check internal use
+810,25,12,7,1.71428571,0.10825397,Intermittent,2012-05,HL Mountain Handlebars,Components,Check internal use
+811,25,12,2,6.00000000,0.02707899,Intermittent,2012-05,LL Road Handlebars,Components,Check internal use
+812,0,0,0,,,No history,,ML Road Handlebars,Components,Check internal use
+813,25,12,7,1.71428571,0.13294973,Intermittent,2012-05,HL Road Handlebars,Components,Check internal use
+814,25,12,0,,,No recent activity,2012-05,"ML Mountain Frame - Black, 38",Components,Check internal use
+815,25,12,0,,,No recent activity,2012-05,LL Mountain Front Wheel,Components,Check internal use
+816,25,12,0,,,No recent activity,2012-05,ML Mountain Front Wheel,Components,Check internal use
+817,25,12,0,,,No recent activity,2012-05,HL Mountain Front Wheel,Components,Check internal use
+818,0,0,0,,,No history,,LL Road Front Wheel,Components,Check internal use
+819,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,ML Road Front Wheel,Components,Check internal use
+820,25,12,0,,,No recent activity,2012-05,HL Road Front Wheel,Components,Check internal use
+821,0,0,0,,,No history,,Touring Front Wheel,Components,Check internal use
+822,25,12,11,1.09090909,0.42152190,Smooth,2012-05,"ML Road Frame-W - Yellow, 38",Components,Check internal use
+823,25,12,0,,,No recent activity,2012-05,LL Mountain Rear Wheel,Components,Check internal use
+824,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,ML Mountain Rear Wheel,Components,Check internal use
+825,25,12,0,,,No recent activity,2012-05,HL Mountain Rear Wheel,Components,Check internal use
+826,25,12,2,6.00000000,0.00000000,Intermittent,2012-05,LL Road Rear Wheel,Components,Check internal use
+827,25,12,0,,,No recent activity,2012-05,ML Road Rear Wheel,Components,Check internal use
+828,25,12,0,,,No recent activity,2012-05,HL Road Rear Wheel,Components,Check internal use
+829,0,0,0,,,No history,,Touring Rear Wheel,Components,Check internal use
+830,25,12,0,,,No recent activity,2012-05,"ML Mountain Frame - Black, 40",Components,Missing stock
+831,25,12,0,,,No recent activity,2012-05,"ML Mountain Frame - Black, 44",Components,Missing stock
+832,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,"ML Mountain Frame - Black, 48",Components,Missing stock
+833,25,12,5,2.40000000,0.80555556,Lumpy,2012-05,"ML Road Frame-W - Yellow, 40",Components,Missing stock
+834,0,0,0,,,No history,,"ML Road Frame-W - Yellow, 42",Components,Missing stock
+835,25,12,12,1.00000000,0.55400651,Erratic,2012-05,"ML Road Frame-W - Yellow, 44",Components,Missing stock
+836,25,12,11,1.09090909,0.31303267,Smooth,2012-05,"ML Road Frame-W - Yellow, 48",Components,Missing stock
+837,0,0,0,,,No history,,"HL Road Frame - Black, 62",Components,Missing stock
+838,25,12,7,1.71428571,0.27739459,Intermittent,2012-05,"HL Road Frame - Black, 44",Components,Missing stock
+839,25,12,2,6.00000000,0.00535396,Intermittent,2012-05,"HL Road Frame - Black, 48",Components,Missing stock
+840,0,0,0,,,No history,,"HL Road Frame - Black, 52",Components,Missing stock
+841,25,12,0,,,No recent activity,2012-05,"Men's Sports Shorts, S",Clothing,No recent sales
+842,0,0,0,,,No history,,"Touring-Panniers, Large",Accessories,No recent sales
+843,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,Cable Lock,Accessories,Sparse sales
+844,25,12,0,,,No recent activity,2012-05,Minipump,Accessories,No recent sales
+845,0,0,0,,,No history,,Mountain Pump,Accessories,No recent sales
+846,0,0,0,,,No history,,Taillights - Battery-Powered,Accessories,No recent sales
+847,0,0,0,,,No history,,Headlights - Dual-Beam,Accessories,No recent sales
+848,0,0,0,,,No history,,Headlights - Weatherproof,Accessories,No recent sales
+849,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,"Men's Sports Shorts, M",Clothing,No recent sales
+850,25,12,0,,,No recent activity,2012-05,"Men's Sports Shorts, L",Clothing,No recent sales
+851,0,0,0,,,No history,,"Men's Sports Shorts, XL",Clothing,No recent sales
+852,25,12,4,3.00000000,0.09375000,Intermittent,2012-05,"Women's Tights, S",Clothing,Sparse sales
+853,25,12,0,,,No recent activity,2012-05,"Women's Tights, M",Clothing,No recent sales
+854,25,12,4,3.00000000,0.22314050,Intermittent,2012-05,"Women's Tights, L",Clothing,Sparse sales
+855,25,12,1,12.00000000,0.00000000,Insufficient events,2012-05,"Men's Bib-Shorts, S",Clothing,Sparse sales
+856,25,12,4,3.00000000,0.12000000,Intermittent,2012-05,"Men's Bib-Shorts, M",Clothing,Sparse sales
+857,25,12,0,,,No recent activity,2012-05,"Men's Bib-Shorts, L",Clothing,No recent sales
+858,25,12,12,1.00000000,0.18040535,Smooth,2012-05,"Half-Finger Gloves, S",Clothing,Modeled
+859,25,12,12,1.00000000,0.25521172,Smooth,2012-05,"Half-Finger Gloves, M",Clothing,Modeled
+860,25,12,12,1.00000000,0.21271121,Smooth,2012-05,"Half-Finger Gloves, L",Clothing,Modeled
+861,25,12,4,3.00000000,0.22448980,Intermittent,2012-05,"Full-Finger Gloves, S",Clothing,Sparse sales
+862,25,12,4,3.00000000,0.23456790,Intermittent,2012-05,"Full-Finger Gloves, M",Clothing,Sparse sales
+863,25,12,3,4.00000000,0.15384615,Intermittent,2012-05,"Full-Finger Gloves, L",Clothing,Sparse sales
+864,13,12,12,1.00000000,0.32521915,Smooth,2013-05,"Classic Vest, S",Clothing,Modeled
+865,13,12,12,1.00000000,0.34390146,Smooth,2013-05,"Classic Vest, M",Clothing,Modeled
+866,12,12,12,1.00000000,0.10936593,Smooth,2013-06,"Classic Vest, L",Clothing,Modeled
+867,13,12,12,1.00000000,0.29594669,Smooth,2013-05,"Women's Mountain Shorts, S",Clothing,Modeled
+868,13,12,12,1.00000000,0.19518553,Smooth,2013-05,"Women's Mountain Shorts, M",Clothing,Modeled
+869,13,12,12,1.00000000,0.28859489,Smooth,2013-05,"Women's Mountain Shorts, L",Clothing,Modeled
+870,13,12,12,1.00000000,0.05392318,Smooth,2013-05,Water Bottle - 30 oz.,Accessories,Modeled
+871,13,12,12,1.00000000,0.06162712,Smooth,2013-05,Mountain Bottle Cage,Accessories,Modeled
+872,13,12,12,1.00000000,0.06192694,Smooth,2013-05,Road Bottle Cage,Accessories,Modeled
+873,13,12,12,1.00000000,0.04598455,Smooth,2013-05,Patch Kit/8 Patches,Accessories,Modeled
+874,13,12,12,1.00000000,0.29229167,Smooth,2013-05,"Racing Socks, M",Clothing,Modeled
+875,13,12,12,1.00000000,0.27952078,Smooth,2013-05,"Racing Socks, L",Clothing,Modeled
+876,13,12,12,1.00000000,0.32061188,Smooth,2013-05,Hitch Rack - 4-Bike,Accessories,Modeled
+877,13,12,12,1.00000000,0.19134684,Smooth,2013-05,Bike Wash - Dissolver,Accessories,Modeled
+878,13,12,12,1.00000000,0.06035053,Smooth,2013-05,Fender Set - Mountain,Accessories,Modeled
+879,13,12,12,1.00000000,0.10559205,Smooth,2013-05,All-Purpose Bike Stand,Accessories,Modeled
+880,13,12,12,1.00000000,0.21447778,Smooth,2013-05,Hydration Pack - 70 oz.,Accessories,Modeled
+881,13,12,12,1.00000000,0.25209997,Smooth,2013-05,"Short-Sleeve Classic Jersey, S",Clothing,Modeled
+882,13,12,12,1.00000000,0.06905043,Smooth,2013-05,"Short-Sleeve Classic Jersey, M",Clothing,Modeled
+883,13,12,12,1.00000000,0.28245639,Smooth,2013-05,"Short-Sleeve Classic Jersey, L",Clothing,Modeled
+884,13,12,12,1.00000000,0.27556612,Smooth,2013-05,"Short-Sleeve Classic Jersey, XL",Clothing,Modeled
+885,13,12,10,1.20000000,0.29209450,Smooth,2013-05,"HL Touring Frame - Yellow, 60",Components,Missing stock
+886,13,12,10,1.20000000,0.34151925,Smooth,2013-05,"LL Touring Frame - Yellow, 62",Components,Missing stock
+887,13,12,6,2.00000000,0.20585476,Intermittent,2013-05,"HL Touring Frame - Yellow, 46",Components,Missing stock
+888,13,12,7,1.71428571,0.47048340,Intermittent,2013-05,"HL Touring Frame - Yellow, 50",Components,Missing stock
+889,13,12,10,1.20000000,0.31737876,Smooth,2013-05,"HL Touring Frame - Yellow, 54",Components,Missing stock
+890,13,12,7,1.71428571,0.10476740,Intermittent,2013-05,"HL Touring Frame - Blue, 46",Components,Missing stock
+891,13,12,7,1.71428571,0.07529370,Intermittent,2013-05,"HL Touring Frame - Blue, 50",Components,Missing stock
+892,13,12,10,1.20000000,0.24982464,Smooth,2013-05,"HL Touring Frame - Blue, 54",Components,Missing stock
+893,13,12,10,1.20000000,0.26189768,Smooth,2013-05,"HL Touring Frame - Blue, 60",Components,Missing stock
+894,13,12,7,1.71428571,0.08216835,Intermittent,2013-05,Rear Derailleur,Components,Check internal use
+895,13,12,10,1.20000000,0.38440608,Smooth,2013-05,"LL Touring Frame - Blue, 50",Components,Missing stock
+896,13,12,10,1.20000000,0.24240451,Smooth,2013-05,"LL Touring Frame - Blue, 54",Components,Missing stock
+897,12,12,1,12.00000000,0.00000000,Insufficient events,2013-06,"LL Touring Frame - Blue, 58",Components,Missing stock
+898,13,12,2,6.00000000,0.08163265,Intermittent,2013-05,"LL Touring Frame - Blue, 62",Components,Missing stock
+899,13,12,10,1.20000000,0.39232459,Smooth,2013-05,"LL Touring Frame - Yellow, 44",Components,Missing stock
+900,13,12,10,1.20000000,0.17855805,Smooth,2013-05,"LL Touring Frame - Yellow, 50",Components,Missing stock
+901,0,0,0,,,No history,,"LL Touring Frame - Yellow, 54",Components,Missing stock
+902,13,12,2,6.00000000,0.12591051,Intermittent,2013-05,"LL Touring Frame - Yellow, 58",Components,Missing stock
+903,13,12,2,6.00000000,0.01701323,Intermittent,2013-05,"LL Touring Frame - Blue, 44",Components,Missing stock
+904,13,12,10,1.20000000,0.15713128,Smooth,2013-05,"ML Mountain Frame-W - Silver, 40",Components,Missing stock
+905,13,12,10,1.20000000,0.10381333,Smooth,2013-05,"ML Mountain Frame-W - Silver, 42",Components,Missing stock
+906,13,12,7,1.71428571,0.64286584,Lumpy,2013-05,"ML Mountain Frame-W - Silver, 46",Components,Missing stock
+907,13,12,7,1.71428571,0.28672968,Intermittent,2013-05,Rear Brakes,Components,Check internal use
+908,13,12,7,1.71428571,0.09965807,Intermittent,2013-05,LL Mountain Seat/Saddle,Components,Check internal use
+909,13,12,10,1.20000000,0.18667364,Smooth,2013-05,ML Mountain Seat/Saddle,Components,Check internal use
+910,13,12,10,1.20000000,0.29240123,Smooth,2013-05,HL Mountain Seat/Saddle,Components,Check internal use
+911,13,12,1,12.00000000,0.00000000,Insufficient events,2013-05,LL Road Seat/Saddle,Components,Check internal use
+912,0,0,0,,,No history,,ML Road Seat/Saddle,Components,Check internal use
+913,13,12,4,3.00000000,0.51536066,Lumpy,2013-05,HL Road Seat/Saddle,Components,Check internal use
+914,13,12,2,6.00000000,0.07304602,Intermittent,2013-05,LL Touring Seat/Saddle,Components,Check internal use
+915,13,12,7,1.71428571,0.33142857,Intermittent,2013-05,ML Touring Seat/Saddle,Components,Check internal use
+916,13,12,10,1.20000000,0.30290783,Smooth,2013-05,HL Touring Seat/Saddle,Components,Check internal use
+917,13,12,10,1.20000000,0.14830954,Smooth,2013-05,"LL Mountain Frame - Silver, 42",Components,Missing stock
+918,13,12,7,1.71428571,0.10466468,Intermittent,2013-05,"LL Mountain Frame - Silver, 44",Components,Missing stock
+919,13,12,2,6.00000000,0.03579255,Intermittent,2013-05,"LL Mountain Frame - Silver, 48",Components,Missing stock
+920,13,12,10,1.20000000,0.18220459,Smooth,2013-05,"LL Mountain Frame - Silver, 52",Components,Missing stock
+921,13,12,12,1.00000000,0.07270719,Smooth,2013-05,Mountain Tire Tube,Accessories,Modeled
+922,13,12,12,1.00000000,0.06132511,Smooth,2013-05,Road Tire Tube,Accessories,Modeled
+923,13,12,12,1.00000000,0.09156086,Smooth,2013-05,Touring Tire Tube,Accessories,Modeled
+924,13,12,10,1.20000000,0.20998482,Smooth,2013-05,"LL Mountain Frame - Black, 42",Components,Missing stock
+925,13,12,10,1.20000000,0.12650549,Smooth,2013-05,"LL Mountain Frame - Black, 44",Components,Missing stock
+926,13,12,7,1.71428571,0.09402210,Intermittent,2013-05,"LL Mountain Frame - Black, 48",Components,Missing stock
+927,13,12,1,12.00000000,0.00000000,Insufficient events,2013-05,"LL Mountain Frame - Black, 52",Components,Missing stock
+928,12,12,12,1.00000000,0.09468034,Smooth,2013-06,LL Mountain Tire,Accessories,Modeled
+929,13,12,12,1.00000000,0.08197451,Smooth,2013-05,ML Mountain Tire,Accessories,Modeled
+930,13,12,12,1.00000000,0.06895816,Smooth,2013-05,HL Mountain Tire,Accessories,Modeled
+931,13,12,12,1.00000000,0.06803680,Smooth,2013-05,LL Road Tire,Accessories,Modeled
+932,13,12,12,1.00000000,0.08679764,Smooth,2013-05,ML Road Tire,Accessories,Modeled
+933,13,12,12,1.00000000,0.03371938,Smooth,2013-05,HL Road Tire,Accessories,Modeled
+934,13,12,12,1.00000000,0.08982438,Smooth,2013-05,Touring Tire,Accessories,Modeled
+935,13,12,7,1.71428571,0.09087703,Intermittent,2013-05,LL Mountain Pedal,Components,Check internal use
+936,13,12,7,1.71428571,0.04744001,Intermittent,2013-05,ML Mountain Pedal,Components,Check internal use
+937,13,12,10,1.20000000,0.17599653,Smooth,2013-05,HL Mountain Pedal,Components,Check internal use
+938,13,12,10,1.20000000,0.18120879,Smooth,2013-05,LL Road Pedal,Components,Check internal use
+939,13,12,10,1.20000000,0.23797555,Smooth,2013-05,ML Road Pedal,Components,Check internal use
+940,13,12,10,1.20000000,0.31324557,Smooth,2013-05,HL Road Pedal,Components,Check internal use
+941,13,12,7,1.71428571,0.72949219,Lumpy,2013-05,Touring Pedal,Components,Check internal use
+942,13,12,1,12.00000000,0.00000000,Insufficient events,2013-05,"ML Mountain Frame-W - Silver, 38",Components,Check internal use
+943,13,12,1,12.00000000,0.00000000,Insufficient events,2013-05,"LL Mountain Frame - Black, 40",Components,Check internal use
+944,13,12,10,1.20000000,0.22554265,Smooth,2013-05,"LL Mountain Frame - Silver, 40",Components,Check internal use
+945,13,12,10,1.20000000,0.19547425,Smooth,2013-05,Front Derailleur,Components,Check internal use
+946,13,12,2,6.00000000,0.02218198,Intermittent,2013-05,LL Touring Handlebars,Components,Check internal use
+947,13,12,7,1.71428571,0.15240727,Intermittent,2013-05,HL Touring Handlebars,Components,Check internal use
+948,13,12,10,1.20000000,0.22545541,Smooth,2013-05,Front Brakes,Components,Check internal use
+949,13,12,10,1.20000000,0.26023078,Smooth,2013-05,LL Crankset,Components,Check internal use
+950,13,12,2,6.00000000,0.00147929,Intermittent,2013-05,ML Crankset,Components,Check internal use
+951,13,12,10,1.20000000,0.17660186,Smooth,2013-05,HL Crankset,Components,Check internal use
+952,13,12,10,1.20000000,0.25830617,Smooth,2013-05,Chain,Components,Check internal use
+953,13,12,12,1.00000000,0.29079542,Smooth,2013-05,"Touring-2000 Blue, 60",Bikes,Modeled
+954,13,12,12,1.00000000,0.21569286,Smooth,2013-05,"Touring-1000 Yellow, 46",Bikes,Modeled
+955,13,12,12,1.00000000,0.19406868,Smooth,2013-05,"Touring-1000 Yellow, 50",Bikes,Modeled
+956,13,12,12,1.00000000,0.19080854,Smooth,2013-05,"Touring-1000 Yellow, 54",Bikes,Modeled
+957,13,12,12,1.00000000,0.20540250,Smooth,2013-05,"Touring-1000 Yellow, 60",Bikes,Modeled
+958,13,12,12,1.00000000,0.30793406,Smooth,2013-05,"Touring-3000 Blue, 54",Bikes,Modeled
+959,13,12,12,1.00000000,0.24413332,Smooth,2013-05,"Touring-3000 Blue, 58",Bikes,Modeled
+960,13,12,12,1.00000000,0.31152682,Smooth,2013-05,"Touring-3000 Blue, 62",Bikes,Modeled
+961,13,12,12,1.00000000,0.26908271,Smooth,2013-05,"Touring-3000 Yellow, 44",Bikes,Modeled
+962,13,12,12,1.00000000,0.27142720,Smooth,2013-05,"Touring-3000 Yellow, 50",Bikes,Modeled
+963,13,12,12,1.00000000,0.24517007,Smooth,2013-05,"Touring-3000 Yellow, 54",Bikes,Modeled
+964,13,12,12,1.00000000,0.33112791,Smooth,2013-05,"Touring-3000 Yellow, 58",Bikes,Modeled
+965,13,12,12,1.00000000,0.32236103,Smooth,2013-05,"Touring-3000 Yellow, 62",Bikes,Modeled
+966,13,12,12,1.00000000,0.18715455,Smooth,2013-05,"Touring-1000 Blue, 46",Bikes,Modeled
+967,13,12,12,1.00000000,0.20033918,Smooth,2013-05,"Touring-1000 Blue, 50",Bikes,Modeled
+968,13,12,12,1.00000000,0.21830000,Smooth,2013-05,"Touring-1000 Blue, 54",Bikes,Modeled
+969,13,12,12,1.00000000,0.24802362,Smooth,2013-05,"Touring-1000 Blue, 60",Bikes,Modeled
+970,13,12,12,1.00000000,0.21393695,Smooth,2013-05,"Touring-2000 Blue, 46",Bikes,Modeled
+971,13,12,12,1.00000000,0.21830500,Smooth,2013-05,"Touring-2000 Blue, 50",Bikes,Modeled
+972,13,12,12,1.00000000,0.24302662,Smooth,2013-05,"Touring-2000 Blue, 54",Bikes,Modeled
+973,13,12,12,1.00000000,0.24719000,Smooth,2013-05,"Road-350-W Yellow, 40",Bikes,Modeled
+974,13,12,12,1.00000000,0.19727309,Smooth,2013-05,"Road-350-W Yellow, 42",Bikes,Modeled
+975,13,12,12,1.00000000,0.11956955,Smooth,2013-05,"Road-350-W Yellow, 44",Bikes,Modeled
+976,13,12,12,1.00000000,0.23796928,Smooth,2013-05,"Road-350-W Yellow, 48",Bikes,Modeled
+977,13,12,12,1.00000000,0.12957236,Smooth,2013-05,"Road-750 Black, 58",Bikes,Modeled
+978,13,12,12,1.00000000,0.35986159,Smooth,2013-05,"Touring-3000 Blue, 44",Bikes,Modeled
+979,13,12,12,1.00000000,0.31012242,Smooth,2013-05,"Touring-3000 Blue, 50",Bikes,Modeled
+980,13,12,12,1.00000000,0.10932146,Smooth,2013-05,"Mountain-400-W Silver, 38",Bikes,Modeled
+981,13,12,12,1.00000000,0.23220688,Smooth,2013-05,"Mountain-400-W Silver, 40",Bikes,Modeled
+982,13,12,12,1.00000000,0.12708576,Smooth,2013-05,"Mountain-400-W Silver, 42",Bikes,Modeled
+983,13,12,12,1.00000000,0.14650629,Smooth,2013-05,"Mountain-400-W Silver, 46",Bikes,Modeled
+984,13,12,12,1.00000000,0.32955261,Smooth,2013-05,"Mountain-500 Silver, 40",Bikes,Modeled
+985,13,12,12,1.00000000,0.31488764,Smooth,2013-05,"Mountain-500 Silver, 42",Bikes,Modeled
+986,13,12,12,1.00000000,0.34030083,Smooth,2013-05,"Mountain-500 Silver, 44",Bikes,Modeled
+987,13,12,12,1.00000000,0.30177237,Smooth,2013-05,"Mountain-500 Silver, 48",Bikes,Modeled
+988,13,12,12,1.00000000,0.25321259,Smooth,2013-05,"Mountain-500 Silver, 52",Bikes,Modeled
+989,13,12,12,1.00000000,0.21812657,Smooth,2013-05,"Mountain-500 Black, 40",Bikes,Modeled
+990,13,12,12,1.00000000,0.27774423,Smooth,2013-05,"Mountain-500 Black, 42",Bikes,Modeled
+991,13,12,12,1.00000000,0.30962660,Smooth,2013-05,"Mountain-500 Black, 44",Bikes,Modeled
+992,13,12,12,1.00000000,0.29426181,Smooth,2013-05,"Mountain-500 Black, 48",Bikes,Modeled
+993,13,12,12,1.00000000,0.21950935,Smooth,2013-05,"Mountain-500 Black, 52",Bikes,Modeled
+994,13,12,7,1.71428571,0.08960000,Intermittent,2013-05,LL Bottom Bracket,Components,Check internal use
+995,0,0,0,,,No history,,ML Bottom Bracket,Components,Check internal use
+996,13,12,10,1.20000000,0.17411157,Smooth,2013-05,HL Bottom Bracket,Components,Check internal use
+997,13,12,12,1.00000000,0.09301994,Smooth,2013-05,"Road-750 Black, 44",Bikes,Modeled
+998,13,12,12,1.00000000,0.18481665,Smooth,2013-05,"Road-750 Black, 48",Bikes,Modeled
+999,13,12,12,1.00000000,0.16149324,Smooth,2013-05,"Road-750 Black, 52",Bikes,Modeled

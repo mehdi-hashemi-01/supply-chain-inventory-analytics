@@ -1,0 +1,37 @@
+﻿check,status
+Valid mode,PASS
+Previous checks passed,PASS
+Unique source keys and catalog,PASS
+Nonnegative finite sales,PASS
+Complete 39-month source grid,PASS
+Monthly calendar reconciliation,PASS
+37 usable months,PASS
+Stage 19 comparable sales totals,PASS
+Stage 19 window,PASS
+Planning cohort,PASS
+Baseline matches 102 IDs,PASS
+No look-ahead in rolling origin,PASS
+Unique forecast keys,PASS
+Forecasts finite and nonnegative,PASS
+Planning products forecast all three months,PASS
+Planning holdout 4 months each,PASS
+Three-month holdout horizons complete,PASS
+Anchor forecast complete,PASS
+Scenario completeness,PASS
+Nonnegative nested targets,PASS
+Stock identity,PASS
+Dollar identity,PASS
+Mutually exclusive gaps,PASS
+Lead gap subset,PASS
+All catalog rows preserved,PASS
+Risk matrix reconciles,PASS
+Category reconciliation,PASS
+MA3 comparator matches all candidate keys,PASS
+All methods covered in both windows,PASS
+All monthly planning scores cover 102 products,PASS
+Class excess totals agree for all scenarios,PASS
+Queue covers every planned SKU once,PASS
+Persistent excess uses minima per product,PASS
+Immediate flags match uncovered lead demand,PASS
+Buffer baseline matches MA3 plan,PASS
+Buffers preserve lead flags and increase targets monotonically,PASS

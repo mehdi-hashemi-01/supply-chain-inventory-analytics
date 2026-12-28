@@ -1,0 +1,119 @@
+﻿product_id,selected_model,selection_origins,selection_mae,selection_status,forecast_status,pattern,product_name,category_name,scope
+707,Naive,4,31.25000000,Selected,Forecast,Smooth,"Sport-100 Helmet, Red",Accessories,Modeled
+708,Croston,4,42.97369326,Selected,Forecast,Smooth,"Sport-100 Helmet, Black",Accessories,Modeled
+711,Croston,4,42.67628165,Selected,Forecast,Smooth,"Sport-100 Helmet, Blue",Accessories,Modeled
+712,Croston,4,43.37101731,Selected,Forecast,Smooth,AWC Logo Cap,Clothing,Modeled
+713,Naive,4,6.50000000,Selected,Forecast,Smooth,"Long-Sleeve Logo Jersey, S",Clothing,Modeled
+714,"SARIMA(1,0,0)(0,1,0)[12]",4,8.27796569,Selected,Forecast,Smooth,"Long-Sleeve Logo Jersey, M",Clothing,Modeled
+715,"SARIMA(1,0,0)(0,1,0)[12]",4,33.96660475,Selected,Forecast,Smooth,"Long-Sleeve Logo Jersey, L",Clothing,Modeled
+716,SBA,4,7.40273041,Selected,Forecast,Smooth,"Long-Sleeve Logo Jersey, XL",Clothing,Modeled
+760,MA3,4,0.66666667,Selected,Forecast,Intermittent,"Road-650 Red, 60",Bikes,Sparse sales
+761,MA3,4,0.50000000,Selected,Forecast,Intermittent,"Road-650 Red, 62",Bikes,Sparse sales
+762,Naive,4,1.00000000,Selected,Forecast,Intermittent,"Road-650 Red, 44",Bikes,Sparse sales
+763,MA3,4,0.33333333,Selected,Forecast,Intermittent,"Road-650 Red, 48",Bikes,Sparse sales
+765,MA3,4,0.50000000,Selected,Forecast,Intermittent,"Road-650 Black, 58",Bikes,Sparse sales
+769,MA3,4,0.41666667,Selected,Forecast,Insufficient events,"Road-650 Black, 48",Bikes,Sparse sales
+770,MA3,4,0.58333333,Selected,Forecast,Intermittent,"Road-650 Black, 52",Bikes,Sparse sales
+779,SES,4,13.06215953,Selected,Forecast,Smooth,"Mountain-200 Silver, 38",Bikes,Modeled
+780,Seasonal naive,4,11.00000000,Selected,Forecast,Smooth,"Mountain-200 Silver, 42",Bikes,Modeled
+781,MA3,4,10.41666667,Selected,Forecast,Smooth,"Mountain-200 Silver, 46",Bikes,Modeled
+782,MA3,4,18.66666667,Selected,Forecast,Smooth,"Mountain-200 Black, 38",Bikes,Modeled
+783,Naive,4,20.75000000,Selected,Forecast,Smooth,"Mountain-200 Black, 42",Bikes,Modeled
+784,MA3,4,6.25000000,Selected,Forecast,Smooth,"Mountain-200 Black, 46",Bikes,Modeled
+790,MA3,4,1.25000000,Selected,Forecast,Insufficient events,"Road-250 Red, 48",Bikes,Sparse sales
+792,MA3,4,9.08333333,Selected,Forecast,Smooth,"Road-250 Red, 58",Bikes,Modeled
+793,Naive,4,7.50000000,Selected,Forecast,Smooth,"Road-250 Black, 44",Bikes,Modeled
+794,Seasonal naive,4,6.50000000,Selected,Forecast,Smooth,"Road-250 Black, 48",Bikes,Modeled
+795,Seasonal naive,4,5.50000000,Selected,Forecast,Smooth,"Road-250 Black, 52",Bikes,Modeled
+796,Seasonal naive,4,5.75000000,Selected,Forecast,Smooth,"Road-250 Black, 58",Bikes,Modeled
+797,MA3,4,7.91666667,Selected,Forecast,Smooth,"Road-550-W Yellow, 38",Bikes,Modeled
+798,Seasonal naive,4,4.50000000,Selected,Forecast,Smooth,"Road-550-W Yellow, 40",Bikes,Modeled
+799,MA3,4,7.00000000,Selected,Forecast,Smooth,"Road-550-W Yellow, 42",Bikes,Modeled
+800,Seasonal naive,4,7.75000000,Selected,Forecast,Smooth,"Road-550-W Yellow, 44",Bikes,Modeled
+801,SES,4,9.13900488,Selected,Forecast,Smooth,"Road-550-W Yellow, 48",Bikes,Modeled
+843,Naive,4,0.25000000,Selected,Forecast,Insufficient events,Cable Lock,Accessories,Sparse sales
+852,Naive,4,1.00000000,Selected,Forecast,Intermittent,"Women's Tights, S",Clothing,Sparse sales
+854,Naive,4,0.25000000,Selected,Forecast,Intermittent,"Women's Tights, L",Clothing,Sparse sales
+855,Naive,4,0.00000000,Selected,Forecast,Insufficient events,"Men's Bib-Shorts, S",Clothing,Sparse sales
+856,Naive,4,0.00000000,Selected,Forecast,Intermittent,"Men's Bib-Shorts, M",Clothing,Sparse sales
+858,Naive,4,11.75000000,Selected,Forecast,Smooth,"Half-Finger Gloves, S",Clothing,Modeled
+859,Naive,4,31.50000000,Selected,Forecast,Smooth,"Half-Finger Gloves, M",Clothing,Modeled
+860,Naive,4,18.75000000,Selected,Forecast,Smooth,"Half-Finger Gloves, L",Clothing,Modeled
+861,MA3,4,1.08333333,Selected,Forecast,Intermittent,"Full-Finger Gloves, S",Clothing,Sparse sales
+862,MA3,4,0.58333333,Selected,Forecast,Intermittent,"Full-Finger Gloves, M",Clothing,Sparse sales
+863,MA3,4,2.50000000,Selected,Forecast,Intermittent,"Full-Finger Gloves, L",Clothing,Sparse sales
+864,Naive,4,63.75000000,Selected,Forecast,Smooth,"Classic Vest, S",Clothing,Modeled
+865,Naive,4,32.00000000,Selected,Forecast,Smooth,"Classic Vest, M",Clothing,Modeled
+866,MA3,4,3.83333333,Selected,Forecast,Smooth,"Classic Vest, L",Clothing,Modeled
+867,MA3,4,41.25000000,Selected,Forecast,Smooth,"Women's Mountain Shorts, S",Clothing,Modeled
+868,MA3,4,19.75000000,Selected,Forecast,Smooth,"Women's Mountain Shorts, M",Clothing,Modeled
+869,Naive,4,58.75000000,Selected,Forecast,Smooth,"Women's Mountain Shorts, L",Clothing,Modeled
+870,MA3,4,21.41666667,Selected,Forecast,Smooth,Water Bottle - 30 oz.,Accessories,Modeled
+871,Naive,4,20.50000000,Selected,Forecast,Smooth,Mountain Bottle Cage,Accessories,Modeled
+872,MA3,4,23.66666667,Selected,Forecast,Smooth,Road Bottle Cage,Accessories,Modeled
+873,Naive,4,15.75000000,Selected,Forecast,Smooth,Patch Kit/8 Patches,Accessories,Modeled
+874,MA3,4,36.41666667,Selected,Forecast,Smooth,"Racing Socks, M",Clothing,Modeled
+875,MA3,4,35.41666667,Selected,Forecast,Smooth,"Racing Socks, L",Clothing,Modeled
+876,Naive,4,47.75000000,Selected,Forecast,Smooth,Hitch Rack - 4-Bike,Accessories,Modeled
+877,Naive,4,28.50000000,Selected,Forecast,Smooth,Bike Wash - Dissolver,Accessories,Modeled
+878,Naive,4,17.50000000,Selected,Forecast,Smooth,Fender Set - Mountain,Accessories,Modeled
+879,Naive,4,2.50000000,Selected,Forecast,Smooth,All-Purpose Bike Stand,Accessories,Modeled
+880,Naive,4,35.00000000,Selected,Forecast,Smooth,Hydration Pack - 70 oz.,Accessories,Modeled
+881,Naive,4,26.75000000,Selected,Forecast,Smooth,"Short-Sleeve Classic Jersey, S",Clothing,Modeled
+882,Naive,4,4.00000000,Selected,Forecast,Smooth,"Short-Sleeve Classic Jersey, M",Clothing,Modeled
+883,Naive,4,35.50000000,Selected,Forecast,Smooth,"Short-Sleeve Classic Jersey, L",Clothing,Modeled
+884,Naive,4,47.25000000,Selected,Forecast,Smooth,"Short-Sleeve Classic Jersey, XL",Clothing,Modeled
+921,MA3,4,14.91666667,Selected,Forecast,Smooth,Mountain Tire Tube,Accessories,Modeled
+922,MA3,4,11.33333333,Selected,Forecast,Smooth,Road Tire Tube,Accessories,Modeled
+923,Naive,4,3.75000000,Selected,Forecast,Smooth,Touring Tire Tube,Accessories,Modeled
+928,MA3,4,6.58333333,Selected,Forecast,Smooth,LL Mountain Tire,Accessories,Modeled
+929,Naive,4,9.25000000,Selected,Forecast,Smooth,ML Mountain Tire,Accessories,Modeled
+930,MA3,4,14.66666667,Selected,Forecast,Smooth,HL Mountain Tire,Accessories,Modeled
+931,MA3,4,7.41666667,Selected,Forecast,Smooth,LL Road Tire,Accessories,Modeled
+932,MA3,4,12.08333333,Selected,Forecast,Smooth,ML Road Tire,Accessories,Modeled
+933,MA3,4,4.16666667,Selected,Forecast,Smooth,HL Road Tire,Accessories,Modeled
+934,MA3,4,8.58333333,Selected,Forecast,Smooth,Touring Tire,Accessories,Modeled
+953,MA3,4,18.16666667,Selected,Forecast,Smooth,"Touring-2000 Blue, 60",Bikes,Modeled
+954,MA3,4,16.83333333,Selected,Forecast,Smooth,"Touring-1000 Yellow, 46",Bikes,Modeled
+955,MA3,4,16.50000000,Selected,Forecast,Smooth,"Touring-1000 Yellow, 50",Bikes,Modeled
+956,MA3,4,13.33333333,Selected,Forecast,Smooth,"Touring-1000 Yellow, 54",Bikes,Modeled
+957,SES,4,13.76773375,Selected,Forecast,Smooth,"Touring-1000 Yellow, 60",Bikes,Modeled
+958,MA3,4,17.08333333,Selected,Forecast,Smooth,"Touring-3000 Blue, 54",Bikes,Modeled
+959,MA3,4,8.66666667,Selected,Forecast,Smooth,"Touring-3000 Blue, 58",Bikes,Modeled
+960,MA3,4,8.66666667,Selected,Forecast,Smooth,"Touring-3000 Blue, 62",Bikes,Modeled
+961,MA3,4,22.66666667,Selected,Forecast,Smooth,"Touring-3000 Yellow, 44",Bikes,Modeled
+962,MA3,4,9.50000000,Selected,Forecast,Smooth,"Touring-3000 Yellow, 50",Bikes,Modeled
+963,MA3,4,12.08333333,Selected,Forecast,Smooth,"Touring-3000 Yellow, 54",Bikes,Modeled
+964,MA3,4,9.33333333,Selected,Forecast,Smooth,"Touring-3000 Yellow, 58",Bikes,Modeled
+965,Naive,4,25.25000000,Selected,Forecast,Smooth,"Touring-3000 Yellow, 62",Bikes,Modeled
+966,MA3,4,13.00000000,Selected,Forecast,Smooth,"Touring-1000 Blue, 46",Bikes,Modeled
+967,SES,4,11.18064333,Selected,Forecast,Smooth,"Touring-1000 Blue, 50",Bikes,Modeled
+968,MA3,4,8.91666667,Selected,Forecast,Smooth,"Touring-1000 Blue, 54",Bikes,Modeled
+969,MA3,4,19.41666667,Selected,Forecast,Smooth,"Touring-1000 Blue, 60",Bikes,Modeled
+970,MA3,4,10.08333333,Selected,Forecast,Smooth,"Touring-2000 Blue, 46",Bikes,Modeled
+971,MA3,4,8.41666667,Selected,Forecast,Smooth,"Touring-2000 Blue, 50",Bikes,Modeled
+972,SES,4,9.67373053,Selected,Forecast,Smooth,"Touring-2000 Blue, 54",Bikes,Modeled
+973,SES,4,12.92597888,Selected,Forecast,Smooth,"Road-350-W Yellow, 40",Bikes,Modeled
+974,SES,4,11.79855142,Selected,Forecast,Smooth,"Road-350-W Yellow, 42",Bikes,Modeled
+975,MA3,4,4.75000000,Selected,Forecast,Smooth,"Road-350-W Yellow, 44",Bikes,Modeled
+976,SES,4,15.47341785,Selected,Forecast,Smooth,"Road-350-W Yellow, 48",Bikes,Modeled
+977,SES,4,8.66610613,Selected,Forecast,Smooth,"Road-750 Black, 58",Bikes,Modeled
+978,MA3,4,13.50000000,Selected,Forecast,Smooth,"Touring-3000 Blue, 44",Bikes,Modeled
+979,SES,4,17.41814100,Selected,Forecast,Smooth,"Touring-3000 Blue, 50",Bikes,Modeled
+980,MA3,4,3.50000000,Selected,Forecast,Smooth,"Mountain-400-W Silver, 38",Bikes,Modeled
+981,MA3,4,7.83333333,Selected,Forecast,Smooth,"Mountain-400-W Silver, 40",Bikes,Modeled
+982,MA3,4,5.33333333,Selected,Forecast,Smooth,"Mountain-400-W Silver, 42",Bikes,Modeled
+983,MA3,4,7.83333333,Selected,Forecast,Smooth,"Mountain-400-W Silver, 46",Bikes,Modeled
+984,SES,4,13.35802800,Selected,Forecast,Smooth,"Mountain-500 Silver, 40",Bikes,Modeled
+985,Naive,4,10.50000000,Selected,Forecast,Smooth,"Mountain-500 Silver, 42",Bikes,Modeled
+986,SES,4,7.74545375,Selected,Forecast,Smooth,"Mountain-500 Silver, 44",Bikes,Modeled
+987,SES,4,11.97567672,Selected,Forecast,Smooth,"Mountain-500 Silver, 48",Bikes,Modeled
+988,MA3,4,6.83333333,Selected,Forecast,Smooth,"Mountain-500 Silver, 52",Bikes,Modeled
+989,SES,4,2.69629290,Selected,Forecast,Smooth,"Mountain-500 Black, 40",Bikes,Modeled
+990,Naive,4,7.25000000,Selected,Forecast,Smooth,"Mountain-500 Black, 42",Bikes,Modeled
+991,SES,4,3.73134582,Selected,Forecast,Smooth,"Mountain-500 Black, 44",Bikes,Modeled
+992,MA3,4,8.08333333,Selected,Forecast,Smooth,"Mountain-500 Black, 48",Bikes,Modeled
+993,MA3,4,4.83333333,Selected,Forecast,Smooth,"Mountain-500 Black, 52",Bikes,Modeled
+997,MA3,4,9.16666667,Selected,Forecast,Smooth,"Road-750 Black, 44",Bikes,Modeled
+998,SES,4,15.39625067,Selected,Forecast,Smooth,"Road-750 Black, 48",Bikes,Modeled
+999,Naive,4,8.25000000,Selected,Forecast,Smooth,"Road-750 Black, 52",Bikes,Modeled
