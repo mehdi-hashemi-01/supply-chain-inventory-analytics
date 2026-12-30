@@ -38,7 +38,7 @@ Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) an
 
 [Stage 20](#working-capital-and-inventory-optimization-analysis-stage-20) compares five inventory reduction plans. Bringing 31 products up to target while cutting only stock above all seven targets could reduce modeled inventory by **9.47%**. The result reverses under a 28-day supply delay.
 
-[Stage 22](#demand-forecasting-and-predictive-inventory-planning-stage-22) compares eight forecast methods. The three-month moving average gives the lowest WAPE among methods covering all 408 test observations. Its error still reaches **62.75%**. The first operational check covers nine purchased items with insufficient stock for 14 days of expected sales.
+[Stage 22](#demand-forecasting-and-predictive-inventory-planning-stage-22) tests eight forecasting methods on recorded sales. A three-month moving average (MA3) had the lowest error among methods covering all 102 planning products. Nine purchased items may run short before replenishment. Three of them account for **85.5% of the \$14,467 lead-time gap**. [See the review queue](reports/tables/22_review_queue.csv).
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
 
@@ -138,8 +138,10 @@ One of the most important findings is that joining order lines directly to both 
 | What can planners reduce after filling baseline gaps? | Across 102 products, the full plan lowers inventory value by **\$749,839 (9.47%)**. | [Five policies](reports/tables/20_policies.csv) |
 | How sensitive is the result to supply delays? | At historical demand, a 28-day wait requires **\$505,393 more** than the recorded balance. | [Stress tests](reports/tables/20_stress.csv) |
 | Where should production planning start? | Seven bike variants account for **58.2%** of the eligible reduction. | [Product ranking](reports/tables/20_pilot.csv) |
-| Which forecast covers the planning set most accurately? | Three-month moving average, with 62.75% WAPE across 408 observations. | [Matched comparisons](reports/tables/22_matched_models.csv) |
-| Which risks persist across assumptions? | Six products have a lead-time gap in all 12 cases. Another 38 have stock above every target. | [Review queue](reports/tables/22_review_queue.csv) |
+| Which method had the lowest error at full coverage? | MA3 had **62.75% WAPE** versus 76.59% for the models selected per product across 408 holdout observations. | [Matched comparisons](reports/tables/22_matched_models.csv) |
+| Which shortage should procurement check first? | Hitch Rack - 4-Bike has zero recorded stock and a 128-unit lead-time gap. | [Review queue](reports/tables/22_review_queue.csv) |
+| What changes if delivery takes four weeks and demand rises 20%? | MA3 lead-time flags rise from 9 to 21. The weekly shortfall rises from \$326,811 to \$3,824,309. | [Scenario results](reports/tables/22_scenario_summary.csv) |
+| Which risks persist across assumptions? | Six products fall short of lead-time demand in all 12 cases. Another 38 stay above every target by a combined minimum of \$921,380 at cost. | [Product scenarios](reports/tables/22_inventory_strategy_scenarios.csv) |
 
 ### Database coverage and initial checks
 
@@ -2218,28 +2220,217 @@ The [model builder](scripts/21_dashboard.py) embeds eight CSV inputs into seven 
 
 ### Demand forecasting and predictive inventory planning (stage 22)
 
-[Analysis notes](reports/notes/22_demand_forecasting.md) · [Forecast accuracy](reports/tables/22_model_accuracy.csv) · [Planning queue](reports/tables/22_review_queue.csv) · [Run guide in Persian](22_run_FA.md)
+[Methods and assumptions](reports/notes/22_demand_forecasting.md) · [Forecast results](reports/tables/22_matched_models.csv) · [Review queue](reports/tables/22_review_queue.csv) · [Stage 22 files](#stage-22--demand-forecasting-output-files) · [Persian run guide](22_run_FA.md)
 
-I wanted to see whether the historical-average replenishment model could be improved by forecasting sales directly. The monthly Stage 14 sales grid reconciles to Stage 19 for all 504 products over the common ten-month window. June and July 2014 are excluded because recorded sales thin out. The remaining 37 months support a rolling-origin evaluation, with October 2013–January 2014 reserved for model selection and February–May 2014 for holdout testing.
+**Use the three-month moving average (MA3) for the first planning review.** It had the lowest error among methods that covered all 102 products. Even so, it missed the timing of large swings in sales. Procurement should check nine purchased items before the next receipt. Production planning has a separate task, reviewing bike variants that remain above target even under stress.
 
-The simple three-month moving average (MA3) performs better than the per-product selection strategy on the same 408 planning SKU-months. WAPE is **62.75% vs. 76.59%**; MAE is 64.08 vs. 78.21 units. Both methods have substantial error. This is why I kept MA3 as a planning anchor and the selected strategy as a challenger rather than using complex models to justify automated purchasing.
+#### 22.01–22.02 · Which sales histories support a forecast?
 
-MA3 error rose from 19.07% in the selection window to 62.75% in the test window. Recorded volume fell to 4,275 units in February and jumped to 18,764 in March. Review the timing of sales postings before interpreting these swings as a recurring customer pattern.
+The Stage 14 sales series reconciles to Stage 19 for all 504 products over August 2013–May 2014. The catalog records only 2,130 units in June 2014 and none in July. I kept both months in the coverage audit and used **May 2011–May 2014** for modeling. Treating the last two months as a collapse in demand would pull the forecast down just before the planning period.
 
-![Forecast accuracy](assets/figures/22_model_accuracy.png)
-![Forecasts](assets/figures/22_future_forecast.png)
-![Multi-horizon validation](assets/figures/22_multihorizon_accuracy.png)
+| Group | Products | Planning use |
+|:--|--:|:--|
+| Stage 19 planning group | 102 | Forecast and compare inventory targets for 60 bikes, 22 accessories and 20 clothing items |
+| Sparse sales | 16 | Forecast for manual review and withhold automatic targets |
+| Remaining catalog | 386 | Retain in the coverage audit and check other demand sources before setting targets |
 
-The MA3 plan projects 12,464 units per month for 102 screened products. At a modeled 14-day lead time and seven-day review interval, **9 products** may not cover expected lead-time demand; all six previous Stage 19 flags remain. The modeled above-target value is $2.82M and below-target value is $326.8k. Under the combined 28-day and +20% demand scenario, 21 products face lead-time risk and the full-target shortfall grows to $3.82M. These are alternative scenario estimates at recorded standard cost, not expected losses or realized savings.
+I measured the interval between sales (ADI) and the variation in positive sales quantities (CV²) over the latest 12 months or the shorter history since the first sale. All 102 planning products fall in the smooth group. That classification describes sales frequency and size. It offers little protection against several products moving sharply in the same month. With only three or four observations per calendar month and a changing sales mix, the evidence for a repeatable annual pattern is weak.
 
-![Inventory risks](assets/figures/22_stockout_matrix.png)
-![Scenario comparison](assets/figures/22_risk_scenarios.png)
+<details>
+<summary>Sales coverage, demand patterns and calendar effects</summary>
 
-The [review queue](reports/tables/22_review_queue.csv) places nine purchased items first. Six remain at risk under both strategies in all six scenarios. At the other end, 38 products exceed every target across the same 12 combinations. Their summed minimum excess at standard cost is **$921,380**. Bikes account for $879,418 of that total. Confirm actual demand, commitments and open orders before changing production.
+![Catalog sales taper off after May 2014](assets/figures/22_sales_coverage.png)
 
-![Excess inventory matrix](assets/figures/22_excess_matrix.png)
+![Demand histories and planning eligibility for all 504 products](assets/figures/22_demand_patterns.png)
 
-The full 504-product catalog is retained; 16 sparse-sales products are forecast for review only. Sales do not measure unmet demand or internal consumption. Monthly error buffers are illustrative and do not establish a service probability. The fixed population is selected using data through the cutoff; product eligibility is not independently backtested. Recorded inventory is the existing snapshot, not reconstructed historical stock. The 28 CSV reports and 19 PNG figures can be reproduced independently of SQL Server using packaged verified inputs. All 36 validation checks and 20 numerical controls pass, and project and reference CSVs match byte for byte. Power BI Desktop rendering from Stage 21 remains a separate verification task.
+![Monthly medians and ranges across years for the 102 planning products](assets/figures/22_seasonal_profile.png)
+
+</details>
+
+#### 22.03–22.05 · When did a different model help?
+
+I compared eight methods. For each product, the selection rule used mean absolute error (MAE) on at least three comparable monthly forecasts from October 2013 through January 2014. I froze those choices in January, then expanded the training history through the month before each February–May prediction. The four holdout months produced **408 product-months** for each full-coverage strategy.
+
+| Full-coverage strategy | MAE (units) | RMSE (units) | WAPE | Signed bias | MASE |
+|:--|--:|--:|--:|--:|--:|
+| **MA3** | **64.08** | **99.06** | **62.75%** | −7.97% | **1.70** |
+| Simple exponential smoothing (SES) | 65.71 | 99.48 | 64.34% | −3.63% | 1.75 |
+| Model selected per product | 78.21 | 130.10 | 76.59% | −4.55% | 1.91 |
+| Last observed month (naive) | 103.67 | 156.54 | 101.51% | −7.42% | 2.59 |
+
+**What explains the 13.84 percentage point gap?** The selection rule kept MA3 for 47 products. Of the 55 switches, 17 reduced holdout MAE and 38 increased it. The largest problem was carrying the last month forward. This raised error on 24 of the 27 products assigned the naive forecast. All six switches to seasonal naive improved MAE, a small group worth retesting. These counts compare [selected product errors](reports/tables/22_product_accuracy.csv) with the [MA3 backtest](reports/tables/22_backtest.csv) on the same months.
+
+Partial coverage changes the comparison. Seasonal naive produced 51.17% WAPE on 177 eligible rows, where MA3 reached 49.81%. The restricted seasonal AR model beat MA3 by 3.88 percentage points on just 28 rows. Neither comparison supports a portfolio-wide switch.
+
+<details>
+<summary>Matched comparisons for all five methods with partial coverage</summary>
+
+| Method | Eligible rows | Method WAPE | MA3 on those rows |
+|:--|--:|--:|--:|
+| Seasonal naive | 177 | 51.17% | 49.81% |
+| Additive Holt–Winters | 47 | 51.55% | 52.22% |
+| Croston | 32 | 56.07% | 57.30% |
+| Syntetos–Boylan approximation (SBA) | 32 | 55.59% | 57.30% |
+| SARIMA(1,0,0)(0,1,0)[12] | 28 | 53.66% | 57.54% |
+
+The gray bars below use the per-product selection strategy on matching rows. The table above uses MA3 as its comparator.
+
+![Holdout WAPE and coverage for every candidate and the selected strategy](assets/figures/22_model_accuracy.png)
+
+</details>
+
+**Sparse sales need a separate decision.** The 16 review products recorded only 35 units across 64 observations. MA3 missed by 0.87 units on average, yet WAPE reached 159.05% because its denominator was so small. Croston and SBA had MAEs of 31.39 and 28.19 units. Check whether these products are still active and whether internal consumption is missing before planning receipts.
+
+<details>
+<summary>Forecast errors for the 16 sparse-sales products</summary>
+
+![MAE for six methods on the same 64 sparse-sales observations](assets/figures/22_sparse_demand_accuracy.png)
+
+</details>
+
+#### 22.06–22.07 · Why did error rise when total volume barely changed?
+
+Recorded sales rose just **0.52%**, from 41,453 units in the selection period to 41,667 in the holdout. MA3 WAPE rose from **19.07% to 62.75%**. The four-month total hides the operational problem. MA3 overestimated sales in February and April across all three categories, then underestimated them in March and May.
+
+![Monthly recorded units and rolling forecasts show the March peak and April reversal](assets/figures/22_holdout_forecasts.png)
+
+| Holdout month | Recorded units | MA3 units, rounded | Forecast minus recorded | SKU-level WAPE |
+|:--|--:|--:|--:|--:|
+| February 2014 | 4,275 | 9,683 | +5,408 | 126.7% |
+| March 2014 | 18,764 | 8,124 | −10,640 | 56.8% |
+| April 2014 | 5,297 | 11,093 | +5,796 | 115.7% |
+| May 2014 | 13,331 | 9,445 | −3,886 | 29.6% |
+
+February had the highest percentage error. **March had the largest aggregate miss in units**, with 10,640 more units recorded than forecast. Check posting dates, order batches and product availability in these months before making a seasonal adjustment.
+
+| Category | MA3 WAPE | Selected WAPE | MA3 lead-time flags | Above target | Below target |
+|:--|--:|--:|--:|--:|--:|
+| Accessories | 34.35% | 44.38% | 4 | \$44,288 | \$36,608 |
+| Bikes | 81.57% | 85.85% | 0 | \$2,757,970 | \$213,278 |
+| Clothing | 84.80% | 114.21% | 5 | \$21,310 | \$76,925 |
+
+Clothing showed the largest benefit from MA3, a 29.41 percentage point reduction in WAPE versus per-product selection. Bikes illustrate why bias alone can mislead. The selected forecasts had only +0.37% aggregate bias for bikes while absolute errors reached 85.85% of recorded units. Overestimates and underestimates canceled in the total.
+
+<details>
+<summary>Monthly errors, category accuracy and signed bias</summary>
+
+![Monthly MA3 WAPE before and after the January selection cutoff](assets/figures/22_monthly_error.png)
+
+![WAPE for MA3 and the selected strategy by category](assets/figures/22_category_accuracy.png)
+
+![Signed forecast errors alternate across all three categories](assets/figures/22_forecast_bias.png)
+
+</details>
+
+**June–August 2014 outlook.** MA3 projects 12,464 units each month, or **37,392 units** over three months. The selected models project approximately 12,781, 12,611 and 12,316 units. The totals differ by less than 1%, yet the two baseline plans flag nine and eleven products respectively. The flat MA3 profile follows from holding the March–May average constant. Future sales remain unverified.
+
+<details>
+<summary>Three-month projections and a separate test by forecast horizon</summary>
+
+![Recorded sales through May and alternative forecasts through August 2014](assets/figures/22_future_forecast.png)
+
+Two fixed forecasts starting in February and March give 204 observations per horizon. MA3 had lower WAPE in month one (69.75% versus 74.37%) and month three (53.27% versus 60.66%). The selected strategy won in month two (47.70% versus 51.70%). These windows overlap and cover fewer start dates than the rolling test.
+
+![WAPE by horizon for two overlapping forecast windows](assets/figures/22_multihorizon_accuracy.png)
+
+</details>
+
+#### 22.08–22.09 · How do forecast errors change inventory targets?
+
+The baseline allows **14 calendar days for replenishment and seven days between reviews**. The reorder point covers the lead time plus a buffer. The weekly target covers 21 days plus a buffer for that longer period. Both use the product's own forecast errors.
+
+| Error multiplier | Below reorder point | Below weekly target | Weekly target gap at cost |
+|:--|--:|--:|--:|
+| 0 | 9 | 14 | \$28,903 |
+| 1.0 | 16 | 23 | \$86,060 |
+| **1.645** | **19** | **31** | **\$326,811** |
+| 2.0 | 22 | 37 | \$591,116 |
+
+Moving from 1.0 to 1.645 adds **\$240,751** to the modeled gap and puts eight more products below target. The same nine products fall short of expected lead-time sales at every setting because this test excludes the buffer. With four monthly errors per product, 1.645 is an illustrative assumption. A 95% service commitment would require separate validation.
+
+| MA3 reorder point compared with | Lower | Unchanged | Higher |
+|:--|--:|--:|--:|
+| Recorded product master | 48 | 1 | 53 |
+| Stage 19 historical model | 81 | 0 | 21 |
+
+The reference matters. All 20 clothing products have a higher MA3 point than their recorded setting, yet 16 have a lower point than Stage 19. Both the sales estimate and the buffer formula changed. Compare proposed changes with the product master before revising operating settings.
+
+<details>
+<summary>Buffer sensitivity and reorder comparisons</summary>
+
+![How four buffer multipliers change product counts and funding gaps](assets/figures/22_buffer_sensitivity.png)
+
+![Direction of change by category against both reorder references](assets/figures/22_master_reorder.png)
+
+![Product-level reorder points under Stage 19 and MA3](assets/figures/22_reorder_comparison.png)
+
+</details>
+
+#### 22.10 · Which products need an immediate supply check?
+
+Of 102 products, **31 fall below the weekly target**. Nine lack stock for expected sales before replenishment, ten more fall inside the buffer and twelve more fall short only at the weekly review horizon. The remaining 71 exceed target. The nine immediate cases include six Class C products and three with zero recorded stock. A review restricted to high-value inventory would miss all nine.
+
+The six original Stage 19 lead-time flags remain. Three items previously in the buffer group now face a lead-time gap under MA3 — Hydration Pack - 70 oz., Water Bottle - 30 oz. and Half-Finger Gloves, L.
+
+| First procurement checks | Recorded units | Whole units short over 14 days | Gap at standard cost |
+|:--|--:|--:|--:|
+| Hitch Rack - 4-Bike | 0 | 128 | \$5,732 |
+| Short-Sleeve Classic Jersey, L | 36 | 83 | \$3,412 |
+| Short-Sleeve Classic Jersey, XL | 72 | 78 | \$3,221 |
+
+These three account for **85.5% of the \$14,467 lead-time gap**. For the hitch rack, expected sales of 127.71 units imply a rounded gap of 128, a buffered reorder point of 300 and a weekly target of 450. Each describes a different threshold. Confirm inbound receipts and reservations before sizing an order. Dollar gaps use unrounded lead-time sales.
+
+![Nine purchased products ranked by expected lead-time gap at standard cost](assets/figures/22_review_priorities.png)
+
+<details>
+<summary>Risk by inventory class and value by product category</summary>
+
+![Risk classification for all 102 products by ABC class and zero stock](assets/figures/22_stockout_matrix.png)
+
+![Standard-cost gaps above and below target by category](assets/figures/22_excess_inventory.png)
+
+</details>
+
+#### 22.11 · Which gaps survive longer lead times and higher demand?
+
+The baseline places **\$2,823,569 above target** and **\$326,811 below target** on different products. Bikes account for 97.7% of the above-target value and \$213,278 of the shortfall, with no immediate lead-time flag. The shortfall relates to later coverage. A surplus in one bike variant cannot cover another variant's orders.
+
+| MA3 scenario | Demand factor | Lead days | Lead-time flags | SKUs below target | Above target | Below target |
+|:--|--:|--:|--:|--:|--:|--:|
+| Low demand | 80% | 14 | 6 | 23 | \$3,656,796 | \$86,581 |
+| Baseline | 100% | 14 | 9 | 31 | \$2,823,569 | \$326,811 |
+| High demand | 120% | 14 | 13 | 37 | \$2,250,409 | \$831,429 |
+| Supply delay | 100% | 21 | 14 | 39 | \$1,913,342 | \$1,207,888 |
+| Severe delay | 100% | 28 | 18 | 52 | \$1,336,988 | \$2,401,633 |
+| Combined stress | 120% | 28 | 21 | 62 | \$977,214 | \$3,824,309 |
+
+In these tests, one extra week of lead time raises the shortfall more than a 20% demand increase. With a 28-day lead time and 20% more demand, the gap grows to **11.7 times** the baseline. Verify delivery dates before committing to broad inventory reductions.
+
+The six MA3 scenarios leave 39 products above every target. Requiring the same result under both forecast strategies narrows the list to **38 products**. Summing each product's smallest excess across the 12 cases gives **\$921,380**, including \$879,418 in bikes. Start with Road-250 Red, 58, which retains at least 118 excess units worth \$183,484. Check variant-specific reservations and production lots before deferring a batch.
+
+<details>
+<summary>Demand and supply scenarios and persistent excess by class</summary>
+
+![Lead-time flags rise from nine to 21 under combined stress](assets/figures/22_risk_scenarios.png)
+
+![Class A retains the largest above-target value across the six MA3 cases](assets/figures/22_excess_matrix.png)
+
+</details>
+
+#### 22.12 · Weekly inventory review
+
+The [ranked queue](reports/tables/22_review_queue.csv) assigns each product once. The owner field separates purchased items from manufactured ones.
+
+| Priority | Products | Decision for the next review |
+|:--|--:|:--|
+| P1 | 9 | Procurement checks physical stock, allocations and inbound dates immediately. Six products show a lead-time gap in all 12 cases. |
+| P2 | 12 | Confirm receipts for products exposed to a buffer gap or a delay under at least one MA3 scenario. |
+| P3 | 49 | Check remaining weekly shortfalls and persistent surpluses. Review production commitments before deferring supply. |
+| Monitor | 32 | Reassess after the next sales update or a change in lead time. |
+
+**Limits on use.** Sales can omit unmet demand and internal consumption. The fixed Stage 19 group uses information through May 2014, so the backtest measures forecasting performance within that group. The inventory snapshot lacks a verified cutoff date. The exercise cannot establish historical stockout rates or a realized return from changing the policy. Each scenario uses the same stock balance. Keep the lead-time gap within the weekly shortfall, keep scenarios separate and avoid adding the persistent excess to Stage 20 capital estimates.
+
+[36 validation checks](reports/tables/22_validation.csv) and [20 numerical controls](tests/test_22_forecasting.py) passed. The six reference inputs reproduce all 28 Stage 22 tables offline. The plotting script generates 19 PNG figures. Stage 21 Power BI rendering remains a separate verification task.
 
 ## Business questions
 
@@ -2265,6 +2456,7 @@ The full 504-product catalog is retained; 16 sparse-sales products are forecast 
 | Excess and stockout risk | Which products may run out before replenishment, and which remain above target when demand or lead time changes? |
 | Working capital | Which reductions preserve all tested targets, and when would the portfolio need extra funding? |
 | Demand forecasting | Does a more complex method beat a simple moving average on held-out sales, and how does forecast uncertainty affect the reorder threshold? |
+| Predictive inventory planning | Which products face a lead-time gap across both forecasting strategies, and which remain above every tested target? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -2331,6 +2523,8 @@ The full 504-product catalog is retained; 16 sparse-sales products are forecast 
 | Thirteen bike variants worth \$4.14M share a last sale month of May 2012. | Check model transitions and sales coverage across the two product families together. |
 | Three immediate risks have zero stock and three are in class C. | Check coverage independently of the ABC ranking. |
 | The full plan reduces bike inventory by \$807,059 while clothing needs \$62,689 more. | Review production lots and clothing receipts separately. Confirm timing and avoidable costs before forecasting cash flow. |
+| MA3 misses March sales by 10,640 units despite similar four-month totals. | Review monthly posting patterns and compare errors by product before using a portfolio forecast to size orders. |
+| Nine purchased items lack lead-time cover, while 38 items retain at least \$921,380 above target across all cases. | Separate immediate receipt checks from decisions to defer future production. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -2370,6 +2564,8 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **Value under review.** Each flagged product contributes its snapshot quantity times standard cost once. Pareto shares use flagged stock as the denominator. Category review rates use all valued stock in each category. The same products recur in different breakdowns and scenarios.
 - **Stage 19 assumptions.** Daily demand `d` is recorded sales divided by 304 calendar days times scenario factor `m`. Cover is recorded stock divided by daily demand. For horizon `h`, the buffer is `ceil(B × m × sqrt(h / 14))`, using the stage 16 rounded 14-day safety stock `B`. This assumes independent daily variation and a fixed lead time per case.
 - **Planning thresholds.** For lead time `L`, the reorder threshold is `ceil(d × L + buffer(L))`. The target is `ceil(d × (L + 7) + buffer(L + 7))`. Multiply each positive unit gap by product standard cost. The immediate gap uses unrounded lead-time demand. The model uses recorded stock as a proxy for inventory position. Snapshot timing, allocations, outstanding orders and actual receipts remain unverified. Flags do not establish historical stockouts or their probabilities.
+- **Stage 22 error measures.** Error equals forecast minus actual sales. MAE averages absolute errors. RMSE is the square root of the mean squared error. WAPE divides total absolute error by recorded units. Signed bias divides total signed error by recorded units. Both ratios use percentages and require a positive denominator. MASE averages absolute errors scaled by the mean absolute change between adjacent training months for that product and forecast date, excluding zero scales.
+- **Stage 22 safety stock.** Spread each monthly projection evenly over its calendar days. For demand multiplier `m` and horizon `h` in days, use `ceil(k × RMSE × m × h / 30)` as the buffer. Add it to the scenario demand for the same horizon and round up to whole units. Use `h = L` for the reorder point and `h = L + 7` for the weekly target. The baseline uses `m = 1`, `k = 1.645` and `L = 14`. The same four months used to evaluate forecasts supply the RMSE for future planning. The inventory policy still needs an independent test.
 - **Coverage and quality:** 81 initial checks include uniqueness, selected relationships and reconciliation on the full source tables. Later stage-specific controls and supplementary report-level checks are documented with their outputs. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
@@ -2794,21 +2990,38 @@ The [stage 18 analysis](#slow-moving-and-non-moving-inventory-risk-analysis-stag
 
 ### Stage 22 — Demand forecasting output files
 
+[Analysis notes](reports/notes/22_demand_forecasting.md) · [Planning priorities](reports/tables/22_review_queue.csv) · [Reproduction guide](22_run_FA.md)
+
 | Output | Description |
 |:--|:--|
-| [22_model_accuracy.csv](reports/tables/22_model_accuracy.csv) | Eight model families and selected strategy with matched coverage |
-| [22_sparse_model_accuracy.csv](reports/tables/22_sparse_model_accuracy.csv) | Sparse-product performance with matched MA3 results |
-| [22_multihorizon_accuracy.csv](reports/tables/22_multihorizon_accuracy.csv) | Separate horizon 1–3 results |
-| [22_ma3_forecast.csv](reports/tables/22_ma3_forecast.csv) | Planning-anchor three-month projections |
-| [22_future_forecast.csv](reports/tables/22_future_forecast.csv) | Selected-strategy projections |
-| [22_inventory_plan.csv](reports/tables/22_inventory_plan.csv) | Product-level baseline plan |
-| [22_inventory_strategy_comparison.csv](reports/tables/22_inventory_strategy_comparison.csv) | Both strategies across the six scenarios |
-| [22_matched_models.csv](reports/tables/22_matched_models.csv) | Two validation windows with matched MA3 comparisons |
-| [22_monthly_accuracy.csv](reports/tables/22_monthly_accuracy.csv) | Monthly units, errors and bias |
-| [22_excess_matrix.csv](reports/tables/22_excess_matrix.csv) | Class and scenario, with count, units and value |
-| [22_buffer_sensitivity.csv](reports/tables/22_buffer_sensitivity.csv) | Four error-buffer assumptions |
-| [22_review_queue.csv](reports/tables/22_review_queue.csv) | Ranked review list, owners, indicators and unit gaps |
-| [22_validation.csv](reports/tables/22_validation.csv) | 36 passed checks |
+| [22_calendar.csv](reports/tables/22_calendar.csv) | Monthly source coverage and cutoff decisions |
+| [22_monthly_demand.csv](reports/tables/22_monthly_demand.csv) | Recorded sales by product and month |
+| [22_scope.csv](reports/tables/22_scope.csv) | Product eligibility and scope |
+| [22_demand_patterns.csv](reports/tables/22_demand_patterns.csv) | Recent sales intervals and variability |
+| [22_backtest.csv](reports/tables/22_backtest.csv) | Candidate forecasts and training cutoffs by month |
+| [22_model_selection.csv](reports/tables/22_model_selection.csv) | Model chosen per product before the holdout |
+| [22_selected_holdout.csv](reports/tables/22_selected_holdout.csv) | Selected forecasts and actual sales in the test window |
+| [22_model_accuracy.csv](reports/tables/22_model_accuracy.csv) | Holdout errors and coverage for eight candidates and the selection strategy |
+| [22_matched_models.csv](reports/tables/22_matched_models.csv) | MA3 comparison on matching rows in both periods |
+| [22_monthly_accuracy.csv](reports/tables/22_monthly_accuracy.csv) | Monthly volumes, errors and bias |
+| [22_product_accuracy.csv](reports/tables/22_product_accuracy.csv) | Selected model performance by product |
+| [22_category_accuracy.csv](reports/tables/22_category_accuracy.csv) | MA3 and selected strategy by category and scope |
+| [22_sparse_model_accuracy.csv](reports/tables/22_sparse_model_accuracy.csv) | Matched sparse-sales model results |
+| [22_multihorizon_backtest.csv](reports/tables/22_multihorizon_backtest.csv) | Fixed-origin forecasts and observations |
+| [22_multihorizon_accuracy.csv](reports/tables/22_multihorizon_accuracy.csv) | Forecast error for each of three horizons |
+| [22_ma3_forecast.csv](reports/tables/22_ma3_forecast.csv) | June–August projections from the three-month average |
+| [22_future_forecast.csv](reports/tables/22_future_forecast.csv) | June–August projections from the selected methods |
+| [22_inventory_plan.csv](reports/tables/22_inventory_plan.csv) | MA3 thresholds, stock and order-point comparisons |
+| [22_inventory_categories.csv](reports/tables/22_inventory_categories.csv) | Baseline target gaps and lead-time flags by category |
+| [22_risk_matrix.csv](reports/tables/22_risk_matrix.csv) | Inventory class and baseline risk by number and value |
+| [22_buffer_sensitivity.csv](reports/tables/22_buffer_sensitivity.csv) | Four alternative safety stock multipliers |
+| [22_inventory_scenarios.csv](reports/tables/22_inventory_scenarios.csv) | MA3 product results under six conditions |
+| [22_scenario_summary.csv](reports/tables/22_scenario_summary.csv) | MA3 scenario totals |
+| [22_excess_matrix.csv](reports/tables/22_excess_matrix.csv) | Above-target quantities and values by class and scenario |
+| [22_inventory_strategy_scenarios.csv](reports/tables/22_inventory_strategy_scenarios.csv) | Product detail for both strategies across all six cases |
+| [22_inventory_strategy_comparison.csv](reports/tables/22_inventory_strategy_comparison.csv) | Totals for the 12 strategy and scenario combinations |
+| [22_review_queue.csv](reports/tables/22_review_queue.csv) | Priority, owner, whole-unit gaps and persistent excess |
+| [22_validation.csv](reports/tables/22_validation.csv) | Results of 36 input and output checks |
 
 ## Run locally
 ### 1. Restore the database
@@ -2942,7 +3155,15 @@ Run [20_working_capital.py](scripts/20_working_capital.py) in PyCharm with panda
 
 ### 22. Forecast recorded sales and plan inventory (stage 22)
 
-Run [22_analyze_demand_forecasting.py](scripts/22_analyze_demand_forecasting.py) in PyCharm; check the validation CSV and run [22_plot_demand_forecasting.py](scripts/22_plot_demand_forecasting.py). Set MODE to reference for the embedded inputs; auto uses all six Stage 14 and 19 input files when present and rejects partial sets. Run [numerical tests](tests/test_22_forecasting.py) separately. The optional [SQL source check](sql/22_monthly_recorded_sales.sql) can recreate the Sales-only monthly grid from AdventureWorks; it is not required to run Stage 22. See the [Persian run guide](22_run_FA.md).
+From the repository root, use a Python environment with NumPy, pandas and Matplotlib. The default `MODE = "auto"` in the analysis script uses all six project inputs when available and the packaged reference inputs when none are present. A partial set stops the run. Set `MODE = "reference"` to reproduce the packaged results independently of earlier stages.
+
+```bash
+python scripts/22_analyze_demand_forecasting.py
+python tests/test_22_forecasting.py
+python scripts/22_plot_demand_forecasting.py
+```
+
+Check for 36 passes in the [validation report](reports/tables/22_validation.csv), 20 passing [numerical controls](tests/test_22_forecasting.py), 28 CSV reports and 19 PNG charts. The [SQL query](sql/22_monthly_recorded_sales.sql) provides an optional source comparison. The reference run works without SQL Server or Power BI. [Persian instructions for PyCharm](22_run_FA.md).
 
 ## Repository structure
 
