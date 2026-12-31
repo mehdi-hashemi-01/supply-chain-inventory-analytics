@@ -1,0 +1,18 @@
+﻿check,status
+Repricing identity,PASS
+Matched periodic rule,PASS
+No policy changes in stress,PASS
+All products and design families,PASS
+Every level meets screen,PASS
+Previous integer fails screen,PASS
+One winner per item and floor,PASS
+Winning costs are group minima,PASS
+Frontier nondecreasing,PASS
+All test cases,PASS
+Matched demands,PASS
+Unique final decisions,PASS
+Cost rollup,PASS
+Fill rate rollup,PASS
+Uncertainty bounds,PASS
+Cycle counts,PASS
+Exactly one threshold type,PASS

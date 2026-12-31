@@ -8,9 +8,9 @@
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![pyodbc](https://img.shields.io/badge/pyodbc-Database_Connectivity-25665B)
 [![Dataset](https://img.shields.io/badge/Dataset-AdventureWorks2022-087E8B)](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure)
-![Status](https://img.shields.io/badge/Analysis-Stage_22_Analysis_Verified-25665B)
+![Status](https://img.shields.io/badge/Analysis-Stage_23_Simulation_Tested-25665B)
 
-[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Power BI](#supply-chain-executive-dashboard-stage-21) · [Demand forecasting](#demand-forecasting-and-predictive-inventory-planning-stage-22) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
+[Overview](#overview) · [Results](#results) · [Inventory efficiency](#inventory-turnover-and-inventory-efficiency-stage-17) · [Inventory risk](#slow-moving-and-non-moving-inventory-risk-analysis-stage-18) · [Excess and stockout risk](#excess-inventory-and-stockout-risk-analysis-stage-19) · [Working capital](#working-capital-and-inventory-optimization-analysis-stage-20) · [Power BI](#supply-chain-executive-dashboard-stage-21) · [Demand forecasting](#demand-forecasting-and-predictive-inventory-planning-stage-22) · [Inventory simulation](#inventory-policy-simulation-and-optimization-stage-23) · [Business questions](#business-questions) · [Definitions and limitations](#definitions-and-limitations) · [Dataset](#dataset) · [Script guide](#script-guide) · [Run locally](#run-locally)
 
 </div>
 
@@ -41,6 +41,8 @@ Stage 16 moves from inventory segmentation to **economic order quantity (EOQ) an
 [Stage 22](#demand-forecasting-and-predictive-inventory-planning-stage-22) tests eight forecasting methods on recorded sales. A three-month moving average (MA3) had the lowest error among methods covering all 102 planning products. Nine purchased items may run short before replenishment. Three of them account for **85.5% of the \$14,467 lead-time gap**. [See the review queue](reports/tables/22_review_queue.csv).
 
 One of the most important findings is that joining order lines directly to both the product-vendor and inventory tables by product alone increases 8,845 rows to 50,426 and overstates the ordered line value by $232.43 million. The correct joins preserve the original counts and amounts. Seven date exceptions and incomplete product classification remain documented rather than being silently corrected or removed.
+
+[Stage 23](#inventory-policy-simulation-and-optimization-stage-23) compares replenishment rules for the same 102 products. A daily fixed-lot rule improves simulated immediate fill from 93.69% to 96.51%. It requires about \$980,000 more average stock at standard cost and costs only \$3,341 less per year. The capital commitment is the main reason to start with a pilot.
 
 ## Results
 
@@ -142,6 +144,8 @@ One of the most important findings is that joining order lines directly to both 
 | Which shortage should procurement check first? | Hitch Rack - 4-Bike has zero recorded stock and a 128-unit lead-time gap. | [Review queue](reports/tables/22_review_queue.csv) |
 | What changes if delivery takes four weeks and demand rises 20%? | MA3 lead-time flags rise from 9 to 21. The weekly shortfall rises from \$326,811 to \$3,824,309. | [Scenario results](reports/tables/22_scenario_summary.csv) |
 | Which risks persist across assumptions? | Six products fall short of lead-time demand in all 12 cases. Another 38 stay above every target by a combined minimum of \$921,380 at cost. | [Product scenarios](reports/tables/22_inventory_strategy_scenarios.csv) |
+| Which policy supplies at least 95% of units immediately for every item in the baseline test? | Both refined policies reach the target by point estimate. The daily rule costs \$234,330 less per year than the refined periodic alternative. | [Final scenarios](reports/tables/23_final_scenarios.csv) |
+| Could the annual cost advantage reverse? | Yes. At a 20% carrying rate, the break-even fee against weekly review is \$49.16 per event. | [Repricing](reports/tables/23_final_prices.csv) |
 
 ### Database coverage and initial checks
 
@@ -2432,6 +2436,66 @@ The [ranked queue](reports/tables/22_review_queue.csv) assigns each product once
 
 [36 validation checks](reports/tables/22_validation.csv) and [20 numerical controls](tests/test_22_forecasting.py) passed. The six reference inputs reproduce all 28 Stage 22 tables offline. The plotting script generates 19 PNG figures. Stage 21 Power BI rendering remains a separate verification task.
 
+### Inventory policy simulation and optimization (stage 23)
+
+[Methods and results](reports/notes/23_inventory_policy.md) · [Final SKU decisions](reports/tables/23_final_plan.csv) · [Scenario tests](reports/tables/23_final_scenarios.csv) · [Downloadable dashboard](23_policy_dashboard.html) · [Persian run guide](23_run_FA.md)
+
+**Should the business move from weekly replenishment to daily review?** For a 95% unit fill objective, daily review with fixed lots is worth a pilot. It supplies about 4,277 more units immediately each simulated year than the Stage 22 weekly rule. The trade-off is a larger stock commitment and fewer cycles free of shortages.
+
+![Annual cost and service for all three inventory policies](assets/figures/23_policy_review.png)
+
+#### Search and independent testing
+
+I used the Stage 22 MA3 projection and forecast errors for 42 purchased items and 60 manufactured bikes. A first grid of 65 candidate rows per item reached 96.87% portfolio fill on 256 new paths, yet eight products missed 95%. I then searched whole-unit reorder points and periodic targets for five EOQ lot multiples and three review intervals. A 96.5% search threshold provided a margin above the 95% test target.
+
+The second search used 512 independent simulated years. I froze those settings before comparing them on 1,024 new years per scenario. All 102 products favored a daily fixed lot within this cost model. Relative to Stage 22, 69 reorder points rise and 33 fall. Daily review approximates continuous review. The optimized periodic comparator replenishes up to a target every 3, 7 or 14 days.
+
+| Baseline measure | Stage 22 weekly | Refined daily | Refined periodic |
+|:--|--:|--:|--:|
+| Annual holding and order cost | \$926,092 | \$922,751 | \$1,157,080 |
+| Units filled immediately | 93.69% | 96.51% | 96.53% |
+| Complete cycles without a backlog | 95.06% | 88.34% | 96.12% |
+| Products below 95% immediate fill | 79 | 0 | 0 |
+
+Immediate unit fill and cycle service answer different questions. Larger orders reduce receipt frequency. One delayed unit can spoil a long cycle even when most units arrive on time. If avoiding any interruption is the objective, the periodic alternative deserves a separate cost review.
+
+#### Annual cost and inventory commitment
+
+At \$50 per event and a 20% annual holding rate, the daily rule cuts annual ordering expense by \$199,334 and increases holding cost by \$195,993. Average inventory value rises by **\$979,964**. The resulting annual advantage of **\$3,341** disappears below \$49.16 per event. Verify actual purchasing and production setup costs before changing the policy.
+
+![Modeled annual ordering and holding cost](assets/figures/23_cost_components.png)
+
+#### Where the proposed rule needs more evidence
+
+Two individual lower confidence limits fall below 95% despite passing point estimates. Retest **Women's Mountain Shorts, L** and **Touring-1000 Blue, 60**. Review available stock, outstanding orders, minimum lots, storage and capacity before releasing any recommendation.
+
+A seven-day supply delay lowers daily-policy fill to 89.78%. A 28-day lead time combined with 20% higher demand lowers it to 72.65%. Recalculate thresholds when lead times change. Lower holding expense in a disruption can simply mean shelves are empty.
+
+![Immediate fill and products missing the target under seven scenarios](assets/figures/23_stress.png)
+
+<details>
+<summary>Explore the initial search, final thresholds, uncertainty and stock exposure</summary>
+
+![Screening results from the first search](assets/figures/23_first_pass.png)
+
+![Cost at six service requirements](assets/figures/23_frontier.png)
+
+![Selected lots and reorder points](assets/figures/23_settings.png)
+
+![Service by unit and cycle](assets/figures/23_service.png)
+
+![Monte Carlo intervals for ten products](assets/figures/23_uncertainty.png)
+
+![Distribution of paired cost differences](assets/figures/23_paired_cost.png)
+
+![Changes to first-pass choices when costs change](assets/figures/23_sensitivity.png)
+
+![Short-term exposure with no inbound receipts](assets/figures/23_snapshot.png)
+
+</details>
+
+The 365-day simulation extrapolates the June sales rate under assumed demand variation. It allows backorders and excludes shortage penalties, monitoring cost and production constraints. The intervals measure sampling uncertainty within this model. The [opening stock check](reports/tables/23_exposure.csv) is separate from ongoing policy performance. No realized savings or historical service rates can be inferred.
+
 ## Business questions
 
 | Area | Question |
@@ -2457,6 +2521,7 @@ The [ranked queue](reports/tables/22_review_queue.csv) assigns each product once
 | Working capital | Which reductions preserve all tested targets, and when would the portfolio need extra funding? |
 | Demand forecasting | Does a more complex method beat a simple moving average on held-out sales, and how does forecast uncertainty affect the reorder threshold? |
 | Predictive inventory planning | Which products face a lead-time gap across both forecasting strategies, and which remain above every tested target? |
+| Inventory policy | Which lot size and threshold minimize modeled cost at the required fill rate, and what happens if receipts are late? |
 | Production | How do work order quantities and scrap vary across products and time? |
 
 ### Business implications of the analysis
@@ -2525,6 +2590,7 @@ The [ranked queue](reports/tables/22_review_queue.csv) assigns each product once
 | The full plan reduces bike inventory by \$807,059 while clothing needs \$62,689 more. | Review production lots and clothing receipts separately. Confirm timing and avoidable costs before forecasting cash flow. |
 | MA3 misses March sales by 10,640 units despite similar four-month totals. | Review monthly posting patterns and compare errors by product before using a portfolio forecast to size orders. |
 | Nine purchased items lack lead-time cover, while 38 items retain at least \$921,380 above target across all cases. | Separate immediate receipt checks from decisions to defer future production. |
+| The daily policy reaches 96.51% fill but only 88.34% cycle service. | Agree on the service metric and check funding before adopting a replenishment rule. |
 
 These observations guide the analysis. The relative supplier flags identify review priorities, not confirmed causes, contractual failures, stock shortages or potential savings.
 
@@ -2566,6 +2632,7 @@ These observations guide the analysis. The relative supplier flags identify revi
 - **Planning thresholds.** For lead time `L`, the reorder threshold is `ceil(d × L + buffer(L))`. The target is `ceil(d × (L + 7) + buffer(L + 7))`. Multiply each positive unit gap by product standard cost. The immediate gap uses unrounded lead-time demand. The model uses recorded stock as a proxy for inventory position. Snapshot timing, allocations, outstanding orders and actual receipts remain unverified. Flags do not establish historical stockouts or their probabilities.
 - **Stage 22 error measures.** Error equals forecast minus actual sales. MAE averages absolute errors. RMSE is the square root of the mean squared error. WAPE divides total absolute error by recorded units. Signed bias divides total signed error by recorded units. Both ratios use percentages and require a positive denominator. MASE averages absolute errors scaled by the mean absolute change between adjacent training months for that product and forecast date, excluding zero scales.
 - **Stage 22 safety stock.** Spread each monthly projection evenly over its calendar days. For demand multiplier `m` and horizon `h` in days, use `ceil(k × RMSE × m × h / 30)` as the buffer. Add it to the scenario demand for the same horizon and round up to whole units. Use `h = L` for the reorder point and `h = L + 7` for the weekly target. The baseline uses `m = 1`, `k = 1.645` and `L = 14`. The same four months used to evaluate forecasts supply the RMSE for future planning. The inventory policy still needs an independent test.
+- **Stage 23 simulation.** Fill counts immediately served units. Cycle service counts complete receipt cycles with no closing backlog. Inventory position includes on-order stock and subtracts backorders. Annual cost combines positive on-hand holding cost and one charge per positive product receipt. See the [policy assumptions](reports/notes/23_inventory_policy.md).
 - **Coverage and quality:** 81 initial checks include uniqueness, selected relationships and reconciliation on the full source tables. Later stage-specific controls and supplementary report-level checks are documented with their outputs. A zero issue count applies only to the tested rule and eligible rows; it does not certify every possible aspect of data quality.
 - **Sample data:** AdventureWorks is a fictional business database. Findings are used to demonstrate analytical methods, not to make claims about a real company's performance.
 
@@ -2666,6 +2733,10 @@ The diagram shows the main join paths used in the project. Stage 03 extracts the
 | [20_plot_capital.py](scripts/20_plot_capital.py) | Compare policies and stress cases | Stage 20 reports | Six PNG figures |
 | [22_analyze_demand_forecasting.py](scripts/22_analyze_demand_forecasting.py) | Score eight methods and build SKU review priorities | Stage 14 and 19 exports or reference files | 28 CSV reports |
 | [22_plot_demand_forecasting.py](scripts/22_plot_demand_forecasting.py) | Compare forecast errors, stock thresholds and scenarios | Validated Stage 22 tables | 19 PNG figures |
+| [23_simulate_inventory.py](scripts/23_simulate_inventory.py) | Compare initial inventory rules | Four Stage 22 inputs | 13 CSV files |
+| [23_refine_inventory.py](scripts/23_refine_inventory.py) | Find minimum integer levels and independently test three policies | Same Stage 22 inputs | Eight CSV files |
+| [23_plot_inventory.py](scripts/23_plot_inventory.py) | Plot policy costs and service | Simulation outputs | 11 PNG charts |
+| [23_policy_dashboard.py](scripts/23_policy_dashboard.py) | Build offline filters and repricing controls | Final detail and plan | One HTML dashboard |
 
 ### Stage 01 — Data understanding output files
 
@@ -3023,6 +3094,32 @@ The [stage 18 analysis](#slow-moving-and-non-moving-inventory-risk-analysis-stag
 | [22_review_queue.csv](reports/tables/22_review_queue.csv) | Priority, owner, whole-unit gaps and persistent excess |
 | [22_validation.csv](reports/tables/22_validation.csv) | Results of 36 input and output checks |
 
+### Stage 23 — Inventory policy output files
+
+| Output | Description |
+|:--|:--|
+| [23_final_plan.csv](reports/tables/23_final_plan.csv) | Start here. One decision per product, with owners and retest flags |
+| [23_final_scenarios.csv](reports/tables/23_final_scenarios.csv) | Final three policies under seven scenarios |
+| [23_final_detail.csv](reports/tables/23_final_detail.csv) | All product, scenario and policy combinations |
+| [23_integer_search.csv](reports/tables/23_integer_search.csv) | Integer thresholds at six fill requirements |
+| [23_final_frontier.csv](reports/tables/23_final_frontier.csv) | Portfolio cost by service requirement |
+| [23_final_prices.csv](reports/tables/23_final_prices.csv) | Annual differences and break-even fees with settings fixed |
+| [23_final_paths.csv](reports/tables/23_final_paths.csv) | Independent paired portfolio outcomes |
+| [23_refined_validation.csv](reports/tables/23_refined_validation.csv) | 17 final checks |
+| [23_inputs.csv](reports/tables/23_inputs.csv) | Recorded stock, demand, costs, error scale and integer EOQ |
+| [23_scenarios.csv](reports/tables/23_scenarios.csv) | First-pass assumptions and random seed |
+| [23_search.csv](reports/tables/23_search.csv) | First-pass candidate grid |
+| [23_portfolio.csv](reports/tables/23_portfolio.csv) | First-pass comparison of six strategies |
+| [23_policy_detail.csv](reports/tables/23_policy_detail.csv) | First-pass results by product and case |
+| [23_policy_mix.csv](reports/tables/23_policy_mix.csv) | First-pass lot and review mix |
+| [23_categories.csv](reports/tables/23_categories.csv) | First-pass category comparisons |
+| [23_recommendations.csv](reports/tables/23_recommendations.csv) | Initial decisions retained for audit |
+| [23_cost_sensitivity.csv](reports/tables/23_cost_sensitivity.csv) | First-pass grid repriced at nine cost settings |
+| [23_service_frontier.csv](reports/tables/23_service_frontier.csv) | First-pass cost by service screen and feasibility flag |
+| [23_paths.csv](reports/tables/23_paths.csv) | First-pass paired portfolio outcomes |
+| [23_exposure.csv](reports/tables/23_exposure.csv) | Opening stock check without inbound receipts |
+| [23_validation.csv](reports/tables/23_validation.csv) | 25 checks on first-pass outputs |
+
 ## Run locally
 ### 1. Restore the database
 
@@ -3165,6 +3262,21 @@ python scripts/22_plot_demand_forecasting.py
 
 Check for 36 passes in the [validation report](reports/tables/22_validation.csv), 20 passing [numerical controls](tests/test_22_forecasting.py), 28 CSV reports and 19 PNG charts. The [SQL query](sql/22_monthly_recorded_sales.sql) provides an optional source comparison. The reference run works without SQL Server or Power BI. [Persian instructions for PyCharm](22_run_FA.md).
 
+### 23. Simulate and optimize inventory policies
+
+Run from the root with a Python environment containing NumPy, pandas and Matplotlib. The default auto mode reads the four Stage 22 files together from reports/tables or uses the bundled reference set when all are absent. A partial set stops the run. Set MODE to "reference" in the simulation script to force the bundled data. No database or Power BI connection is needed.
+
+```bash
+python -m pip install -r requirements-stage23.txt
+python scripts/23_simulate_inventory.py
+python scripts/23_refine_inventory.py
+python tests/test_23_inventory.py
+python scripts/23_plot_inventory.py
+python scripts/23_policy_dashboard.py
+```
+
+The packaged run passed 42 output checks and [eight tests](tests/test_23_inventory.py). Download and open [23_policy_dashboard.html](23_policy_dashboard.html) locally to filter products and reprice the frozen rules. [Persian instructions](23_run_FA.md) explain the files and assumptions.
+
 ## Repository structure
 
 | Folder | Contents |
@@ -3182,7 +3294,8 @@ Check for 36 passes in the [validation report](reports/tables/22_validation.csv)
 | `assets/figures/` | Numbered PNG figures, including seven EOQ charts, seven inventory efficiency charts, ten inventory movement charts, twelve risk charts and six working capital charts from stages 16–20 |
 | `powerbi/` | Stage 21 report, semantic model and DAX reference |
 | `reference/22_inputs/` | Validated Stage 14 and 19 inputs for offline forecasting |
-| `tests/` | Stage 22 numerical controls |
+| `reference/23_inputs/` | Stage 22 reference files for policy simulation |
+| `tests/` | Stage 22 numerical controls and Stage 23 simulation tests |
 
 The original database backup and local database files are excluded from Git. The small CSV reports are retained alongside the analysis code so the results can be reviewed and reproduced.
 

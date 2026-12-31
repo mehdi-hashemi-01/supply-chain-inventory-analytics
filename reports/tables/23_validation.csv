@@ -1,0 +1,26 @@
+﻿check,status
+Full grid per product,PASS
+One selected rule per product,PASS
+All frozen rules and cases,PASS
+No duplicate simulations,PASS
+Frozen candidate ids,PASS
+Same demand per comparison,PASS
+Fill range,PASS
+Cycle service range,PASS
+Nonnegative components,PASS
+Annual cost identity,PASS
+Order value identity,PASS
+Eligible or flagged fallback,PASS
+Least cost on feasible set,PASS
+Category reconciliation,PASS
+Portfolio costs,PASS
+Exposure rates,PASS
+All stock scenarios,PASS
+Holding cost sensitivity,PASS
+Baseline rescore,PASS
+Screen sensitivity,PASS
+MA3 to daily,PASS
+Stage 22 weekly target preserved,PASS
+Stage 22 reorder preserved,PASS
+Different search and test sample sizes,PASS
+Classified owners,PASS
