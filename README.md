@@ -2440,61 +2440,161 @@ The [ranked queue](reports/tables/22_review_queue.csv) assigns each product once
 
 [Methods and results](reports/notes/23_inventory_policy.md) · [Final SKU decisions](reports/tables/23_final_plan.csv) · [Scenario tests](reports/tables/23_final_scenarios.csv) · [Downloadable dashboard](23_policy_dashboard.html) · [Persian run guide](23_run_FA.md)
 
-**Should the business move from weekly replenishment to daily review?** For a 95% unit fill objective, daily review with fixed lots is worth a pilot. It supplies about 4,277 more units immediately each simulated year than the Stage 22 weekly rule. The trade-off is a larger stock commitment and fewer cycles free of shortages.
+Stage 22 estimated future demand and identified gaps against modeled inventory targets. The next question is how often to review stock and how much to replenish. Stage 23 compares fixed-lot and periodic policies for the same 102 planning products, including 42 purchased items and 60 manufactured bikes.
 
-![Annual cost and service for all three inventory policies](assets/figures/23_policy_review.png)
+The simulations use the Stage 22 three-month moving average (MA3) and its forecast errors to generate uncertain daily demand over a hypothetical 365-day year. The baseline lead time is 14 days. The cost model uses \$50 per positive product receipt (an ordering or production setup charge) and an annual holding rate of 20% on positive on-hand inventory at standard cost. Unfilled demand is backordered. The 16 sparse-sales review products remain outside automated planning.
 
-#### Search and independent testing
+#### First search and independent validation
 
-I used the Stage 22 MA3 projection and forecast errors for 42 purchased items and 60 manufactured bikes. A first grid of 65 candidate rows per item reached 96.87% portfolio fill on 256 new paths, yet eight products missed 95%. I then searched whole-unit reorder points and periodic targets for five EOQ lot multiples and three review intervals. A 96.5% search threshold provided a margin above the 95% test target.
+The initial grid compares six strategies. It evaluates 65 candidate rows per item and retains a separate set of 256 simulated test years per product.
 
-The second search used 512 independent simulated years. I froze those settings before comparing them on 1,024 new years per scenario. All 102 products favored a daily fixed lot within this cost model. Relative to Stage 22, 69 reorder points rise and 33 fall. Daily review approximates continuous review. The optimized periodic comparator replenishes up to a target every 3, 7 or 14 days.
-
-| Baseline measure | Stage 22 weekly | Refined daily | Refined periodic |
-|:--|--:|--:|--:|
-| Annual holding and order cost | \$926,092 | \$922,751 | \$1,157,080 |
-| Units filled immediately | 93.69% | 96.51% | 96.53% |
-| Complete cycles without a backlog | 95.06% | 88.34% | 96.12% |
-| Products below 95% immediate fill | 79 | 0 | 0 |
-
-Immediate unit fill and cycle service answer different questions. Larger orders reduce receipt frequency. One delayed unit can spoil a long cycle even when most units arrive on time. If avoiding any interruption is the objective, the periodic alternative deserves a separate cost review.
-
-#### Annual cost and inventory commitment
-
-At \$50 per event and a 20% annual holding rate, the daily rule cuts annual ordering expense by \$199,334 and increases holding cost by \$195,993. Average inventory value rises by **\$979,964**. The resulting annual advantage of **\$3,341** disappears below \$49.16 per event. Verify actual purchasing and production setup costs before changing the policy.
-
-![Modeled annual ordering and holding cost](assets/figures/23_cost_components.png)
-
-#### Where the proposed rule needs more evidence
-
-Two individual lower confidence limits fall below 95% despite passing point estimates. Retest **Women's Mountain Shorts, L** and **Touring-1000 Blue, 60**. Review available stock, outstanding orders, minimum lots, storage and capacity before releasing any recommendation.
-
-A seven-day supply delay lowers daily-policy fill to 89.78%. A 28-day lead time combined with 20% higher demand lowers it to 72.65%. Recalculate thresholds when lead times change. Lower holding expense in a disruption can simply mean shelves are empty.
-
-![Immediate fill and products missing the target under seven scenarios](assets/figures/23_stress.png)
-
-<details>
-<summary>Explore the initial search, final thresholds, uncertainty and stock exposure</summary>
+| First-pass strategy | Annual holding and order cost | Immediate unit fill |
+|:--|--:|--:|
+| Product master reorder point + EOQ | \$641,378 | 68.23% |
+| Stage 22 reorder point + EOQ | \$613,850 | 93.81% |
+| Stage 22 weekly target | \$917,675 | 92.98% |
+| Tuned fixed lot | \$940,616 | 96.87% |
+| Tuned periodic | \$1,229,894 | 96.92% |
+| Initially selected policy mix | \$965,857 | 96.87% |
 
 ![Screening results from the first search](assets/figures/23_first_pass.png)
 
+Using the Stage 22 reorder point with EOQ substantially improves service relative to the product master settings, but still misses the 95% immediate-fill objective. The initial selected mix reaches 96.87% across the portfolio, while eight products remain below 95% individually. A portfolio average can hide weak service at specific SKUs. The tuned fixed-lot comparison also includes one fallback, so the first-pass results are retained as a screening exercise.
+
+#### How much does higher service cost?
+
+The refined search tests five EOQ lot multiples and three periodic review intervals. For each of these eight designs, it searches for the minimum whole-unit reorder point or order-up-to target that meets the chosen per-product fill requirement. The search uses 512 simulated years. The 96.5% search threshold gives the policy a margin above the 95% target before independent testing.
+
+| Minimum simulated fill per product | Annual cost in the search sample |
+|--:|--:|
+| 90% | \$603,299 |
+| 95% | \$808,524 |
+| 96% | \$879,224 |
+| **96.5%** | **\$922,441** |
+| 98% | \$1,110,026 |
+| 99% | \$1,360,799 |
+
 ![Cost at six service requirements](assets/figures/23_frontier.png)
+
+The service–cost frontier becomes steeper near 100%. Moving from a 95% to a 96.5% minimum adds about \$113,917 in annual modeled cost. Raising the minimum further to 99% adds another \$438,358. Service targets should therefore reflect the consequences of shortages, product value and customer commitments. The amounts in this table belong to the search sample and are kept separate from independent test results.
+
+#### Which replenishment policy is worth testing?
+
+The settings were frozen before the final test, which uses 1,024 new paired simulated years per scenario. Each policy faces the same demand paths within a scenario. All 102 products favor daily fixed-lot replenishment within the tested designs and cost assumptions. Daily review approximates continuous review (r,Q). The periodic alternative (P,S) replenishes up to a target every 3, 7 or 14 days.
+
+| Baseline measure | Stage 22 weekly | Refined periodic | Refined daily |
+|:--|--:|--:|--:|
+| Annual holding and order cost | \$926,092 | \$1,157,080 | **\$922,751** |
+| Units filled immediately | 93.69% | 96.53% | **96.51%** |
+| Complete receipt cycles without a backlog | 95.06% | **96.12%** | 88.34% |
+| Products below 95% immediate fill (point estimates) | 79 | 0 | 0 |
+
+![Annual cost and service for all three inventory policies](assets/figures/23_policy_review.png)
+
+The daily policy supplies about 4,277 additional units immediately in a simulated year and improves portfolio fill by 2.83 percentage points using the unrounded results. All 102 product-level point estimates meet the 95% target. The refined periodic policy delivers almost the same unit fill but costs about \$234,330 more per year and has the highest cycle service.
+
+Immediate unit fill is the share of requested units supplied at once. Cycle service is the share of complete receipt-to-receipt cycles that have no closing backlog. A long replenishment cycle can contain a shortage even when almost all units are supplied immediately. The lower cycle service of daily fixed-lot replenishment matters if customers or production lines cannot tolerate interruptions.
+
+#### What changes in lot sizes and reorder points?
 
 ![Selected lots and reorder points](assets/figures/23_settings.png)
 
-![Service by unit and cycle](assets/figures/23_service.png)
+The EOQ provides a starting lot quantity. Many selected quantities sit above the EOQ equality line, especially for bikes. The chosen order thresholds also differ by product. The final daily reorder points are higher for 69 products and lower for 33 relative to Stage 22. These changes arise from jointly selecting a lot size and a reorder point subject to a simulated service requirement. They should be checked against supplier lot multiples, production batch sizes, capacity and storage restrictions before use.
 
-![Monte Carlo intervals for ten products](assets/figures/23_uncertainty.png)
+#### The cost advantage is small and depends on stock commitment
+
+| Annual cost component | Stage 22 weekly | Refined daily |
+|:--|--:|--:|
+| Ordering and setup | \$264,296 | \$64,963 |
+| Inventory holding | \$661,795 | \$857,788 |
+| Combined cost (from unrounded components) | \$926,092 | \$922,751 |
+
+![Modeled annual ordering and holding cost](assets/figures/23_cost_components.png)
+
+The daily rule reduces order and setup expense by about \$199,334 (75.4%). Holding expense rises by about \$195,993 (29.6%). At the 20% carrying rate, this implies **\$979,964 more average inventory value at standard cost**. Annual operating expense falls by only \$3,341, or approximately 0.36%. The additional stock is a material capital commitment. It also shows why the earlier excess-inventory reduction scenarios and the service-constrained replenishment simulation need to be considered together. Their modeled benefits cannot simply be added.
 
 ![Distribution of paired cost differences](assets/figures/23_paired_cost.png)
 
+The paired cost differences (refined daily minus weekly) are spread on either side of zero. Their mean is -\$3,341. Some simulated years favor the weekly rule on cost, even though the daily rule costs less on average. The [paired outcomes](reports/tables/23_final_paths.csv) provide a more useful view of the risk than the average alone.
+
+#### How sensitive is the policy to cost assumptions?
+
+The first-pass candidate grid is repriced at nine combinations of ordering and holding cost. Each cell below counts products whose selected rules change relative to the \$50 and 20% baseline.
+
+| Charge per event | 10% holding rate | 20% holding rate | 30% holding rate |
+|--:|--:|--:|--:|
+| \$25 | 0 | 27 | 46 |
+| \$50 | 51 | 0 | 16 |
+| \$100 | 74 | 51 | 16 |
+
 ![Changes to first-pass choices when costs change](assets/figures/23_sensitivity.png)
+
+The choice changes for as many as 74 of the 102 products. Halving both cost rates together leaves the ranking unchanged in the same grid. Changing their ratio can make different lots or review intervals economical. This is a repricing and reselection of the initial candidates. Recalculated EOQs are included in the CSV for comparison.
+
+For the frozen final rules, the break-even event charge against Stage 22 weekly replenishment is **\$49.16** at a 20% holding rate. Since the assumed charge is \$50, even a small change in cost assumptions can reverse the annual advantage. Actual procurement transaction costs and manufacturing setup costs should be estimated separately before any pilot. The [final repricing report](reports/tables/23_final_prices.csv) supports that discussion.
+
+#### How well does the refined policy handle higher demand and delivery delays?
+
+| Scenario | Weekly unit fill | Refined daily unit fill | Daily cycle service | SKUs below 95% (weekly / daily) |
+|:--|--:|--:|--:|--:|
+| Baseline | 93.69% | 96.51% | 88.34% | 79 / 0 |
+| Low demand | 97.06% | 98.53% | 94.48% | 18 / 0 |
+| High demand | 87.02% | 93.66% | 81.91% | 102 / 98 |
+| 21-day lead time | 79.07% | 89.78% | 74.88% | 102 / 102 |
+| 28-day lead time | 59.90% | 81.40% | 61.00% | 102 / 102 |
+| Combined stress | 46.34% | 72.65% | 48.84% | 102 / 102 |
+| Half volatility | 99.60% | 99.25% | 95.44% | 1 / 0 |
+
+![Immediate fill and products missing the target under seven scenarios](assets/figures/23_stress.png)
+
+Each row represents a separate stress test with unchanged policy settings. The combined case assumes a 28-day lead time and 20% higher demand. Daily fill is 26.31 percentage points higher than weekly fill in that case, yet both policies miss the service objective for every SKU. Even a one-week supply delay brings all 102 refined daily estimates below target. With half the demand-rate volatility, weekly fill is slightly higher across the portfolio, while the daily rule has no individual point estimate below 95%.
+
+![Service by unit and cycle](assets/figures/23_service.png)
+
+The two service measures deteriorate together under severe disruptions, with only 48.84% of complete cycles free of backlog under combined stress. Recalculate reorder points when lead times or expected demand change, and review whether alternative suppliers or changes in production schedules can reduce supply delays. Lower holding expense during a disruption can reflect depleted stock.
+
+#### Which service estimates need additional testing?
+
+![Monte Carlo intervals for ten products](assets/figures/23_uncertainty.png)
+
+Although every refined daily point estimate passes 95% in the baseline, the approximate individual 95% Monte Carlo intervals cross the target for two products.
+
+| Product | Immediate fill estimate |
+|:--|--:|
+| Women's Mountain Shorts, L | 95.13% |
+| Touring-1000 Blue, 60 | 95.60% |
+
+These two products should be retested before their rules are released. For the other 100 products, the individual simulated lower confidence limits are at least 95%. These intervals quantify the numerical uncertainty from simulated paths and do not provide simultaneous coverage or account for errors in the demand model, cost inputs or supplier assumptions.
+
+#### Which opening balances need a physical check?
+
+A separate 14-day stock exposure check starts with recorded inventory and assumes no inbound receipts or open orders. It evaluates 256 simulated demand paths.
+
+| Product | Mean shortfall at standard cost | Paths with a shortfall |
+|:--|--:|--:|
+| Hitch Rack - 4-Bike | \$6,038 | 100.0% |
+| Short-Sleeve Classic Jersey, L | \$3,410 | 92.6% |
+| Short-Sleeve Classic Jersey, XL | \$3,291 | 74.2% |
+| Touring-1000 Blue, 60 | \$1,771 | 3.1% |
+| Mountain-200 Black, 42 | \$1,169 | 3.5% |
+| Classic Vest, S | \$1,066 | 35.9% |
+| Road-350-W Yellow, 48 | \$1,002 | 1.6% |
+| Half-Finger Gloves, M | \$875 | 100.0% |
 
 ![Short-term exposure with no inbound receipts](assets/figures/23_snapshot.png)
 
-</details>
+The first three products represent the largest mean shortfalls in the opening-stock test. Hitch Rack - 4-Bike and Half-Finger Gloves, M have a shortage in all 256 simulated paths. The two high-cost bikes near the top of the table show why probability and dollar exposure should both be considered. A rare shortage can still be expensive. Confirm physical balances, reservations and expected receipts before placing any orders. The reported shortfalls are valued at standard cost, and should not be interpreted as lost revenue or actual future stockouts.
 
-The 365-day simulation extrapolates the June sales rate under assumed demand variation. It allows backorders and excludes shortage penalties, monitoring cost and production constraints. The intervals measure sampling uncertainty within this model. The [opening stock check](reports/tables/23_exposure.csv) is separate from ongoing policy performance. No realized savings or historical service rates can be inferred.
+#### Business recommendation and limitations
+
+- Pilot daily fixed-lot replenishment with selected products where immediate unit fill is the main objective. Keep optimized periodic review available for items where disruption-free cycles are more important.
+- Confirm purchasing and production setup costs, storage capacity and the affordability of the higher average stock commitment with the relevant teams.
+- Resolve opening-stock risks first, retest the two uncertain SKUs, and revise thresholds promptly if delivery times change.
+- Track both fill rate and cycle service during the pilot, together with actual stock value, backorders, order frequency and total replenishment expense.
+
+The analysis extends the June MA3 sales rate over a hypothetical year. Recorded sales may omit unfulfilled and internal demand. The cost model excludes shortage penalties, monitoring, expediting, capacity restrictions and lost contribution margin. The first-pass and refined estimates use different simulation samples. They should be compared only within their respective experiments. Conclusions apply to the modeled assumptions and evaluated designs. They do not establish realized savings or historical service rates.
+
+The scripts produce 21 CSV reports, 11 PNG figures and an offline dashboard. The supplied reference run passed [25 first-pass checks](reports/tables/23_validation.csv), [17 refinement checks](reports/tables/23_refined_validation.csv) and [eight numerical tests](tests/test_23_inventory.py). Start with the [final product plan](reports/tables/23_final_plan.csv) for the frozen decisions, and retain the original search outputs for audit.
 
 ## Business questions
 
